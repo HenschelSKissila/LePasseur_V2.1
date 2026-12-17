@@ -1,0 +1,172 @@
+# Lot 1 — Medizin · sélection guidée par les libellés MeSH de Wikidata (CC0, data-src/enrich/raw/wikidata-mesh-de-fr.json)
+# Les termes ont été choisis pour leur utilité ; traductions, niveaux et phrases sont rédigés puis vérifiés par 08/09.
+@src lot1-wikidata-mesh
+@dom medizin
+@sub anatomy
+n|die Augenbraue|sourcil|A2|b|Über der linken Augenbraue hat er eine kleine Narbe.|Il a une petite cicatrice au-dessus du sourcil gauche.
+n|der Unterarm|avant-bras|B1|b|Die Infusion läuft über eine Vene am Unterarm.|La perfusion passe par une veine de l'avant-bras.
+n|der Oberarmknochen|humérus|B2|p|Beim Sturz auf die Schulter brach der Oberarmknochen.|En tombant sur l'épaule, il s'est cassé l'humérus.
+n|der Eckzahn|canine|B1|b|Der obere Eckzahn wächst schief.|La canine supérieure pousse de travers.
+n|der Weisheitszahn|dent de sagesse|B1|b|Morgen werden ihr zwei Weisheitszähne gezogen.|Demain, on lui arrache deux dents de sagesse.
+n|das Nasenbein|os nasal;os du nez|B2|p|Beim Boxen hat er sich das Nasenbein gebrochen.|À la boxe, il s'est cassé l'os du nez.
+n|das Stirnbein|os frontal|C1|p|Das Stirnbein bildet die Stirn und das Dach der Augenhöhlen.|L'os frontal forme le front et le toit des orbites.
+n|der Hodensack|scrotum|C1|p|Nach der Operation ist der Hodensack geschwollen.|Après l'opération, le scrotum est enflé.
+n|die Eizelle|ovule|B2|p|Bei der künstlichen Befruchtung werden mehrere Eizellen entnommen.|Lors de la fécondation in vitro, on prélève plusieurs ovules.
+n|der Rumpf|tronc|B2|b|Die Gürtelrose zeigt sich meist auf einer Seite des Rumpfes.|Le zona apparaît le plus souvent d'un seul côté du tronc.
+n|das Bindegewebe|tissu conjonctif|C1|p|Im Alter wird das Bindegewebe schwächer.|Avec l'âge, le tissu conjonctif s'affaiblit.
+n|das Fettgewebe|tissu adipeux|C1|p|Das Medikament wird in das Fettgewebe am Bauch gespritzt.|Le médicament est injecté dans le tissu adipeux du ventre.
+n|das Zentralnervensystem|système nerveux central|C1|p|Gehirn und Rückenmark bilden das Zentralnervensystem.|Le cerveau et la moelle épinière forment le système nerveux central.
+n|die Nebenschilddrüse|glande parathyroïde;parathyroïde|C1|a|Die Nebenschilddrüsen regeln den Kalziumspiegel im Blut.|Les parathyroïdes régulent le taux de calcium dans le sang.
+n|die Zirbeldrüse|glande pinéale;épiphyse|C1|a|Die Zirbeldrüse bildet das Schlafhormon Melatonin.|La glande pinéale produit la mélatonine, l'hormone du sommeil.
+n|der Kehldeckel|épiglotte|C1|p|Der Kehldeckel verschließt beim Schlucken die Luftröhre.|L'épiglotte ferme la trachée pendant la déglutition.
+n|das Fruchtwasser|liquide amniotique|B2|p|Bei der Patientin ist das Fruchtwasser abgegangen.|La patiente a perdu les eaux.
+n|die Bindehaut|conjonctive|C1|p|Die Bindehaut des rechten Auges ist stark gerötet.|La conjonctive de l'œil droit est très rouge.
+n|der Glaskörper|corps vitré|C1|a|Mit dem Alter verändert sich der Glaskörper im Auge.|Avec l'âge, le corps vitré de l'œil se modifie.
+n|die Ohrmuschel|pavillon de l'oreille;pavillon auriculaire|B2|p|Die Ohrmuschel ist nach dem Schlag blau angelaufen.|Après le coup, le pavillon de l'oreille est devenu bleu.
+n|die Hörschnecke|cochlée|C1|a|In der Hörschnecke werden Töne in Nervensignale umgewandelt.|Dans la cochlée, les sons sont transformés en signaux nerveux.
+n|der Steigbügel|étrier|C1|a|Der Steigbügel ist der kleinste Knochen des Menschen.|L'étrier est le plus petit os de l'être humain.
+n|der Mittelfußknochen|métatarsien|C1|p|Beim Joggen hat sie sich einen Mittelfußknochen gebrochen.|En faisant du jogging, elle s'est cassé un métatarsien.
+n|das Fersenbein|calcanéus;os du talon|C1|p|Nach dem Sprung von der Leiter war das Fersenbein gebrochen.|Après le saut de l'échelle, le calcanéus était fracturé.
+n|die Großhirnrinde|cortex cérébral|C1|a|In der Großhirnrinde wird das Sehen verarbeitet.|La vision est traitée dans le cortex cérébral.
+n|die Stammzelle|cellule souche|C1|p|Für die Transplantation werden Stammzellen aus dem Blut gesammelt.|Pour la greffe, des cellules souches sont prélevées dans le sang.
+n|der Nebenhoden|épididyme|C1|a|Eine Entzündung des Nebenhodens ist sehr schmerzhaft.|Une inflammation de l'épididyme est très douloureuse.
+n|der Samenleiter|canal déférent|C1|a|Bei der Vasektomie werden die Samenleiter durchtrennt.|Lors de la vasectomie, les canaux déférents sont sectionnés.
+n|die Muttermilch|lait maternel|B1|b|Muttermilch enthält wichtige Abwehrstoffe für das Baby.|Le lait maternel contient des anticorps importants pour le bébé.
+n|der Magensaft|suc gastrique|C1|p|Der saure Magensaft greift die Speiseröhre an.|Le suc gastrique acide attaque l'œsophage.
+n|der Schleim|mucus;glaires|B1|b|Der Patient hustet zähen gelben Schleim ab.|Le patient crache un mucus jaune et épais.
+n|das Milchgebiss|dents de lait|B2|b|Mit sechs Jahren beginnt das Milchgebiss zu wackeln.|Vers six ans, les dents de lait commencent à bouger.
+n|der Lymphozyt|lymphocyte|C1|a|Die Lymphozyten gehören zu den weißen Blutkörperchen.|Les lymphocytes font partie des globules blancs.
+n|der Hirnnerv|nerf crânien|C1|a|Bei der Untersuchung werden alle zwölf Hirnnerven geprüft.|Lors de l'examen, on teste les douze nerfs crâniens.
+n|die Nasenhöhle|fosse nasale;cavité nasale|C1|p|Ein Polyp verengt die rechte Nasenhöhle.|Un polype rétrécit la fosse nasale droite.
+n|die Pleura|plèvre|C1|a|Zwischen den beiden Blättern der Pleura hat sich Flüssigkeit gesammelt.|Du liquide s'est accumulé entre les deux feuillets de la plèvre.
+n|die Systole|systole|C1|a|Während der Systole zieht sich der Herzmuskel zusammen.|Pendant la systole, le muscle cardiaque se contracte.
+n|die Diastole|diastole|C1|a|In der Diastole füllen sich die Herzkammern mit Blut.|Pendant la diastole, les ventricules se remplissent de sang.
+@sub pathology
+n|die Malaria|paludisme;malaria|B2|p|Vor der Reise nach Afrika nimmt sie Tabletten gegen Malaria.|Avant le voyage en Afrique, elle prend des comprimés contre le paludisme.
+n|die Tollwut|rage|B2|b|Nach dem Biss des Fuchses wurde er gegen Tollwut geimpft.|Après la morsure du renard, il a été vacciné contre la rage.
+n|die Pocken|variole|C1|b|Die Pocken gelten seit 1980 als ausgerottet.|La variole est considérée comme éradiquée depuis 1980.
+n|die Gehörlosigkeit|surdité|C1|p|Wegen ihrer Gehörlosigkeit kommuniziert sie in Gebärdensprache.|À cause de sa surdité, elle communique en langue des signes.
+n|die Lepra|lèpre|C1|p|Lepra ist heute mit Antibiotika heilbar.|La lèpre se soigne aujourd'hui avec des antibiotiques.
+n|die Alkoholkrankheit|alcoolisme|C1|p|Die Alkoholkrankheit hat seine Leber schwer geschädigt.|L'alcoolisme a gravement endommagé son foie.
+n|die Blindheit|cécité|B2|b|Unbehandelter grüner Star kann zur Blindheit führen.|Un glaucome non traité peut mener à la cécité.
+n|die Syphilis|syphilis|C1|p|Die Syphilis wird mit Penicillin behandelt.|La syphilis est traitée par pénicilline.
+n|die Pest|peste|B2|b|Im Mittelalter starb ein Drittel der Bevölkerung an der Pest.|Au Moyen Âge, un tiers de la population est mort de la peste.
+n|das Denguefieber|dengue|C1|p|Nach dem Urlaub in Thailand hatte er Denguefieber.|Après ses vacances en Thaïlande, il a eu la dengue.
+n|die Krätze|gale|C1|b|Im Pflegeheim ist die Krätze ausgebrochen.|La gale s'est déclarée dans la maison de retraite.
+n|der Typhus|fièvre typhoïde;typhoïde|C1|p|Typhus wird über verschmutztes Wasser übertragen.|La fièvre typhoïde se transmet par l'eau contaminée.
+n|die Diphtherie|diphtérie|C1|p|Gegen Diphtherie wird schon im Säuglingsalter geimpft.|On vaccine contre la diphtérie dès le plus jeune âge.
+n|die Zahnkaries|carie dentaire|C1|p|Zucker fördert die Entstehung von Zahnkaries.|Le sucre favorise l'apparition de caries dentaires.
+n|die Farbenblindheit|daltonisme|C1|b|Wegen seiner Farbenblindheit kann er Rot und Grün nicht unterscheiden.|À cause de son daltonisme, il ne distingue pas le rouge du vert.
+n|die Gangrän|gangrène|C1|a|Die Gangrän am Zeh entstand durch die schlechte Durchblutung.|La gangrène de l'orteil est due à la mauvaise circulation.
+n|die Hernie|hernie|C1|p|Die Hernie in der Leiste wird operiert.|La hernie de l'aine est opérée.
+n|die Amnesie|amnésie|C1|p|Nach dem Unfall hat er eine Amnesie für die letzten Stunden.|Après l'accident, il a une amnésie des dernières heures.
+n|der Scharlach|scarlatine|B2|b|Das Kind hat Scharlach und muss Antibiotika nehmen.|L'enfant a la scarlatine et doit prendre des antibiotiques.
+n|das Gerstenkorn|orgelet|C1|b|Das Gerstenkorn am Augenlid geht nach einer Woche weg.|L'orgelet de la paupière disparaît au bout d'une semaine.
+n|die Unfruchtbarkeit|infertilité;stérilité|C1|p|Wegen Unfruchtbarkeit lässt sich das Paar beraten.|Le couple consulte pour infertilité.
+n|das Schielen|strabisme|C1|b|Das Schielen des Kindes wird mit einer Augenklappe behandelt.|Le strabisme de l'enfant est traité avec un cache-œil.
+n|der Haarausfall|chute des cheveux;alopécie|B2|b|Haarausfall ist eine häufige Nebenwirkung der Chemotherapie.|La chute des cheveux est un effet secondaire fréquent de la chimiothérapie.
+n|das Stottern|bégaiement|B2|b|Gegen das Stottern macht der Junge eine Sprachtherapie.|Contre le bégaiement, le garçon suit une rééducation orthophonique.
+n|die Endometriose|endométriose|C1|a|Die starken Regelschmerzen kamen von einer Endometriose.|Les fortes douleurs de règles venaient d'une endométriose.
+n|das Trauma|traumatisme|C1|p|Der Unfall hat bei dem Kind ein seelisches Trauma hinterlassen.|L'accident a laissé un traumatisme psychique chez l'enfant.
+n|die Präeklampsie|pré-éclampsie|C1|a|Wegen einer Präeklampsie wurde das Baby früher geholt.|À cause d'une pré-éclampsie, le bébé a été mis au monde plus tôt.
+n|die Narkolepsie|narcolepsie|C1|a|Wegen seiner Narkolepsie schläft er tagsüber plötzlich ein.|À cause de sa narcolepsie, il s'endort brusquement dans la journée.
+n|die Fibromyalgie|fibromyalgie|C1|a|Bei Fibromyalgie schmerzen Muskeln und Sehnen im ganzen Körper.|Dans la fibromyalgie, les muscles et les tendons font mal dans tout le corps.
+n|das Schnarchen|ronflement|B1|b|Ihr Schnarchen weckt den ganzen Flur.|Ses ronflements réveillent tout le couloir.
+n|die Toxoplasmose|toxoplasmose|C1|a|Schwangere sollen wegen Toxoplasmose kein rohes Fleisch essen.|À cause de la toxoplasmose, les femmes enceintes ne doivent pas manger de viande crue.
+n|das Ertrinken|noyade|B2|b|Ertrinken ist bei Kleinkindern eine häufige Unfallursache.|La noyade est une cause d'accident fréquente chez les jeunes enfants.
+n|die Nekrose|nécrose|C1|a|Das schwarze Gewebe am Fuß ist eine Nekrose.|Le tissu noir au pied est une nécrose.
+n|die Reisekrankheit|mal des transports|B2|b|Gegen die Reisekrankheit nimmt das Kind vor der Fahrt eine Tablette.|Contre le mal des transports, l'enfant prend un comprimé avant le trajet.
+n|die Ischämie|ischémie|C1|a|Die Ischämie im Bein muss sofort behandelt werden.|L'ischémie de la jambe doit être traitée immédiatement.
+n|die Parodontitis|parodontite|C1|p|Wegen der Parodontitis wackeln ihre Zähne.|À cause de la parodontite, ses dents bougent.
+n|die Höhenkrankheit|mal des montagnes|C1|b|Auf viertausend Metern bekam er die Höhenkrankheit.|À quatre mille mètres, il a eu le mal des montagnes.
+n|das Erysipel|érysipèle|C1|a|Das Erysipel am Unterschenkel wird mit Penicillin behandelt.|L'érysipèle de la jambe est traité par pénicilline.
+n|die Salmonellose|salmonellose|C1|p|Die Salmonellose kam von rohen Eiern im Tiramisu.|La salmonellose venait des œufs crus du tiramisu.
+n|der Schlangenbiss|morsure de serpent|B2|b|Nach dem Schlangenbiss soll man sich möglichst wenig bewegen.|Après une morsure de serpent, il faut bouger le moins possible.
+n|der Aszites|ascite|C1|a|Bei Leberzirrhose sammelt sich oft Aszites im Bauch.|En cas de cirrhose, de l'ascite s'accumule souvent dans l'abdomen.
+n|der Infarkt|infarctus|B2|p|Ein Infarkt kann das Herz, das Gehirn oder die Lunge betreffen.|Un infarctus peut toucher le cœur, le cerveau ou les poumons.
+n|das Karpaltunnelsyndrom|syndrome du canal carpien|C1|p|Wegen des Karpaltunnelsyndroms schlafen ihr nachts die Finger ein.|À cause du syndrome du canal carpien, ses doigts s'engourdissent la nuit.
+n|der Schwangerschaftsdiabetes|diabète gestationnel|C1|p|Bei Schwangerschaftsdiabetes muss sie ihre Ernährung umstellen.|En cas de diabète gestationnel, elle doit changer son alimentation.
+n|der Stromschlag|électrocution;décharge électrique|B2|b|Der Elektriker erlitt einen Stromschlag.|L'électricien a reçu une décharge électrique.
+n|die Mastitis|mastite|C1|a|Beim Stillen hat sie eine schmerzhafte Mastitis bekommen.|En allaitant, elle a eu une mastite douloureuse.
+n|der Hirntod|mort cérébrale;mort encéphalique|C1|p|Nach der Feststellung des Hirntods wurde über eine Organspende gesprochen.|Après le constat de mort cérébrale, on a parlé d'un don d'organes.
+n|die Embolie|embolie|C1|p|Eine Embolie kann ein Gefäß in der Lunge verschließen.|Une embolie peut boucher un vaisseau dans les poumons.
+n|die Missbildung|malformation|C1|p|Beim Ultraschall wurde keine Missbildung gefunden.|À l'échographie, aucune malformation n'a été trouvée.
+n|das Lipom|lipome|C1|a|Das Lipom am Rücken ist harmlos.|Le lipome dans le dos est bénin.
+n|der Mundgeruch|mauvaise haleine;halitose|B2|b|Mundgeruch kommt oft von entzündetem Zahnfleisch.|La mauvaise haleine vient souvent de gencives enflammées.
+n|das Sarkom|sarcome|C1|a|Das Sarkom wurde mit großem Sicherheitsabstand entfernt.|Le sarcome a été retiré avec une large marge de sécurité.
+n|die Totgeburt|mort-né;mortinaissance|C1|p|Nach der Totgeburt wird das Paar psychologisch begleitet.|Après la naissance d'un enfant mort-né, le couple est accompagné psychologiquement.
+n|der Zahnstein|tartre dentaire;tartre|B2|b|Einmal im Jahr wird der Zahnstein entfernt.|Une fois par an, on enlève le tartre.
+n|die Hämaturie|hématurie|C1|a|Eine schmerzlose Hämaturie muss immer abgeklärt werden.|Une hématurie indolore doit toujours faire l'objet d'un bilan.
+n|die Prostatitis|prostatite|C1|a|Die Prostatitis verursacht Schmerzen beim Wasserlassen.|La prostatite provoque des douleurs en urinant.
+n|die Rosazea|rosacée|C1|p|Wegen ihrer Rosazea meidet sie scharfes Essen.|À cause de sa rosacée, elle évite les plats épicés.
+n|die Fistel|fistule|C1|a|Nach der Operation hat sich eine Fistel gebildet.|Une fistule s'est formée après l'opération.
+n|der Spasmus|spasme|C1|p|Ein Spasmus der Bronchien erschwert die Atmung.|Un spasme des bronches rend la respiration difficile.
+n|der Plattfuß|pied plat|B2|b|Wegen seiner Plattfüße bekommt er Einlagen.|À cause de ses pieds plats, il reçoit des semelles.
+n|die Muskeldystrophie|dystrophie musculaire;myopathie|C1|a|Die Muskeldystrophie schwächt die Muskeln Jahr für Jahr.|La dystrophie musculaire affaiblit les muscles d'année en année.
+n|der Zahnbelag|plaque dentaire|B2|b|Gründliches Putzen entfernt den Zahnbelag.|Un brossage soigneux élimine la plaque dentaire.
+n|die Kardiomyopathie|cardiomyopathie|C1|a|Die Kardiomyopathie hat das Herz stark vergrößert.|La cardiomyopathie a fortement dilaté le cœur.
+n|die Makuladegeneration|dégénérescence maculaire|C1|a|Durch die Makuladegeneration kann sie nicht mehr lesen.|À cause de la dégénérescence maculaire, elle ne peut plus lire.
+n|die Totenstarre|rigidité cadavérique|C1|p|Die Totenstarre setzt einige Stunden nach dem Tod ein.|La rigidité cadavérique apparaît quelques heures après la mort.
+n|der Klumpfuß|pied bot|C1|p|Der Klumpfuß des Säuglings wird mit Gips korrigiert.|Le pied bot du nourrisson est corrigé avec un plâtre.
+n|die Kachexie|cachexie|C1|a|Im Endstadium der Krebserkrankung kommt es oft zur Kachexie.|Au stade terminal du cancer, une cachexie survient souvent.
+n|die Schleimbeutelentzündung|bursite|C1|p|Die Schleimbeutelentzündung am Ellbogen kam vom vielen Aufstützen.|La bursite du coude venait du fait de s'appuyer souvent dessus.
+n|die Kolik|colique|B2|b|Das Baby schreit abends wegen Koliken.|Le bébé pleure le soir à cause de coliques.
+n|die Schusswunde|blessure par balle|C1|p|Der Polizist wurde mit einer Schusswunde eingeliefert.|Le policier a été hospitalisé avec une blessure par balle.
+n|der Nagelpilz|mycose de l'ongle;onychomycose|B2|b|Der Nagelpilz am großen Zeh ist hartnäckig.|La mycose de l'ongle du gros orteil est tenace.
+n|die Insulinresistenz|résistance à l'insuline;insulinorésistance|C1|a|Übergewicht führt oft zu einer Insulinresistenz.|Le surpoids conduit souvent à une résistance à l'insuline.
+n|die Mundtrockenheit|sécheresse buccale|C1|p|Viele Medikamente verursachen Mundtrockenheit.|Beaucoup de médicaments provoquent une sécheresse buccale.
+n|die Aortendissektion|dissection aortique|C1|a|Eine Aortendissektion verursacht plötzliche, reißende Schmerzen im Rücken.|Une dissection aortique provoque une douleur dorsale brutale et déchirante.
+n|die Nahrungsmittelallergie|allergie alimentaire|B2|b|Bei Kindern sind Nahrungsmittelallergien häufig.|Chez les enfants, les allergies alimentaires sont fréquentes.
+n|das Subduralhämatom|hématome sous-dural|C1|a|Nach dem Sturz hat sich ein Subduralhämatom gebildet.|Après la chute, un hématome sous-dural s'est formé.
+n|die Berufskrankheit|maladie professionnelle|C1|p|Die Lärmschwerhörigkeit wurde als Berufskrankheit anerkannt.|La surdité due au bruit a été reconnue comme maladie professionnelle.
+n|der Polyp|polype|C1|p|Ein Polyp in der Nase behindert die Atmung.|Un polype dans le nez gêne la respiration.
+n|die Suizidgefahr|risque suicidaire|C1|p|Bei Suizidgefahr bleibt immer jemand beim Patienten.|En cas de risque suicidaire, quelqu'un reste toujours auprès du patient.
+@sub psychiatry
+n|der Suizid|suicide|C1|p|Viele Menschen mit Depression denken an Suizid.|Beaucoup de personnes dépressives pensent au suicide.
+n|die Phobie|phobie|C1|p|Gegen ihre Phobie vor Spinnen macht sie eine Therapie.|Contre sa phobie des araignées, elle suit une thérapie.
+n|der Autismus|autisme|C1|p|Kinder mit Autismus brauchen einen festen Tagesablauf.|Les enfants autistes ont besoin d'une routine quotidienne fixe.
+n|die Panikstörung|trouble panique|C1|a|Bei einer Panikstörung kommen die Angstanfälle ohne äußeren Grund.|Dans le trouble panique, les crises d'angoisse surviennent sans cause extérieure.
+n|das Gedächtnis|mémoire|B1|b|Nach dem Schlaganfall ist ihr Gedächtnis schlechter geworden.|Depuis l'AVC, sa mémoire s'est détériorée.
+n|das Kurzzeitgedächtnis|mémoire à court terme|C1|p|Bei Demenz lässt zuerst das Kurzzeitgedächtnis nach.|Dans la démence, c'est d'abord la mémoire à court terme qui décline.
+n|die Hypochondrie|hypocondrie|C1|p|Wegen seiner Hypochondrie geht er jede Woche zum Arzt.|À cause de son hypocondrie, il va chez le médecin chaque semaine.
+n|die Paranoia|paranoïa|C1|a|In seiner Paranoia glaubt er, dass das Essen vergiftet ist.|Dans sa paranoïa, il croit que la nourriture est empoisonnée.
+n|die Apathie|apathie|C1|p|Die plötzliche Apathie des Bewohners beunruhigt das Team.|L'apathie soudaine du résident inquiète l'équipe.
+n|die Klaustrophobie|claustrophobie|C1|b|Wegen ihrer Klaustrophobie hat sie Angst vor dem MRT.|À cause de sa claustrophobie, elle a peur de l'IRM.
+n|die Persönlichkeitsstörung|trouble de la personnalité|C1|a|Eine Persönlichkeitsstörung wird meist mit Psychotherapie behandelt.|Un trouble de la personnalité est le plus souvent traité par psychothérapie.
+@sub diagnostics
+n|die Obduktion|autopsie|C1|p|Die Obduktion soll die genaue Todesursache klären.|L'autopsie doit établir la cause exacte du décès.
+n|die Blutuntersuchung|analyse de sang;bilan sanguin|B1|b|Die Blutuntersuchung zeigt einen Eisenmangel.|L'analyse de sang montre une carence en fer.
+n|die Auskultation|auscultation|C1|a|Bei der Auskultation hört die Ärztin ein Herzgeräusch.|À l'auscultation, la médecin entend un souffle cardiaque.
+n|die Sehschärfe|acuité visuelle|C1|p|Die Sehschärfe auf dem linken Auge hat abgenommen.|L'acuité visuelle de l'œil gauche a diminué.
+n|der Hämatokrit|hématocrite|C1|a|Der Hämatokrit ist wegen des Flüssigkeitsmangels erhöht.|L'hématocrite est élevé à cause du manque de liquide.
+n|die Amniozentese|amniocentèse|C1|a|Bei der Amniozentese wird etwas Fruchtwasser entnommen.|Lors de l'amniocentèse, on prélève un peu de liquide amniotique.
+@sub surgery
+n|die Nierentransplantation|greffe de rein;transplantation rénale|C1|p|Nach der Nierentransplantation braucht er keine Dialyse mehr.|Après la greffe de rein, il n'a plus besoin de dialyse.
+n|die Herztransplantation|greffe du cœur;transplantation cardiaque|C1|p|Die Herztransplantation hat ihm ein zweites Leben geschenkt.|La greffe du cœur lui a offert une seconde vie.
+n|die Hysterektomie|hystérectomie|C1|a|Wegen der Myome wurde eine Hysterektomie durchgeführt.|À cause des fibromes, une hystérectomie a été réalisée.
+n|die Fettabsaugung|liposuccion|C1|b|Die Fettabsaugung ist ein häufiger Schönheitseingriff.|La liposuccion est une intervention esthétique fréquente.
+n|das Kunstherz|cœur artificiel|C1|p|Bis zur Transplantation lebt er mit einem Kunstherz.|Jusqu'à la greffe, il vit avec un cœur artificiel.
+n|das Zahnimplantat|implant dentaire|B2|b|Das Zahnimplantat ersetzt den fehlenden Backenzahn.|L'implant dentaire remplace la molaire manquante.
+n|das Cochleaimplantat|implant cochléaire|C1|a|Dank des Cochleaimplantats kann das Kind wieder hören.|Grâce à l'implant cochléaire, l'enfant peut entendre de nouveau.
+n|der Schwangerschaftsabbruch|interruption volontaire de grossesse;avortement|C1|p|Vor einem Schwangerschaftsabbruch ist eine Beratung vorgeschrieben.|Avant une interruption volontaire de grossesse, un entretien de conseil est obligatoire.
+@sub pharmacology
+n|die Immuntherapie|immunothérapie|C1|a|Die Immuntherapie hilft dem Körper, den Tumor anzugreifen.|L'immunothérapie aide le corps à attaquer la tumeur.
+n|die Lichttherapie|luminothérapie|C1|p|Gegen die Winterdepression hilft eine Lichttherapie.|Contre la dépression hivernale, la luminothérapie aide.
+n|der Kräutertee|tisane|A2|b|Bei Bauchschmerzen trinkt sie gern einen Kräutertee.|Quand elle a mal au ventre, elle boit volontiers une tisane.
+n|die Massage|massage|A2|b|Die Massage lockert die verspannten Schultern.|Le massage détend les épaules contractées.
+n|das Kondom|préservatif|B1|b|Kondome schützen vor Schwangerschaft und Infektionen.|Les préservatifs protègent de la grossesse et des infections.
+n|der Schnuller|tétine|A2|b|Das Baby beruhigt sich mit dem Schnuller.|Le bébé se calme avec sa tétine.
+@sub physiology
+n|die Pubertät|puberté|B1|b|In der Pubertät verändert sich der Körper stark.|À la puberté, le corps change beaucoup.
+n|die Befruchtung|fécondation|B2|p|Nach der Befruchtung nistet sich die Eizelle in der Gebärmutter ein.|Après la fécondation, l'ovule s'implante dans l'utérus.
+n|die Fruchtbarkeit|fertilité;fécondité|B2|p|Rauchen kann die Fruchtbarkeit verringern.|Le tabac peut diminuer la fertilité.
+n|das Wochenbett|post-partum;suites de couches|C1|p|Im Wochenbett kommt die Hebamme täglich vorbei.|Pendant le post-partum, la sage-femme passe tous les jours.
+n|das Altern|vieillissement|B2|b|Sport verlangsamt das Altern der Muskeln.|Le sport ralentit le vieillissement des muscles.
+n|der Ballaststoff|fibre alimentaire;fibres|B2|b|Vollkornbrot und Gemüse enthalten viele Ballaststoffe.|Le pain complet et les légumes contiennent beaucoup de fibres.
+n|die Darmflora|flore intestinale;microbiote intestinal|C1|p|Antibiotika können die Darmflora stören.|Les antibiotiques peuvent perturber la flore intestinale.
+n|das Gähnen|bâillement|B1|b|Ständiges Gähnen kann ein Zeichen von Sauerstoffmangel sein.|Des bâillements incessants peuvent être un signe de manque d'oxygène.
+n|der Menstruationszyklus|cycle menstruel|B2|p|Der Menstruationszyklus dauert meist etwa achtundzwanzig Tage.|Le cycle menstruel dure le plus souvent environ vingt-huit jours.
+@sub patient_record
+n|das Leichenhaus|morgue|C1|b|Der Verstorbene wird ins Leichenhaus gebracht.|Le défunt est transporté à la morgue.
+n|die Zahnmedizin|médecine dentaire;odontologie|C1|p|Sie studiert Zahnmedizin in Heidelberg.|Elle fait des études de médecine dentaire à Heidelberg.
+n|die Kieferorthopädie|orthodontie|C1|p|Die Kosten der Kieferorthopädie trägt teilweise die Krankenkasse.|L'assurance maladie prend en charge une partie des frais d'orthodontie.

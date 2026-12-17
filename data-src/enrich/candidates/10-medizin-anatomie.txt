@@ -1,0 +1,124 @@
+# Lot 1 — Medizin · anatomie et topographie (rédaction éditoriale, vérifiée par 08/09)
+@src lot1-2026-12
+@dom medizin
+@sub anatomy
+n|der Schädel|crâne|B1|b|Beim Sturz vom Fahrrad hat sie sich den Schädel angeschlagen.|En tombant de vélo, elle s'est cogné le crâne.
+n|das Schlüsselbein|clavicule|B1|b|Der Junge hat sich beim Fußball das Schlüsselbein gebrochen.|Le garçon s'est cassé la clavicule en jouant au football.
+n|das Schulterblatt|omoplate|B1|b|Der Schmerz zieht vom Nacken bis unter das linke Schulterblatt.|La douleur part de la nuque et descend jusque sous l'omoplate gauche.
+n|das Brustbein|sternum|B2|p|Bei der Herzdruckmassage drückt man auf die Mitte des Brustbeins.|Lors du massage cardiaque, on appuie au milieu du sternum.
+n|die Rippe|côte|A2|b|Nach dem Unfall tat ihm jede Rippe beim Atmen weh.|Après l'accident, chaque côte lui faisait mal quand il respirait.
+n|der Wirbel|vertèbre|B1|b|Auf dem Röntgenbild sieht man einen verschobenen Wirbel.|Sur la radiographie, on voit une vertèbre déplacée.
+n|der Halswirbel|vertèbre cervicale|B2|p|Nach dem Auffahrunfall wurden die Halswirbel genau untersucht.|Après la collision par l'arrière, les vertèbres cervicales ont été examinées avec soin.
+n|der Lendenwirbel|vertèbre lombaire|B2|p|Der Bandscheibenschaden liegt zwischen dem vierten und fünften Lendenwirbel.|La lésion discale se situe entre la quatrième et la cinquième vertèbre lombaire.
+n|das Steißbein|coccyx|B2|p|Seit dem Sturz auf das Steißbein kann sie kaum sitzen.|Depuis sa chute sur le coccyx, elle peut à peine s'asseoir.
+n|das Kreuzbein|sacrum|C1|p|Das Kreuzbein verbindet die Wirbelsäule mit dem Becken.|Le sacrum relie la colonne vertébrale au bassin.
+n|die Elle|cubitus|B2|p|Bei dem Bruch ist nur die Elle betroffen, die Speiche ist intakt.|Seul le cubitus est touché par la fracture, le radius est intact.
+n|die Speiche|radius|B2|p|Ein Sturz auf die ausgestreckte Hand bricht oft die Speiche.|Une chute sur la main tendue casse souvent le radius.
+n|das Handgelenk|poignet|A2|b|Sie trägt eine Schiene, weil ihr Handgelenk verstaucht ist.|Elle porte une attelle parce qu'elle s'est foulé le poignet.
+n|die Handfläche|paume de la main|B1|b|Der Ausschlag zeigt sich vor allem auf den Handflächen.|L'éruption apparaît surtout sur les paumes des mains.
+n|der Handrücken|dos de la main|B1|b|Die Pflegerin legt den Zugang am Handrücken.|L'infirmière pose la voie veineuse sur le dos de la main.
+n|der Daumen|pouce|A2|b|Beim Kochen hat er sich in den Daumen geschnitten.|En cuisinant, il s'est coupé le pouce.
+n|der Zeigefinger|index|A2|b|Das Pulsoximeter wird meistens auf den Zeigefinger gesteckt.|L'oxymètre de pouls se place le plus souvent sur l'index.
+n|die Fingerkuppe|bout du doigt|B1|b|Für den Blutzuckertest sticht man in die Fingerkuppe.|Pour le test de glycémie, on pique le bout du doigt.
+n|die Hüfte|hanche|A2|b|Meine Oma hat sich bei einem Sturz die Hüfte gebrochen.|Ma grand-mère s'est cassé la hanche en tombant.
+n|das Hüftgelenk|articulation de la hanche|B2|p|Das abgenutzte Hüftgelenk wird durch eine Prothese ersetzt.|L'articulation de la hanche usée est remplacée par une prothèse.
+n|der Oberschenkelknochen|fémur|B2|p|Der Oberschenkelknochen ist der längste Knochen des Körpers.|Le fémur est l'os le plus long du corps.
+n|die Kniescheibe|rotule|B1|b|Beim Hinfallen ist ihm die Kniescheibe herausgesprungen.|En tombant, il s'est déboîté la rotule.
+n|das Schienbein|tibia|B1|b|Der Tritt gegen das Schienbein hinterließ einen großen Bluterguss.|Le coup de pied dans le tibia a laissé un gros hématome.
+n|das Wadenbein|péroné;fibula|B2|p|Bei dem Skiunfall brach auch das Wadenbein.|Lors de l'accident de ski, le péroné s'est aussi cassé.
+n|die Wade|mollet|A2|b|Nachts bekomme ich oft einen Krampf in der Wade.|La nuit, j'ai souvent une crampe au mollet.
+n|das Sprunggelenk|cheville;articulation de la cheville|B1|b|Beim Joggen ist sie umgeknickt und hat sich das Sprunggelenk verletzt.|En faisant du jogging, elle s'est tordu le pied et s'est blessée à la cheville.
+n|die Fußsohle|plante du pied|B1|b|Bei Diabetikern kontrolliert man regelmäßig die Fußsohlen.|Chez les diabétiques, on contrôle régulièrement la plante des pieds.
+n|die Achillessehne|tendon d'Achille|B2|p|Beim Sprint ist ihm die Achillessehne gerissen.|Pendant le sprint, son tendon d'Achille s'est rompu.
+n|das Kreuzband|ligament croisé|B2|p|Der Fußballer fällt nach einem Kreuzbandriss monatelang aus.|Après une rupture du ligament croisé, le footballeur est absent pendant des mois.
+n|der Meniskus|ménisque|B2|p|Bei der Arthroskopie wurde der eingerissene Meniskus genäht.|Pendant l'arthroscopie, le ménisque déchiré a été suturé.
+n|die Bandscheibe|disque intervertébral|B2|p|Die Bandscheiben wirken wie Stoßdämpfer zwischen den Wirbeln.|Les disques intervertébraux agissent comme des amortisseurs entre les vertèbres.
+n|der Knorpel|cartilage|B2|p|Bei Arthrose wird der Knorpel im Gelenk immer dünner.|En cas d'arthrose, le cartilage de l'articulation s'amincit de plus en plus.
+n|der Bizeps|biceps|B1|b|Nach der Spritze in den Oberarm tat ihm der Bizeps weh.|Après la piqûre dans le haut du bras, il avait mal au biceps.
+n|der Beckenboden|plancher pelvien|B2|p|Nach der Geburt hilft Gymnastik, den Beckenboden zu stärken.|Après l'accouchement, la gymnastique aide à renforcer le plancher pelvien.
+n|die Leiste|aine|B1|b|Er hat seit Tagen eine schmerzhafte Schwellung in der Leiste.|Il a depuis des jours un gonflement douloureux à l'aine.
+n|die Achselhöhle|aisselle|B1|b|Die Temperatur wird hier in der Achselhöhle gemessen.|Ici, la température est prise sous l'aisselle.
+n|der Kehlkopf|larynx|B2|p|Der HNO-Arzt untersucht den Kehlkopf mit einem kleinen Spiegel.|L'ORL examine le larynx avec un petit miroir.
+n|das Stimmband|corde vocale|B2|p|Durch das viele Schreien hat die Lehrerin entzündete Stimmbänder.|À force de crier, l'enseignante a les cordes vocales enflammées.
+n|der Rachen|gorge;pharynx|B1|b|Die Ärztin schaut dem Kind mit einer Lampe in den Rachen.|La médecin regarde dans la gorge de l'enfant avec une lampe.
+n|die Mandel|amygdale|B1|b|Wegen ständiger Entzündungen wurden ihm die Mandeln entfernt.|À cause d'inflammations à répétition, on lui a retiré les amygdales.
+n|der Gaumen|palais|B2|b|Das heiße Getränk hat ihr den Gaumen verbrannt.|La boisson chaude lui a brûlé le palais.
+n|das Zahnfleisch|gencive|B1|b|Beim Zähneputzen blutet ihm oft das Zahnfleisch.|En se brossant les dents, il saigne souvent des gencives.
+n|die Lippe|lèvre|A2|b|Bei Fieber sind die Lippen oft trocken und rissig.|En cas de fièvre, les lèvres sont souvent sèches et gercées.
+n|das Augenlid|paupière|B1|b|Ihr rechtes Augenlid ist seit dem Insektenstich geschwollen.|Sa paupière droite est enflée depuis la piqûre d'insecte.
+n|die Wimper|cil|B1|b|Mir ist eine Wimper ins Auge gefallen.|Un cil m'est tombé dans l'œil.
+n|die Pupille|pupille|B2|p|Bei der Kontrolle leuchtet die Pflegekraft in beide Pupillen.|Lors du contrôle, l'infirmier éclaire les deux pupilles.
+n|die Iris|iris|B2|p|Die Farbe der Augen hängt von der Iris ab.|La couleur des yeux dépend de l'iris.
+n|die Netzhaut|rétine|B2|p|Bei Diabetes kann die Netzhaut dauerhaft geschädigt werden.|En cas de diabète, la rétine peut être endommagée durablement.
+n|die Hornhaut|cornée|B2|p|Die Kontaktlinse hat die Hornhaut leicht verletzt.|La lentille de contact a légèrement blessé la cornée.
+n|der Sehnerv|nerf optique|C1|p|Ein erhöhter Augeninnendruck kann den Sehnerv schädigen.|Une pression intraoculaire élevée peut endommager le nerf optique.
+n|das Trommelfell|tympan|B2|p|Durch die laute Explosion ist sein Trommelfell gerissen.|À cause de la forte explosion, son tympan s'est déchiré.
+n|der Gehörgang|conduit auditif|B2|p|Der Gehörgang war durch Ohrenschmalz verstopft.|Le conduit auditif était bouché par du cérumen.
+n|das Mittelohr|oreille moyenne|B2|p|Kleine Kinder bekommen häufig eine Entzündung im Mittelohr.|Les jeunes enfants ont souvent une inflammation de l'oreille moyenne.
+n|das Innenohr|oreille interne|C1|p|Im Innenohr sitzt auch das Gleichgewichtsorgan.|L'organe de l'équilibre se trouve aussi dans l'oreille interne.
+n|die Nasennebenhöhle|sinus|B2|p|Bei Schnupfen entzünden sich oft auch die Nasennebenhöhlen.|En cas de rhume, les sinus s'enflamment souvent aussi.
+n|die Nasenscheidewand|cloison nasale|C1|p|Wegen einer schiefen Nasenscheidewand bekommt er schlecht Luft.|À cause d'une cloison nasale déviée, il respire mal.
+n|die Schilddrüse|thyroïde;glande thyroïde|B1|p|Die Schilddrüse produziert zu wenig Hormone.|La thyroïde produit trop peu d'hormones.
+n|das Großhirn|cerveau;télencéphale|C1|a|Das Großhirn steuert Sprache, Denken und bewusste Bewegungen.|Le cerveau commande le langage, la pensée et les mouvements volontaires.
+n|das Kleinhirn|cervelet|C1|p|Eine Störung im Kleinhirn führt zu unsicherem Gang.|Un trouble du cervelet entraîne une démarche instable.
+n|der Hirnstamm|tronc cérébral|C1|a|Im Hirnstamm liegen die Zentren für Atmung und Kreislauf.|Le tronc cérébral contient les centres de la respiration et de la circulation.
+n|die Hirnhaut|méninge|C1|p|Bei einer Meningitis ist die Hirnhaut entzündet.|En cas de méningite, les méninges sont enflammées.
+n|die Nervenzelle|cellule nerveuse;neurone|B2|p|Bei Alzheimer sterben nach und nach Nervenzellen ab.|Dans la maladie d'Alzheimer, les cellules nerveuses meurent peu à peu.
+n|die Herzkammer|ventricule;ventricule cardiaque|B2|p|Die linke Herzkammer pumpt das Blut in den Körper.|Le ventricule gauche pompe le sang dans le corps.
+n|der Vorhof|oreillette|C1|p|Beim Vorhofflimmern schlagen die Vorhöfe unregelmäßig.|En cas de fibrillation auriculaire, les oreillettes battent de façon irrégulière.
+n|der Herzmuskel|muscle cardiaque;myocarde|B2|p|Beim Infarkt wird ein Teil des Herzmuskels nicht mehr durchblutet.|Lors d'un infarctus, une partie du muscle cardiaque n'est plus irriguée.
+n|der Herzbeutel|péricarde|C1|p|Im Ultraschall sieht man Flüssigkeit im Herzbeutel.|À l'échographie, on voit du liquide dans le péricarde.
+n|das Herzkranzgefäß|artère coronaire;vaisseau coronaire|C1|p|Ein verengtes Herzkranzgefäß wurde mit einem Stent geweitet.|Une artère coronaire rétrécie a été dilatée avec un stent.
+n|die Halsschlagader|artère carotide;carotide|B2|p|Den Puls kann man gut an der Halsschlagader tasten.|On peut bien palper le pouls au niveau de la carotide.
+n|die Hohlvene|veine cave|C1|a|Die obere Hohlvene führt das Blut aus Kopf und Armen zum Herzen.|La veine cave supérieure ramène au cœur le sang de la tête et des bras.
+n|die Pfortader|veine porte|C1|a|Die Pfortader bringt das Blut aus dem Darm zur Leber.|La veine porte amène le sang de l'intestin vers le foie.
+n|der Lungenflügel|poumon|B2|p|Auf dem Röntgenbild ist der rechte Lungenflügel verschattet.|Sur la radiographie, le poumon droit présente une opacité.
+n|das Rippenfell|plèvre pariétale;plèvre|C1|p|Eine Entzündung des Rippenfells schmerzt bei jedem Atemzug.|Une inflammation de la plèvre fait mal à chaque respiration.
+n|die Magenschleimhaut|muqueuse gastrique|B2|p|Zu viele Schmerzmittel reizen die Magenschleimhaut.|Trop d'antidouleurs irritent la muqueuse gastrique.
+n|der Gallengang|voie biliaire;canal biliaire|C1|p|Ein Stein blockiert den Gallengang.|Un calcul bloque le canal biliaire.
+n|das Bauchfell|péritoine|C1|p|Bei einem Blinddarmdurchbruch kann sich das Bauchfell entzünden.|En cas de perforation de l'appendice, le péritoine peut s'enflammer.
+n|die Bauchhöhle|cavité abdominale|B2|p|Bei der Spiegelung wird Gas in die Bauchhöhle geleitet.|Pendant la cœlioscopie, du gaz est insufflé dans la cavité abdominale.
+n|der Brustkorb|thorax;cage thoracique|B1|b|Er klagt über ein Engegefühl im Brustkorb.|Il se plaint d'une sensation d'oppression dans la cage thoracique.
+n|das Nierenbecken|bassinet;pyélon|C1|p|Im Nierenbecken hat sich ein kleiner Stein gebildet.|Un petit calcul s'est formé dans le bassinet.
+n|der Eileiter|trompe utérine;trompe de Fallope|B2|p|Die befruchtete Eizelle wandert durch den Eileiter zur Gebärmutter.|L'ovule fécondé migre par la trompe utérine jusqu'à l'utérus.
+n|der Muttermund|col de l'utérus|B2|p|Die Hebamme tastet, wie weit der Muttermund geöffnet ist.|La sage-femme palpe pour savoir de combien le col de l'utérus est ouvert.
+n|die Brustwarze|mamelon|B1|b|Beim Stillen sind ihre Brustwarzen wund geworden.|En allaitant, ses mamelons se sont irrités.
+n|das Knochenmark|moelle osseuse|B2|p|Im Knochenmark werden die Blutzellen gebildet.|Les cellules sanguines sont produites dans la moelle osseuse.
+n|das Gewebe|tissu|B1|p|Für die Untersuchung wurde eine kleine Probe Gewebe entnommen.|Pour l'analyse, on a prélevé un petit échantillon de tissu.
+n|die Schleimhaut|muqueuse|B2|p|Die Schleimhaut in der Nase ist stark geschwollen.|La muqueuse nasale est très gonflée.
+n|die Drüse|glande|B1|p|Beim Abtasten des Halses fühlte die Ärztin eine vergrößerte Drüse.|En palpant le cou, la médecin a senti une glande enflée.
+n|die Schweißdrüse|glande sudoripare|B2|p|In der Achselhöhle gibt es besonders viele Schweißdrüsen.|L'aisselle contient particulièrement beaucoup de glandes sudoripares.
+n|die Talgdrüse|glande sébacée|C1|p|Bei Akne sind die Talgdrüsen oft verstopft.|En cas d'acné, les glandes sébacées sont souvent bouchées.
+n|das Nagelbett|lit de l'ongle|B2|p|Das Nagelbett am großen Zeh ist entzündet.|Le lit de l'ongle du gros orteil est enflammé.
+n|das Skelett|squelette|B1|b|Das menschliche Skelett besteht aus über zweihundert Knochen.|Le squelette humain se compose de plus de deux cents os.
+n|der Unterkiefer|mâchoire inférieure;mandibule|B2|p|Nach dem Schlag war der Unterkiefer gebrochen.|Après le coup, la mâchoire inférieure était cassée.
+n|der Oberkiefer|mâchoire supérieure;maxillaire|B2|p|Der Zahnarzt setzt ein Implantat in den Oberkiefer.|Le dentiste pose un implant dans la mâchoire supérieure.
+n|das Kniegelenk|articulation du genou|B1|p|Das Kniegelenk ist nach dem Sturz stark geschwollen.|Après la chute, l'articulation du genou est très enflée.
+n|das Schultergelenk|articulation de l'épaule|B2|p|Beim Volleyball hat sie sich das Schultergelenk ausgekugelt.|Au volley-ball, elle s'est luxé l'articulation de l'épaule.
+n|die Sehnenscheide|gaine tendineuse|C1|p|Durch das viele Tippen hat sich ihre Sehnenscheide entzündet.|À force de taper au clavier, sa gaine tendineuse s'est enflammée.
+n|die Venenklappe|valvule veineuse|C1|a|Wenn die Venenklappen nicht schließen, entstehen Krampfadern.|Quand les valvules veineuses ne se ferment pas, des varices apparaissent.
+n|die Lymphe|lymphe|B2|p|Nach der Operation staut sich die Lymphe im Arm.|Après l'opération, la lymphe stagne dans le bras.
+n|der Backenzahn|molaire|B1|b|Der hintere Backenzahn muss gezogen werden.|La molaire du fond doit être arrachée.
+n|der Schneidezahn|incisive|B1|b|Beim Sturz ist ein Stück vom Schneidezahn abgebrochen.|En tombant, un morceau d'incisive s'est cassé.
+n|der Zahnschmelz|émail dentaire|B2|b|Saure Getränke greifen den Zahnschmelz an.|Les boissons acides attaquent l'émail dentaire.
+n|die Speicheldrüse|glande salivaire|B2|p|Bei Mumps schwellen die Speicheldrüsen an.|Avec les oreillons, les glandes salivaires gonflent.
+n|der Speichel|salive|B1|b|Wegen der Medikamente hat er kaum noch Speichel im Mund.|À cause des médicaments, il n'a presque plus de salive dans la bouche.
+n|die Galle|bile|B2|p|Die Galle hilft dem Körper, Fett zu verdauen.|La bile aide le corps à digérer les graisses.
+n|die Gelenkkapsel|capsule articulaire|C1|p|Bei der Verletzung wurde auch die Gelenkkapsel beschädigt.|Lors de la blessure, la capsule articulaire a aussi été endommagée.
+n|der Schleimbeutel|bourse séreuse|C1|p|Vom vielen Knien hat sich ein Schleimbeutel entzündet.|À force de s'agenouiller, une bourse séreuse s'est enflammée.
+n|der Ischiasnerv|nerf sciatique|B2|p|Der Schmerz strahlt entlang des Ischiasnervs ins Bein aus.|La douleur irradie dans la jambe le long du nerf sciatique.
+n|die Synapse|synapse|C1|a|An der Synapse wird das Signal von einer Nervenzelle zur nächsten übertragen.|Au niveau de la synapse, le signal passe d'une cellule nerveuse à la suivante.
+n|der Hypothalamus|hypothalamus|C1|a|Der Hypothalamus regelt unter anderem die Körpertemperatur.|L'hypothalamus régule notamment la température corporelle.
+n|das Schambein|pubis|C1|p|Nach dem Sturz hatte die alte Dame einen Bruch am Schambein.|Après sa chute, la vieille dame avait une fracture du pubis.
+n|die Zelle|cellule|B1|b|Krebszellen teilen sich viel schneller als gesunde Zellen.|Les cellules cancéreuses se divisent beaucoup plus vite que les cellules saines.
+n|das Organ|organe|B1|b|Nach ihrem Tod hat sie ihre Organe gespendet.|Après sa mort, elle a fait don de ses organes.
+n|die Fontanelle|fontanelle|C1|p|Bei Säuglingen ist die Fontanelle am Kopf noch weich.|Chez les nourrissons, la fontanelle de la tête est encore molle.
+n|der Blutkreislauf|circulation sanguine|B1|b|Der Wirkstoff gelangt über die Haut in den Blutkreislauf.|Le principe actif passe dans la circulation sanguine par la peau.
+n|das Blutplasma|plasma sanguin|B2|p|Bei der Spende wird nur das Blutplasma entnommen.|Lors du don, seul le plasma sanguin est prélevé.
+n|das Blutplättchen|plaquette sanguine;thrombocyte|B2|p|Die Blutplättchen sorgen dafür, dass eine Wunde aufhört zu bluten.|Les plaquettes sanguines font en sorte qu'une plaie cesse de saigner.
+n|das Hormon|hormone|B1|b|Insulin ist ein Hormon der Bauchspeicheldrüse.|L'insuline est une hormone du pancréas.
+n|der Wirbelkanal|canal rachidien;canal vertébral|C1|a|Bei der Spinalkanalstenose wird der Wirbelkanal zu eng.|Dans la sténose du canal rachidien, le canal vertébral devient trop étroit.
+n|die Gefäßwand|paroi vasculaire|C1|a|Kalkablagerungen machen die Gefäßwand steif.|Les dépôts calcaires rendent la paroi vasculaire rigide.
+n|der Dickdarm|côlon|B2|p|Bei der Spiegelung wird der ganze Dickdarm untersucht.|Lors de la coloscopie, tout le côlon est examiné.
+n|die Nabelschnur|cordon ombilical|B2|p|Nach der Geburt durfte der Vater die Nabelschnur durchschneiden.|Après la naissance, le père a pu couper le cordon ombilical.
+n|die Plazenta|placenta|B2|p|Die Plazenta versorgt das Kind im Mutterleib mit Nährstoffen.|Le placenta nourrit l'enfant dans le ventre de sa mère.

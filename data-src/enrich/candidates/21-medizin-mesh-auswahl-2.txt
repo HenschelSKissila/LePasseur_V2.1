@@ -1,0 +1,81 @@
+# Lot 1 — Medizin · seconde sélection guidée par les libellés MeSH de Wikidata (CC0)
+@src lot1-wikidata-mesh
+@dom medizin
+@sub pathology
+n|das Hirnödem|œdème cérébral|C1|a|Nach dem Unfall hat sich ein Hirnödem entwickelt.|Après l'accident, un œdème cérébral s'est développé.
+n|das Lymphödem|lymphœdème|C1|p|Nach der Brustoperation entstand ein Lymphödem im Arm.|Après l'opération du sein, un lymphœdème est apparu dans le bras.
+n|die Hodentorsion|torsion testiculaire|C1|p|Eine Hodentorsion muss innerhalb weniger Stunden operiert werden.|Une torsion testiculaire doit être opérée en quelques heures.
+n|das Divertikel|diverticule|C1|p|Im Dickdarm wurden mehrere Divertikel gefunden.|Plusieurs diverticules ont été trouvés dans le côlon.
+n|der Phantomschmerz|douleur fantôme|C1|p|Nach der Amputation leidet er unter Phantomschmerzen im Fuß.|Après l'amputation, il souffre de douleurs fantômes au pied.
+n|die Augenkrankheit|maladie des yeux|B2|b|Grüner Star ist eine Augenkrankheit, die man lange nicht bemerkt.|Le glaucome est une maladie des yeux qu'on ne remarque pas longtemps.
+n|die Reizbarkeit|irritabilité|C1|p|Schlafmangel führt zu Reizbarkeit und Konzentrationsproblemen.|Le manque de sommeil entraîne irritabilité et problèmes de concentration.
+n|die Frostbeule|engelure|B2|b|Nach dem Winterwandern hatte er Frostbeulen an den Zehen.|Après la randonnée hivernale, il avait des engelures aux orteils.
+n|die Trennungsangst|angoisse de séparation|C1|p|Das Kleinkind hat bei der Aufnahme starke Trennungsangst.|À l'admission, le petit enfant a une forte angoisse de séparation.
+n|das Myom|myome;fibrome utérin|C1|a|Das Myom in der Gebärmutter verursacht starke Blutungen.|Le fibrome utérin provoque de fortes hémorragies.
+n|die Parese|parésie|C1|a|Nach dem Schlaganfall besteht eine leichte Parese des rechten Beins.|Après l'AVC, il existe une légère parésie de la jambe droite.
+n|das Untergewicht|insuffisance pondérale;maigreur|B2|b|Wegen ihres Untergewichts bekommt sie zusätzliche Mahlzeiten.|À cause de son insuffisance pondérale, elle reçoit des repas supplémentaires.
+n|das Herzgeräusch|souffle cardiaque|C1|p|Beim Abhören fiel ein leises Herzgeräusch auf.|À l'auscultation, un léger souffle cardiaque a été remarqué.
+n|die Sehnenscheidenentzündung|ténosynovite;tendinite|C1|p|Vom vielen Klavierspielen hat sie eine Sehnenscheidenentzündung.|À force de jouer du piano, elle a une ténosynovite.
+n|das Grübeln|rumination|C1|p|Nachts hält ihn das Grübeln wach.|La nuit, la rumination l'empêche de dormir.
+n|die Nahrungsmittelunverträglichkeit|intolérance alimentaire|C1|p|Eine Nahrungsmittelunverträglichkeit ist keine Allergie.|Une intolérance alimentaire n'est pas une allergie.
+n|die Ermüdungsfraktur|fracture de fatigue|C1|p|Der Marathonläufer hat eine Ermüdungsfraktur im Fuß.|Le marathonien a une fracture de fatigue au pied.
+n|die Aspirationspneumonie|pneumopathie d'inhalation|C1|a|Wegen der Schluckstörung droht eine Aspirationspneumonie.|À cause du trouble de la déglutition, une pneumopathie d'inhalation menace.
+n|der Fremdkörper|corps étranger|B2|p|Im Auge des Arbeiters steckt ein kleiner Fremdkörper.|Un petit corps étranger est logé dans l'œil de l'ouvrier.
+n|die Stuhlinkontinenz|incontinence fécale|C1|p|Die Stuhlinkontinenz ist für den Patienten sehr belastend.|L'incontinence fécale est très pénible pour le patient.
+n|die Spastik|spasticité|C1|a|Die Spastik im Arm wird mit Physiotherapie behandelt.|La spasticité du bras est traitée par kinésithérapie.
+n|die Weißkittelhypertonie|effet blouse blanche|C1|a|In der Praxis ist sein Blutdruck hoch, zu Hause normal: eine Weißkittelhypertonie.|Au cabinet, sa tension est élevée, à la maison elle est normale : c'est l'effet blouse blanche.
+n|die Windeldermatitis|érythème fessier|C1|p|Gegen die Windeldermatitis hilft eine Zinksalbe.|Contre l'érythème fessier, une pommade au zinc aide.
+n|das Vorhofflattern|flutter auriculaire|C1|a|Das Vorhofflattern wurde mit einer Katheterablation behandelt.|Le flutter auriculaire a été traité par ablation par cathéter.
+n|das Kontaktekzem|eczéma de contact|C1|p|Das Kontaktekzem kommt vom Nickel im Uhrarmband.|L'eczéma de contact vient du nickel du bracelet de montre.
+n|das Schleudertrauma|coup du lapin;entorse cervicale|B2|b|Nach dem Auffahrunfall hatte sie ein Schleudertrauma.|Après la collision par l'arrière, elle avait un coup du lapin.
+n|die Verätzung|brûlure chimique|C1|p|Bei einer Verätzung des Auges sofort mit Wasser spülen.|En cas de brûlure chimique de l'œil, rincer immédiatement à l'eau.
+n|die Lebererkrankung|maladie du foie;hépatopathie|B2|p|Bei einer Lebererkrankung muss die Dosis angepasst werden.|En cas de maladie du foie, la dose doit être adaptée.
+n|die Hammerzehe|orteil en marteau|C1|p|Wegen der Hammerzehe passen ihr keine engen Schuhe mehr.|À cause de son orteil en marteau, les chaussures étroites ne lui vont plus.
+n|die Gaumenspalte|fente palatine|C1|p|Die Gaumenspalte des Babys wird im ersten Lebensjahr operiert.|La fente palatine du bébé est opérée pendant la première année.
+n|die Lippenspalte|fente labiale;bec-de-lièvre|C1|p|Eine Lippenspalte lässt sich heute gut korrigieren.|Une fente labiale se corrige bien aujourd'hui.
+n|die Verwachsung|adhérence|C1|a|Nach mehreren Bauchoperationen haben sich Verwachsungen gebildet.|Après plusieurs opérations abdominales, des adhérences se sont formées.
+n|der Fersensporn|épine calcanéenne|C1|p|Wegen eines Fersensporns tut ihm jeder Schritt weh.|À cause d'une épine calcanéenne, chaque pas lui fait mal.
+n|der Prolaps|prolapsus|C1|a|Nach mehreren Geburten kam es zu einem Prolaps der Gebärmutter.|Après plusieurs accouchements, un prolapsus de l'utérus est survenu.
+n|die Schulterluxation|luxation de l'épaule|C1|p|Die Schulterluxation wurde in der Notaufnahme eingerenkt.|La luxation de l'épaule a été réduite aux urgences.
+n|die Extrasystole|extrasystole|C1|a|Einzelne Extrasystolen sind meist harmlos.|Des extrasystoles isolées sont le plus souvent bénignes.
+n|die Trommelfellperforation|perforation du tympan|C1|p|Eine kleine Trommelfellperforation heilt oft von selbst.|Une petite perforation du tympan guérit souvent d'elle-même.
+n|die Superinfektion|surinfection|C1|a|Nach der Grippe kam eine bakterielle Superinfektion hinzu.|Après la grippe, une surinfection bactérienne s'est ajoutée.
+n|die Muskelzuckung|contraction musculaire;fasciculation|C1|p|Leichte Muskelzuckungen am Augenlid sind meist harmlos.|De légères contractions musculaires de la paupière sont généralement bénignes.
+n|die Polypharmazie|polymédication|C1|a|Bei älteren Menschen ist Polypharmazie ein großes Risiko.|Chez les personnes âgées, la polymédication est un risque important.
+n|der Würgreflex|réflexe nauséeux|C1|p|Bei der Magenspiegelung wird der Würgreflex mit einem Spray unterdrückt.|Lors de la gastroscopie, le réflexe nauséeux est supprimé avec un spray.
+n|die Schmerzschwelle|seuil de la douleur|C1|p|Jeder Mensch hat eine andere Schmerzschwelle.|Chacun a un seuil de la douleur différent.
+n|der Körpergeruch|odeur corporelle|B2|b|Bei manchen Krankheiten verändert sich der Körpergeruch.|Avec certaines maladies, l'odeur corporelle change.
+@sub diagnostics
+n|die Spirometrie|spirométrie|C1|a|Mit der Spirometrie wird die Lungenfunktion gemessen.|La spirométrie mesure la fonction pulmonaire.
+n|die Zystoskopie|cystoscopie|C1|a|Bei der Zystoskopie schaut der Urologe in die Blase.|Lors de la cystoscopie, l'urologue regarde dans la vessie.
+n|der Drogentest|test de dépistage de drogues|B2|b|Nach dem Unfall wurde beim Fahrer ein Drogentest gemacht.|Après l'accident, on a fait un test de dépistage de drogues au conducteur.
+n|die Vitalkapazität|capacité vitale|C1|a|Die Vitalkapazität ist bei der Patientin deutlich vermindert.|La capacité vitale est nettement réduite chez la patiente.
+n|die Spaltlampe|lampe à fente|C1|a|Mit der Spaltlampe untersucht die Augenärztin die Hornhaut.|L'ophtalmologue examine la cornée à la lampe à fente.
+n|das Laryngoskop|laryngoscope|C1|a|Für die Intubation braucht die Anästhesistin ein Laryngoskop.|Pour l'intubation, l'anesthésiste a besoin d'un laryngoscope.
+n|die Kardiotokografie|cardiotocographie;monitoring fœtal|C1|a|Die Kardiotokografie zeichnet die Herztöne des Kindes und die Wehen auf.|La cardiotocographie enregistre le rythme cardiaque du bébé et les contractions.
+n|die Überlebensrate|taux de survie|C1|p|Die Überlebensrate nach fünf Jahren liegt bei achtzig Prozent.|Le taux de survie à cinq ans est de quatre-vingts pour cent.
+@sub surgery
+n|der Dammschnitt|épisiotomie|C1|p|Bei der Geburt war ein Dammschnitt nötig.|Une épisiotomie a été nécessaire lors de l'accouchement.
+n|das Brustimplantat|implant mammaire;prothèse mammaire|C1|b|Nach der Brustkrebsoperation bekam sie ein Brustimplantat.|Après l'opération du cancer du sein, elle a reçu un implant mammaire.
+n|die Lebertransplantation|greffe du foie;transplantation hépatique|C1|p|Ohne Lebertransplantation hätte er nicht überlebt.|Sans greffe du foie, il n'aurait pas survécu.
+n|die Lungentransplantation|greffe pulmonaire;transplantation pulmonaire|C1|p|Nach der Lungentransplantation kann sie wieder Treppen steigen.|Après la greffe pulmonaire, elle peut de nouveau monter les escaliers.
+n|die Augenprothese|prothèse oculaire|C1|p|Nach dem Unfall trägt er eine Augenprothese.|Depuis l'accident, il porte une prothèse oculaire.
+n|die Geburtszange|forceps|C1|p|Das Kind wurde mit der Geburtszange geholt.|L'enfant a été mis au monde avec un forceps.
+n|die Kunstniere|rein artificiel|C1|p|Dreimal pro Woche hängt er an der Kunstniere.|Trois fois par semaine, il est branché au rein artificiel.
+n|die Geburtseinleitung|déclenchement de l'accouchement|C1|p|Zehn Tage nach dem Termin wurde eine Geburtseinleitung geplant.|Dix jours après le terme, un déclenchement de l'accouchement a été prévu.
+@sub pharmacology
+n|die Selbstmedikation|automédication|C1|p|Bei Schmerzmitteln ist Selbstmedikation nicht ohne Risiko.|Avec les antidouleurs, l'automédication n'est pas sans risque.
+n|die Raucherentwöhnung|sevrage tabagique|C1|p|Die Krankenkasse unterstützt einen Kurs zur Raucherentwöhnung.|L'assurance maladie soutient un cours de sevrage tabagique.
+n|die Magenspülung|lavage gastrique;lavage d'estomac|C1|p|Nach der Vergiftung wurde eine Magenspülung gemacht.|Après l'intoxication, on a fait un lavage d'estomac.
+n|der Impfkalender|calendrier vaccinal|C1|p|Im Impfkalender steht, wann welche Impfung empfohlen ist.|Le calendrier vaccinal indique quand chaque vaccin est recommandé.
+n|die Kupferspirale|stérilet au cuivre|C1|b|Die Kupferspirale verhütet ohne Hormone.|Le stérilet au cuivre est une contraception sans hormones.
+n|das Pessar|pessaire|C1|a|Gegen die Senkung bekommt die alte Dame ein Pessar.|Contre la descente d'organes, la vieille dame reçoit un pessaire.
+n|die Infusionspumpe|pompe à perfusion|C1|p|Die Infusionspumpe gibt Alarm, weil der Schlauch abgeknickt ist.|La pompe à perfusion sonne parce que la tubulure est pliée.
+n|die Eizellspende|don d'ovocytes|C1|p|In Deutschland ist die Eizellspende verboten.|En Allemagne, le don d'ovocytes est interdit.
+n|die Suizidprävention|prévention du suicide|C1|p|Zur Suizidprävention gehört, offen über Gedanken an den Tod zu sprechen.|La prévention du suicide implique de parler ouvertement des pensées de mort.
+n|die Schwangerschaftsvorsorge|suivi de grossesse|C1|p|Die Schwangerschaftsvorsorge übernimmt die Frauenärztin.|Le suivi de grossesse est assuré par la gynécologue.
+@sub physiology
+n|das Zähneputzen|brossage des dents|A2|b|Nach dem Abendessen hilft die Mutter beim Zähneputzen.|Après le dîner, la mère aide au brossage des dents.
+n|die Nasenspülung|lavage du nez;irrigation nasale|C1|b|Bei Schnupfen hilft eine Nasenspülung mit Salzwasser.|En cas de rhume, un lavage du nez à l'eau salée aide.
+@sub anesthesia_icu
+n|die Intensivmedizin|médecine intensive;réanimation|C1|p|Sie arbeitet seit zehn Jahren in der Intensivmedizin.|Elle travaille en médecine intensive depuis dix ans.

@@ -1,0 +1,1829 @@
+[
+ {
+  "id": "e288",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Entschuldigung, wo ist die Toilette?",
+  "fr": "Pardon, où sont les toilettes ?",
+  "exDe": "Entschuldigung, wo ist die Toilette, bitte?",
+  "exFr": "Excusez-moi, où sont les toilettes, s"
+ },
+ {
+  "id": "e289",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Ich möchte zahlen, bitte.",
+  "fr": "Je voudrais payer, s",
+  "exDe": "Wir möchten zahlen, bitte.",
+  "exFr": "Nous voudrions payer, s"
+ },
+ {
+  "id": "e291",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Ich brauche Hilfe.",
+  "fr": "J",
+  "exDe": "Ich brauche Hilfe, ich verstehe nicht.",
+  "exFr": "J'ai besoin d'aide, je ne comprends pas."
+ },
+ {
+  "id": "e293",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Ich nehme ein Wasser, bitte.",
+  "fr": "Je prends un verre d",
+  "exDe": "Ich nehme ein Wasser, bitte.",
+  "exFr": "Je prends un verre d"
+ },
+ {
+  "id": "e295",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Ich wohne in Berlin.",
+  "fr": "J",
+  "exDe": "Wo wohnst du? – Ich wohne in Berlin.",
+  "exFr": "Où habites-tu ? – J"
+ },
+ {
+  "id": "e299",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Ich heiße Peter.",
+  "fr": "Je m",
+  "exDe": "Ich heiße Peter, und du?",
+  "exFr": "Je m'appelle Peter, et toi ?"
+ },
+ {
+  "id": "e302",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Ich habe zwei Kinder.",
+  "fr": "J",
+  "exDe": "Haben Sie Kinder? – Ja, ich habe zwei Kinder.",
+  "exFr": "Avez-vous des enfants ? – Oui, j"
+ },
+ {
+  "id": "e305",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Ich habe eine Schwester.",
+  "fr": "J",
+  "exDe": "Ich habe eine Schwester, sie heißt Anna.",
+  "exFr": "J'ai une sœur, elle s'appelle Anna."
+ },
+ {
+  "id": "e306",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Mein Hobby ist Lesen.",
+  "fr": "Mon hobby, c",
+  "exDe": "Was ist dein Hobby? – Mein Hobby ist Lesen.",
+  "exFr": "Quel est ton hobby ? – Mon hobby, c"
+ },
+ {
+  "id": "e307",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Ich spiele gern Fußball.",
+  "fr": "J",
+  "exDe": "Spielst du gern Fußball? – Ja, ich spiele gern Fußball.",
+  "exFr": "Aimes-tu jouer au foot ? – Oui, j"
+ },
+ {
+  "id": "e308",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Ich mag Musik.",
+  "fr": "J",
+  "exDe": "Magst du Musik? – Ja, ich mag Musik.",
+  "exFr": "Tu aimes la musique ? – Oui, j"
+ },
+ {
+  "id": "e315",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Rufen Sie einen Arzt!",
+  "fr": "Appelez un médecin !",
+  "exDe": "Rufen Sie bitte einen Arzt!",
+  "exFr": "Appelez un médecin, s"
+ },
+ {
+  "id": "e316",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Ich suche die Bushaltestelle.",
+  "fr": "Je cherche l",
+  "exDe": "Entschuldigung, ich suche die Bushaltestelle.",
+  "exFr": "Pardon, je cherche l"
+ },
+ {
+  "id": "e318",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Einmal hin und zurück, bitte.",
+  "fr": "Un aller-retour, s",
+  "exDe": "Einmal hin und zurück nach Hamburg, bitte.",
+  "exFr": "Un aller-retour pour Hambourg, s"
+ },
+ {
+  "id": "e328",
+  "cat": "quotidien",
+  "niv": "A1",
+  "de": "Wo ist der Eingang?",
+  "fr": "Où est l",
+  "exDe": "Entschuldigung, wo ist der Eingang? – Gleich hier links.",
+  "exFr": "Excusez-moi, où est l'entrée ? – Juste ici, à gauche."
+ },
+ {
+  "id": "e336",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Wie war dein Tag?",
+  "fr": "Comment s",
+  "exDe": "Wie war dein Tag? – Gut, danke!",
+  "exFr": "Comment s"
+ },
+ {
+  "id": "e337",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Ich habe heute viel zu tun.",
+  "fr": "J",
+  "exDe": "Ich habe heute viel zu tun, ich komme später.",
+  "exFr": "J'ai beaucoup à faire aujourd'hui, je viendrai plus tard."
+ },
+ {
+  "id": "e338",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Kannst du mir bitte helfen?",
+  "fr": "Peux-tu m",
+  "exDe": "Kannst du mir bitte helfen? Ich verstehe das nicht.",
+  "exFr": "Peux-tu m"
+ },
+ {
+  "id": "e341",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Könnten Sie mir helfen?",
+  "fr": "Pourriez-vous m",
+  "exDe": "Könnten Sie mir helfen? Ich suche den Bahnhof.",
+  "exFr": "Pourriez-vous m"
+ },
+ {
+  "id": "e344",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Ich hätte gerne die Rechnung.",
+  "fr": "Je voudrais l",
+  "exDe": "Ich hätte gerne die Rechnung, bitte.",
+  "exFr": "Je voudrais l"
+ },
+ {
+  "id": "e347",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Wo wohnst du?",
+  "fr": "Où habites-tu ?",
+  "exDe": "Wo wohnst du? – Ich wohne in Berlin.",
+  "exFr": "Où habites-tu ? – J"
+ },
+ {
+  "id": "e348",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Ich wohne in einer Wohnung.",
+  "fr": "J",
+  "exDe": "Ich wohne in einer Wohnung im Zentrum.",
+  "exFr": "J'habite dans un appartement au centre-ville."
+ },
+ {
+  "id": "e350",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Ich habe einen Termin.",
+  "fr": "J",
+  "exDe": "Ich habe einen Termin beim Arzt.",
+  "exFr": "J'ai un rendez-vous chez le médecin."
+ },
+ {
+  "id": "e351",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Ich muss einkaufen gehen.",
+  "fr": "Je dois faire des courses.",
+  "exDe": "Ich muss einkaufen gehen. Wir haben nichts zu essen.",
+  "exFr": "Je dois faire des courses. Nous n"
+ },
+ {
+  "id": "e353",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Mir ist kalt.",
+  "fr": "J",
+  "exDe": "Mir ist kalt. Mach bitte die Heizung an.",
+  "exFr": "J'ai froid. Allume le chauffage, s'il te plaît."
+ },
+ {
+  "id": "e354",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Mir ist warm.",
+  "fr": "J",
+  "exDe": "Mir ist warm. Kann ich das Fenster öffnen?",
+  "exFr": "J'ai chaud. Je peux ouvrir la fenêtre ?"
+ },
+ {
+  "id": "e356",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Ich muss zum Arzt.",
+  "fr": "Je dois aller chez le médecin.",
+  "exDe": "Ich muss zum Arzt. Ich habe Fieber.",
+  "exFr": "Je dois aller chez le médecin. J"
+ },
+ {
+  "id": "e359",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Das ist mir zu teuer.",
+  "fr": "C",
+  "exDe": "Das ist mir zu teuer. Haben Sie etwas Billigeres?",
+  "exFr": "C'est trop cher pour moi. Vous avez quelque chose de moins cher ?"
+ },
+ {
+  "id": "e361",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Kann ich das anprobieren?",
+  "fr": "Puis-je l",
+  "exDe": "Kann ich das Hemd anprobieren?",
+  "exFr": "Puis-je essayer la chemise ?"
+ },
+ {
+  "id": "e366",
+  "cat": "quotidien",
+  "niv": "A2",
+  "de": "Die Quittung, bitte.",
+  "fr": "Le reçu, s",
+  "exDe": "Die Quittung, bitte. Danke!",
+  "exFr": "Le reçu, s"
+ },
+ {
+  "id": "e457",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Kannst du mir helfen?",
+  "fr": "Peux-tu m",
+  "exDe": "Kannst du mir bei den Hausaufgaben helfen?",
+  "exFr": "Peux-tu m"
+ },
+ {
+  "id": "e458",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Das ist sehr nett von dir.",
+  "fr": "C",
+  "exDe": "Das ist sehr nett von dir, dass du mich abholst.",
+  "exFr": "C'est très gentil de ta part de venir me chercher."
+ },
+ {
+  "id": "e459",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Ich bin einverstanden.",
+  "fr": "Je suis d",
+  "exDe": "Ich bin einverstanden mit deinem Vorschlag.",
+  "exFr": "Je suis d"
+ },
+ {
+  "id": "e461",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Es tut mir leid, aber ...",
+  "fr": "Je suis désolé(e), mais ...",
+  "exDe": "Es tut mir leid, aber ich habe keine Zeit.",
+  "exFr": "Je suis désolé, mais je n"
+ },
+ {
+  "id": "e462",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Ich bin der Meinung, dass ...",
+  "fr": "Je suis d",
+  "exDe": "Ich bin der Meinung, dass wir früher gehen sollten.",
+  "exFr": "Je suis d"
+ },
+ {
+  "id": "e464",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Da hast du recht.",
+  "fr": "Tu as raison.",
+  "exDe": "Da hast du recht, das hätte ich nicht bedacht.",
+  "exFr": "Tu as raison, je n"
+ },
+ {
+  "id": "e465",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Das stimmt.",
+  "fr": "C",
+  "exDe": "Das stimmt, die Preise sind gestiegen.",
+  "exFr": "C'est vrai, les prix ont augmenté."
+ },
+ {
+  "id": "e466",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Genau!",
+  "fr": "Exactement !",
+  "exDe": "Genau, das war auch mein Gedanke.",
+  "exFr": "Exactement, c"
+ },
+ {
+  "id": "e467",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Einerseits ..., andererseits ...",
+  "fr": "D",
+  "exDe": "Einerseits ist die Wohnung teuer, andererseits sehr zentral.",
+  "exFr": "D'un côté, l'appartement est cher, de l'autre, il est très central."
+ },
+ {
+  "id": "e468",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Ich bin nicht deiner Meinung.",
+  "fr": "Je ne suis pas de ton avis.",
+  "exDe": "Ich bin nicht deiner Meinung, das halte ich für falsch.",
+  "exFr": "Je ne suis pas de ton avis, je pense que c"
+ },
+ {
+  "id": "e472",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Kannst du das bitte erklären?",
+  "fr": "Peux-tu expliquer cela ?",
+  "exDe": "Kannst du das bitte erklären? Ich habe es nicht verstanden.",
+  "exFr": "Peux-tu expliquer cela ? Je n"
+ },
+ {
+  "id": "e475",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Das ist eine gute Idee.",
+  "fr": "C",
+  "exDe": "Das ist eine gute Idee, machen wir das!",
+  "exFr": "C'est une bonne idée, faisons-le !"
+ },
+ {
+  "id": "e477",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Ich bin dagegen.",
+  "fr": "Je suis contre.",
+  "exDe": "Ich bin dagegen, weil es zu teuer ist.",
+  "exFr": "Je suis contre, parce que c"
+ },
+ {
+  "id": "e478",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Das kommt darauf an.",
+  "fr": "Cela dépend.",
+  "exDe": "Das kommt darauf an, wie das Wetter wird.",
+  "exFr": "Cela dépend du temps qu"
+ },
+ {
+  "id": "e481",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Ich glaube, dass ...",
+  "fr": "Je crois que ...",
+  "exDe": "Ich glaube, dass er recht hat.",
+  "exFr": "Je crois qu"
+ },
+ {
+  "id": "e482",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Ein wichtiger Punkt ist, dass ...",
+  "fr": "Un point important est que ...",
+  "exDe": "Ein wichtiger Punkt ist, dass wir pünktlich sein müssen.",
+  "exFr": "Un point important est que nous devons être à l"
+ },
+ {
+  "id": "e483",
+  "cat": "quotidien",
+  "niv": "B1",
+  "de": "Außerdem ...",
+  "fr": "En outre ...",
+  "exDe": "Außerdem ist es nicht weit von hier.",
+  "exFr": "En outre, ce n"
+ },
+ {
+  "id": "e699",
+  "cat": "quotidien",
+  "niv": "C1",
+  "de": "Aufgeschlossen gegenüber.",
+  "fr": "Ouvert à.",
+  "exDe": "Er ist aufgeschlossen gegenüber neuen Ideen.",
+  "exFr": "Il est ouvert aux nouvelles idées."
+ },
+ {
+  "id": "e1015",
+  "cat": "nvv",
+  "niv": "A2",
+  "de": "alles beim Alten lassen",
+  "fr": "ne rien changer",
+  "exDe": "Lass alles beim Alten, es ist gut so.",
+  "exFr": "Ne change rien, c"
+ },
+ {
+  "id": "e1020",
+  "cat": "nvv",
+  "niv": "A2",
+  "de": "jmd. Hilfe leisten",
+  "fr": "venir en aide à qn",
+  "exDe": "Die Feuerwehr leistete Hilfe.",
+  "exFr": "Les pompiers ont apporté de l"
+ },
+ {
+  "id": "e1042",
+  "cat": "nvv",
+  "niv": "A2",
+  "de": "einen Blick werfen auf",
+  "fr": "jeter un coup d'œil à",
+  "exDe": "Kannst du einen Blick auf meinen Text werfen?",
+  "exFr": "Peux-tu jeter un coup d'œil à mon texte ?"
+ },
+ {
+  "id": "e1054",
+  "cat": "nvv",
+  "niv": "B1",
+  "de": "einen Entschluss fassen",
+  "fr": "prendre une résolution",
+  "exDe": "Sie fasste den Entschluss, mit dem Rauchen aufzuhören.",
+  "exFr": "Elle a pris la résolution d"
+ },
+ {
+  "id": "e1058",
+  "cat": "nvv",
+  "niv": "B1",
+  "de": "jemandem Hilfe leisten",
+  "fr": "venir en aide à quelqu",
+  "exDe": "Die Feuerwehr leistete Hilfe.",
+  "exFr": "Les pompiers ont apporté de l"
+ },
+ {
+  "id": "e1060",
+  "cat": "nvv",
+  "niv": "B1",
+  "de": "Platz nehmen",
+  "fr": "s",
+  "exDe": "Nehmen Sie bitte Platz!",
+  "exFr": "Asseyez-vous, je vous prie !"
+ },
+ {
+  "id": "e1061",
+  "cat": "nvv",
+  "niv": "B1",
+  "de": "sich an die Arbeit machen",
+  "fr": "se mettre au travail",
+  "exDe": "Nach der Pause machte er sich an die Arbeit.",
+  "exFr": "Après la pause, il s"
+ },
+ {
+  "id": "e1062",
+  "cat": "nvv",
+  "niv": "B1",
+  "de": "Schluss machen mit",
+  "fr": "mettre fin à",
+  "exDe": "Sie machte Schluss mit der Beziehung.",
+  "exFr": "Elle a mis fin à la relation."
+ },
+ {
+  "id": "e1107",
+  "cat": "nvv",
+  "niv": "B1",
+  "de": "zur Rede stellen",
+  "fr": "demander des comptes à",
+  "exDe": "Der Chef stellte ihn wegen der Verspätung zur Rede.",
+  "exFr": "Le chef lui demanda des comptes pour le retard."
+ },
+ {
+  "id": "e1171",
+  "cat": "nvv",
+  "niv": "C1",
+  "de": "Bezug nehmen auf",
+  "fr": "se référer à",
+  "exDe": "Ich nehme Bezug auf Ihr Schreiben.",
+  "exFr": "Je me réfère à votre courrier."
+ },
+ {
+  "id": "e1181",
+  "cat": "nvv",
+  "niv": "C1",
+  "de": "Einspruch erheben gegen",
+  "fr": "faire opposition à",
+  "exDe": "Der Anwalt erhob Einspruch gegen das Urteil.",
+  "exFr": "L'avocat a fait opposition au jugement."
+ },
+ {
+  "id": "e1194",
+  "cat": "nvv",
+  "niv": "C1",
+  "de": "Sorge tragen für",
+  "fr": "veiller à",
+  "exDe": "Bitte tragen Sie für Ordnung Sorge.",
+  "exFr": "Veuillez veiller à l'ordre."
+ },
+ {
+  "id": "e1309",
+  "cat": "nvv",
+  "niv": "C2",
+  "de": "zur Rechenschaft ziehen",
+  "fr": "demander des comptes à",
+  "exDe": "Die Öffentlichkeit wird die Verantwortlichen zur Rechenschaft ziehen.",
+  "exFr": "Le public demandera des comptes aux responsables."
+ },
+ {
+  "id": "e1311",
+  "cat": "verbprep",
+  "niv": "A1",
+  "de": "denken an (+ Akk.)",
+  "fr": "penser à",
+  "exDe": "Ich denke an dich.",
+  "exFr": "Je pense à toi."
+ },
+ {
+  "id": "e1315",
+  "cat": "verbprep",
+  "niv": "A1",
+  "de": "telefonieren mit (+ Dat.)",
+  "fr": "téléphoner à",
+  "exDe": "Ich telefoniere mit meiner Mutter.",
+  "exFr": "Je téléphone à ma mère."
+ },
+ {
+  "id": "e1317",
+  "cat": "verbprep",
+  "niv": "A1",
+  "de": "einladen zu (+ Dat.)",
+  "fr": "inviter à",
+  "exDe": "Ich lade dich zum Essen ein.",
+  "exFr": "Je t'invite à dîner."
+ },
+ {
+  "id": "e1318",
+  "cat": "verbprep",
+  "niv": "A1",
+  "de": "gehören zu (+ Dat.)",
+  "fr": "appartenir à",
+  "exDe": "Das Buch gehört zu mir.",
+  "exFr": "Ce livre m'appartient."
+ },
+ {
+  "id": "e1322",
+  "cat": "verbprep",
+  "niv": "A1",
+  "de": "teilnehmen an (+ Dat.)",
+  "fr": "participer à",
+  "exDe": "Ich nehme am Kurs teil.",
+  "exFr": "Je participe au cours."
+ },
+ {
+  "id": "e1331",
+  "cat": "verbprep",
+  "niv": "A1",
+  "de": "sich verabschieden von (+ Dat.)",
+  "fr": "dire au revoir à",
+  "exDe": "Ich verabschiede mich von meinen Freunden.",
+  "exFr": "Je dis au revoir à mes amis."
+ },
+ {
+  "id": "e1332",
+  "cat": "verbprep",
+  "niv": "A1",
+  "de": "achten auf (+ Akk.)",
+  "fr": "faire attention à",
+  "exDe": "Achte auf den Verkehr!",
+  "exFr": "Fais attention à la circulation !"
+ },
+ {
+  "id": "e1336",
+  "cat": "verbprep",
+  "niv": "A1",
+  "de": "sich sehnen nach (+ Dat.)",
+  "fr": "aspirer à",
+  "exDe": "Ich sehne mich nach Ruhe.",
+  "exFr": "J'aspire au calme."
+ },
+ {
+  "id": "e1338",
+  "cat": "verbprep",
+  "niv": "A1",
+  "de": "schreiben an (+ Akk.)",
+  "fr": "écrire à",
+  "exDe": "Ich schreibe einen Brief an meine Oma.",
+  "exFr": "J'écris une lettre à ma grand-mère."
+ },
+ {
+  "id": "e1340",
+  "cat": "verbprep",
+  "niv": "A1",
+  "de": "vorbereiten auf (+ Akk.)",
+  "fr": "préparer à",
+  "exDe": "Ich bereite mich auf die Prüfung vor.",
+  "exFr": "Je me prépare à l'examen."
+ },
+ {
+  "id": "e1355",
+  "cat": "verbprep",
+  "niv": "A1",
+  "de": "zuhören (+ Dat.)",
+  "fr": "écouter (qqn)",
+  "exDe": "Hör mir bitte zu!",
+  "exFr": "Écoute-moi s"
+ },
+ {
+  "id": "e1368",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "sich interessieren für (+ Akk.)",
+  "fr": "s'intéresser à",
+  "exDe": "Sie interessiert sich für Technik.",
+  "exFr": "Elle s'intéresse à la technique."
+ },
+ {
+  "id": "e1370",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "sich vorbereiten auf (+ Akk.)",
+  "fr": "se préparer à",
+  "exDe": "Ich bereite mich auf die Prüfung vor.",
+  "exFr": "Je me prépare à l"
+ },
+ {
+  "id": "e1372",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "sich verlassen auf (+ Akk.)",
+  "fr": "se fier à",
+  "exDe": "Du kannst dich auf mich verlassen.",
+  "exFr": "Tu peux te fier à moi."
+ },
+ {
+  "id": "e1373",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "antworten auf (+ Akk.)",
+  "fr": "répondre à",
+  "exDe": "Er hat auf meine Frage geantwortet.",
+  "exFr": "Il a répondu à ma question."
+ },
+ {
+  "id": "e1374",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "reagieren auf (+ Akk.)",
+  "fr": "réagir à",
+  "exDe": "Wie hat sie auf die Nachricht reagiert?",
+  "exFr": "Comment a-t-elle réagi à la nouvelle ?"
+ },
+ {
+  "id": "e1376",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "sich entschuldigen bei (+ Dat.) für (+ Akk.)",
+  "fr": "s",
+  "exDe": "Ich entschuldige mich bei dir für die Verspätung.",
+  "exFr": "Je m'excuse auprès de toi pour le retard."
+ },
+ {
+  "id": "e1377",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "sich sorgen um (+ Akk.)",
+  "fr": "s",
+  "exDe": "Ich sorge mich um meine Gesundheit.",
+  "exFr": "Je m'inquiète pour ma santé."
+ },
+ {
+  "id": "e1378",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "arbeiten an (+ Dat.)",
+  "fr": "travailler à",
+  "exDe": "Er arbeitet an einem neuen Projekt.",
+  "exFr": "Il travaille à un nouveau projet."
+ },
+ {
+  "id": "e1380",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "sterben an (+ Dat.)",
+  "fr": "mourir de",
+  "exDe": "Er ist an Krebs gestorben.",
+  "exFr": "Il est mort d"
+ },
+ {
+  "id": "e1381",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "sich ärgern über (+ Akk.)",
+  "fr": "s",
+  "exDe": "Ich ärgere mich über den Lärm.",
+  "exFr": "Je m'énerve à cause du bruit."
+ },
+ {
+  "id": "e1383",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "nachdenken über (+ Akk.)",
+  "fr": "réfléchir à",
+  "exDe": "Ich denke über das Problem nach.",
+  "exFr": "Je réfléchis au problème."
+ },
+ {
+  "id": "e1385",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "sich wundern über (+ Akk.)",
+  "fr": "s",
+  "exDe": "Ich wundere mich über sein Verhalten.",
+  "exFr": "Je m'étonne de son comportement."
+ },
+ {
+  "id": "e1387",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "sich anpassen an (+ Akk.)",
+  "fr": "s'adapter à",
+  "exDe": "Kinder passen sich schnell an neue Umgebungen an.",
+  "exFr": "Les enfants s'adaptent vite à de nouveaux environnements."
+ },
+ {
+  "id": "e1393",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "anknüpfen an (+ Akk.)",
+  "fr": "renouer avec / faire suite à",
+  "exDe": "Ich möchte an unser letztes Gespräch anknüpfen.",
+  "exFr": "Je voudrais faire suite à notre dernière conversation."
+ },
+ {
+  "id": "e1396",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "beteiligen an (+ Dat.)",
+  "fr": "faire participer à / associer à",
+  "exDe": "Wir sollten alle Mitarbeiter an der Entscheidung beteiligen.",
+  "exFr": "Nous devrions associer tous les collaborateurs à la décision."
+ },
+ {
+  "id": "e1407",
+  "cat": "verbprep",
+  "niv": "B1",
+  "de": "zögern mit (+ Dat.)",
+  "fr": "hésiter à",
+  "exDe": "Warum zögerst du mit der Entscheidung?",
+  "exFr": "Pourquoi hésites-tu à prendre la décision ?"
+ },
+ {
+  "id": "e1411",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "sich gewöhnen an (+ Akk.)",
+  "fr": "s'habituer à",
+  "exDe": "Ich muss mich erst an die neuen Arbeitszeiten gewöhnen.",
+  "exFr": "Je dois d'abord m'habituer aux nouveaux horaires de travail."
+ },
+ {
+  "id": "e1413",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "verzichten auf (+ Akk.)",
+  "fr": "renoncer à",
+  "exDe": "Er musste auf seinen Urlaub verzichten.",
+  "exFr": "Il a dû renoncer à ses vacances."
+ },
+ {
+  "id": "e1422",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "sich beteiligen an (+ Dat.)",
+  "fr": "participer à",
+  "exDe": "Viele Studenten beteiligen sich an den Streiks.",
+  "exFr": "Beaucoup d'étudiants participent aux grèves."
+ },
+ {
+  "id": "e1423",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "sich bewerben um (+ Akk.)",
+  "fr": "postuler à",
+  "exDe": "Sie bewirbt sich um eine Stelle als Sekretärin.",
+  "exFr": "Elle postule à un poste de secrétaire."
+ },
+ {
+  "id": "e1424",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "sich beziehen auf (+ Akk.)",
+  "fr": "se référer à",
+  "exDe": "Meine Frage bezieht sich auf Ihr Angebot.",
+  "exFr": "Ma question se réfère à votre offre."
+ },
+ {
+  "id": "e1427",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "sich entschließen zu (+ Dat.)",
+  "fr": "se décider à",
+  "exDe": "Karl entschließt sich zu einem Studium.",
+  "exFr": "Karl se décide à faire des études."
+ },
+ {
+  "id": "e1431",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "erkennen an (+ Dat.)",
+  "fr": "reconnaître à",
+  "exDe": "Man erkennt Pinocchio an seiner langen Nase.",
+  "exFr": "On reconnaît Pinocchio à son long nez."
+ },
+ {
+  "id": "e1440",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "einwenden gegen (+ Akk.)",
+  "fr": "objecter à",
+  "exDe": "Haben Sie etwas gegen den Vorschlag einzuwenden?",
+  "exFr": "Avez-vous quelque chose à objecter à la proposition ?"
+ },
+ {
+  "id": "e1441",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "sich einstellen auf (+ Akk.)",
+  "fr": "se préparer à / s'adapter à",
+  "exDe": "Wir müssen uns auf längere Wartezeiten einstellen.",
+  "exFr": "Nous devons nous préparer à des temps d'attente plus longs."
+ },
+ {
+  "id": "e1442",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "entfallen auf (+ Akk.)",
+  "fr": "revenir à / incomber à",
+  "exDe": "Der Löwenanteil entfällt auf Personalkosten.",
+  "exFr": "La part du lion revient aux frais de personnel."
+ },
+ {
+  "id": "e1443",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "sich erstrecken auf (+ Akk.)",
+  "fr": "s'étendre à",
+  "exDe": "Die Regelung erstreckt sich auch auf Teilzeitkräfte.",
+  "exFr": "Le règlement s'étend aussi aux employés à temps partiel."
+ },
+ {
+  "id": "e1450",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "teilhaben an (+ Dat.)",
+  "fr": "participer à / avoir part à",
+  "exDe": "Alle sollen am Wohlstand teilhaben.",
+  "exFr": "Tous doivent avoir part à la prospérité."
+ },
+ {
+  "id": "e1451",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "verweisen auf (+ Akk.)",
+  "fr": "renvoyer à / faire référence à",
+  "exDe": "Der Autor verweist auf ältere Studien.",
+  "exFr": "l'auteur fait référence à des études plus anciennes."
+ },
+ {
+  "id": "e1453",
+  "cat": "verbprep",
+  "niv": "B2",
+  "de": "zurückführen auf (+ Akk.)",
+  "fr": "attribuer à / faire remonter à",
+  "exDe": "Der Unfall ist auf menschliches Versagen zurückzuführen.",
+  "exFr": "l'accident est attribué à une erreur humaine."
+ },
+ {
+  "id": "e1459",
+  "cat": "verbprep",
+  "niv": "C1",
+  "de": "hinführen zu (+ Dat.)",
+  "fr": "Conduire à, aboutir à.",
+  "exDe": "Die Verhandlungen führen zu einer Einigung.",
+  "exFr": "Les négociations aboutissent à un accord."
+ },
+ {
+  "id": "e1461",
+  "cat": "verbprep",
+  "niv": "C1",
+  "de": "eingehen auf (+ Akk.)",
+  "fr": "Aborder, répondre à.",
+  "exDe": "Er ging auf alle Fragen ein.",
+  "exFr": "Il a répondu à toutes les questions."
+ },
+ {
+  "id": "e1463",
+  "cat": "verbprep",
+  "niv": "C1",
+  "de": "beitragen zu (+ Dat.)",
+  "fr": "Contribuer à.",
+  "exDe": "Jeder kann zum Umweltschutz beitragen.",
+  "exFr": "Chacun peut contribuer à la protection de l'environnement."
+ },
+ {
+  "id": "e1471",
+  "cat": "verbprep",
+  "niv": "C1",
+  "de": "anlangen bei (+ Dat.)",
+  "fr": "concerner / en venir à",
+  "exDe": "Was diesen Punkt anlangt, bin ich anderer Meinung.",
+  "exFr": "En ce qui concerne ce point, je suis d'un autre avis."
+ },
+ {
+  "id": "e1476",
+  "cat": "verbprep",
+  "niv": "C1",
+  "de": "beisteuern zu (+ Dat.)",
+  "fr": "contribuer à",
+  "exDe": "Jeder sollte etwas zum Buffet beisteuern.",
+  "exFr": "Chacun devrait contribuer au buffet."
+ },
+ {
+  "id": "e1480",
+  "cat": "verbprep",
+  "niv": "C1",
+  "de": "sich entziehen (+ Dat.)",
+  "fr": "se soustraire à",
+  "exDe": "Er entzog sich der Verantwortung.",
+  "exFr": "Il se soustrayait à sa responsabilité."
+ },
+ {
+  "id": "e1481",
+  "cat": "verbprep",
+  "niv": "C1",
+  "de": "entwachsen (+ Dat.)",
+  "fr": "sortir de / ne plus être adapté à",
+  "exDe": "Die Kinder sind dem Spielzeug entwachsen.",
+  "exFr": "Les enfants sont trop grands pour ces jouets."
+ },
+ {
+  "id": "e1484",
+  "cat": "verbprep",
+  "niv": "C1",
+  "de": "gelangen zu (+ Dat.)",
+  "fr": "parvenir à",
+  "exDe": "Wir gelangten schließlich zu einer Einigung.",
+  "exFr": "Nous parvînmes finalement à un accord."
+ },
+ {
+  "id": "e1490",
+  "cat": "verbprep",
+  "niv": "C1",
+  "de": "residieren in (+ Dat.)",
+  "fr": "résider à",
+  "exDe": "Der Botschafter residiert in einem Palais.",
+  "exFr": "l'ambassadeur réside dans un palais."
+ },
+ {
+  "id": "e1497",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "abgrenzen von (+ Dat.)",
+  "fr": "se distinguer de, se délimiter par rapport à",
+  "exDe": "Dieses Problem muss von anderen abgegrenzt werden.",
+  "exFr": "Ce problème doit être distingué des autres."
+ },
+ {
+  "id": "e1505",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "beziehen auf (+ Akk.)",
+  "fr": "se référer à, rapporter à",
+  "exDe": "Das bezieht sich auf das gestrige Gespräch.",
+  "exFr": "Cela se réfère à la conversation d'hier."
+ },
+ {
+  "id": "e1507",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "drängen auf (+ Akk.)",
+  "fr": "insister sur, pousser à",
+  "exDe": "Er drängt auf eine Entscheidung.",
+  "exFr": "Il insiste sur une décision."
+ },
+ {
+  "id": "e1508",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "eignen für (+ Akk.)",
+  "fr": "être apte à, convenir à",
+  "exDe": "Er eignet sich für diesen Posten.",
+  "exFr": "Il est apte à ce poste."
+ },
+ {
+  "id": "e1519",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "fliehen vor (+ Dat.)",
+  "fr": "fuir devant, échapper à",
+  "exDe": "Sie flieht vor der Verantwortung.",
+  "exFr": "Elle fuit devant la responsabilité."
+ },
+ {
+  "id": "e1522",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "gewöhnen an (+ Akk.)",
+  "fr": "s'habituer à",
+  "exDe": "Ich muss mich an die neue Situation gewöhnen.",
+  "exFr": "Je dois m'habituer à la nouvelle situation."
+ },
+ {
+  "id": "e1534",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "liegen an (+ Dat.)",
+  "fr": "être dû à",
+  "exDe": "Der Erfolg liegt an deiner Arbeit.",
+  "exFr": "Le succès est dû à ton travail."
+ },
+ {
+  "id": "e1536",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "rechnen mit (+ Dat.)",
+  "fr": "compter sur, s'attendre à",
+  "exDe": "Wir rechnen mit Schwierigkeiten.",
+  "exFr": "Nous nous attendons à des difficultés."
+ },
+ {
+  "id": "e1543",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "sorgen für (+ Akk.)",
+  "fr": "s'occuper de, veiller à",
+  "exDe": "Sie sorgt für ihre Kinder.",
+  "exFr": "Elle s'occupe de ses enfants."
+ },
+ {
+  "id": "e1552",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "verlassen auf (+ Akk.)",
+  "fr": "compter sur, se fier à",
+  "exDe": "Ich verlasse mich auf dich.",
+  "exFr": "Je compte sur toi."
+ },
+ {
+  "id": "e1558",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "sich sträuben gegen (+ Akk.)",
+  "fr": "se rebiffer contre / résister à",
+  "exDe": "Sie sträubt sich gegen die Bevormundung.",
+  "exFr": "Elle se rebiffe contre la tutelle."
+ },
+ {
+  "id": "e1559",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "sich verschreiben (+ Dat.)",
+  "fr": "se vouer à / se consacrer à",
+  "exDe": "Er hat sich ganz der Wissenschaft verschrieben.",
+  "exFr": "Il s'est voué entièrement à la science."
+ },
+ {
+  "id": "e1571",
+  "cat": "verbprep",
+  "niv": "C2",
+  "de": "nachsinnen über (+ Akk.)",
+  "fr": "méditer sur / réfléchir profondément à",
+  "exDe": "Er sann über die Bedeutung des Lebens nach.",
+  "exFr": "Il méditait sur le sens de la vie."
+ },
+ {
+  "id": "e1582",
+  "cat": "adjprep",
+  "niv": "A1",
+  "de": "verheiratet sein mit (+ Dat.)",
+  "fr": "être marié(e) à",
+  "exDe": "Ich bin mit einem Franzosen verheiratet.",
+  "exFr": "Je suis mariée à un Français."
+ },
+ {
+  "id": "e1588",
+  "cat": "adjprep",
+  "niv": "A1",
+  "de": "eine Antwort geben auf (+ Akk.)",
+  "fr": "donner une réponse à",
+  "exDe": "Kannst du mir eine Antwort auf meine E-Mail geben?",
+  "exFr": "Peux-tu me donner une réponse à mon e-mail ?"
+ },
+ {
+  "id": "e1589",
+  "cat": "adjprep",
+  "niv": "A1",
+  "de": "eine Einladung bekommen zu (+ Dat.)",
+  "fr": "recevoir une invitation à",
+  "exDe": "Ich habe eine Einladung zum Geburtstag bekommen.",
+  "exFr": "J'ai reçu une invitation pour l'anniversaire."
+ },
+ {
+  "id": "e1596",
+  "cat": "adjprep",
+  "niv": "A1",
+  "de": "reich an (+ Dat.)",
+  "fr": "riche en",
+  "exDe": "Orangensaft ist reich an Vitamin C.",
+  "exFr": "Le jus d'orange est riche en vitamine C."
+ },
+ {
+  "id": "e1611",
+  "cat": "adjprep",
+  "niv": "A1",
+  "de": "verheiratet mit (+ Dat.)",
+  "fr": "marié(e) à",
+  "exDe": "Sie ist mit einem Arzt verheiratet.",
+  "exFr": "Elle est mariée à un médecin."
+ },
+ {
+  "id": "e1626",
+  "cat": "adjprep",
+  "niv": "A2",
+  "de": "geeignet sein für (+ Akk.)",
+  "fr": "être adapté à",
+  "exDe": "Der Film ist nicht für Kinder geeignet.",
+  "exFr": "Le film n'est pas adapté aux enfants."
+ },
+ {
+  "id": "e1627",
+  "cat": "adjprep",
+  "niv": "A2",
+  "de": "aufgelegt sein zu (+ Dat.)",
+  "fr": "être d'humeur à",
+  "exDe": "Ich bin heute nicht zum Arbeiten aufgelegt.",
+  "exFr": "Je ne suis pas d'humeur à travailler aujourd'hui."
+ },
+ {
+  "id": "e1634",
+  "cat": "adjprep",
+  "niv": "A2",
+  "de": "geeignet für (+ Akk.)",
+  "fr": "adapté à",
+  "exDe": "Der Film ist nicht geeignet für Kinder.",
+  "exFr": "Le film n’est pas adapté aux enfants."
+ },
+ {
+  "id": "e1635",
+  "cat": "adjprep",
+  "niv": "A2",
+  "de": "bereit zu (+ Dat.)",
+  "fr": "prêt à",
+  "exDe": "Ich bin bereit zu einem Gespräch.",
+  "exFr": "Je suis prêt à un entretien."
+ },
+ {
+  "id": "e1638",
+  "cat": "adjprep",
+  "niv": "A2",
+  "de": "ähnlich (+ Dat.)",
+  "fr": "semblable à",
+  "exDe": "Der Sohn ist seinem Vater sehr ähnlich.",
+  "exFr": "Le fils ressemble beaucoup à son père."
+ },
+ {
+  "id": "e1640",
+  "cat": "adjprep",
+  "niv": "A2",
+  "de": "gewöhnt an (+ Akk.)",
+  "fr": "habitué à",
+  "exDe": "Ich bin an frühes Aufstehen gewöhnt.",
+  "exFr": "Je suis habitué à me lever tôt."
+ },
+ {
+  "id": "e1655",
+  "cat": "adjprep",
+  "niv": "B1",
+  "de": "verlobt mit (+ Dat.)",
+  "fr": "fiancé à",
+  "exDe": "Sie ist verlobt mit einem Musiker.",
+  "exFr": "Elle est fiancée à un musicien."
+ },
+ {
+  "id": "e1658",
+  "cat": "adjprep",
+  "niv": "B1",
+  "de": "entschlossen zu (+ Dat.)",
+  "fr": "résolu à",
+  "exDe": "Sie ist zu einem Neuanfang entschlossen.",
+  "exFr": "Elle est résolue à prendre un nouveau départ."
+ },
+ {
+  "id": "e1660",
+  "cat": "adjprep",
+  "niv": "B1",
+  "de": "verwandt mit (+ Dat.)",
+  "fr": "apparenté à",
+  "exDe": "Bist du verwandt mit den Müllers?",
+  "exFr": "Es-tu apparenté aux Müller ?"
+ },
+ {
+  "id": "e1661",
+  "cat": "adjprep",
+  "niv": "B1",
+  "de": "schädlich für (+ Akk.)",
+  "fr": "nuisible à",
+  "exDe": "Rauchen ist schädlich für die Lunge.",
+  "exFr": "Fumer est nuisible aux poumons."
+ },
+ {
+  "id": "e1662",
+  "cat": "adjprep",
+  "niv": "B1",
+  "de": "offen für (+ Akk.)",
+  "fr": "ouvert à",
+  "exDe": "Wir sind offen für neue Vorschläge.",
+  "exFr": "Nous sommes ouverts à de nouvelles propositions."
+ },
+ {
+  "id": "e1663",
+  "cat": "adjprep",
+  "niv": "B1",
+  "de": "empfindlich gegen (+ Akk.)",
+  "fr": "sensible à",
+  "exDe": "Meine Haut ist empfindlich gegen die Sonne.",
+  "exFr": "Ma peau est sensible au soleil."
+ },
+ {
+  "id": "e1664",
+  "cat": "adjprep",
+  "niv": "B1",
+  "de": "allergisch gegen (+ Akk.)",
+  "fr": "allergique à",
+  "exDe": "Ich bin allergisch gegen Nüsse.",
+  "exFr": "Je suis allergique aux noix."
+ },
+ {
+  "id": "e1669",
+  "cat": "adjprep",
+  "niv": "B1",
+  "de": "beschäftigt mit (+ Dat.)",
+  "fr": "occupé à",
+  "exDe": "Er ist beschäftigt mit der Vorbereitung.",
+  "exFr": "Il est occupé à la préparation."
+ },
+ {
+  "id": "e1673",
+  "cat": "adjprep",
+  "niv": "B1",
+  "de": "zurückhaltend mit (+ Dat.)",
+  "fr": "réservé quant à",
+  "exDe": "Er ist zurückhaltend mit Kritik.",
+  "exFr": "Il est réservé quant à la critique."
+ },
+ {
+  "id": "e1678",
+  "cat": "adjprep",
+  "niv": "B2",
+  "de": "verbunden mit (+ Dat.)",
+  "fr": "lié à",
+  "exDe": "Der Umzug ist mit hohen Kosten verbunden.",
+  "exFr": "Le déménagement est lié à des coûts élevés."
+ },
+ {
+  "id": "e1689",
+  "cat": "adjprep",
+  "niv": "B2",
+  "de": "gleichgültig gegenüber (+ Dat.)",
+  "fr": "indifférent à",
+  "exDe": "Er bleibt gleichgültig gegenüber dem Leid anderer.",
+  "exFr": "Il reste indifférent à la souffrance d’autrui."
+ },
+ {
+  "id": "e1691",
+  "cat": "adjprep",
+  "niv": "B2",
+  "de": "angemessen (+ Dat.)",
+  "fr": "approprié à",
+  "exDe": "Die Reaktion war der Situation angemessen.",
+  "exFr": "La réaction était appropriée à la situation."
+ },
+ {
+  "id": "e1692",
+  "cat": "adjprep",
+  "niv": "B2",
+  "de": "überlegen (+ Dat.)",
+  "fr": "supérieur à",
+  "exDe": "Sie ist ihren Konkurrenten technisch überlegen.",
+  "exFr": "Elle est techniquement supérieure à ses concurrents."
+ },
+ {
+  "id": "e1693",
+  "cat": "adjprep",
+  "niv": "B2",
+  "de": "zugänglich für (+ Akk.)",
+  "fr": "accessible à",
+  "exDe": "Das Gebäude ist zugänglich für Rollstuhlfahrer.",
+  "exFr": "Le bâtiment est accessible aux fauteuils roulants."
+ },
+ {
+  "id": "e1697",
+  "cat": "adjprep",
+  "niv": "C1",
+  "de": "in Bezug auf (+ Akk.)",
+  "fr": "En ce qui concerne, par rapport à.",
+  "exDe": "In Bezug auf Ihre Anfrage ...",
+  "exFr": "En ce qui concerne votre demande..."
+ },
+ {
+  "id": "e1705",
+  "cat": "adjprep",
+  "niv": "C1",
+  "de": "unabdingbar für (+ Akk.)",
+  "fr": "indispensable à",
+  "exDe": "Disziplin ist unabdingbar für den Erfolg.",
+  "exFr": "La discipline est indispensable à la réussite."
+ },
+ {
+  "id": "e1711",
+  "cat": "adjprep",
+  "niv": "C1",
+  "de": "resistent gegen (+ Akk.)",
+  "fr": "résistant à",
+  "exDe": "Die Bakterien sind resistent gegen Antibiotika.",
+  "exFr": "Les bactéries sont résistantes aux antibiotiques."
+ },
+ {
+  "id": "e1727",
+  "cat": "nomprep",
+  "niv": "A1",
+  "de": "Spaß haben an (+ Dat.)",
+  "fr": "avoir du plaisir à",
+  "exDe": "Ich habe Spaß am Tanzen.",
+  "exFr": "J'ai du plaisir à danser."
+ },
+ {
+  "id": "e1736",
+  "cat": "nomprep",
+  "niv": "A1",
+  "de": "der Spaß an (+ Dat.)",
+  "fr": "le plaisir à",
+  "exDe": "Ich habe Spaß an der Arbeit.",
+  "exFr": "Je prends plaisir au travail."
+ },
+ {
+  "id": "e1738",
+  "cat": "nomprep",
+  "niv": "A1",
+  "de": "die Antwort auf (+ Akk.)",
+  "fr": "la réponse à",
+  "exDe": "Ich habe keine Antwort auf diese Frage.",
+  "exFr": "Je n'ai pas de réponse à cette question."
+ },
+ {
+  "id": "e1739",
+  "cat": "nomprep",
+  "niv": "A1",
+  "de": "die Einladung zu (+ Dat.)",
+  "fr": "l'invitation à",
+  "exDe": "Danke für die Einladung zur Party!",
+  "exFr": "Merci pour l'invitation à la fête !"
+ },
+ {
+  "id": "e1745",
+  "cat": "nomprep",
+  "niv": "A2",
+  "de": "eine Bitte haben an (+ Akk.)",
+  "fr": "avoir une demande à adresser à",
+  "exDe": "Ich habe eine Bitte an dich: Könntest du mir helfen?",
+  "exFr": "J'ai une demande à t'adresser : pourrais-tu m'aider ?"
+ },
+ {
+  "id": "e1768",
+  "cat": "nomprep",
+  "niv": "B1",
+  "de": "das Recht auf (+ Akk.)",
+  "fr": "le droit à",
+  "exDe": "Jeder hat ein Recht auf Bildung.",
+  "exFr": "Chacun a droit à l’éducation."
+ },
+ {
+  "id": "e1770",
+  "cat": "nomprep",
+  "niv": "B1",
+  "de": "die Reaktion auf (+ Akk.)",
+  "fr": "la réaction à",
+  "exDe": "Seine Reaktion auf die Kritik war ruhig.",
+  "exFr": "Sa réaction à la critique fut calme."
+ },
+ {
+  "id": "e1776",
+  "cat": "nomprep",
+  "niv": "B1",
+  "de": "die Teilnahme an (+ Dat.)",
+  "fr": "la participation à",
+  "exDe": "Die Teilnahme an dem Kurs ist kostenlos.",
+  "exFr": "La participation au cours est gratuite."
+ },
+ {
+  "id": "e1780",
+  "cat": "nomprep",
+  "niv": "B1",
+  "de": "der Verzicht auf (+ Akk.)",
+  "fr": "le renoncement à",
+  "exDe": "Der Verzicht auf Zucker fällt schwer.",
+  "exFr": "Renoncer au sucre est difficile."
+ },
+ {
+  "id": "e1781",
+  "cat": "nomprep",
+  "niv": "B1",
+  "de": "die Vorbereitung auf (+ Akk.)",
+  "fr": "la préparation à",
+  "exDe": "Die Vorbereitung auf die Prüfung läuft.",
+  "exFr": "La préparation à l’examen est en cours."
+ },
+ {
+  "id": "e1786",
+  "cat": "nomprep",
+  "niv": "B1",
+  "de": "der Anspruch auf (+ Akk.)",
+  "fr": "le droit à",
+  "exDe": "Sie hat Anspruch auf Urlaub.",
+  "exFr": "Elle a droit à des congés."
+ },
+ {
+  "id": "e1787",
+  "cat": "nomprep",
+  "niv": "B1",
+  "de": "die Anmeldung zu (+ Dat.)",
+  "fr": "l'inscription à",
+  "exDe": "Die Anmeldung zum Kurs ist online möglich.",
+  "exFr": "L’inscription au cours est possible en ligne."
+ },
+ {
+  "id": "e1793",
+  "cat": "nomprep",
+  "niv": "B2",
+  "de": "die Abhängigkeit von (+ Dat.)",
+  "fr": "la dépendance à",
+  "exDe": "Die Abhängigkeit von Öl ist ein Problem.",
+  "exFr": "La dépendance au pétrole est un problème."
+ },
+ {
+  "id": "e1794",
+  "cat": "nomprep",
+  "niv": "B2",
+  "de": "der Bezug auf (+ Akk.)",
+  "fr": "la référence à",
+  "exDe": "In Bezug auf Ihre Anfrage antworte ich gern.",
+  "exFr": "En référence à votre demande, je réponds volontiers."
+ },
+ {
+  "id": "e1797",
+  "cat": "nomprep",
+  "niv": "B2",
+  "de": "die Neigung zu (+ Dat.)",
+  "fr": "le penchant à",
+  "exDe": "Er hat eine Neigung zu Übertreibungen.",
+  "exFr": "Il a un penchant pour l’exagération."
+ },
+ {
+  "id": "e1798",
+  "cat": "nomprep",
+  "niv": "B2",
+  "de": "die Bereitschaft zu (+ Dat.)",
+  "fr": "la disposition à",
+  "exDe": "Die Bereitschaft zu Kompromissen fehlt.",
+  "exFr": "La disposition au compromis manque."
+ },
+ {
+  "id": "e1801",
+  "cat": "nomprep",
+  "niv": "B2",
+  "de": "die Voraussetzung für (+ Akk.)",
+  "fr": "la condition préalable à",
+  "exDe": "Ein Abschluss ist Voraussetzung für den Job.",
+  "exFr": "Un diplôme est la condition préalable à l’emploi."
+ },
+ {
+  "id": "e1803",
+  "cat": "nomprep",
+  "niv": "B2",
+  "de": "der Beitrag zu (+ Dat.)",
+  "fr": "la contribution à",
+  "exDe": "Ihr Beitrag zur Debatte war wertvoll.",
+  "exFr": "Sa contribution au débat était précieuse."
+ },
+ {
+  "id": "e1806",
+  "cat": "nomprep",
+  "niv": "B2",
+  "de": "die Zufriedenheit mit (+ Dat.)",
+  "fr": "la satisfaction quant à",
+  "exDe": "Die Zufriedenheit mit dem Service ist hoch.",
+  "exFr": "La satisfaction quant au service est élevée."
+ },
+ {
+  "id": "e1807",
+  "cat": "nomprep",
+  "niv": "B2",
+  "de": "der Widerstand gegen (+ Akk.)",
+  "fr": "la résistance à",
+  "exDe": "Der Widerstand gegen die Reform ist stark.",
+  "exFr": "La résistance à la réforme est forte."
+ },
+ {
+  "id": "e1810",
+  "cat": "nomprep",
+  "niv": "C1",
+  "de": "die Beteiligung an (+ Dat.)",
+  "fr": "la participation à",
+  "exDe": "Die Beteiligung an der Wahl war niedrig.",
+  "exFr": "La participation au scrutin était faible."
+ },
+ {
+  "id": "e1811",
+  "cat": "nomprep",
+  "niv": "C1",
+  "de": "der Verweis auf (+ Akk.)",
+  "fr": "le renvoi à",
+  "exDe": "Unter Verweis auf das Gesetz lehnte er ab.",
+  "exFr": "En renvoyant à la loi, il a refusé."
+ },
+ {
+  "id": "e1818",
+  "cat": "nomprep",
+  "niv": "C1",
+  "de": "die Verbundenheit mit (+ Dat.)",
+  "fr": "l'attachement à",
+  "exDe": "Ihre Verbundenheit mit der Heimat ist stark.",
+  "exFr": "Son attachement à sa patrie est fort."
+ },
+ {
+  "id": "e1819",
+  "cat": "nomprep",
+  "niv": "C1",
+  "de": "die Offenheit für (+ Akk.)",
+  "fr": "l'ouverture à",
+  "exDe": "Offenheit für Neues ist im Beruf wichtig.",
+  "exFr": "L’ouverture à la nouveauté est importante au travail."
+ },
+ {
+  "id": "e1828",
+  "cat": "nomprep",
+  "niv": "C2",
+  "de": "die Sensibilität für (+ Akk.)",
+  "fr": "la sensibilité à",
+  "exDe": "Ihre Sensibilität für gesellschaftliche Themen ist bekannt.",
+  "exFr": "Sa sensibilité aux questions de société est connue."
+ },
+ {
+  "id": "e1897",
+  "cat": "redewendung",
+  "niv": "A1",
+  "de": "Tomaten auf den Augen haben",
+  "fr": "ne pas voir l'évidence",
+  "exDe": "Der Schlüssel liegt doch da! Hast du Tomaten auf den Augen?",
+  "exFr": "La clé est juste là ! Tu ne vois rien ?"
+ },
+ {
+  "id": "e1994",
+  "cat": "redewendung",
+  "niv": "B1",
+  "de": "Ich verstehe nur Bahnhof.",
+  "fr": "Je n",
+  "exDe": "Als er die Regeln erklärte, habe ich nur Bahnhof verstanden.",
+  "exFr": "Quand il a expliqué les règles, je n"
+ },
+ {
+  "id": "e1995",
+  "cat": "redewendung",
+  "niv": "B1",
+  "de": "Das ist nicht mein Bier.",
+  "fr": "Ce n",
+  "exDe": "Ob sie kündigt oder nicht, das ist nicht mein Bier.",
+  "exFr": "Qu'elle démissionne ou non, ce n'est pas mon problème."
+ },
+ {
+  "id": "e1997",
+  "cat": "redewendung",
+  "niv": "B1",
+  "de": "Da steppt der Bär.",
+  "fr": "Ça bouge, c",
+  "exDe": "Am Wochenende war ich in Berlin – da steppt wirklich der Bär!",
+  "exFr": "Ce week-end j"
+ },
+ {
+  "id": "e2004",
+  "cat": "redewendung",
+  "niv": "B1",
+  "de": "Eulen nach Athen tragen",
+  "fr": "apporter de l",
+  "exDe": "Ihm noch mehr Bücher zu schenken, ist wie Eulen nach Athen tragen.",
+  "exFr": "Lui offrir encore plus de livres, c"
+ },
+ {
+  "id": "e2006",
+  "cat": "redewendung",
+  "niv": "B1",
+  "de": "damit nichts am Hut haben",
+  "fr": "n",
+  "exDe": "Mit dem Projekt habe ich nichts am Hut.",
+  "exFr": "Je n'ai rien à voir avec ce projet."
+ },
+ {
+  "id": "e2008",
+  "cat": "redewendung",
+  "niv": "B1",
+  "de": "ins Fäustchen lachen",
+  "fr": "rire sous cape",
+  "exDe": "Sie lachte ins Fäustchen, als er den Fehler machte.",
+  "exFr": "Elle a ri sous cape quand il a fait l"
+ },
+ {
+  "id": "e2057",
+  "cat": "redewendung",
+  "niv": "B1",
+  "de": "es liegt an",
+  "fr": "c'est dû à",
+  "exDe": "Es liegt am Wetter, dass wir absagen.",
+  "exFr": "C'est dû au temps que nous annulions."
+ },
+ {
+  "id": "e2799",
+  "cat": "unregel",
+  "niv": "A2",
+  "de": "abfahren (fährt ab) · fuhr ab · ist abgefahren",
+  "fr": "partir (véhicule)",
+  "exDe": "Der Zug ist pünktlich abgefahren.",
+  "exFr": "Le train est parti à l"
+ },
+ {
+  "id": "e2803",
+  "cat": "unregel",
+  "niv": "A2",
+  "de": "sich anziehen (zieht an) · zog an · hat sich angezogen",
+  "fr": "s",
+  "exDe": "Sie hat sich warm angezogen.",
+  "exFr": "Elle s"
+ },
+ {
+  "id": "e2806",
+  "cat": "unregel",
+  "niv": "A2",
+  "de": "ausgeben (gibt aus) · gab aus · hat ausgegeben",
+  "fr": "dépenser",
+  "exDe": "Er hat viel Geld ausgegeben.",
+  "exFr": "Il a dépensé beaucoup d"
+ },
+ {
+  "id": "e2808",
+  "cat": "unregel",
+  "niv": "A2",
+  "de": "aussehen (sieht aus) · sah aus · hat ausgesehen",
+  "fr": "avoir l",
+  "exDe": "Sie sieht müde aus.",
+  "exFr": "Elle a l"
+ },
+ {
+  "id": "e2810",
+  "cat": "unregel",
+  "niv": "A2",
+  "de": "aussteigen (steigt aus) · stieg aus · ist ausgestiegen",
+  "fr": "descendre (d",
+  "exDe": "Er ist an der Haltestelle ausgestiegen.",
+  "exFr": "Il est descendu à l"
+ },
+ {
+  "id": "e2815",
+  "cat": "unregel",
+  "niv": "A2",
+  "de": "bitten (bittet) · bat · hat gebeten",
+  "fr": "demander",
+  "exDe": "Er bat um Hilfe.",
+  "exFr": "Il a demandé de l"
+ },
+ {
+  "id": "e2818",
+  "cat": "unregel",
+  "niv": "A2",
+  "de": "einschlafen (schläft ein) · schlief ein · ist eingeschlafen",
+  "fr": "s",
+  "exDe": "Er ist während des Films eingeschlafen.",
+  "exFr": "Il s'est endormi pendant le film."
+ },
+ {
+  "id": "e2835",
+  "cat": "unregel",
+  "niv": "A2",
+  "de": "nennen (nennt) · nannte · hat genannt",
+  "fr": "nommer, appeler",
+  "exDe": "Wie hast du ihn genannt?",
+  "exFr": "Comment l"
+ },
+ {
+  "id": "e2840",
+  "cat": "unregel",
+  "niv": "A2",
+  "de": "sterben (stirbt) · starb · ist gestorben",
+  "fr": "mourir",
+  "exDe": "Sie ist an Krebs gestorben.",
+  "exFr": "Elle est morte d"
+ },
+ {
+  "id": "e2850",
+  "cat": "unregel",
+  "niv": "B1",
+  "de": "bringen · brachte · hat gebracht",
+  "fr": "apporter",
+  "exDe": "Hast du das Geld gebracht?",
+  "exFr": "As-tu apporté l"
+ },
+ {
+  "id": "e2852",
+  "cat": "unregel",
+  "niv": "B1",
+  "de": "fliegen · flog · ist geflogen",
+  "fr": "voler (avion)",
+  "exDe": "Sie ist nach Spanien geflogen.",
+  "exFr": "Elle a volé vers l"
+ },
+ {
+  "id": "e2854",
+  "cat": "unregel",
+  "niv": "B1",
+  "de": "schaffen · schuf · hat geschaffen",
+  "fr": "créer",
+  "exDe": "Er hat ein Kunstwerk geschaffen.",
+  "exFr": "Il a créé une œuvre d"
+ },
+ {
+  "id": "e2864",
+  "cat": "unregel",
+  "niv": "B1",
+  "de": "abfahren · fuhr ab · ist abgefahren",
+  "fr": "partir (véhicule)",
+  "exDe": "Der Zug ist pünktlich abgefahren.",
+  "exFr": "Le train est parti à l"
+ },
+ {
+  "id": "e2872",
+  "cat": "unregel",
+  "niv": "B1",
+  "de": "ausgeben · gab aus · hat ausgegeben",
+  "fr": "dépenser",
+  "exDe": "Er hat viel Geld ausgegeben.",
+  "exFr": "Il a dépensé beaucoup d"
+ },
+ {
+  "id": "e2876",
+  "cat": "unregel",
+  "niv": "B1",
+  "de": "bitten · bat · hat gebeten",
+  "fr": "demander",
+  "exDe": "Er bat um Hilfe.",
+  "exFr": "Il a demandé de l"
+ },
+ {
+  "id": "e2884",
+  "cat": "unregel",
+  "niv": "B1",
+  "de": "sterben · starb · ist gestorben",
+  "fr": "mourir",
+  "exDe": "Sie ist an Krebs gestorben.",
+  "exFr": "Elle est morte d"
+ },
+ {
+  "id": "e2960",
+  "cat": "unregel",
+  "niv": "B2",
+  "de": "entsprechen · entsprach · hat entsprochen",
+  "fr": "correspondre à",
+  "exDe": "Das Ergebnis entspricht nicht unseren Erwartungen.",
+  "exFr": "Le résultat ne correspond pas à nos attentes."
+ },
+ {
+  "id": "e3056",
+  "cat": "unregel",
+  "niv": "C2",
+  "de": "gleichen · glich · hat geglichen",
+  "fr": "ressembler à",
+  "exDe": "Das gleicht einem Wunder.",
+  "exFr": "Cela ressemble à un miracle."
+ }
+]

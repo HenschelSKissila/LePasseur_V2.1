@@ -1,0 +1,54 @@
+# Lot 1 — Pflege · compléments (soins quotidiens, matériel, verbes du soin)
+@src lot1-2026-12
+@dom pflege
+@sub daily_care
+n|der Waschhandschuh|gant de toilette|B1|b|Für das Gesicht nimmt die Pflegerin einen frischen Waschhandschuh.|Pour le visage, l'aide-soignante prend un gant de toilette propre.
+n|das Duschgel|gel douche|A2|b|Die Bewohnerin möchte ihr eigenes Duschgel benutzen.|La résidente veut utiliser son propre gel douche.
+n|das Shampoo|shampooing|A2|b|Im Bett werden die Haare mit einem Trockenshampoo gewaschen.|Au lit, les cheveux sont lavés avec un shampooing sec.
+n|die Haarbürste|brosse à cheveux|A2|b|Die Haarbürste liegt in der Schublade am Nachtschrank.|La brosse à cheveux est dans le tiroir de la table de chevet.
+n|der Nagelknipser|coupe-ongles|B1|b|Mit dem Nagelknipser schneidet sie dem Bewohner die Fingernägel.|Avec le coupe-ongles, elle coupe les ongles des mains du résident.
+n|der Föhn|sèche-cheveux|A2|b|Nach dem Haarewaschen werden die Haare mit dem Föhn getrocknet.|Après le lavage, les cheveux sont séchés au sèche-cheveux.
+n|die Badewanne|baignoire|A2|b|Mit dem Lifter kommt die Bewohnerin sicher in die Badewanne.|Avec le lève-personne, la résidente entre en sécurité dans la baignoire.
+n|der Duschvorhang|rideau de douche|B1|b|Der Duschvorhang schützt die Intimsphäre des Patienten.|Le rideau de douche protège l'intimité du patient.
+n|die Intimsphäre|intimité|C1|p|Bei der Körperpflege wird die Intimsphäre respektiert.|Pendant la toilette, l'intimité est respectée.
+n|das Schamgefühl|pudeur|C1|p|Viele ältere Patienten haben bei der Intimpflege ein starkes Schamgefühl.|Beaucoup de patients âgés ressentent une forte pudeur lors de la toilette intime.
+n|die Hautfalte|pli de la peau|B2|p|Die Hautfalten unter der Brust werden gut abgetrocknet.|Les plis de la peau sous la poitrine sont bien séchés.
+n|die Zahnprothesenreinigung|nettoyage de la prothèse dentaire|C1|p|Die Zahnprothesenreinigung erfolgt abends über dem Waschbecken.|Le nettoyage de la prothèse dentaire se fait le soir au-dessus du lavabo.
+n|die Fußpflege|soins des pieds;pédicurie|B1|b|Einmal im Monat kommt die Fußpflege ins Heim.|Une fois par mois, la pédicure vient à la maison de retraite.
+n|die Bettpfanne|bassin;bassin de lit|B1|b|In der Nacht braucht die Patientin die Bettpfanne.|La nuit, la patiente a besoin du bassin.
+n|das Inkontinenzmaterial|protections pour incontinence|C1|p|Das Inkontinenzmaterial wird monatlich von der Kasse geliefert.|Les protections pour incontinence sont livrées chaque mois par la caisse.
+n|die Kleidung|vêtements|A1|b|Die Kleidung des Bewohners wird mit seinem Namen gekennzeichnet.|Les vêtements du résident sont marqués à son nom.
+n|der Hausschuh|chausson;pantoufle|A2|b|Mit festen Hausschuhen sinkt das Sturzrisiko.|Avec des chaussons fermés, le risque de chute diminue.
+n|die Antirutschsocke|chaussette antidérapante|C1|b|Nachts trägt die Bewohnerin Antirutschsocken.|La nuit, la résidente porte des chaussettes antidérapantes.
+v|baden|baigner;prendre un bain|A2|b|Am Samstag wird die Bewohnerin gebadet.|Le samedi, la résidente prend un bain.
+v|föhnen|sécher (au sèche-cheveux)|B1|b|Nach dem Duschen föhnt die Pflegerin ihr die Haare.|Après la douche, l'aide-soignante lui sèche les cheveux.
+v|zudecken|couvrir;border|B1|b|Die Nachtschwester deckt das frierende Kind zu.|L'infirmière de nuit couvre l'enfant qui a froid.
+v|umziehen|changer (de vêtements)|A2|b|Nach dem Einnässen wird der Bewohner umgezogen.|Après une fuite urinaire, on change les vêtements du résident.
+@sub mobilisation
+n|der Rollstuhlfahrer|personne en fauteuil roulant|B1|b|Der Rollstuhlfahrer braucht beim Duschen Hilfe.|La personne en fauteuil roulant a besoin d'aide pour la douche.
+n|die Bremse|frein|A2|b|Vor dem Transfer werden die Bremsen des Rollstuhls festgestellt.|Avant le transfert, on serre les freins du fauteuil roulant.
+n|die Fußstütze|repose-pied|B2|b|Die Fußstützen werden vor dem Aufstehen weggeklappt.|Les repose-pieds sont rabattus avant de se lever.
+n|der Gehgurt|ceinture de marche;ceinture de transfert|C1|p|Mit dem Gehgurt kann die Pflegekraft den Patienten sicher halten.|Avec la ceinture de transfert, le soignant peut tenir le patient en sécurité.
+n|der Treppenlift|monte-escalier|B2|b|Damit sie zu Hause bleiben kann, wurde ein Treppenlift eingebaut.|Pour qu'elle puisse rester chez elle, un monte-escalier a été installé.
+n|die Barrierefreiheit|accessibilité|C1|b|Das neue Pflegeheim achtet auf Barrierefreiheit.|La nouvelle maison de retraite veille à l'accessibilité.
+a|barrierefrei|accessible;sans obstacles|B2|b|Das Bad wurde barrierefrei umgebaut.|La salle de bains a été réaménagée pour être accessible.
+a|rollstuhlgerecht|adapté aux fauteuils roulants|C1|b|Die Wohnung ist leider nicht rollstuhlgerecht.|Malheureusement, l'appartement n'est pas adapté aux fauteuils roulants.
+v|umsetzen|transférer|C1|p|Wir setzen den Patienten vom Bett in den Rollstuhl um.|Nous transférons le patient du lit au fauteuil roulant.
+v|aufrichten|redresser|B2|p|Die Pflegerin richtet die Patientin im Bett auf.|L'infirmière redresse la patiente dans son lit.
+v|abstützen|soutenir;étayer|C1|p|Beim Aufstehen stützt sich die Patientin am Gehwagen ab.|En se levant, la patiente s'appuie sur le déambulateur.
+@sub monitoring
+n|die Atemkontrolle|contrôle de la respiration|C1|p|Bei der nächtlichen Atemkontrolle zählt die Pflegerin die Atemzüge.|Lors du contrôle nocturne de la respiration, l'infirmière compte les respirations.
+n|der Kontrollgang|ronde de surveillance|C1|p|Im Nachtdienst macht die Pflegekraft stündlich einen Kontrollgang.|Pendant la nuit, l'infirmière fait une ronde de surveillance toutes les heures.
+n|die Klingelanlage|système d'appel malade|C1|p|Die Klingelanlage zeigt, aus welchem Zimmer gerufen wird.|Le système d'appel malade indique de quelle chambre on appelle.
+n|die Gewichtskontrolle|contrôle du poids|B2|b|Die wöchentliche Gewichtskontrolle zeigt einen Verlust von zwei Kilo.|Le contrôle hebdomadaire du poids montre une perte de deux kilos.
+v|piepen|biper;sonner|B1|b|Der Monitor piept, weil die Elektrode abgefallen ist.|Le moniteur bipe parce que l'électrode s'est détachée.
+@sub medication
+n|die Tablettenbox|pilulier|B1|b|Die Tochter füllt jeden Sonntag die Tablettenbox auf.|Chaque dimanche, la fille remplit le pilulier.
+n|der Wochendosierer|pilulier hebdomadaire|C1|p|Im Wochendosierer sind die Tabletten nach Tagen sortiert.|Dans le pilulier hebdomadaire, les comprimés sont triés par jour.
+n|der Messbecher|gobelet doseur|B2|b|Den Saft misst man mit dem Messbecher ab.|On mesure le sirop avec le gobelet doseur.
+n|die Retardtablette|comprimé à libération prolongée|C1|p|Die Retardtablette wirkt über zwölf Stunden.|Le comprimé à libération prolongée agit pendant douze heures.
+n|der Medikamentenschrank|armoire à pharmacie|B2|b|Der Medikamentenschrank im Stationszimmer ist immer abgeschlossen.|L'armoire à pharmacie du bureau infirmier est toujours fermée à clé.
+n|der Betäubungsmittelschrank|coffre à stupéfiants|C1|p|Den Schlüssel zum Betäubungsmittelschrank trägt die Schichtleitung.|La responsable d'équipe porte la clé du coffre à stupéfiants.
+v|aufziehen|préparer (une seringue)|C1|p|Die Pflegerin zieht das Insulin in die Spritze auf.|L'infirmière prépare l'insuline dans la seringue.
+v|einreiben|frictionner;appliquer en massant|B2|b|Die Salbe wird zweimal täglich auf das Knie eingerieben.|La pommade est appliquée en massant sur le genou deux fois par jour.
+v|eintropfen|instiller|C1|p|Die Augentropfen werden morgens und abends eingetropft.|Les gouttes pour les yeux sont instillées matin et soir.

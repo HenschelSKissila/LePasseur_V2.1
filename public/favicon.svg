@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="116" fill="#FFFFFF"/><g transform="translate(15.360000000000014 15.360000000000014) scale(0.94)"><circle cx="256" cy="256" r="216" fill="none" stroke="#022358" stroke-width="40"/>
+  <!-- arc rouge effilé (croissant) sur la gauche de l'anneau -->
+  <path d="M307 67 A196 196 0 0 0 173 434 A197.6 197.6 0 0 1 307 67 Z" fill="#D9081C"/>
+  <!-- L à empattements, son pied rejoint le P -->
+  <path d="M140 112 H230 V128 H208 V262 H262 V280 H140 V264 H164 V128 H140 Z" fill="#022358"/>
+  <!-- P : fût, empattements et panse -->
+  <path fill="#022358" fill-rule="evenodd" d="
+    M226 184 H332 C408 184 412 286 332 288 H298 V398 H322 V416 H226 V398 H252 V202 H226 Z
+    M298 204 V268 H326 C368 268 368 204 326 204 Z"/>
+  </g></svg>

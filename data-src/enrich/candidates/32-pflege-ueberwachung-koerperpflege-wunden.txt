@@ -1,0 +1,93 @@
+# Lot 1 — Pflege · surveillance, soins quotidiens, soins de plaies, médicaments
+@src lot1-2026-12
+@dom pflege
+@sub monitoring
+n|das Vitalzeichen|signes vitaux;paramètres vitaux|B2|p|Die Vitalzeichen werden dreimal täglich gemessen.|Les signes vitaux sont mesurés trois fois par jour.
+n|der Puls|pouls|A2|b|Die Pflegerin fühlt den Puls am Handgelenk.|L'infirmière prend le pouls au poignet.
+n|der Blutdruck|tension artérielle;pression artérielle|A2|b|Der Blutdruck ist heute Morgen zu niedrig.|La tension est trop basse ce matin.
+n|die Blutdruckmessung|prise de tension;mesure de la tension artérielle|B1|b|Vor der Blutdruckmessung soll der Patient fünf Minuten ruhig sitzen.|Avant la prise de tension, le patient doit rester assis calmement cinq minutes.
+n|die Temperaturmessung|prise de température|B1|b|Die Temperaturmessung erfolgt im Ohr.|La prise de température se fait dans l'oreille.
+n|die Blutzuckermessung|contrôle de la glycémie;mesure de la glycémie|B1|p|Vor jeder Mahlzeit steht eine Blutzuckermessung an.|Avant chaque repas, un contrôle de la glycémie est prévu.
+n|die Krankenbeobachtung|observation clinique du patient|C1|p|Eine genaue Krankenbeobachtung ist die Grundlage guter Pflege.|Une observation précise du patient est la base de bons soins.
+n|die Bewusstseinslage|état de conscience|C1|p|Die Bewusstseinslage wird stündlich kontrolliert.|L'état de conscience est contrôlé toutes les heures.
+n|die Schmerzskala|échelle de la douleur|B2|p|Auf der Schmerzskala gibt der Patient eine Sieben an.|Sur l'échelle de la douleur, le patient indique sept.
+n|der Schmerzscore|score de douleur|C1|p|Der Schmerzscore wird nach der Gabe erneut erhoben.|Le score de douleur est réévalué après l'administration.
+n|die Überwachung|surveillance|B2|p|Nach der Narkose braucht der Patient eine engmaschige Überwachung.|Après l'anesthésie, le patient a besoin d'une surveillance rapprochée.
+n|der Alarm|alarme|B1|b|Der Alarm am Monitor geht los, weil die Sättigung fällt.|L'alarme du moniteur se déclenche parce que la saturation baisse.
+n|die Kurve|feuille de surveillance;courbe|C1|p|Der Blutdruck wird in die Kurve eingetragen.|La tension est notée sur la feuille de surveillance.
+n|die Hautfarbe|couleur de la peau;teint|B1|b|Die Hautfarbe des Patienten ist grau und fahl.|Le teint du patient est gris et blafard.
+n|der Hautzustand|état cutané;état de la peau|C1|p|Bei der Körperpflege wird der Hautzustand beurteilt.|Lors de la toilette, on évalue l'état de la peau.
+n|die Fieberkurve|courbe de température|B2|p|Die Fieberkurve zeigt jeden Abend einen Anstieg.|La courbe de température montre une hausse chaque soir.
+n|der Messwert|valeur mesurée|B2|p|Auffällige Messwerte werden sofort an den Arzt weitergegeben.|Les valeurs mesurées anormales sont transmises immédiatement au médecin.
+a|engmaschig|rapproché|C1|p|Der Blutzucker wird engmaschig kontrolliert.|La glycémie est contrôlée de manière rapprochée.
+a|kaltschweißig|en sueurs froides|C1|p|Der Patient ist blass und kaltschweißig.|Le patient est pâle et en sueurs froides.
+a|zyanotisch|cyanosé|C1|a|Die Lippen des Kindes sind zyanotisch.|Les lèvres de l'enfant sont cyanosées.
+a|fieberfrei|apyrétique;sans fièvre|C1|p|Seit gestern ist die Patientin fieberfrei.|Depuis hier, la patiente n'a plus de fièvre.
+v|überwachen|surveiller|B2|p|Nach dem Eingriff wird der Kreislauf überwacht.|Après l'intervention, la circulation est surveillée.
+v|beobachten|observer|B1|b|Die Pflegekraft beobachtet die Atmung des Kindes.|L'infirmière observe la respiration de l'enfant.
+v|kontrollieren|contrôler|A2|b|Bitte kontrollieren Sie in einer Stunde noch einmal den Blutdruck.|Recontrôlez la tension dans une heure, s'il vous plaît.
+v|melden|signaler|B1|b|Veränderungen müssen sofort dem Arzt gemeldet werden.|Les changements doivent être signalés immédiatement au médecin.
+v|einschätzen|évaluer|B2|p|Die Pflegekraft schätzt das Dekubitusrisiko ein.|L'infirmier évalue le risque d'escarre.
+@sub daily_care
+n|die Ganzkörperwäsche|toilette complète|B2|p|Die Ganzkörperwäsche findet morgens im Bett statt.|La toilette complète a lieu le matin au lit.
+n|die Teilwäsche|toilette partielle|C1|p|Heute reicht eine Teilwäsche am Waschbecken.|Aujourd'hui, une toilette partielle au lavabo suffit.
+n|das Duschen|douche;fait de se doucher|A2|b|Beim Duschen sitzt der Bewohner auf einem Duschstuhl.|Pour la douche, le résident est assis sur une chaise de douche.
+n|der Duschstuhl|chaise de douche|B2|b|Der Duschstuhl gibt der Bewohnerin Sicherheit.|La chaise de douche apporte de la sécurité à la résidente.
+n|die Zahnpflege|soins dentaires;hygiène dentaire|B1|b|Nach dem Frühstück hilft die Pflegerin bei der Zahnpflege.|Après le petit-déjeuner, l'aide-soignante aide aux soins dentaires.
+n|die Prothesenpflege|entretien de la prothèse dentaire|C1|p|Zur Prothesenpflege gehört die tägliche Reinigung.|L'entretien de la prothèse dentaire comprend un nettoyage quotidien.
+n|die Rasur|rasage|B2|b|Bei der Rasur benutzt der Patient einen Elektrorasierer.|Pour le rasage, le patient utilise un rasoir électrique.
+n|das An- und Auskleiden|habillage et déshabillage|C1|p|Beim An- und Auskleiden braucht er Hilfe am gelähmten Arm.|Pour l'habillage et le déshabillage, il a besoin d'aide pour le bras paralysé.
+n|der Bettwäschewechsel|changement des draps|C1|p|Der Bettwäschewechsel erfolgt zweimal pro Woche.|Le changement des draps a lieu deux fois par semaine.
+n|das Bettenmachen|réfection du lit|B2|b|Beim Bettenmachen bleibt die Patientin im Sessel sitzen.|Pendant la réfection du lit, la patiente reste assise dans le fauteuil.
+n|die Lotion|lotion|B2|b|Nach dem Waschen wird die trockene Haut mit Lotion eingecremt.|Après la toilette, la peau sèche est hydratée avec une lotion.
+n|die Waschlotion|lotion lavante;gel lavant|C1|b|Für die empfindliche Haut nehmen wir eine milde Waschlotion.|Pour la peau sensible, nous utilisons une lotion lavante douce.
+n|die Mundspülung|bain de bouche|B2|b|Nach dem Essen bekommt er eine Mundspülung.|Après le repas, il reçoit un bain de bouche.
+n|der Tagesablauf|déroulement de la journée;emploi du temps|B1|b|Ein fester Tagesablauf gibt Menschen mit Demenz Sicherheit.|Un déroulement fixe de la journée rassure les personnes atteintes de démence.
+n|die Ruhephase|phase de repos|B2|b|Nach dem Mittagessen gibt es eine Ruhephase.|Après le déjeuner, il y a une phase de repos.
+n|die Schlafhygiene|hygiène du sommeil|C1|p|Zur Schlafhygiene gehört ein dunkles, ruhiges Zimmer.|Une chambre sombre et calme fait partie de l'hygiène du sommeil.
+n|die Selbstpflege|autosoins;soins personnels|C1|p|Die Patientin soll ihre Selbstpflege schrittweise wieder übernehmen.|La patiente doit reprendre progressivement ses soins personnels.
+n|die Hilfsbedürftigkeit|besoin d'aide|C1|p|Die Hilfsbedürftigkeit hat nach dem Sturz zugenommen.|Le besoin d'aide a augmenté après la chute.
+v|eincremen|mettre de la crème;crémer|B1|b|Nach dem Duschen cremt die Pflegerin seinen Rücken ein.|Après la douche, l'aide-soignante lui met de la crème dans le dos.
+v|abtrocknen|sécher|A2|b|Zwischen den Zehen gründlich abtrocknen, damit kein Pilz entsteht.|Sécher soigneusement entre les orteils pour éviter une mycose.
+v|rasieren|raser|A2|b|Jeden zweiten Tag wird der Bewohner rasiert.|Le résident est rasé un jour sur deux.
+v|kämmen|peigner|A2|b|Die Tochter kämmt ihrer Mutter jeden Morgen die Haare.|Chaque matin, la fille peigne les cheveux de sa mère.
+v|ankleiden|habiller|B2|p|Die Pflegerin kleidet den Patienten zuerst am kranken Arm an.|L'aide-soignante habille d'abord le bras malade du patient.
+v|auskleiden|déshabiller|B2|p|Zum Röntgen muss der Patient ausgekleidet werden.|Pour la radio, le patient doit être déshabillé.
+v|beziehen|faire;changer|B1|b|Während der Patient im Rollstuhl sitzt, beziehen wir sein Bett neu.|Pendant que le patient est assis dans le fauteuil roulant, nous refaisons son lit.
+@sub wound_care
+n|die Wundversorgung|soin de plaie|B2|p|Die Wundversorgung erfolgt unter sterilen Bedingungen.|Le soin de plaie se fait dans des conditions stériles.
+n|die Wundauflage|pansement;compresse|C1|p|Die Wundauflage darf nicht an der Wunde kleben.|Le pansement ne doit pas coller à la plaie.
+n|der Wundverband|pansement|B2|p|Der Wundverband ist durchgeblutet und muss erneuert werden.|Le pansement est imbibé de sang et doit être refait.
+n|die Wunddokumentation|documentation de la plaie|C1|p|Zur Wunddokumentation gehört auch ein Foto.|La documentation de la plaie comprend aussi une photo.
+n|der Wundrand|bord de la plaie|C1|p|Die Wundränder sind gerötet und geschwollen.|Les bords de la plaie sont rouges et enflés.
+n|das Wundsekret|exsudat;sécrétion de la plaie|C1|p|Das Wundsekret ist trüb und riecht unangenehm.|L'exsudat est trouble et a une odeur désagréable.
+n|die Wundinfektion|infection de la plaie|C1|p|Fieber und Rötung deuten auf eine Wundinfektion hin.|La fièvre et la rougeur indiquent une infection de la plaie.
+n|die Druckstelle|point de pression;rougeur d'appui|B2|p|An der Ferse hat sich eine Druckstelle gebildet.|Un point de pression s'est formé au talon.
+n|das Druckgeschwür|escarre;ulcère de pression|C1|p|Ein Druckgeschwür entsteht oft am Steißbein.|Une escarre apparaît souvent au niveau du coccyx.
+n|das Wundpflaster|pansement adhésif|B1|b|Auf den kleinen Schnitt kommt ein Wundpflaster.|On met un pansement adhésif sur la petite coupure.
+n|die Wundspülung|irrigation de la plaie;lavage de la plaie|C1|p|Vor dem neuen Verband erfolgt eine Wundspülung.|Avant le nouveau pansement, on fait un lavage de la plaie.
+n|der Wundschorf|croûte|C1|b|Der Wundschorf darf nicht abgekratzt werden.|Il ne faut pas gratter la croûte.
+n|das Ulcus cruris|ulcère de jambe|C1|a|Das Ulcus cruris am Unterschenkel heilt seit Monaten nicht.|L'ulcère de jambe ne guérit pas depuis des mois.
+n|der Kompressionsverband|bandage de compression|C1|p|Der Kompressionsverband wird morgens vor dem Aufstehen angelegt.|Le bandage de compression est posé le matin avant le lever.
+n|der Kompressionsstrumpf|bas de contention|B2|p|Die Kompressionsstrümpfe verhindern geschwollene Beine.|Les bas de contention évitent les jambes enflées.
+a|nässend|suintant|C1|p|Die Wunde ist stark nässend.|La plaie est très suintante.
+a|gerötet|rougi;rouge|B2|p|Die Haut um den Katheter ist gerötet.|La peau autour du cathéter est rouge.
+a|reizlos|calme;sans signe d'inflammation|C1|a|Die Wunde ist trocken und reizlos.|La plaie est sèche et sans signe d'inflammation.
+v|verbinden|panser;faire un pansement|B1|b|Die Schwester verbindet die Wunde am Bein.|L'infirmière panse la plaie à la jambe.
+v|abdecken|couvrir|B2|b|Die Wunde wird mit einer sterilen Kompresse abgedeckt.|La plaie est couverte d'une compresse stérile.
+v|spülen|rincer;irriguer|B1|b|Die Wunde wird mit Kochsalzlösung gespült.|La plaie est rincée avec du sérum physiologique.
+@sub medication
+n|die Medikamentengabe|administration des médicaments|C1|p|Die Medikamentengabe wird von zwei Pflegekräften kontrolliert.|L'administration des médicaments est contrôlée par deux infirmiers.
+n|der Medikamentenwagen|chariot de médicaments|B2|p|Der Medikamentenwagen wird nach der Runde abgeschlossen.|Le chariot de médicaments est verrouillé après la tournée.
+n|der Tablettenteiler|coupe-comprimés|C1|b|Mit dem Tablettenteiler wird die Tablette halbiert.|Le comprimé est coupé en deux avec le coupe-comprimés.
+n|der Tablettenmörser|broyeur de comprimés|C1|p|Nicht jede Tablette darf im Tablettenmörser zerkleinert werden.|Tous les comprimés ne peuvent pas être broyés dans le broyeur.
+n|die Bedarfsmedikation|traitement si besoin;médication à la demande|C1|p|Bei Schmerzen gibt es eine Bedarfsmedikation.|En cas de douleur, il y a un traitement si besoin.
+n|die subkutane Injektion|injection sous-cutanée|C1|p|Die Thrombosespritze ist eine subkutane Injektion in den Bauch.|L'injection anticoagulante est une injection sous-cutanée dans le ventre.
+n|die Thrombosespritze|injection anticoagulante;piqûre contre la thrombose|B2|p|Nach der Operation bekommt er täglich eine Thrombosespritze.|Après l'opération, il reçoit chaque jour une injection anticoagulante.
+n|die Infusionsflasche|flacon de perfusion|B2|p|Die Infusionsflasche ist fast leer.|Le flacon de perfusion est presque vide.
+n|die Tropfgeschwindigkeit|débit de perfusion;vitesse d'écoulement|C1|p|Die Tropfgeschwindigkeit wird an der Rollenklemme eingestellt.|Le débit de perfusion se règle avec le régulateur à roulette.
+n|der Venenzugang|voie veineuse|C1|p|Der Venenzugang am Handrücken ist nicht mehr durchgängig.|La voie veineuse sur le dos de la main n'est plus perméable.
+v|stellen|préparer|B2|p|Die Nachtschwester stellt die Medikamente für den nächsten Tag.|L'infirmière de nuit prépare les médicaments du lendemain.
+v|zerkleinern|broyer;écraser|C1|p|Retardtabletten dürfen nicht zerkleinert werden.|Les comprimés à libération prolongée ne doivent pas être écrasés.
+v|anhängen|brancher;poser|C1|p|Um zehn Uhr wird die nächste Infusion angehängt.|À dix heures, on branche la perfusion suivante.
+v|abhängen|débrancher|C1|p|Wenn die Infusion durchgelaufen ist, wird sie abgehängt.|Quand la perfusion est passée, on la débranche.

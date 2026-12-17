@@ -1,0 +1,85 @@
+# Lot 1 — Medizin · gastro-entérologie, néphrologie, endocrinologie, infectiologie
+@src lot1-2026-12
+@dom medizin
+@sub gastro_nephro_endo
+n|die Magen-Darm-Grippe|gastro-entérite|B1|b|Die halbe Klasse liegt mit einer Magen-Darm-Grippe im Bett.|La moitié de la classe est au lit avec une gastro-entérite.
+n|die Lebensmittelvergiftung|intoxication alimentaire|B1|b|Nach dem Fischessen hatte die ganze Familie eine Lebensmittelvergiftung.|Après avoir mangé du poisson, toute la famille a eu une intoxication alimentaire.
+n|der Reflux|reflux gastro-œsophagien;reflux|C1|p|Bei Reflux soll man abends nicht zu spät essen.|En cas de reflux, il ne faut pas manger trop tard le soir.
+n|das Reizdarmsyndrom|syndrome de l'intestin irritable;côlon irritable|C1|p|Beim Reizdarmsyndrom hilft oft eine Umstellung der Ernährung.|En cas de syndrome de l'intestin irritable, un changement d'alimentation aide souvent.
+n|die Zöliakie|maladie cœliaque|C1|p|Wegen ihrer Zöliakie muss sie auf Gluten verzichten.|À cause de sa maladie cœliaque, elle doit renoncer au gluten.
+n|die Laktoseintoleranz|intolérance au lactose|B2|b|Bei Laktoseintoleranz verträgt man keine normale Milch.|En cas d'intolérance au lactose, on ne supporte pas le lait ordinaire.
+n|der Darmkrebs|cancer colorectal;cancer de l'intestin|B2|b|Ab fünfzig wird eine Vorsorge gegen Darmkrebs empfohlen.|À partir de cinquante ans, un dépistage du cancer colorectal est recommandé.
+n|der Magenkrebs|cancer de l'estomac|B2|b|Magenkrebs wird oft erst spät erkannt.|Le cancer de l'estomac n'est souvent détecté que tardivement.
+n|der Darmpolyp|polype intestinal;polype colique|C1|p|Bei der Darmspiegelung wurde ein kleiner Darmpolyp entfernt.|Lors de la coloscopie, un petit polype intestinal a été retiré.
+n|die Hämorrhoide|hémorroïde|C1|p|Hämorrhoiden können beim Stuhlgang bluten.|Les hémorroïdes peuvent saigner lors de la selle.
+n|der Leistenbruch|hernie inguinale|B2|p|Der Leistenbruch wird minimalinvasiv operiert.|La hernie inguinale est opérée de manière mini-invasive.
+n|die Fettleber|stéatose hépatique;foie gras|C1|p|Übergewicht und Alkohol führen oft zu einer Fettleber.|Le surpoids et l'alcool conduisent souvent à une stéatose hépatique.
+n|die Gallenkolik|colique hépatique;colique biliaire|C1|p|Nachts weckte ihn eine heftige Gallenkolik.|La nuit, une violente colique hépatique l'a réveillé.
+n|der Nierenstein|calcul rénal|B2|b|Der Nierenstein verursacht krampfartige Schmerzen in der Flanke.|Le calcul rénal provoque des douleurs spasmodiques dans le flanc.
+n|die Nierenkolik|colique néphrétique|C1|p|Wegen einer Nierenkolik wälzt er sich vor Schmerzen.|À cause d'une colique néphrétique, il se tord de douleur.
+n|die Blasenentzündung|cystite;infection urinaire|B1|b|Bei einer Blasenentzündung brennt es beim Wasserlassen.|En cas de cystite, ça brûle en urinant.
+n|die Nierenbeckenentzündung|pyélonéphrite|C1|p|Eine unbehandelte Blasenentzündung kann zur Nierenbeckenentzündung werden.|Une cystite non traitée peut évoluer en pyélonéphrite.
+n|die Nierenfunktion|fonction rénale|B2|p|Vor dem Kontrastmittel prüft man die Nierenfunktion.|Avant le produit de contraste, on vérifie la fonction rénale.
+n|die Prostatavergrößerung|hypertrophie de la prostate|C1|p|Wegen der Prostatavergrößerung muss er nachts oft aufstehen.|À cause de l'hypertrophie de la prostate, il doit souvent se lever la nuit.
+n|der Zucker|diabète;sucre|A2|b|Mein Opa hat Zucker und muss jeden Tag spritzen.|Mon grand-père a du diabète et doit se faire des piqûres tous les jours.
+n|der Diabetiker|diabétique|B1|b|Diabetiker sollten ihre Füße jeden Tag kontrollieren.|Les diabétiques devraient contrôler leurs pieds tous les jours.
+n|der diabetische Fuß|pied diabétique|C1|p|Der diabetische Fuß braucht eine spezielle Wundbehandlung.|Le pied diabétique nécessite un traitement spécifique des plaies.
+n|die Unterzuckerung|hypoglycémie|B2|b|Bei einer Unterzuckerung hilft schnell Traubenzucker.|En cas d'hypoglycémie, le sucre de raisin aide rapidement.
+n|die Überzuckerung|hyperglycémie|B2|b|Starker Durst kann ein Zeichen für eine Überzuckerung sein.|Une soif intense peut être un signe d'hyperglycémie.
+n|die Schilddrüsenüberfunktion|hyperthyroïdie|C1|p|Bei einer Schilddrüsenüberfunktion schlägt das Herz oft zu schnell.|En cas d'hyperthyroïdie, le cœur bat souvent trop vite.
+n|die Schilddrüsenunterfunktion|hypothyroïdie|C1|p|Wegen ihrer Schilddrüsenunterfunktion ist sie ständig müde.|À cause de son hypothyroïdie, elle est constamment fatiguée.
+n|die Gicht|goutte|B2|b|Bei einem Gichtanfall ist der große Zeh dick und rot.|Lors d'une crise de goutte, le gros orteil est gonflé et rouge.
+n|das Übergewicht|surpoids|B1|b|Starkes Übergewicht belastet auf Dauer die Gelenke.|À la longue, un fort surpoids sollicite les articulations.
+n|der Bauchspeicheldrüsenkrebs|cancer du pancréas|C1|p|Bauchspeicheldrüsenkrebs macht lange keine Beschwerden.|Le cancer du pancréas ne donne longtemps aucun symptôme.
+n|der Stuhlgang|selles;défécation|B1|b|Hatten Sie heute schon Stuhlgang?|Êtes-vous déjà allé à la selle aujourd'hui ?
+n|der Urin|urine|B1|b|Für die Untersuchung brauchen wir eine Probe von Ihrem Urin.|Pour l'analyse, nous avons besoin d'un échantillon de votre urine.
+n|die Magenspiegelung|gastroscopie;fibroscopie gastrique|B2|p|Für die Magenspiegelung muss er nüchtern sein.|Pour la gastroscopie, il doit être à jeun.
+n|die Darmspiegelung|coloscopie|B2|p|Vor der Darmspiegelung muss der Darm gründlich gereinigt werden.|Avant la coloscopie, l'intestin doit être soigneusement nettoyé.
+n|die Nephrologie|néphrologie|C1|p|Wegen der schlechten Nierenwerte wird sie in der Nephrologie betreut.|À cause de ses mauvaises valeurs rénales, elle est suivie en néphrologie.
+n|das Stoma|stomie|C1|p|Nach der Darmoperation hat er vorübergehend ein Stoma.|Après l'opération de l'intestin, il a temporairement une stomie.
+a|nüchtern|à jeun|B1|b|Bitte kommen Sie morgen früh nüchtern zur Blutabnahme.|Venez à jeun demain matin pour la prise de sang, s'il vous plaît.
+a|gutartig|bénin|B2|b|Zum Glück ist der Knoten gutartig.|Heureusement, le nodule est bénin.
+a|bösartig|malin|B2|b|Die Gewebeprobe zeigt, dass der Tumor bösartig ist.|La biopsie montre que la tumeur est maligne.
+v|verdauen|digérer|B1|b|Fettiges Essen kann sie schlecht verdauen.|Elle digère mal les repas gras.
+v|abführen|purger;aller à la selle|C1|p|Vor der Untersuchung muss der Patient gründlich abführen.|Avant l'examen, le patient doit bien se purger.
+@sub infectiology
+n|die Infektion|infection|B1|b|Die Infektion wurde mit Antibiotika behandelt.|L'infection a été traitée avec des antibiotiques.
+n|der Erreger|agent pathogène|B2|p|Der Erreger wurde im Blut nachgewiesen.|L'agent pathogène a été détecté dans le sang.
+n|das Bakterium|bactérie|B2|b|Nicht jedes Bakterium macht krank.|Toutes les bactéries ne rendent pas malade.
+n|der Virus|virus|B1|b|Gegen ein Virus helfen Antibiotika nicht.|Les antibiotiques n'agissent pas contre un virus.
+n|der Pilz|champignon;mycose|B1|b|Zwischen den Zehen hat sich ein Pilz ausgebreitet.|Une mycose s'est étendue entre les orteils.
+n|die Grippe|grippe|A2|b|Jedes Jahr lassen sich viele Pflegekräfte gegen Grippe impfen.|Chaque année, beaucoup de soignants se font vacciner contre la grippe.
+n|die Erkältung|rhume|A2|b|Mit einer Erkältung gehe ich trotzdem zur Arbeit.|Avec un rhume, je vais quand même au travail.
+n|die Ansteckung|contagion;contamination|B2|b|Zum Schutz vor Ansteckung trägt das Personal eine Maske.|Pour se protéger de la contagion, le personnel porte un masque.
+n|die Inkubationszeit|période d'incubation|C1|p|Die Inkubationszeit beträgt etwa eine Woche.|La période d'incubation est d'environ une semaine.
+n|der Krankenhauskeim|germe hospitalier;bactérie nosocomiale|C1|p|Ein Krankenhauskeim hat die Wunde infiziert.|Un germe hospitalier a infecté la plaie.
+n|der multiresistente Erreger|bactérie multirésistante;germe multirésistant|C1|a|Patienten mit multiresistenten Erregern werden isoliert.|Les patients porteurs de bactéries multirésistantes sont isolés.
+n|der Abstrich|frottis;prélèvement|B2|p|Für den Test wird ein Abstrich aus dem Rachen genommen.|Pour le test, on fait un prélèvement dans la gorge.
+n|die Impfung|vaccination|B1|b|Die Impfung schützt vor einer schweren Erkrankung.|La vaccination protège contre une forme grave de la maladie.
+n|der Impfstoff|vaccin|B2|b|Der neue Impfstoff wird in den Oberarm gespritzt.|Le nouveau vaccin est injecté dans le haut du bras.
+n|der Impfpass|carnet de vaccination|B1|b|Bringen Sie bitte Ihren Impfpass zum Termin mit.|Apportez votre carnet de vaccination au rendez-vous, s'il vous plaît.
+n|die Masern|rougeole|B2|b|Masern sind hoch ansteckend, deshalb ist die Impfung so wichtig.|La rougeole est très contagieuse, c'est pourquoi le vaccin est si important.
+n|die Windpocken|varicelle|B2|b|Mit Windpocken darf das Kind nicht in die Kita.|Avec la varicelle, l'enfant n'a pas le droit d'aller à la crèche.
+n|der Mumps|oreillons|B2|b|Beim Mumps schwellen die Wangen an.|Avec les oreillons, les joues gonflent.
+n|der Wundstarrkrampf|tétanos|C1|p|Nach der Verletzung wurde die Impfung gegen Wundstarrkrampf aufgefrischt.|Après la blessure, le vaccin contre le tétanos a été renouvelé.
+n|die Borreliose|borréliose;maladie de Lyme|C1|p|Ein Zeckenstich kann eine Borreliose übertragen.|Une piqûre de tique peut transmettre la maladie de Lyme.
+n|der Zeckenbiss|piqûre de tique|B2|b|Nach dem Waldspaziergang entdeckte sie einen Zeckenbiss.|Après la promenade en forêt, elle a découvert une piqûre de tique.
+n|die Blutvergiftung|septicémie;empoisonnement du sang|B2|b|Eine unbehandelte Blutvergiftung ist lebensgefährlich.|Une septicémie non traitée met la vie en danger.
+n|die Entzündung|inflammation|B1|b|Die Entzündung am Finger ist schlimmer geworden.|L'inflammation du doigt s'est aggravée.
+n|der Abszess|abcès|C1|p|Der Abszess am Rücken wurde chirurgisch eröffnet.|L'abcès dans le dos a été ouvert chirurgicalement.
+n|der Eiter|pus|B2|b|Aus der Wunde kommt gelber Eiter.|Du pus jaune sort de la plaie.
+n|die Quarantäne|quarantaine|B2|b|Die Familie musste zwei Wochen in Quarantäne bleiben.|La famille a dû rester deux semaines en quarantaine.
+n|das HI-Virus|virus de l'immunodéficience humaine;VIH|C1|p|Das HI-Virus wird vor allem über Blut und sexuelle Kontakte übertragen.|Le VIH se transmet surtout par le sang et les rapports sexuels.
+n|die Geschlechtskrankheit|infection sexuellement transmissible;maladie vénérienne|B2|p|Kondome schützen vor vielen Geschlechtskrankheiten.|Les préservatifs protègent de nombreuses infections sexuellement transmissibles.
+n|der Antikörper|anticorps|B2|p|Im Blut wurden Antikörper gegen Hepatitis B gefunden.|Des anticorps contre l'hépatite B ont été trouvés dans le sang.
+n|die Resistenz|résistance|C1|p|Gegen dieses Antibiotikum besteht eine Resistenz.|Il existe une résistance à cet antibiotique.
+n|der Ausbruch|épidémie;flambée|B2|p|Auf der Station gab es einen Ausbruch von Noroviren.|Il y a eu une épidémie de norovirus dans le service.
+n|das Norovirus|norovirus|C1|p|Das Norovirus verbreitet sich in Pflegeheimen besonders schnell.|Le norovirus se propage particulièrement vite dans les maisons de retraite.
+a|ansteckend|contagieux|B1|b|Ist die Krankheit ansteckend?|Est-ce que la maladie est contagieuse ?
+a|infektiös|infectieux|C1|p|Das Material ist infektiös und wird separat entsorgt.|Le matériel est infectieux et est éliminé séparément.
+a|entzündet|enflammé|B1|b|Die Einstichstelle ist rot und entzündet.|Le point de ponction est rouge et enflammé.
+a|eitrig|purulent|C1|p|Die Wunde sondert eitriges Sekret ab.|La plaie sécrète un liquide purulent.
+v|anstecken|contaminer;contaminer quelqu'un|B1|b|Bleib zu Hause, sonst steckst du die Kollegen an.|Reste à la maison, sinon tu vas contaminer tes collègues.
+v|impfen|vacciner|B1|b|Der Hausarzt impft auch gegen Grippe.|Le médecin traitant vaccine aussi contre la grippe.
+v|sich infizieren|s'infecter;être contaminé|B2|p|Die Pflegerin hat sich bei einem Patienten infiziert.|L'infirmière a été contaminée par un patient.
+v|isolieren|isoler|B2|p|Der Patient mit Tuberkulose wird im Einzelzimmer isoliert.|Le patient atteint de tuberculose est isolé dans une chambre individuelle.

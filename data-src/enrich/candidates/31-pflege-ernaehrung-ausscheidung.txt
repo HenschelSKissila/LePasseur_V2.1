@@ -1,0 +1,60 @@
+# Lot 1 — Pflege · alimentation, hydratation, élimination
+@src lot1-2026-12
+@dom pflege
+@sub nutrition
+n|die Mahlzeit|repas|A2|b|Die Mahlzeiten werden auf der Station um acht, zwölf und achtzehn Uhr verteilt.|Dans le service, les repas sont servis à huit, douze et dix-huit heures.
+n|die Schonkost|régime léger;alimentation légère|B2|b|Nach der Magenspiegelung bekommt er heute Schonkost.|Après la gastroscopie, il reçoit aujourd'hui un repas léger.
+n|die Diät|régime|B1|b|Wegen seiner Nierenwerte muss er eine eiweißarme Diät einhalten.|À cause de ses valeurs rénales, il doit suivre un régime pauvre en protéines.
+n|die Trinkmenge|quantité bue;apport hydrique|B2|p|Die Trinkmenge wird auf dem Bilanzbogen notiert.|La quantité bue est notée sur la feuille de bilan.
+n|das Trinkprotokoll|feuille de surveillance hydrique|C1|p|Im Trinkprotokoll sieht man, dass sie zu wenig trinkt.|La feuille de surveillance hydrique montre qu'elle boit trop peu.
+n|die Flüssigkeitszufuhr|apport hydrique;apport de liquide|C1|p|Die Flüssigkeitszufuhr ist auf einen Liter begrenzt.|L'apport hydrique est limité à un litre.
+n|die Trinknahrung|complément nutritionnel oral|C1|p|Zwischen den Mahlzeiten bekommt sie hochkalorische Trinknahrung.|Entre les repas, elle reçoit un complément nutritionnel oral hypercalorique.
+n|das Andickungsmittel|épaississant|C1|p|Das Andickungsmittel verhindert, dass sie sich verschluckt.|L'épaississant l'empêche d'avaler de travers.
+n|die passierte Kost|alimentation mixée|C1|p|Wegen der Schluckstörung bekommt der Bewohner passierte Kost.|À cause de son trouble de la déglutition, le résident reçoit une alimentation mixée.
+n|die Ernährungssonde|sonde d'alimentation|C1|p|Über die Ernährungssonde laufen nachts fünfhundert Milliliter.|Cinq cents millilitres passent la nuit par la sonde d'alimentation.
+n|die Essensbestellung|commande de repas|B2|b|Die Essensbestellung für morgen muss bis zehn Uhr fertig sein.|La commande de repas pour demain doit être prête avant dix heures.
+n|das Körpergewicht|poids corporel|B1|b|Das Körpergewicht wird jeden Montag kontrolliert.|Le poids corporel est contrôlé chaque lundi.
+n|der Body-Mass-Index|indice de masse corporelle|B2|p|Ein Body-Mass-Index unter zwanzig deutet auf Mangelernährung hin.|Un indice de masse corporelle inférieur à vingt indique une dénutrition.
+n|die Nahrungskarenz|jeûne;restriction alimentaire|C1|a|Vor der Operation gilt eine Nahrungskarenz von sechs Stunden.|Avant l'opération, un jeûne de six heures s'applique.
+n|die Essenshilfe|aide au repas|B2|p|Die Bewohnerin braucht beim Mittagessen Essenshilfe.|La résidente a besoin d'aide au repas pour le déjeuner.
+n|das Lätzchen|bavoir|B1|b|Zum Essen bekommt der alte Herr ein Lätzchen umgebunden.|Pour manger, on attache un bavoir au vieux monsieur.
+n|der Trinkbecher|gobelet;verre à bec|B1|b|Mit dem Trinkbecher kann er wieder allein trinken.|Avec le gobelet à bec, il peut de nouveau boire seul.
+n|die Zwischenmahlzeit|collation|B2|b|Am Nachmittag gibt es eine Zwischenmahlzeit mit Joghurt.|L'après-midi, il y a une collation avec un yaourt.
+n|die Nahrungsergänzung|complément alimentaire|B2|b|Die Ärztin empfiehlt eine Nahrungsergänzung mit Vitamin D.|La médecin recommande un complément alimentaire en vitamine D.
+n|der Appetit|appétit|A2|b|Heute hat die Patientin wieder etwas Appetit.|Aujourd'hui, la patiente a de nouveau un peu d'appétit.
+n|der Durst|soif|A2|b|Ältere Menschen spüren oft keinen Durst.|Les personnes âgées ne ressentent souvent pas la soif.
+a|eiweißreich|riche en protéines|B2|b|Für die Wundheilung ist eiweißreiche Kost wichtig.|Pour la cicatrisation, une alimentation riche en protéines est importante.
+a|salzarm|pauvre en sel|B2|b|Bei Herzschwäche wird salzarm gekocht.|En cas d'insuffisance cardiaque, on cuisine pauvre en sel.
+a|ballaststoffreich|riche en fibres|C1|b|Ballaststoffreiche Kost beugt Verstopfung vor.|Une alimentation riche en fibres prévient la constipation.
+a|mangelernährt|dénutri|C1|p|Der Bewohner ist deutlich mangelernährt.|Le résident est nettement dénutri.
+v|füttern|donner à manger;faire manger|B1|b|Die Pflegerin füttert die Bewohnerin langsam mit dem Löffel.|L'aide-soignante fait manger la résidente lentement à la cuillère.
+v|anreichen|aider à manger;présenter la nourriture|C1|p|Das Essen wird dem Patienten in kleinen Portionen angereicht.|On aide le patient à manger en petites portions.
+v|schlucken|avaler|A2|b|Die Patientin kann die großen Tabletten nicht schlucken.|La patiente n'arrive pas à avaler les gros comprimés.
+v|wiegen|peser|A2|b|Die Pflegerin wiegt den Patienten jeden Morgen vor dem Frühstück.|L'infirmière pèse le patient chaque matin avant le petit-déjeuner.
+v|andicken|épaissir|C1|p|Für den Bewohner werden alle Getränke angedickt.|Pour le résident, toutes les boissons sont épaissies.
+@sub elimination
+n|die Ausscheidung|élimination|B2|p|Die Ausscheidung wird bei jedem Patienten genau beobachtet.|L'élimination est observée attentivement chez chaque patient.
+n|das Wasserlassen|miction;fait d'uriner|B2|b|Beim Wasserlassen hat sie Schmerzen.|Elle a mal en urinant.
+n|die Urinausscheidung|diurèse|C1|p|Die Urinausscheidung ist in den letzten Stunden zurückgegangen.|La diurèse a diminué au cours des dernières heures.
+n|der Urinbeutel|poche à urine|B2|p|Der Urinbeutel wird unterhalb der Blase aufgehängt.|La poche à urine est suspendue sous le niveau de la vessie.
+n|das Steckbecken|bassin de lit|C1|p|Die Patientin darf nicht aufstehen und bekommt ein Steckbecken.|La patiente n'a pas le droit de se lever et reçoit un bassin.
+n|die Inkontinenzvorlage|protection pour incontinence|C1|p|Die Inkontinenzvorlage wird nach jedem Einnässen gewechselt.|La protection pour incontinence est changée à chaque fuite.
+n|das Toilettentraining|entraînement mictionnel;rééducation vésicale|C1|p|Mit Toilettentraining wird die Inkontinenz verbessert.|L'entraînement mictionnel améliore l'incontinence.
+n|der Stuhl|selles|B2|p|Der Stuhl ist schwarz, das muss der Ärztin gemeldet werden.|Les selles sont noires, il faut le signaler à la médecin.
+n|der Einlauf|lavement|C1|p|Vor der Untersuchung bekommt der Patient einen Einlauf.|Avant l'examen, le patient reçoit un lavement.
+n|das Abführmittel|laxatif|B2|b|Gegen die Verstopfung bekommt er ein mildes Abführmittel.|Contre la constipation, il reçoit un laxatif doux.
+n|der Stomabeutel|poche de stomie|C1|p|Der Stomabeutel wird alle zwei Tage gewechselt.|La poche de stomie est changée tous les deux jours.
+n|die Stomaversorgung|soins de stomie|C1|p|Die Patientin lernt die Stomaversorgung selbst zu übernehmen.|La patiente apprend à assurer elle-même les soins de stomie.
+n|der Harnverhalt|rétention urinaire|C1|p|Wegen eines Harnverhalts wird ein Katheter gelegt.|À cause d'une rétention urinaire, on pose une sonde.
+n|der Restharn|résidu post-mictionnel|C1|a|Mit dem Ultraschall wird der Restharn gemessen.|On mesure le résidu post-mictionnel à l'échographie.
+n|die Ausfuhr|élimination;sorties|C1|p|Einfuhr und Ausfuhr werden alle acht Stunden bilanziert.|Les entrées et les sorties sont bilantées toutes les huit heures.
+n|die Einfuhr|apports;entrées|C1|p|Die Einfuhr setzt sich aus Getränken und Infusionen zusammen.|Les apports se composent des boissons et des perfusions.
+n|der Stuhldrang|besoin d'aller à la selle;envie d'aller à la selle|C1|p|Bei Stuhldrang klingelt der Patient nach der Pflegekraft.|Quand il a envie d'aller à la selle, le patient sonne l'infirmier.
+n|die Darmentleerung|défécation;évacuation intestinale|C1|p|Die letzte Darmentleerung war vor drei Tagen.|La dernière défécation remonte à trois jours.
+a|inkontinent|incontinent|C1|p|Seit dem Schlaganfall ist der Patient inkontinent.|Depuis l'AVC, le patient est incontinent.
+a|kontinent|continent|C1|a|Tagsüber ist die Bewohnerin kontinent, nachts nicht.|La journée, la résidente est continente, mais pas la nuit.
+v|urinieren|uriner|B2|p|Der Patient hat seit der Operation nicht uriniert.|Le patient n'a pas uriné depuis l'opération.
+v|einnässen|mouiller son lit;avoir une fuite urinaire|C1|p|Die Bewohnerin nässt nachts ein.|La résidente a des fuites urinaires la nuit.
+v|ausscheiden|éliminer;excréter|C1|p|Die Nieren scheiden das Medikament aus.|Les reins éliminent le médicament.
+v|katheterisieren|sonder;poser une sonde|C1|a|Die Patientin muss einmalig katheterisiert werden.|La patiente doit être sondée une seule fois.
+v|bilanzieren|faire le bilan hydrique;bilanter|C1|a|Bei Herzschwäche wird die Flüssigkeit genau bilanziert.|En cas d'insuffisance cardiaque, on fait un bilan hydrique précis.

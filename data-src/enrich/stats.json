@@ -1,0 +1,80 @@
+{
+ "generatedAt": "2026-12-17T08:37:56.592Z",
+ "candidats": 1488,
+ "acceptes": 1121,
+ "rejetes": 367,
+ "aRelire": 0,
+ "parDomaine": {
+  "medizin": 923,
+  "pflege": 198
+ },
+ "parSousDomaine": {
+  "medizin/anatomy": 153,
+  "medizin/physiology": 28,
+  "medizin/symptoms": 64,
+  "medizin/cardiology": 27,
+  "medizin/pneumology": 21,
+  "medizin/neurology": 23,
+  "medizin/psychiatry": 28,
+  "medizin/gastro_nephro_endo": 35,
+  "medizin/infectiology": 26,
+  "medizin/diagnostics": 33,
+  "medizin/laboratory": 27,
+  "medizin/radiology": 14,
+  "medizin/surgery": 45,
+  "medizin/anesthesia_icu": 24,
+  "medizin/emergency": 34,
+  "medizin/pharmacology": 55,
+  "medizin/devices": 19,
+  "medizin/patient_record": 33,
+  "medizin/gynecology_obstetrics": 17,
+  "medizin/pediatrics": 9,
+  "medizin/dermatology": 13,
+  "medizin/ophthalmology_ent": 14,
+  "medizin/pathology": 181,
+  "pflege/hygiene": 18,
+  "pflege/mobilisation": 26,
+  "pflege/nutrition": 17,
+  "pflege/elimination": 16,
+  "pflege/monitoring": 14,
+  "pflege/daily_care": 28,
+  "pflege/wound_care": 15,
+  "pflege/medication": 8,
+  "pflege/documentation": 7,
+  "pflege/communication": 6,
+  "pflege/organisation": 18,
+  "pflege/palliative": 14,
+  "pflege/geriatrics": 11
+ },
+ "parNiveau": {
+  "B1": 175,
+  "B2": 368,
+  "A2": 35,
+  "C1": 543
+ },
+ "parSpecialite": {
+  "basic": 420,
+  "professional": 576,
+  "advanced": 125
+ },
+ "parStatut": {
+  "verified-source": 816,
+  "verified-review": 305
+ },
+ "parAttestation": {
+  "wiktionary": 922,
+  "wikidata-lexeme": 138,
+  "wikidata-item-mesh": 45,
+  "composition": 12,
+  "wikidata-item": 4
+ },
+ "motifsRejet": {
+  "doublon-existant": 231,
+  "lemme-non-atteste": 128,
+  "doublon-lot": 3,
+  "rejet-relecture": 2,
+  "phrase-trop-courte": 1,
+  "phrase-modele": 1,
+  "mot-absent": 1
+ }
+}

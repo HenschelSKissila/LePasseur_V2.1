@@ -1,0 +1,91 @@
+# Lot 1 — Medizin · examen clinique, diagnostic, laboratoire, radiologie
+@src lot1-2026-12
+@dom medizin
+@sub diagnostics
+n|die Diagnose|diagnostic|B1|b|Der Arzt teilt der Familie die Diagnose mit.|Le médecin annonce le diagnostic à la famille.
+n|die Differentialdiagnose|diagnostic différentiel|C1|a|Als Differentialdiagnose kommt auch eine Lungenembolie in Frage.|Comme diagnostic différentiel, une embolie pulmonaire est aussi envisageable.
+n|die Verdachtsdiagnose|diagnostic présumé;diagnostic de suspicion|C1|p|Bei dem Jungen lautet die Verdachtsdiagnose Blinddarmentzündung.|Chez le garçon, le diagnostic présumé est une appendicite.
+n|die Untersuchung|examen|A2|b|Die Untersuchung dauert ungefähr zwanzig Minuten.|L'examen dure environ vingt minutes.
+n|die Vorsorgeuntersuchung|examen de dépistage;bilan de prévention|B2|b|Die Krankenkasse bezahlt die jährliche Vorsorgeuntersuchung.|La caisse d'assurance maladie paie le bilan de prévention annuel.
+n|die Abklärung|bilan;examen approfondi|C1|p|Zur weiteren Abklärung wird eine Magenspiegelung geplant.|Pour un bilan complémentaire, une gastroscopie est prévue.
+n|das Abtasten|palpation|C1|p|Beim Abtasten des Bauches spürt die Ärztin eine Verhärtung.|En palpant l'abdomen, la médecin sent un durcissement.
+n|der Hausbesuch|visite à domicile|B1|b|Die Hausärztin macht dienstags Hausbesuche.|Le mardi, la médecin traitante fait des visites à domicile.
+n|der Allgemeinzustand|état général|C1|p|Der Allgemeinzustand des Patienten ist reduziert.|L'état général du patient est altéré.
+n|das Krankheitsbild|tableau clinique|C1|p|Das Krankheitsbild passt zu einer Grippe.|Le tableau clinique correspond à une grippe.
+n|die Prognose|pronostic|C1|p|Bei früher Behandlung ist die Prognose gut.|Avec un traitement précoce, le pronostic est bon.
+n|der Verlauf|évolution|B2|p|Der Verlauf der Krankheit ist bisher günstig.|L'évolution de la maladie est jusqu'à présent favorable.
+n|die Verlaufskontrolle|contrôle évolutif;suivi|C1|p|In drei Monaten ist eine Verlaufskontrolle geplant.|Un contrôle évolutif est prévu dans trois mois.
+n|der Hörtest|test auditif;audiogramme|B1|b|Der Hörtest zeigt eine Schwerhörigkeit auf dem linken Ohr.|Le test auditif montre une surdité partielle de l'oreille gauche.
+n|der Sehtest|test de vue;examen de la vue|B1|b|Für den Führerschein braucht man einen Sehtest.|Pour le permis de conduire, il faut un test de vue.
+n|der Allergietest|test d'allergie|B1|b|Der Allergietest zeigt eine Reaktion auf Hausstaub.|Le test d'allergie montre une réaction à la poussière domestique.
+n|der Schwangerschaftstest|test de grossesse|B1|b|Vor dem Röntgen macht die Patientin einen Schwangerschaftstest.|Avant la radio, la patiente fait un test de grossesse.
+n|die Gewebeprobe|biopsie;prélèvement de tissu|B2|p|Die Gewebeprobe wird ins Labor geschickt.|Le prélèvement de tissu est envoyé au laboratoire.
+n|die Spiegelung|endoscopie|C1|p|Bei der Spiegelung wurde eine kleine Blutung gefunden.|Lors de l'endoscopie, un petit saignement a été trouvé.
+n|der Normalwert|valeur normale|B2|p|Der Wert liegt knapp über dem Normalwert.|La valeur est juste au-dessus de la normale.
+n|das Ergebnis|résultat|B1|b|Das Ergebnis der Blutuntersuchung kommt morgen.|Le résultat de l'analyse de sang arrive demain.
+n|die Früherkennung|dépistage précoce|C1|p|Die Mammographie dient der Früherkennung von Brustkrebs.|La mammographie sert au dépistage précoce du cancer du sein.
+a|unauffällig|normal;sans particularité|C1|p|Die körperliche Untersuchung war unauffällig.|L'examen physique était sans particularité.
+a|auffällig|anormal;suspect|C1|p|Beim Abhören war das Herz auffällig.|À l'auscultation, le cœur présentait une anomalie.
+a|positiv|positif|B1|b|Der Test auf Corona ist positiv.|Le test au coronavirus est positif.
+a|negativ|négatif|B1|b|Zum Glück war der Befund negativ.|Heureusement, le résultat était négatif.
+v|diagnostizieren|diagnostiquer|B2|p|Die Ärztin hat eine Lungenentzündung diagnostiziert.|La médecin a diagnostiqué une pneumonie.
+v|abtasten|palper|B2|p|Der Arzt tastet den Bauch vorsichtig ab.|Le médecin palpe prudemment l'abdomen.
+v|abklären|examiner;clarifier|C1|p|Die Ursache des Fiebers muss noch abgeklärt werden.|La cause de la fièvre doit encore être examinée.
+v|feststellen|constater|B1|b|Bei der Kontrolle stellte die Ärztin einen hohen Blutdruck fest.|Lors du contrôle, la médecin a constaté une tension élevée.
+@sub laboratory
+n|das Blutbild|hémogramme;numération formule sanguine|B2|p|Das Blutbild zeigt zu wenige rote Blutkörperchen.|L'hémogramme montre trop peu de globules rouges.
+n|der Laborwert|valeur de laboratoire;résultat d'analyse|B2|p|Einige Laborwerte haben sich verschlechtert.|Certaines valeurs de laboratoire se sont dégradées.
+n|der Entzündungswert|marqueur inflammatoire|C1|p|Die Entzündungswerte sind seit gestern gesunken.|Les marqueurs inflammatoires ont baissé depuis hier.
+n|der Leberwert|bilan hépatique;enzyme hépatique|C1|p|Die Leberwerte sind wegen des Alkohols erhöht.|Les enzymes hépatiques sont élevées à cause de l'alcool.
+n|der Nierenwert|valeur rénale;bilan rénal|C1|p|Vor der Untersuchung werden die Nierenwerte kontrolliert.|Avant l'examen, on contrôle le bilan rénal.
+n|der Cholesterinspiegel|taux de cholestérol|B2|b|Sein Cholesterinspiegel ist zu hoch.|Son taux de cholestérol est trop élevé.
+n|das Cholesterin|cholestérol|B2|b|Fettes Fleisch enthält viel Cholesterin.|La viande grasse contient beaucoup de cholestérol.
+n|der Hämoglobinwert|taux d'hémoglobine|C1|p|Nach der Blutung ist der Hämoglobinwert stark gefallen.|Après le saignement, le taux d'hémoglobine a fortement baissé.
+n|das Hämoglobin|hémoglobine|C1|p|Das Hämoglobin transportiert den Sauerstoff im Blut.|L'hémoglobine transporte l'oxygène dans le sang.
+n|der Erythrozyt|érythrocyte;globule rouge|C1|a|Bei der Anämie fehlen Erythrozyten.|En cas d'anémie, il manque des érythrocytes.
+n|der Leukozyt|leucocyte;globule blanc|C1|a|Die Leukozyten sind bei einer Infektion erhöht.|Les leucocytes sont élevés en cas d'infection.
+n|das weiße Blutkörperchen|globule blanc|B2|p|Bei einer Infektion steigt die Zahl der weißen Blutkörperchen.|En cas d'infection, le nombre de globules blancs augmente.
+n|das rote Blutkörperchen|globule rouge|B2|p|Die roten Blutkörperchen transportieren den Sauerstoff.|Les globules rouges transportent l'oxygène.
+n|die Blutgruppe|groupe sanguin|B1|b|Vor der Transfusion wird die Blutgruppe bestimmt.|Avant la transfusion, on détermine le groupe sanguin.
+n|der Rhesusfaktor|facteur Rhésus|C1|p|In der Schwangerschaft wird der Rhesusfaktor bestimmt.|Pendant la grossesse, on détermine le facteur Rhésus.
+n|die Blutprobe|échantillon de sang;prélèvement sanguin|B1|b|Die Blutprobe wird sofort ins Labor gebracht.|L'échantillon de sang est apporté immédiatement au laboratoire.
+n|die Urinprobe|échantillon d'urine|B1|b|Für die Urinprobe bekommt der Patient einen Becher.|Pour l'échantillon d'urine, le patient reçoit un gobelet.
+n|die Stuhlprobe|échantillon de selles|B2|p|Die Stuhlprobe wird auf Blut untersucht.|L'échantillon de selles est analysé pour rechercher du sang.
+n|der Urinstreifen|bandelette urinaire|C1|p|Der Urinstreifen zeigt Eiweiß im Urin.|La bandelette urinaire montre des protéines dans l'urine.
+n|die Blutsenkung|vitesse de sédimentation|C1|p|Die Blutsenkung ist deutlich beschleunigt.|La vitesse de sédimentation est nettement accélérée.
+n|der Gerinnungswert|valeur de coagulation;bilan de coagulation|C1|a|Vor der Operation werden die Gerinnungswerte bestimmt.|Avant l'opération, on détermine le bilan de coagulation.
+n|der INR-Wert|INR|C1|a|Unter Marcumar muss der INR-Wert regelmäßig kontrolliert werden.|Sous Marcoumar, l'INR doit être contrôlé régulièrement.
+n|das Kalium|potassium|C1|p|Das Kalium im Blut ist zu niedrig.|Le potassium sanguin est trop bas.
+n|das Natrium|sodium|C1|p|Ein niedriges Natrium kann zu Verwirrtheit führen.|Un sodium bas peut entraîner une confusion.
+n|das Kreatinin|créatinine|C1|a|Das Kreatinin ist ein wichtiger Nierenwert.|La créatinine est une valeur rénale importante.
+n|der Tumormarker|marqueur tumoral|C1|a|Der Tumormarker ist nach der Operation wieder normal.|Le marqueur tumoral est redevenu normal après l'opération.
+n|das Laborergebnis|résultat de laboratoire|B2|p|Das Laborergebnis liegt noch nicht vor.|Le résultat de laboratoire n'est pas encore disponible.
+n|die Blutkultur|hémoculture|C1|a|Bei Fieber über neununddreißig Grad werden Blutkulturen abgenommen.|En cas de fièvre au-dessus de trente-neuf degrés, on fait des hémocultures.
+n|das Antibiogramm|antibiogramme|C1|a|Das Antibiogramm zeigt, welches Antibiotikum wirkt.|L'antibiogramme montre quel antibiotique est efficace.
+n|der Schnelltest|test rapide|B1|b|Der Schnelltest ist nach fünfzehn Minuten ablesbar.|Le test rapide se lit au bout de quinze minutes.
+n|das Röhrchen|tube|B2|p|Das Blut wird in drei verschiedene Röhrchen abgenommen.|Le sang est prélevé dans trois tubes différents.
+n|die Laborantin|laborantine;technicienne de laboratoire|B2|b|Die Laborantin wertet die Proben unter dem Mikroskop aus.|La laborantine analyse les échantillons au microscope.
+n|das Mikroskop|microscope|B1|b|Unter dem Mikroskop sieht man die Bakterien deutlich.|Au microscope, on voit nettement les bactéries.
+a|erhöht|élevé;augmenté|B2|p|Der Blutzucker ist leicht erhöht.|La glycémie est légèrement élevée.
+a|erniedrigt|abaissé;bas|C1|p|Die Zahl der Blutplättchen ist erniedrigt.|Le nombre de plaquettes est abaissé.
+@sub radiology
+n|das Röntgen|radiographie;radio|B1|b|Zum Röntgen muss er den Schmuck ablegen.|Pour la radio, il doit retirer ses bijoux.
+n|die Röntgenaufnahme|radiographie;cliché radiographique|B2|p|Die Röntgenaufnahme zeigt einen Bruch der Elle.|La radiographie montre une fracture du cubitus.
+n|der Ultraschall|échographie;ultrasons|B1|b|Beim Ultraschall sieht man das Baby schon gut.|À l'échographie, on voit déjà bien le bébé.
+n|das Kontrastmittel|produit de contraste|C1|p|Vor dem CT bekommt die Patientin ein Kontrastmittel gespritzt.|Avant le scanner, on injecte un produit de contraste à la patiente.
+n|die Strahlenbelastung|exposition aux rayonnements|C1|p|Beim Ultraschall gibt es keine Strahlenbelastung.|L'échographie ne comporte aucune exposition aux rayonnements.
+n|die Mammographie|mammographie|C1|p|Ab fünfzig wird alle zwei Jahre eine Mammographie angeboten.|À partir de cinquante ans, une mammographie est proposée tous les deux ans.
+n|die Szintigraphie|scintigraphie|C1|a|Mit der Szintigraphie wird die Schilddrüse untersucht.|La thyroïde est examinée par scintigraphie.
+n|die Angiographie|angiographie|C1|a|Die Angiographie zeigt die verengten Gefäße im Bein.|L'angiographie montre les vaisseaux rétrécis de la jambe.
+n|die Bleischürze|tablier de plomb|C1|p|Beim Röntgen trägt das Personal eine Bleischürze.|Pendant la radio, le personnel porte un tablier de plomb.
+n|der Radiologe|radiologue|B2|p|Der Radiologe befundet die Aufnahmen am Bildschirm.|Le radiologue interprète les clichés à l'écran.
+n|die Radiologie|radiologie|B2|p|Bitte bringen Sie den Patienten um zehn Uhr in die Radiologie.|Amenez le patient en radiologie à dix heures, s'il vous plaît.
+n|die Durchleuchtung|radioscopie|C1|a|Der Katheter wird unter Durchleuchtung vorgeschoben.|Le cathéter est avancé sous radioscopie.
+n|die Strahlentherapie|radiothérapie|C1|p|Nach der Operation folgt eine Strahlentherapie.|Une radiothérapie suit l'opération.
+n|der Schatten|opacité;ombre|C1|p|Auf der Lunge ist ein kleiner Schatten zu sehen.|On voit une petite opacité sur le poumon.
+n|die Schnittbildgebung|imagerie en coupe|C1|a|CT und MRT gehören zur Schnittbildgebung.|Le scanner et l'IRM font partie de l'imagerie en coupe.
+n|das MRT|IRM|B2|p|Im MRT muss man still liegen, obwohl es sehr laut ist.|Dans l'IRM, il faut rester immobile même si c'est très bruyant.
+n|das CT|scanner;tomodensitométrie|B2|p|Nach dem Sturz wird ein CT vom Kopf gemacht.|Après la chute, on fait un scanner de la tête.
+v|röntgen|radiographier;faire une radio|B1|b|Wir müssen das Handgelenk röntgen.|Nous devons faire une radio du poignet.
+v|befunden|interpréter;rédiger le compte rendu|C1|a|Die Bilder werden heute Nachmittag befundet.|Les images seront interprétées cet après-midi.
+v|durchleuchten|radioscoper;examiner aux rayons X|C1|p|Vor der Operation wird der Brustkorb des Patienten durchleuchtet.|Avant l'opération, on examine la cage thoracique du patient aux rayons X.

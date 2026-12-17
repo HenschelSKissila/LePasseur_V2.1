@@ -1,0 +1,49 @@
+# Lot 1 — Medizin · neurologie et psychiatrie
+@src lot1-2026-12
+@dom medizin
+@sub neurology
+n|der Krampfanfall|crise convulsive;crise d'épilepsie|B2|p|Während des Krampfanfalls darf man den Patienten nicht festhalten.|Pendant la crise convulsive, il ne faut pas maintenir le patient.
+n|die Gehirnerschütterung|commotion cérébrale|B2|b|Nach dem Sturz vom Pferd hatte sie eine Gehirnerschütterung.|Après sa chute de cheval, elle avait une commotion cérébrale.
+n|die Hirnblutung|hémorragie cérébrale|C1|p|Das CT zeigt eine frische Hirnblutung.|Le scanner montre une hémorragie cérébrale récente.
+n|der Hirntumor|tumeur cérébrale|B2|p|Die Kopfschmerzen kamen von einem gutartigen Hirntumor.|Les maux de tête venaient d'une tumeur cérébrale bénigne.
+n|die Halbseitenlähmung|hémiplégie|C1|p|Nach dem Schlaganfall bleibt eine Halbseitenlähmung zurück.|Après l'AVC, une hémiplégie persiste.
+n|die Querschnittslähmung|paraplégie;tétraplégie|C1|p|Seit dem Motorradunfall lebt er mit einer Querschnittslähmung.|Depuis son accident de moto, il vit avec une paraplégie.
+n|die Sprachstörung|trouble du langage|B2|p|Eine plötzliche Sprachstörung kann auf einen Schlaganfall hinweisen.|Un trouble du langage soudain peut indiquer un AVC.
+n|die Polyneuropathie|polyneuropathie|C1|a|Durch die Polyneuropathie spürt sie ihre Füße kaum noch.|À cause de la polyneuropathie, elle ne sent presque plus ses pieds.
+n|der Tremor|tremblement;tremor|C1|p|Der Tremor der rechten Hand ist typisch für die Krankheit.|Le tremblement de la main droite est typique de la maladie.
+n|die Bewusstseinsstörung|trouble de la conscience|C1|p|Bei jeder Bewusstseinsstörung wird der Blutzucker gemessen.|En cas de trouble de la conscience, on mesure toujours la glycémie.
+n|das Koma|coma|B2|p|Nach dem Unfall lag sie drei Wochen im Koma.|Après l'accident, elle est restée trois semaines dans le coma.
+n|die Neurologie|neurologie|B2|p|Wegen der Taubheitsgefühle wird er in die Neurologie überwiesen.|À cause de ses engourdissements, il est adressé en neurologie.
+n|die Nervenleitgeschwindigkeit|vitesse de conduction nerveuse|C1|a|Die Nervenleitgeschwindigkeit ist am Arm deutlich verlangsamt.|La vitesse de conduction nerveuse est nettement ralentie au bras.
+n|der Gesichtsfeldausfall|amputation du champ visuel|C1|a|Nach dem Infarkt besteht ein Gesichtsfeldausfall nach links.|Après l'infarctus, il existe une amputation du champ visuel à gauche.
+n|die Gedächtnisstörung|trouble de la mémoire|B2|p|Die Gedächtnisstörungen haben im letzten Jahr zugenommen.|Les troubles de la mémoire ont augmenté au cours de l'année dernière.
+n|die Orientierung|orientation|B2|p|Zur Orientierung fragt die Pflegerin nach Datum und Ort.|Pour évaluer l'orientation, l'infirmière demande la date et le lieu.
+n|das Nervensystem|système nerveux|B2|p|Alkohol schädigt auf Dauer das Nervensystem.|À la longue, l'alcool endommage le système nerveux.
+n|die Schluckstörung|trouble de la déglutition;dysphagie|C1|p|Wegen der Schluckstörung bekommt sie angedickte Getränke.|À cause de sa dysphagie, elle reçoit des boissons épaissies.
+n|die Gürtelrose|zona|B2|b|Die Gürtelrose verursacht brennende Schmerzen am Rumpf.|Le zona provoque des douleurs brûlantes sur le tronc.
+a|neurologisch|neurologique|C1|p|Der Patient hat keine neurologischen Ausfälle.|Le patient ne présente aucun déficit neurologique.
+a|gelähmt|paralysé|B2|b|Seit dem Unfall ist sein linkes Bein gelähmt.|Depuis l'accident, sa jambe gauche est paralysée.
+a|orientiert|orienté|C1|p|Die Patientin ist zeitlich und örtlich orientiert.|La patiente est orientée dans le temps et dans l'espace.
+a|desorientiert|désorienté|C1|p|Nachts ist der alte Herr oft desorientiert.|La nuit, le vieux monsieur est souvent désorienté.
+a|ansprechbar|réactif;capable de répondre|C1|p|Der Patient ist wach und ansprechbar.|Le patient est éveillé et répond quand on lui parle.
+@sub psychiatry
+n|die Psychiatrie|psychiatrie|B2|p|Nach dem Suizidversuch wurde er in die Psychiatrie gebracht.|Après sa tentative de suicide, il a été conduit en psychiatrie.
+n|der Suizidversuch|tentative de suicide|C1|p|Nach einem Suizidversuch braucht der Patient eine enge Betreuung.|Après une tentative de suicide, le patient a besoin d'un suivi étroit.
+n|die Psychose|psychose|C1|p|In der akuten Psychose hört der Patient Stimmen.|Pendant la psychose aiguë, le patient entend des voix.
+n|die Wahnvorstellung|idée délirante;délire|C1|p|Sie hat die Wahnvorstellung, verfolgt zu werden.|Elle a l'idée délirante d'être persécutée.
+n|die Halluzination|hallucination|C1|p|Unter dem Alkoholentzug kommt es zu Halluzinationen.|Pendant le sevrage alcoolique, des hallucinations surviennent.
+n|die Panikattacke|crise de panique;attaque de panique|B2|b|In der vollen U-Bahn bekam sie eine Panikattacke.|Dans le métro bondé, elle a fait une crise de panique.
+n|das Burn-out|épuisement professionnel;burn-out|B2|b|Nach Jahren voller Überstunden hatte er ein Burn-out.|Après des années d'heures supplémentaires, il a fait un burn-out.
+n|die Entzugserscheinung|symptôme de sevrage|C1|p|Zittern und Schwitzen sind typische Entzugserscheinungen.|Les tremblements et la transpiration sont des symptômes de sevrage typiques.
+n|der Entzug|sevrage|B2|p|Der körperliche Entzug dauert etwa eine Woche.|Le sevrage physique dure environ une semaine.
+n|das Delir|délire;delirium|C1|a|Ältere Menschen entwickeln nach Operationen häufig ein Delir.|Les personnes âgées développent souvent un delirium après une opération.
+n|die posttraumatische Belastungsstörung|trouble de stress post-traumatique|C1|a|Viele Geflüchtete leiden an einer posttraumatischen Belastungsstörung.|Beaucoup de réfugiés souffrent d'un trouble de stress post-traumatique.
+n|die Selbstverletzung|automutilation|C1|p|Die Narben an den Armen deuten auf Selbstverletzung hin.|Les cicatrices sur les bras indiquent une automutilation.
+n|der Psychologe|psychologue|B1|b|Nach dem Unfall spricht sie regelmäßig mit einer Psychologin.|Depuis l'accident, elle parle régulièrement avec une psychologue.
+n|die Antriebslosigkeit|manque d'entrain;aboulie|C1|p|Die Antriebslosigkeit ist ein Hauptsymptom der Depression.|Le manque d'entrain est un symptôme majeur de la dépression.
+n|die Schlafstörung|trouble du sommeil|B2|b|Seit dem Tod ihres Mannes hat sie Schlafstörungen.|Depuis la mort de son mari, elle a des troubles du sommeil.
+n|die Aggression|agressivité;agression|B2|p|Bei Demenz kann es zu plötzlicher Aggression kommen.|Avec la démence, une agressivité soudaine peut apparaître.
+a|suizidal|suicidaire|C1|p|Der Patient ist akut suizidal und wird engmaschig überwacht.|Le patient est en risque suicidaire aigu et est étroitement surveillé.
+a|depressiv|dépressif|B2|p|Seit dem Winter ist sie stark depressiv.|Depuis l'hiver, elle est très dépressive.
+a|psychisch|psychique|B2|p|Psychische Erkrankungen sind keine Schwäche.|Les maladies psychiques ne sont pas une faiblesse.
+a|ängstlich|anxieux;craintif|B1|b|Vor der Operation ist der Junge sehr ängstlich.|Avant l'opération, le garçon est très anxieux.

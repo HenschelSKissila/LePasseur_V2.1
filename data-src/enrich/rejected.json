@@ -1,0 +1,2571 @@
+[
+ {
+  "at": "10-medizin-anatomie.txt:20",
+  "dom": "medizin",
+  "de": "der Daumen",
+  "reason": "doublon-existant",
+  "detail": "general:der Daumen"
+ },
+ {
+  "at": "10-medizin-anatomie.txt:47",
+  "dom": "medizin",
+  "de": "die Lippe",
+  "reason": "doublon-existant",
+  "detail": "general:die Lippe"
+ },
+ {
+  "at": "10-medizin-anatomie.txt:113",
+  "dom": "medizin",
+  "de": "die Zelle",
+  "reason": "doublon-existant",
+  "detail": "general:die Zelle"
+ },
+ {
+  "at": "10-medizin-anatomie.txt:119",
+  "dom": "medizin",
+  "de": "das Hormon",
+  "reason": "doublon-existant",
+  "detail": "general:das Hormon"
+ },
+ {
+  "at": "10-medizin-anatomie.txt:122",
+  "dom": "medizin",
+  "de": "der Dickdarm",
+  "reason": "doublon-existant",
+  "detail": "pflege:der Dickdarm"
+ },
+ {
+  "at": "11-medizin-symptome.txt:6",
+  "dom": "medizin",
+  "de": "die Verdauung",
+  "reason": "doublon-existant",
+  "detail": "general:die Verdauung"
+ },
+ {
+  "at": "11-medizin-symptome.txt:8",
+  "dom": "medizin",
+  "de": "der Kreislauf",
+  "reason": "doublon-existant",
+  "detail": "general:der Kreislauf"
+ },
+ {
+  "at": "11-medizin-symptome.txt:14",
+  "dom": "medizin",
+  "de": "der Blutzucker",
+  "reason": "doublon-existant",
+  "detail": "general:der Blutzucker"
+ },
+ {
+  "at": "11-medizin-symptome.txt:15",
+  "dom": "medizin",
+  "de": "das Immunsystem",
+  "reason": "doublon-existant",
+  "detail": "general:das Immunsystem"
+ },
+ {
+  "at": "11-medizin-symptome.txt:18",
+  "dom": "medizin",
+  "de": "der Reflex",
+  "reason": "doublon-existant",
+  "detail": "general:der Reflex"
+ },
+ {
+  "at": "11-medizin-symptome.txt:19",
+  "dom": "medizin",
+  "de": "das Gleichgewicht",
+  "reason": "doublon-existant",
+  "detail": "general:das Gleichgewicht"
+ },
+ {
+  "at": "11-medizin-symptome.txt:29",
+  "dom": "medizin",
+  "de": "das Symptom",
+  "reason": "doublon-existant",
+  "detail": "general:das Symptom"
+ },
+ {
+  "at": "11-medizin-symptome.txt:30",
+  "dom": "medizin",
+  "de": "der Durchfall",
+  "reason": "doublon-existant",
+  "detail": "general:der Durchfall"
+ },
+ {
+  "at": "11-medizin-symptome.txt:31",
+  "dom": "medizin",
+  "de": "die Verstopfung",
+  "reason": "doublon-existant",
+  "detail": "general:die Verstopfung"
+ },
+ {
+  "at": "11-medizin-symptome.txt:35",
+  "dom": "medizin",
+  "de": "der Ausschlag",
+  "reason": "doublon-existant",
+  "detail": "general:der Ausschlag"
+ },
+ {
+  "at": "11-medizin-symptome.txt:44",
+  "dom": "medizin",
+  "de": "die Halsschmerzen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "11-medizin-symptome.txt:45",
+  "dom": "medizin",
+  "de": "die Bauchschmerzen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "11-medizin-symptome.txt:51",
+  "dom": "medizin",
+  "de": "die Unruhe",
+  "reason": "doublon-existant",
+  "detail": "general:die Unruhe"
+ },
+ {
+  "at": "11-medizin-symptome.txt:53",
+  "dom": "medizin",
+  "de": "das Taubheitsgefühl",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "11-medizin-symptome.txt:62",
+  "dom": "medizin",
+  "de": "der Gewichtsanstieg",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "11-medizin-symptome.txt:71",
+  "dom": "medizin",
+  "de": "der Kältereiz",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "11-medizin-symptome.txt:86",
+  "dom": "medizin",
+  "de": "bewusstlos",
+  "reason": "doublon-existant",
+  "detail": "general:bewusstlos"
+ },
+ {
+  "at": "11-medizin-symptome.txt:87",
+  "dom": "medizin",
+  "de": "chronisch",
+  "reason": "doublon-existant",
+  "detail": "general:chronisch"
+ },
+ {
+  "at": "11-medizin-symptome.txt:88",
+  "dom": "medizin",
+  "de": "akut",
+  "reason": "doublon-existant",
+  "detail": "general:akut"
+ },
+ {
+  "at": "11-medizin-symptome.txt:99",
+  "dom": "medizin",
+  "de": "husten",
+  "reason": "doublon-existant",
+  "detail": "general:husten"
+ },
+ {
+  "at": "11-medizin-symptome.txt:101",
+  "dom": "medizin",
+  "de": "bluten",
+  "reason": "doublon-existant",
+  "detail": "general:bluten"
+ },
+ {
+  "at": "11-medizin-symptome.txt:103",
+  "dom": "medizin",
+  "de": "schwitzen",
+  "reason": "doublon-existant",
+  "detail": "general:schwitzen"
+ },
+ {
+  "at": "11-medizin-symptome.txt:104",
+  "dom": "medizin",
+  "de": "zittern",
+  "reason": "doublon-lot",
+  "detail": "medizin:das Zittern"
+ },
+ {
+  "at": "11-medizin-symptome.txt:105",
+  "dom": "medizin",
+  "de": "ohnmächtig werden",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "11-medizin-symptome.txt:109",
+  "dom": "medizin",
+  "de": "frieren",
+  "reason": "doublon-existant",
+  "detail": "general:frieren"
+ },
+ {
+  "at": "11-medizin-symptome.txt:110",
+  "dom": "medizin",
+  "de": "erbrechen",
+  "reason": "doublon-existant",
+  "detail": "pflege:das Erbrechen"
+ },
+ {
+  "at": "12-medizin-kardio-pneumo.txt:12",
+  "dom": "medizin",
+  "de": "die Herzklappenerkrankung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "12-medizin-kardio-pneumo.txt:23",
+  "dom": "medizin",
+  "de": "der Ruhepuls",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "12-medizin-kardio-pneumo.txt:27",
+  "dom": "medizin",
+  "de": "der Herzultraschall",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "12-medizin-kardio-pneumo.txt:28",
+  "dom": "medizin",
+  "de": "die Herzleistung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "12-medizin-kardio-pneumo.txt:37",
+  "dom": "medizin",
+  "de": "die Lungenentzündung",
+  "reason": "doublon-existant",
+  "detail": "general:die Lungenentzündung"
+ },
+ {
+  "at": "12-medizin-kardio-pneumo.txt:45",
+  "dom": "medizin",
+  "de": "der Heuschnupfen",
+  "reason": "doublon-existant",
+  "detail": "general:der Heuschnupfen"
+ },
+ {
+  "at": "12-medizin-kardio-pneumo.txt:52",
+  "dom": "medizin",
+  "de": "der Peak-Flow-Wert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "13-medizin-neuro-psych.txt:20",
+  "dom": "medizin",
+  "de": "die Orientierung",
+  "reason": "doublon-existant",
+  "detail": "general:die Orientierung"
+ },
+ {
+  "at": "13-medizin-neuro-psych.txt:42",
+  "dom": "medizin",
+  "de": "der Psychologe",
+  "reason": "doublon-existant",
+  "detail": "general:der Psychologe"
+ },
+ {
+  "at": "13-medizin-neuro-psych.txt:44",
+  "dom": "medizin",
+  "de": "die Schlafstörung",
+  "reason": "doublon-existant",
+  "detail": "general:die Schlafstörung"
+ },
+ {
+  "at": "13-medizin-neuro-psych.txt:48",
+  "dom": "medizin",
+  "de": "psychisch",
+  "reason": "doublon-existant",
+  "detail": "general:psychisch"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:6",
+  "dom": "medizin",
+  "de": "die Lebensmittelvergiftung",
+  "reason": "doublon-existant",
+  "detail": "general:die Lebensmittelvergiftung"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:24",
+  "dom": "medizin",
+  "de": "der Zucker",
+  "reason": "doublon-existant",
+  "detail": "general:der Zucker"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:34",
+  "dom": "medizin",
+  "de": "der Stuhlgang",
+  "reason": "doublon-existant",
+  "detail": "general:der Stuhlgang"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:40",
+  "dom": "medizin",
+  "de": "nüchtern",
+  "reason": "doublon-existant",
+  "detail": "general:nüchtern"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:43",
+  "dom": "medizin",
+  "de": "verdauen",
+  "reason": "doublon-existant",
+  "detail": "general:verdauen"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:46",
+  "dom": "medizin",
+  "de": "die Infektion",
+  "reason": "doublon-existant",
+  "detail": "general:die Infektion"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:48",
+  "dom": "medizin",
+  "de": "das Bakterium",
+  "reason": "doublon-existant",
+  "detail": "general:das Bakterium"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:49",
+  "dom": "medizin",
+  "de": "der Virus",
+  "reason": "doublon-existant",
+  "detail": "general:der Virus"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:50",
+  "dom": "medizin",
+  "de": "der Pilz",
+  "reason": "doublon-existant",
+  "detail": "general:der Pilz"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:51",
+  "dom": "medizin",
+  "de": "die Grippe",
+  "reason": "doublon-existant",
+  "detail": "general:die Grippe"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:52",
+  "dom": "medizin",
+  "de": "die Erkältung",
+  "reason": "doublon-existant",
+  "detail": "general:die Erkältung"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:54",
+  "dom": "medizin",
+  "de": "die Inkubationszeit",
+  "reason": "doublon-existant",
+  "detail": "general:Inkubationszeit"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:58",
+  "dom": "medizin",
+  "de": "die Impfung",
+  "reason": "doublon-existant",
+  "detail": "general:die Impfung"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:59",
+  "dom": "medizin",
+  "de": "der Impfstoff",
+  "reason": "doublon-existant",
+  "detail": "general:der Impfstoff"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:68",
+  "dom": "medizin",
+  "de": "die Entzündung",
+  "reason": "doublon-existant",
+  "detail": "general:die Entzündung"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:71",
+  "dom": "medizin",
+  "de": "die Quarantäne",
+  "reason": "doublon-existant",
+  "detail": "general:Quarantäne"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:78",
+  "dom": "medizin",
+  "de": "ansteckend",
+  "reason": "doublon-existant",
+  "detail": "general:ansteckend"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:83",
+  "dom": "medizin",
+  "de": "impfen",
+  "reason": "doublon-existant",
+  "detail": "general:impfen"
+ },
+ {
+  "at": "14-medizin-gastro-infekt.txt:85",
+  "dom": "medizin",
+  "de": "isolieren",
+  "reason": "doublon-existant",
+  "detail": "general:isolieren"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:5",
+  "dom": "medizin",
+  "de": "die Diagnose",
+  "reason": "doublon-existant",
+  "detail": "general:die Diagnose"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:8",
+  "dom": "medizin",
+  "de": "die Untersuchung",
+  "reason": "doublon-existant",
+  "detail": "general:die Untersuchung"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:11",
+  "dom": "medizin",
+  "de": "das Abtasten",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:15",
+  "dom": "medizin",
+  "de": "die Prognose",
+  "reason": "doublon-existant",
+  "detail": "general:die Prognose"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:16",
+  "dom": "medizin",
+  "de": "der Verlauf",
+  "reason": "doublon-existant",
+  "detail": "general:der Verlauf"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:21",
+  "dom": "medizin",
+  "de": "der Schwangerschaftstest",
+  "reason": "doublon-existant",
+  "detail": "general:der Schwangerschaftstest"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:25",
+  "dom": "medizin",
+  "de": "das Ergebnis",
+  "reason": "doublon-existant",
+  "detail": "general:das Ergebnis"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:29",
+  "dom": "medizin",
+  "de": "positiv",
+  "reason": "doublon-existant",
+  "detail": "general:positiv"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:30",
+  "dom": "medizin",
+  "de": "negativ",
+  "reason": "doublon-existant",
+  "detail": "general:negativ"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:31",
+  "dom": "medizin",
+  "de": "diagnostizieren",
+  "reason": "doublon-existant",
+  "detail": "general:diagnostizieren"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:34",
+  "dom": "medizin",
+  "de": "feststellen",
+  "reason": "doublon-existant",
+  "detail": "general:feststellen"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:38",
+  "dom": "medizin",
+  "de": "der Entzündungswert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:40",
+  "dom": "medizin",
+  "de": "der Nierenwert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:43",
+  "dom": "medizin",
+  "de": "der Hämoglobinwert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:51",
+  "dom": "medizin",
+  "de": "die Blutprobe",
+  "reason": "doublon-existant",
+  "detail": "general:die Blutprobe"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:54",
+  "dom": "medizin",
+  "de": "der Urinstreifen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:56",
+  "dom": "medizin",
+  "de": "der Gerinnungswert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:57",
+  "dom": "medizin",
+  "de": "der INR-Wert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:64",
+  "dom": "medizin",
+  "de": "das Antibiogramm",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:73",
+  "dom": "medizin",
+  "de": "die Röntgenaufnahme",
+  "reason": "doublon-existant",
+  "detail": "general:die Röntgenaufnahme"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:81",
+  "dom": "medizin",
+  "de": "der Radiologe",
+  "reason": "doublon-existant",
+  "detail": "pflege:der Radiologe"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:85",
+  "dom": "medizin",
+  "de": "der Schatten",
+  "reason": "doublon-existant",
+  "detail": "general:der Schatten"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:87",
+  "dom": "medizin",
+  "de": "das MRT",
+  "reason": "doublon-existant",
+  "detail": "pflege:die Magnetresonanztomographie (MRT)"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:88",
+  "dom": "medizin",
+  "de": "das CT",
+  "reason": "doublon-existant",
+  "detail": "pflege:die Computertomographie (CT)"
+ },
+ {
+  "at": "15-medizin-diagnostik-labor-radio.txt:89",
+  "dom": "medizin",
+  "de": "röntgen",
+  "reason": "doublon-lot",
+  "detail": "medizin:das Röntgen"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:5",
+  "dom": "medizin",
+  "de": "die Operation",
+  "reason": "doublon-existant",
+  "detail": "general:die Operation"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:10",
+  "dom": "medizin",
+  "de": "die Klammer",
+  "reason": "doublon-existant",
+  "detail": "technik:die Klammer"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:11",
+  "dom": "medizin",
+  "de": "der Schnitt",
+  "reason": "doublon-existant",
+  "detail": "general:der Schnitt"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:12",
+  "dom": "medizin",
+  "de": "die Schlüssellochoperation",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:16",
+  "dom": "medizin",
+  "de": "die Prothese",
+  "reason": "doublon-existant",
+  "detail": "general:die Prothese"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:20",
+  "dom": "medizin",
+  "de": "der Chirurg",
+  "reason": "doublon-existant",
+  "detail": "general:der Chirurg"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:23",
+  "dom": "medizin",
+  "de": "der Operationstermin",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:25",
+  "dom": "medizin",
+  "de": "die Wundheilungsstörung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:26",
+  "dom": "medizin",
+  "de": "der Gips",
+  "reason": "doublon-existant",
+  "detail": "pflege:der Gips"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:27",
+  "dom": "medizin",
+  "de": "die Schiene",
+  "reason": "doublon-existant",
+  "detail": "general:die Schiene"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:29",
+  "dom": "medizin",
+  "de": "die Transplantation",
+  "reason": "doublon-existant",
+  "detail": "pflege:die Transplantation"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:32",
+  "dom": "medizin",
+  "de": "operieren",
+  "reason": "doublon-existant",
+  "detail": "general:operieren"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:33",
+  "dom": "medizin",
+  "de": "nähen",
+  "reason": "doublon-existant",
+  "detail": "general:nähen"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:34",
+  "dom": "medizin",
+  "de": "entfernen",
+  "reason": "doublon-existant",
+  "detail": "general:entfernen"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:52",
+  "dom": "medizin",
+  "de": "die Kreislaufüberwachung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:56",
+  "dom": "medizin",
+  "de": "die Aufwachphase",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:65",
+  "dom": "medizin",
+  "de": "der Notfall",
+  "reason": "doublon-existant",
+  "detail": "general:der Notfall"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:66",
+  "dom": "medizin",
+  "de": "die Notaufnahme",
+  "reason": "doublon-existant",
+  "detail": "general:die Notaufnahme"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:68",
+  "dom": "medizin",
+  "de": "der Rettungsdienst",
+  "reason": "doublon-existant",
+  "detail": "general:der Rettungsdienst"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:69",
+  "dom": "medizin",
+  "de": "der Rettungswagen",
+  "reason": "doublon-existant",
+  "detail": "general:der Rettungswagen"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:70",
+  "dom": "medizin",
+  "de": "der Rettungshubschrauber",
+  "reason": "doublon-existant",
+  "detail": "general:der Rettungshubschrauber"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:79",
+  "dom": "medizin",
+  "de": "der Unfall",
+  "reason": "doublon-existant",
+  "detail": "general:der Unfall"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:80",
+  "dom": "medizin",
+  "de": "die Verletzung",
+  "reason": "doublon-existant",
+  "detail": "general:die Verletzung"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:81",
+  "dom": "medizin",
+  "de": "der Knochenbruch",
+  "reason": "doublon-existant",
+  "detail": "general:der Knochenbruch"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:101",
+  "dom": "medizin",
+  "de": "der Notruf",
+  "reason": "doublon-existant",
+  "detail": "general:der Notruf"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:102",
+  "dom": "medizin",
+  "de": "die Rettungsstelle",
+  "reason": "doublon-existant",
+  "detail": "pflege:die Rettungsstelle"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:103",
+  "dom": "medizin",
+  "de": "lebensgefährlich",
+  "reason": "doublon-existant",
+  "detail": "general:lebensgefährlich"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:104",
+  "dom": "medizin",
+  "de": "schwer verletzt",
+  "reason": "rejet-relecture",
+  "detail": "groupe adjectival (adverbe + participe), pas un lemme : à traiter comme expression"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:105",
+  "dom": "medizin",
+  "de": "leicht verletzt",
+  "reason": "rejet-relecture",
+  "detail": "groupe adjectival (adverbe + participe), pas un lemme : à traiter comme expression"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:107",
+  "dom": "medizin",
+  "de": "kritisch",
+  "reason": "doublon-existant",
+  "detail": "general:kritisch"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:109",
+  "dom": "medizin",
+  "de": "retten",
+  "reason": "doublon-existant",
+  "detail": "general:retten"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:110",
+  "dom": "medizin",
+  "de": "sich verletzen",
+  "reason": "doublon-existant",
+  "detail": "general:sich verletzen"
+ },
+ {
+  "at": "16-medizin-chirurgie-notfall.txt:111",
+  "dom": "medizin",
+  "de": "sich verbrennen",
+  "reason": "doublon-existant",
+  "detail": "general:sich verbrennen"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:5",
+  "dom": "medizin",
+  "de": "das Medikament",
+  "reason": "doublon-existant",
+  "detail": "general:das Medikament"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:6",
+  "dom": "medizin",
+  "de": "das Arzneimittel",
+  "reason": "doublon-existant",
+  "detail": "general:Arzneimittel"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:9",
+  "dom": "medizin",
+  "de": "die Wechselwirkung",
+  "reason": "doublon-existant",
+  "detail": "general:die Wechselwirkung"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:11",
+  "dom": "medizin",
+  "de": "die Dosis",
+  "reason": "doublon-existant",
+  "detail": "general:die Dosis"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:15",
+  "dom": "medizin",
+  "de": "das Rezept",
+  "reason": "doublon-existant",
+  "detail": "general:das Rezept"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:16",
+  "dom": "medizin",
+  "de": "die Apotheke",
+  "reason": "doublon-existant",
+  "detail": "general:die Apotheke"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:18",
+  "dom": "medizin",
+  "de": "das Schmerzmittel",
+  "reason": "doublon-existant",
+  "detail": "general:das Schmerzmittel"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:21",
+  "dom": "medizin",
+  "de": "der Blutverdünner",
+  "reason": "doublon-existant",
+  "detail": "general:der Blutverdünner"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:28",
+  "dom": "medizin",
+  "de": "der Tropfen",
+  "reason": "doublon-existant",
+  "detail": "general:der Tropfen"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:29",
+  "dom": "medizin",
+  "de": "das Schmerzpflaster",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:32",
+  "dom": "medizin",
+  "de": "die Einnahme",
+  "reason": "doublon-existant",
+  "detail": "general:die Einnahme"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:33",
+  "dom": "medizin",
+  "de": "der Medikamentenplan",
+  "reason": "doublon-existant",
+  "detail": "general:der Medikamentenplan"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:34",
+  "dom": "medizin",
+  "de": "die Wirkung",
+  "reason": "doublon-existant",
+  "detail": "general:die Wirkung"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:46",
+  "dom": "medizin",
+  "de": "einnehmen",
+  "reason": "doublon-existant",
+  "detail": "general:einnehmen"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:47",
+  "dom": "medizin",
+  "de": "verschreiben",
+  "reason": "doublon-existant",
+  "detail": "general:verschreiben"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:48",
+  "dom": "medizin",
+  "de": "absetzen",
+  "reason": "doublon-existant",
+  "detail": "general:absetzen"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:50",
+  "dom": "medizin",
+  "de": "wirken",
+  "reason": "doublon-existant",
+  "detail": "general:wirken"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:53",
+  "dom": "medizin",
+  "de": "der Herzschrittmacher-Ausweis",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:54",
+  "dom": "medizin",
+  "de": "das Pulsoximeter",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:57",
+  "dom": "medizin",
+  "de": "das Hörgerät",
+  "reason": "doublon-existant",
+  "detail": "pflege:das Hörgerät"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:58",
+  "dom": "medizin",
+  "de": "die Zahnspange",
+  "reason": "doublon-existant",
+  "detail": "general:die Zahnspange"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:65",
+  "dom": "medizin",
+  "de": "die Ernährungspumpe",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:68",
+  "dom": "medizin",
+  "de": "das Einmalprodukt",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:69",
+  "dom": "medizin",
+  "de": "der Herzmonitor",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:70",
+  "dom": "medizin",
+  "de": "das Notfallarmband",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:74",
+  "dom": "medizin",
+  "de": "der Patient",
+  "reason": "doublon-existant",
+  "detail": "general:der Patient"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:77",
+  "dom": "medizin",
+  "de": "die Krankmeldung",
+  "reason": "doublon-existant",
+  "detail": "general:die Krankmeldung"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:80",
+  "dom": "medizin",
+  "de": "die Versichertenkarte",
+  "reason": "doublon-existant",
+  "detail": "general:die Versichertenkarte"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:81",
+  "dom": "medizin",
+  "de": "der Termin",
+  "reason": "doublon-existant",
+  "detail": "general:der Termin"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:82",
+  "dom": "medizin",
+  "de": "die Sprechstunde",
+  "reason": "doublon-existant",
+  "detail": "general:die Sprechstunde"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:84",
+  "dom": "medizin",
+  "de": "die Visite",
+  "reason": "doublon-existant",
+  "detail": "general:die Visite"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:85",
+  "dom": "medizin",
+  "de": "die Chefarztvisite",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:86",
+  "dom": "medizin",
+  "de": "die Aufklärung",
+  "reason": "doublon-existant",
+  "detail": "general:die Aufklärung"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:87",
+  "dom": "medizin",
+  "de": "der Aufklärungsbogen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:88",
+  "dom": "medizin",
+  "de": "die Entlassung",
+  "reason": "doublon-existant",
+  "detail": "general:die Entlassung"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:91",
+  "dom": "medizin",
+  "de": "die Verlegung",
+  "reason": "doublon-existant",
+  "detail": "general:die Verlegung"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:100",
+  "dom": "medizin",
+  "de": "das Krankenhaus",
+  "reason": "doublon-existant",
+  "detail": "general:das Krankenhaus"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:101",
+  "dom": "medizin",
+  "de": "die Klinik",
+  "reason": "doublon-existant",
+  "detail": "general:die Klinik"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:106",
+  "dom": "medizin",
+  "de": "die Diagnoseverschlüsselung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:109",
+  "dom": "medizin",
+  "de": "entlassen",
+  "reason": "doublon-existant",
+  "detail": "general:entlassen"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:110",
+  "dom": "medizin",
+  "de": "verlegen",
+  "reason": "doublon-existant",
+  "detail": "general:verlegen"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:111",
+  "dom": "medizin",
+  "de": "überweisen",
+  "reason": "doublon-existant",
+  "detail": "general:überweisen"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:112",
+  "dom": "medizin",
+  "de": "aufklären",
+  "reason": "doublon-existant",
+  "detail": "general:aufklären"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:114",
+  "dom": "medizin",
+  "de": "behandeln",
+  "reason": "doublon-existant",
+  "detail": "general:behandeln"
+ },
+ {
+  "at": "17-medizin-pharma-geraete-akte.txt:116",
+  "dom": "medizin",
+  "de": "sich erholen",
+  "reason": "doublon-existant",
+  "detail": "general:sich erholen"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:5",
+  "dom": "medizin",
+  "de": "die Schwangerschaft",
+  "reason": "doublon-existant",
+  "detail": "general:die Schwangerschaft"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:7",
+  "dom": "medizin",
+  "de": "die Geburt",
+  "reason": "doublon-existant",
+  "detail": "general:die Geburt"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:8",
+  "dom": "medizin",
+  "de": "die Entbindung",
+  "reason": "doublon-existant",
+  "detail": "general:Entbindung"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:9",
+  "dom": "medizin",
+  "de": "die Hebamme",
+  "reason": "doublon-existant",
+  "detail": "general:die Hebamme"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:25",
+  "dom": "medizin",
+  "de": "schwanger",
+  "reason": "doublon-existant",
+  "detail": "general:schwanger"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:27",
+  "dom": "medizin",
+  "de": "stillen",
+  "reason": "doublon-lot",
+  "detail": "medizin:das Stillen"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:29",
+  "dom": "medizin",
+  "de": "der Kinderarzt",
+  "reason": "doublon-existant",
+  "detail": "pflege:der Kinderarzt"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:38",
+  "dom": "medizin",
+  "de": "die Pädiatrie",
+  "reason": "doublon-existant",
+  "detail": "pflege:die Kinderheilkunde (Pädiatrie)"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:41",
+  "dom": "medizin",
+  "de": "der Hautarztbesuch",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:56",
+  "dom": "medizin",
+  "de": "der Augenarztbesuch",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:71",
+  "dom": "medizin",
+  "de": "blind",
+  "reason": "doublon-existant",
+  "detail": "general:blind"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:72",
+  "dom": "medizin",
+  "de": "taub",
+  "reason": "doublon-existant",
+  "detail": "general:taub"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:74",
+  "dom": "medizin",
+  "de": "die Krankheit",
+  "reason": "doublon-existant",
+  "detail": "general:die Krankheit"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:76",
+  "dom": "medizin",
+  "de": "der Krebs",
+  "reason": "doublon-existant",
+  "detail": "general:Krebs"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:96",
+  "dom": "medizin",
+  "de": "die Behinderung",
+  "reason": "doublon-existant",
+  "detail": "general:die Behinderung"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:100",
+  "dom": "medizin",
+  "de": "die Heilung",
+  "reason": "doublon-existant",
+  "detail": "general:die Heilung"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:101",
+  "dom": "medizin",
+  "de": "die Genesung",
+  "reason": "doublon-existant",
+  "detail": "general:die Genesung"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:105",
+  "dom": "medizin",
+  "de": "harmlos",
+  "reason": "doublon-existant",
+  "detail": "general:harmlos"
+ },
+ {
+  "at": "18-medizin-fachgebiete.txt:110",
+  "dom": "medizin",
+  "de": "sterben",
+  "reason": "doublon-existant",
+  "detail": "general:sterben"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:9",
+  "dom": "medizin",
+  "de": "die Lungenembolie-Gefahr",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:17",
+  "dom": "medizin",
+  "de": "die Wirbelfraktur",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:20",
+  "dom": "medizin",
+  "de": "die Nierenschwäche",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:24",
+  "dom": "medizin",
+  "de": "der Bluthochdruckpatient",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:25",
+  "dom": "medizin",
+  "de": "die Pollenallergie",
+  "reason": "doublon-existant",
+  "detail": "general:die Pollenallergie"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:35",
+  "dom": "medizin",
+  "de": "die Volkskrankheit",
+  "reason": "doublon-existant",
+  "detail": "general:die Volkskrankheit"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:38",
+  "dom": "medizin",
+  "de": "der Kreislaufkollaps",
+  "reason": "doublon-existant",
+  "detail": "general:der Kreislaufkollaps"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:39",
+  "dom": "medizin",
+  "de": "die Organspende",
+  "reason": "doublon-existant",
+  "detail": "general:die Organspende"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:40",
+  "dom": "medizin",
+  "de": "die Blutspende",
+  "reason": "doublon-existant",
+  "detail": "general:Blutspende"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:51",
+  "dom": "medizin",
+  "de": "der Operationssaal",
+  "reason": "doublon-existant",
+  "detail": "pflege:der OP (Operationssaal)"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:53",
+  "dom": "medizin",
+  "de": "das Operationsrisiko",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:59",
+  "dom": "medizin",
+  "de": "das Abnehmmittel",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:62",
+  "dom": "medizin",
+  "de": "das Abführzäpfchen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:65",
+  "dom": "medizin",
+  "de": "der Säureblocker",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:70",
+  "dom": "medizin",
+  "de": "die Abhängigkeit",
+  "reason": "doublon-existant",
+  "detail": "general:die Abhängigkeit"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:74",
+  "dom": "medizin",
+  "de": "der Blasenkatheter-Beutel",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:75",
+  "dom": "medizin",
+  "de": "das Fieberzäpfchen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:76",
+  "dom": "medizin",
+  "de": "die Krankenliege",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:78",
+  "dom": "medizin",
+  "de": "die Lesebrille",
+  "reason": "doublon-existant",
+  "detail": "general:die Lesebrille"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:84",
+  "dom": "medizin",
+  "de": "die Patientenverfügung",
+  "reason": "doublon-existant",
+  "detail": "pflege:die Patientenverfügung"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:86",
+  "dom": "medizin",
+  "de": "die Anmeldung",
+  "reason": "doublon-existant",
+  "detail": "general:die Anmeldung"
+ },
+ {
+  "at": "19-medizin-ergaenzung.txt:91",
+  "dom": "medizin",
+  "de": "die Aufnahmeuntersuchung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "20-medizin-mesh-auswahl.txt:117",
+  "dom": "medizin",
+  "de": "die Mundtrockenheit",
+  "reason": "phrase-trop-courte",
+  "detail": "Viele Medikamente verursachen Mundtrockenheit."
+ },
+ {
+  "at": "21-medizin-mesh-auswahl-2.txt:32",
+  "dom": "medizin",
+  "de": "die Lebererkrankung",
+  "reason": "phrase-modele",
+  "detail": "Bei einer Lebererkrankung muss die Dosis angepasst werden."
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:6",
+  "dom": "pflege",
+  "de": "die Hygiene",
+  "reason": "doublon-existant",
+  "detail": "general:die Hygiene"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:7",
+  "dom": "pflege",
+  "de": "der Hygieneplan",
+  "reason": "doublon-existant",
+  "detail": "general:der Hygieneplan"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:10",
+  "dom": "pflege",
+  "de": "der Schutzkittel",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:14",
+  "dom": "pflege",
+  "de": "die Flächendesinfektion",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:19",
+  "dom": "pflege",
+  "de": "die Kontamination",
+  "reason": "doublon-existant",
+  "detail": "general:die Kontamination"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:22",
+  "dom": "pflege",
+  "de": "der Hautschutz",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:23",
+  "dom": "pflege",
+  "de": "die Wäschesammlung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:26",
+  "dom": "pflege",
+  "de": "unsteril",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:31",
+  "dom": "pflege",
+  "de": "anziehen",
+  "reason": "doublon-existant",
+  "detail": "general:anziehen"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:36",
+  "dom": "pflege",
+  "de": "die Frühmobilisation",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:37",
+  "dom": "pflege",
+  "de": "die Gehübung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:38",
+  "dom": "pflege",
+  "de": "der Gehwagen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:39",
+  "dom": "pflege",
+  "de": "das Rutschbrett",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:40",
+  "dom": "pflege",
+  "de": "der Patientenlifter",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:44",
+  "dom": "pflege",
+  "de": "die Oberkörperhochlagerung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:45",
+  "dom": "pflege",
+  "de": "die Mikrolagerung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:46",
+  "dom": "pflege",
+  "de": "das Lagerungskissen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:47",
+  "dom": "pflege",
+  "de": "der Lagerungsplan",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:48",
+  "dom": "pflege",
+  "de": "der Sturz",
+  "reason": "doublon-existant",
+  "detail": "general:der Sturz"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:49",
+  "dom": "pflege",
+  "de": "das Sturzrisiko",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:50",
+  "dom": "pflege",
+  "de": "die Hüftschutzhose",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:54",
+  "dom": "pflege",
+  "de": "die Mobilität",
+  "reason": "doublon-existant",
+  "detail": "general:die Mobilität"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:59",
+  "dom": "pflege",
+  "de": "sturzgefährdet",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:60",
+  "dom": "pflege",
+  "de": "selbstständig",
+  "reason": "doublon-existant",
+  "detail": "general:selbstständig"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:67",
+  "dom": "pflege",
+  "de": "stürzen",
+  "reason": "doublon-existant",
+  "detail": "general:stürzen"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:68",
+  "dom": "pflege",
+  "de": "heben",
+  "reason": "doublon-existant",
+  "detail": "general:heben"
+ },
+ {
+  "at": "30-pflege-hygiene-mobilisation.txt:69",
+  "dom": "pflege",
+  "de": "begleiten",
+  "reason": "doublon-existant",
+  "detail": "general:begleiten"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:5",
+  "dom": "pflege",
+  "de": "die Mahlzeit",
+  "reason": "doublon-existant",
+  "detail": "general:die Mahlzeit"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:8",
+  "dom": "pflege",
+  "de": "die Trinkmenge",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:9",
+  "dom": "pflege",
+  "de": "das Trinkprotokoll",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:11",
+  "dom": "pflege",
+  "de": "die Trinknahrung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:12",
+  "dom": "pflege",
+  "de": "das Andickungsmittel",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:14",
+  "dom": "pflege",
+  "de": "die Ernährungssonde",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:18",
+  "dom": "pflege",
+  "de": "die Nahrungskarenz",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:19",
+  "dom": "pflege",
+  "de": "die Essenshilfe",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:24",
+  "dom": "pflege",
+  "de": "der Appetit",
+  "reason": "doublon-existant",
+  "detail": "general:der Appetit"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:25",
+  "dom": "pflege",
+  "de": "der Durst",
+  "reason": "doublon-existant",
+  "detail": "general:der Durst"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:29",
+  "dom": "pflege",
+  "de": "mangelernährt",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:30",
+  "dom": "pflege",
+  "de": "füttern",
+  "reason": "doublon-existant",
+  "detail": "general:füttern"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:33",
+  "dom": "pflege",
+  "de": "wiegen",
+  "reason": "doublon-existant",
+  "detail": "general:wiegen"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:38",
+  "dom": "pflege",
+  "de": "die Urinausscheidung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:40",
+  "dom": "pflege",
+  "de": "das Steckbecken",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:41",
+  "dom": "pflege",
+  "de": "die Inkontinenzvorlage",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:42",
+  "dom": "pflege",
+  "de": "das Toilettentraining",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:43",
+  "dom": "pflege",
+  "de": "der Stuhl",
+  "reason": "doublon-existant",
+  "detail": "general:der Stuhl"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:46",
+  "dom": "pflege",
+  "de": "der Stomabeutel",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:47",
+  "dom": "pflege",
+  "de": "die Stomaversorgung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:49",
+  "dom": "pflege",
+  "de": "der Restharn",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "31-pflege-ernaehrung-ausscheidung.txt:58",
+  "dom": "pflege",
+  "de": "ausscheiden",
+  "reason": "doublon-existant",
+  "detail": "general:ausscheiden"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:6",
+  "dom": "pflege",
+  "de": "der Puls",
+  "reason": "doublon-existant",
+  "detail": "general:der Puls"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:7",
+  "dom": "pflege",
+  "de": "der Blutdruck",
+  "reason": "doublon-existant",
+  "detail": "general:der Blutdruck"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:11",
+  "dom": "pflege",
+  "de": "die Krankenbeobachtung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:13",
+  "dom": "pflege",
+  "de": "die Schmerzskala",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:14",
+  "dom": "pflege",
+  "de": "der Schmerzscore",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:15",
+  "dom": "pflege",
+  "de": "die Überwachung",
+  "reason": "doublon-existant",
+  "detail": "general:die Überwachung"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:16",
+  "dom": "pflege",
+  "de": "der Alarm",
+  "reason": "doublon-existant",
+  "detail": "general:der Alarm"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:17",
+  "dom": "pflege",
+  "de": "die Kurve",
+  "reason": "doublon-existant",
+  "detail": "general:die Kurve"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:18",
+  "dom": "pflege",
+  "de": "die Hautfarbe",
+  "reason": "doublon-existant",
+  "detail": "general:die Hautfarbe"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:19",
+  "dom": "pflege",
+  "de": "der Hautzustand",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:21",
+  "dom": "pflege",
+  "de": "der Messwert",
+  "reason": "doublon-existant",
+  "detail": "technik:der Messwert"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:23",
+  "dom": "pflege",
+  "de": "kaltschweißig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:26",
+  "dom": "pflege",
+  "de": "überwachen",
+  "reason": "doublon-existant",
+  "detail": "general:überwachen"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:27",
+  "dom": "pflege",
+  "de": "beobachten",
+  "reason": "doublon-existant",
+  "detail": "general:beobachten"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:28",
+  "dom": "pflege",
+  "de": "kontrollieren",
+  "reason": "doublon-existant",
+  "detail": "general:kontrollieren"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:29",
+  "dom": "pflege",
+  "de": "melden",
+  "reason": "doublon-existant",
+  "detail": "general:melden"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:30",
+  "dom": "pflege",
+  "de": "einschätzen",
+  "reason": "doublon-existant",
+  "detail": "general:einschätzen"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:32",
+  "dom": "pflege",
+  "de": "die Ganzkörperwäsche",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:33",
+  "dom": "pflege",
+  "de": "die Teilwäsche",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:34",
+  "dom": "pflege",
+  "de": "das Duschen",
+  "reason": "doublon-existant",
+  "detail": "general:duschen"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:35",
+  "dom": "pflege",
+  "de": "der Duschstuhl",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:37",
+  "dom": "pflege",
+  "de": "die Prothesenpflege",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:39",
+  "dom": "pflege",
+  "de": "das An- und Auskleiden",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:40",
+  "dom": "pflege",
+  "de": "der Bettwäschewechsel",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:45",
+  "dom": "pflege",
+  "de": "der Tagesablauf",
+  "reason": "doublon-existant",
+  "detail": "general:der Tagesablauf"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:48",
+  "dom": "pflege",
+  "de": "die Selbstpflege",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:52",
+  "dom": "pflege",
+  "de": "rasieren",
+  "reason": "doublon-existant",
+  "detail": "general:rasieren"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:53",
+  "dom": "pflege",
+  "de": "kämmen",
+  "reason": "doublon-existant",
+  "detail": "general:kämmen"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:58",
+  "dom": "pflege",
+  "de": "die Wundversorgung",
+  "reason": "doublon-existant",
+  "detail": "pflege:die Wundversorgung"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:59",
+  "dom": "pflege",
+  "de": "die Wundauflage",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:61",
+  "dom": "pflege",
+  "de": "die Wunddokumentation",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:68",
+  "dom": "pflege",
+  "de": "die Wundspülung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:76",
+  "dom": "pflege",
+  "de": "verbinden",
+  "reason": "doublon-existant",
+  "detail": "general:verbinden"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:78",
+  "dom": "pflege",
+  "de": "spülen",
+  "reason": "doublon-existant",
+  "detail": "general:spülen"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:80",
+  "dom": "pflege",
+  "de": "die Medikamentengabe",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:81",
+  "dom": "pflege",
+  "de": "der Medikamentenwagen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:83",
+  "dom": "pflege",
+  "de": "der Tablettenmörser",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:84",
+  "dom": "pflege",
+  "de": "die Bedarfsmedikation",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:86",
+  "dom": "pflege",
+  "de": "die Thrombosespritze",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:87",
+  "dom": "pflege",
+  "de": "die Infusionsflasche",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:88",
+  "dom": "pflege",
+  "de": "die Tropfgeschwindigkeit",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:89",
+  "dom": "pflege",
+  "de": "der Venenzugang",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:90",
+  "dom": "pflege",
+  "de": "stellen",
+  "reason": "doublon-existant",
+  "detail": "general:stellen"
+ },
+ {
+  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:93",
+  "dom": "pflege",
+  "de": "abhängen",
+  "reason": "doublon-existant",
+  "detail": "general:abhängen (von)"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:6",
+  "dom": "pflege",
+  "de": "der Pflegebericht",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:7",
+  "dom": "pflege",
+  "de": "die Pflegeanamnese",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:8",
+  "dom": "pflege",
+  "de": "das Pflegeziel",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:11",
+  "dom": "pflege",
+  "de": "der Bilanzbogen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:12",
+  "dom": "pflege",
+  "de": "das Sturzprotokoll",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:13",
+  "dom": "pflege",
+  "de": "das Formular",
+  "reason": "doublon-existant",
+  "detail": "general:das Formular"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:15",
+  "dom": "pflege",
+  "de": "die Schichtübergabe",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:19",
+  "dom": "pflege",
+  "de": "eintragen",
+  "reason": "doublon-existant",
+  "detail": "general:eintragen"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:20",
+  "dom": "pflege",
+  "de": "ausfüllen",
+  "reason": "doublon-existant",
+  "detail": "general:ausfüllen"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:21",
+  "dom": "pflege",
+  "de": "unterschreiben",
+  "reason": "doublon-existant",
+  "detail": "general:unterschreiben"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:22",
+  "dom": "pflege",
+  "de": "berichten",
+  "reason": "doublon-existant",
+  "detail": "general:berichten"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:24",
+  "dom": "pflege",
+  "de": "der Angehörige",
+  "reason": "doublon-existant",
+  "detail": "general:die Angehörige"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:25",
+  "dom": "pflege",
+  "de": "das Angehörigengespräch",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:27",
+  "dom": "pflege",
+  "de": "die Sprachbarriere",
+  "reason": "doublon-existant",
+  "detail": "general:die Sprachbarriere"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:29",
+  "dom": "pflege",
+  "de": "die Beschwerde",
+  "reason": "doublon-existant",
+  "detail": "general:die Beschwerde"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:30",
+  "dom": "pflege",
+  "de": "das Vertrauen",
+  "reason": "doublon-existant",
+  "detail": "general:das Vertrauen"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:31",
+  "dom": "pflege",
+  "de": "die Geduld",
+  "reason": "doublon-existant",
+  "detail": "general:die Geduld"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:32",
+  "dom": "pflege",
+  "de": "die Gesprächsführung",
+  "reason": "doublon-existant",
+  "detail": "general:die Gesprächsführung"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:33",
+  "dom": "pflege",
+  "de": "die Körpersprache",
+  "reason": "doublon-existant",
+  "detail": "general:die Körpersprache"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:34",
+  "dom": "pflege",
+  "de": "der Blickkontakt",
+  "reason": "doublon-existant",
+  "detail": "general:der Blickkontakt"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:36",
+  "dom": "pflege",
+  "de": "die Wertschätzung",
+  "reason": "doublon-existant",
+  "detail": "general:die Wertschätzung"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:37",
+  "dom": "pflege",
+  "de": "das Missverständnis",
+  "reason": "doublon-existant",
+  "detail": "general:das Missverständnis"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:39",
+  "dom": "pflege",
+  "de": "verständnisvoll",
+  "reason": "doublon-existant",
+  "detail": "general:verständnisvoll"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:40",
+  "dom": "pflege",
+  "de": "beruhigen",
+  "reason": "doublon-existant",
+  "detail": "general:beruhigen"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:43",
+  "dom": "pflege",
+  "de": "zuhören",
+  "reason": "doublon-existant",
+  "detail": "general:zuhören"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:49",
+  "dom": "pflege",
+  "de": "die Schicht",
+  "reason": "doublon-existant",
+  "detail": "general:die Schicht"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:51",
+  "dom": "pflege",
+  "de": "die Überstunde",
+  "reason": "doublon-existant",
+  "detail": "general:die Überstunde"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:52",
+  "dom": "pflege",
+  "de": "der Personalmangel",
+  "reason": "doublon-existant",
+  "detail": "general:der Personalmangel"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:55",
+  "dom": "pflege",
+  "de": "die Praxisanleitung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:56",
+  "dom": "pflege",
+  "de": "die Stationsleitung",
+  "reason": "doublon-existant",
+  "detail": "pflege:die Stationsleitung"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:57",
+  "dom": "pflege",
+  "de": "das Stationszimmer",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:58",
+  "dom": "pflege",
+  "de": "die Teambesprechung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:59",
+  "dom": "pflege",
+  "de": "die Fortbildung",
+  "reason": "doublon-existant",
+  "detail": "general:die Fortbildung"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:60",
+  "dom": "pflege",
+  "de": "der Pflegestandard",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:61",
+  "dom": "pflege",
+  "de": "die Verordnung",
+  "reason": "doublon-existant",
+  "detail": "general:die Verordnung"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:64",
+  "dom": "pflege",
+  "de": "das Altenheim",
+  "reason": "doublon-existant",
+  "detail": "general:das Altenheim"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:65",
+  "dom": "pflege",
+  "de": "der Bewohner",
+  "reason": "doublon-existant",
+  "detail": "general:der Bewohner"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:71",
+  "dom": "pflege",
+  "de": "zuständig",
+  "reason": "doublon-existant",
+  "detail": "general:zuständig"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:75",
+  "dom": "pflege",
+  "de": "anleiten",
+  "reason": "doublon-existant",
+  "detail": "general:anleiten"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:81",
+  "dom": "pflege",
+  "de": "die Sterbephase",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:83",
+  "dom": "pflege",
+  "de": "der Tod",
+  "reason": "doublon-existant",
+  "detail": "general:der Tod"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:89",
+  "dom": "pflege",
+  "de": "die Schmerzpumpe",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:96",
+  "dom": "pflege",
+  "de": "das Alter",
+  "reason": "doublon-existant",
+  "detail": "general:das Alter"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:97",
+  "dom": "pflege",
+  "de": "der Senior",
+  "reason": "doublon-existant",
+  "detail": "general:Senior"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:101",
+  "dom": "pflege",
+  "de": "die Biografiearbeit",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:102",
+  "dom": "pflege",
+  "de": "die Tagesstruktur",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:103",
+  "dom": "pflege",
+  "de": "die Gedächtnisübung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:105",
+  "dom": "pflege",
+  "de": "die Betreuungskraft",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:108",
+  "dom": "pflege",
+  "de": "das Bettgitter",
+  "reason": "doublon-existant",
+  "detail": "pflege:das Bettgitter"
+ },
+ {
+  "at": "33-pflege-doku-kommunikation-orga.txt:113",
+  "dom": "pflege",
+  "de": "vergessen",
+  "reason": "doublon-existant",
+  "detail": "general:vergessen"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:12",
+  "dom": "pflege",
+  "de": "der Duschvorhang",
+  "reason": "doublon-existant",
+  "detail": "general:der Duschvorhang"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:16",
+  "dom": "pflege",
+  "de": "die Zahnprothesenreinigung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:18",
+  "dom": "pflege",
+  "de": "die Bettpfanne",
+  "reason": "doublon-existant",
+  "detail": "pflege:die Bettpfanne"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:19",
+  "dom": "pflege",
+  "de": "das Inkontinenzmaterial",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:20",
+  "dom": "pflege",
+  "de": "die Kleidung",
+  "reason": "doublon-existant",
+  "detail": "general:die Kleidung"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:22",
+  "dom": "pflege",
+  "de": "die Antirutschsocke",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:23",
+  "dom": "pflege",
+  "de": "baden",
+  "reason": "doublon-existant",
+  "detail": "general:baden"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:26",
+  "dom": "pflege",
+  "de": "umziehen",
+  "reason": "doublon-existant",
+  "detail": "general:umziehen"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:29",
+  "dom": "pflege",
+  "de": "die Bremse",
+  "reason": "doublon-existant",
+  "detail": "general:die Bremse"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:31",
+  "dom": "pflege",
+  "de": "der Gehgurt",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:33",
+  "dom": "pflege",
+  "de": "die Barrierefreiheit",
+  "reason": "doublon-existant",
+  "detail": "general:Barrierefreiheit"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:34",
+  "dom": "pflege",
+  "de": "barrierefrei",
+  "reason": "doublon-existant",
+  "detail": "general:barrierefrei"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:46",
+  "dom": "pflege",
+  "de": "die Tablettenbox",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:47",
+  "dom": "pflege",
+  "de": "der Wochendosierer",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:49",
+  "dom": "pflege",
+  "de": "die Retardtablette",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:51",
+  "dom": "pflege",
+  "de": "der Betäubungsmittelschrank",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "34-pflege-ergaenzung.txt:53",
+  "dom": "pflege",
+  "de": "einreiben",
+  "reason": "mot-absent",
+  "detail": "Die Salbe wird zweimal täglich auf das Knie eingerieben."
+ }
+]

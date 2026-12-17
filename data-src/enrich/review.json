@@ -1,0 +1,1250 @@
+{
+ "medizin|die Leiste": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Hirnhaut": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Lungenflügel": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Rippenfell": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Venenklappe": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Gefäßwand": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Abwehrkraft": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Wasserhaushalt": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Wechseljahre": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Ohnmacht": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Herzstolpern": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Kribbeln": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Sehstörung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Blutverlust": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Abgeschlagenheit": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Druckschmerz": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Bewegungseinschränkung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Schüttelkrampf": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|schwindlig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|übel": {
+  "decision": "fix",
+  "fr": "mal au cœur (mir ist übel);nauséeux",
+  "note": "sens médical précisé (sens général : mauvais)"
+ },
+ "medizin|heiser": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|geschwollen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|benommen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|stechend": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|dumpf": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|pochend": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|krampfartig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|ausstrahlend": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|kurzatmig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|teilnahmslos": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|kollabieren": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Herzfehler": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Blutdruckwert": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Gefäßverengung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Kreislaufstillstand": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Herzinfarktpatient": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|kardial": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Lungenfunktion": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Atemgeräusch": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Asthmaspray": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Sauerstoffbrille": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Sauerstoffgerät": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Atemwegsinfektion": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Pseudokrupp": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|inhalieren": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Halbseitenlähmung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Gesichtsfeldausfall": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|neurologisch": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|orientiert": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|desorientiert": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|ansprechbar": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Delir": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Antriebslosigkeit": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Darmpolyp": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Gallenkolik": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Blasenentzündung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Nierenbeckenentzündung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Nierenfunktion": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der diabetische Fuß": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|bösartig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|abführen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der multiresistente Erreger": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|infektiös": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|eitrig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|sich infizieren": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Verdachtsdiagnose": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Vorsorgeuntersuchung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Abklärung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Allgemeinzustand": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Verlaufskontrolle": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Sehtest": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Allergietest": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Normalwert": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Früherkennung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|unauffällig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|auffällig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Laborwert": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Leberwert": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das weiße Blutkörperchen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das rote Blutkörperchen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Stuhlprobe": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Laborergebnis": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Röhrchen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|erhöht": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|erniedrigt": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Ultraschall": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Strahlenbelastung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Bleischürze": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|befunden": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|durchleuchten": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das künstliche Gelenk": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Nachblutung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Nachsorge": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Spenderorgan": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|einrenken": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die örtliche Betäubung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Intensivpflege": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das künstliche Koma": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Überwachungsmonitor": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der arterielle Zugang": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|beatmet": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|narkotisiert": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|beatmen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Herzdruckmassage": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Giftnotruf": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Schockraum": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Druckverband": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|schwer verletzt": {
+  "decision": "reject",
+  "note": "groupe adjectival (adverbe + participe), pas un lemme : à traiter comme expression"
+ },
+ "medizin|leicht verletzt": {
+  "decision": "reject",
+  "note": "groupe adjectival (adverbe + participe), pas un lemme : à traiter comme expression"
+ },
+ "medizin|alarmieren": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|abbinden": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Unverträglichkeit": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Beruhigungsmittel": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Hustenmittel": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Betäubungsmittel": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|verschreibungspflichtig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|dosieren": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Blutzuckermessgerät": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Blutdruckmanschette": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Absauggerät": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Port": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Hausnotruf": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Pflegebett": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Arbeitsunfähigkeitsbescheinigung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Krankschreibung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Entlassungsbrief": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Behandlungsplan": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Vorerkrankung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Krankengeschichte": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die ärztliche Schweigepflicht": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Zweitmeinung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Reha": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Befundbericht": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Mutterpass": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Nachgeburt": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Neugeborene": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der plötzliche Kindstod": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Zahnung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Pustel": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der graue Star": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der grüne Star": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Augendruck": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Hörsturz": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Schwerhörigkeit": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|schwerhörig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Knoten": {
+  "decision": "fix",
+  "fr": "nodule;grosseur",
+  "note": "sens médical (sens courant : nœud)"
+ },
+ "medizin|der Bandscheibenschaden": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Bänderriss": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Muskelfaserriss": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Eisenmangel": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Flüssigkeitsmangel": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Rückfallquote": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|pflegebedürftig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|erkranken": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Einmalhandschuh": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die FFP2-Maske": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Abwurfbehälter": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|hygienisch": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Bettlägerigkeit": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Seitenlage": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Bettkante": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Haltegriff": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Bewegungsfähigkeit": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Bewegungsübung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|gehfähig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|mobilisieren": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|lagern": {
+  "decision": "fix",
+  "fr": "installer (un patient);positionner",
+  "note": "sens infirmier précisé (sens courant : stocker)"
+ },
+ "pflege|umlagern": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Schonkost": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Flüssigkeitszufuhr": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die passierte Kost": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Essensbestellung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Trinkbecher": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Zwischenmahlzeit": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|eiweißreich": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|salzarm": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|ballaststoffreich": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|anreichen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|andicken": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Ausscheidung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Urinbeutel": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Ausfuhr": {
+  "decision": "fix",
+  "fr": "sorties (bilan hydrique);élimination",
+  "note": "sens infirmier précisé (sens courant : exportation)"
+ },
+ "pflege|die Einfuhr": {
+  "decision": "fix",
+  "fr": "apports (bilan hydrique);entrées",
+  "note": "sens infirmier précisé (sens courant : importation)"
+ },
+ "pflege|der Stuhldrang": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|inkontinent": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|kontinent": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|einnässen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|katheterisieren": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|bilanzieren": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|das Vitalzeichen": {
+  "decision": "fix",
+  "fr": "signe vital;paramètre vital",
+  "note": "singulier aligné sur le lemme"
+ },
+ "pflege|die Blutdruckmessung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Temperaturmessung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Blutzuckermessung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Bewusstseinslage": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Fieberkurve": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|engmaschig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|zyanotisch": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|das Bettenmachen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Waschlotion": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Ruhephase": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Hilfsbedürftigkeit": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|eincremen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Wundrand": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Wundinfektion": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Druckstelle": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Wundschorf": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|das Ulcus cruris": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Kompressionsverband": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|nässend": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|gerötet": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|reizlos": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Tablettenteiler": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die subkutane Injektion": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|anhängen": {
+  "decision": "fix",
+  "fr": "brancher (une perfusion);poser",
+  "note": "sens infirmier précisé (homonyme courant : accrocher)"
+ },
+ "medizin|rezeptpflichtig": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|krankschreiben": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Wirbelsäulenverletzung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Rippenbruch": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Kreuzbandriss": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Mangelerscheinung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Gichtanfall": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Hustenanfall": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Schwindelanfall": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Hautkrankheit": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Kreislaufschwäche": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Kopfschmerztablette": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Knieoperation": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Hüftoperation": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Herzoperation": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Mandeloperation": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Schönheitsoperation": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Wundschmerz": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Wunddrainage": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Fiebermittel": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Nasenspray": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Wundsalbe": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|das Vitaminpräparat": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Tagesdosis": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Beatmungsmaske": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Kanülenabwurfbox": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Notfallausweis": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Datenschutzerklärung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|die Fallbesprechung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Krankenschein": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Rücktransport": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|hochziehen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|beziehen": {
+  "decision": "fix",
+  "fr": "faire (un lit);changer les draps",
+  "note": "sens infirmier précisé (sens courant : emménager, recevoir)"
+ },
+ "pflege|die Übergabe": {
+  "decision": "fix",
+  "fr": "transmissions (entre équipes);relève",
+  "note": "sens infirmier précisé (sens courant : remise)"
+ },
+ "pflege|die Pflegemaßnahme": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|das Handzeichen": {
+  "decision": "fix",
+  "fr": "paraphe;signature abrégée",
+  "note": "sens administratif (autre sens : signe de la main)"
+ },
+ "pflege|die Risikoeinschätzung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|einfühlsam": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Spätdienst": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Bereitschaftsdienst": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Pflegedienst": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|das Pflegeheim": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Altenpflegerin": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Pflegekasse": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Pflegeberatung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der pflegende Angehörige": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Verhinderungspflege": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|stationär": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Palliativstation": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Sterbebegleitung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Sterbende": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Verstorbene": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Seelsorge": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Vergesslichkeit": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Vereinsamung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Freiheitsbeschränkung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|vergesslich": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|dement": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|hochbetagt": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|fixieren": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Mittelfußknochen": {
+  "decision": "ok",
+  "note": "métatarsien = un os ; métatarse = l’ensemble (source Wikidata)"
+ },
+ "medizin|der Magensaft": {
+  "decision": "ok",
+  "note": "suc gastrique (source : acide gastrique) — relu"
+ },
+ "medizin|die Suizidgefahr": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12)"
+ },
+ "medizin|die Zahnschmerzen": {
+  "decision": "ok",
+  "note": "traduction relue (proche des libellés Wikidata)"
+ },
+ "medizin|die Prostatavergrößerung": {
+  "decision": "ok",
+  "note": "traduction relue (proche des libellés Wikidata)"
+ },
+ "medizin|die Schnittbildgebung": {
+  "decision": "ok",
+  "note": "traduction relue (proche des libellés Wikidata)"
+ },
+ "medizin|die Augenkrankheit": {
+  "decision": "fix",
+  "fr": "maladie des yeux;maladie oculaire",
+  "note": "libellé de la source ajouté comme variante après relecture"
+ },
+ "medizin|die Trennungsangst": {
+  "decision": "fix",
+  "fr": "angoisse de séparation;anxiété de séparation",
+  "note": "libellé de la source ajouté comme variante après relecture"
+ },
+ "medizin|das Kontaktekzem": {
+  "decision": "fix",
+  "fr": "eczéma de contact;dermite de contact",
+  "note": "libellé de la source ajouté comme variante après relecture"
+ },
+ "medizin|die Verwachsung": {
+  "decision": "fix",
+  "fr": "adhérence;adhérences tissulaires",
+  "note": "libellé de la source ajouté comme variante après relecture"
+ },
+ "medizin|der Würgreflex": {
+  "decision": "fix",
+  "fr": "réflexe nauséeux;réflexe pharyngé",
+  "note": "libellé de la source ajouté comme variante après relecture"
+ },
+ "medizin|die Geburtseinleitung": {
+  "decision": "fix",
+  "fr": "déclenchement de l'accouchement;déclenchement du travail",
+  "note": "libellé de la source ajouté comme variante après relecture"
+ },
+ "medizin|die Eizellspende": {
+  "decision": "fix",
+  "fr": "don d'ovocytes;don d'ovule",
+  "note": "libellé de la source ajouté comme variante après relecture"
+ },
+ "pflege|das Schamgefühl": {
+  "decision": "fix",
+  "fr": "pudeur;sentiment de honte",
+  "note": "libellé de la source ajouté comme variante après relecture"
+ },
+ "pflege|die Hautfalte": {
+  "decision": "fix",
+  "fr": "pli de la peau;pli cutané",
+  "note": "libellé de la source ajouté comme variante après relecture"
+ },
+ "pflege|der Messbecher": {
+  "decision": "fix",
+  "fr": "gobelet doseur;verre doseur",
+  "note": "libellé de la source ajouté comme variante après relecture"
+ },
+ "medizin|die Muskelzuckung": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "medizin|der Drogentest": {
+  "decision": "ok",
+  "note": "traduction relue (libellé Wikidata au singulier)"
+ },
+ "medizin|die Vitalkapazität": {
+  "decision": "ok",
+  "note": "terme français usuel en physiologie respiratoire — relu"
+ },
+ "medizin|das Zähneputzen": {
+  "decision": "ok",
+  "note": "traduction relue (proche des libellés Wikidata)"
+ },
+ "pflege|die Intimsphäre": {
+  "decision": "ok",
+  "note": "sens soignant (intimité) ; Wikidata donne le sens juridique « sphère privée »"
+ },
+ "pflege|zudecken": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Rollstuhlfahrer": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Fußstütze": {
+  "decision": "ok",
+  "note": "traduction relue (variante orthographique de la source)"
+ },
+ "pflege|rollstuhlgerecht": {
+  "decision": "ok",
+  "note": "traduction relue (Wiktionary donne une glose)"
+ },
+ "pflege|aufrichten": {
+  "decision": "ok",
+  "note": "sens soignant (redresser une personne) ; relu"
+ },
+ "pflege|die Atemkontrolle": {
+  "decision": "ok",
+  "note": "le libellé Wikidata trouvé désigne un autre concept ; traduction relue"
+ },
+ "pflege|der Kontrollgang": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Klingelanlage": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|die Gewichtskontrolle": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|der Medikamentenschrank": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ },
+ "pflege|aufziehen": {
+  "decision": "ok",
+  "note": "sens soignant précisé (préparer une seringue) ; relu"
+ },
+ "pflege|eintropfen": {
+  "decision": "ok",
+  "note": "traduction relue (lot 1, 2026-12) ; aucune source ouverte ne la confirmait mot pour mot"
+ }
+}

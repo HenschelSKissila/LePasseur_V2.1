@@ -1,0 +1,60 @@
+# Lot 1 — Medizin · cardiologie, vasculaire, pneumologie
+@src lot1-2026-12
+@dom medizin
+@sub cardiology
+n|das Vorhofflimmern|fibrillation auriculaire|C1|p|Wegen des Vorhofflimmerns nimmt er einen Blutverdünner.|À cause de la fibrillation auriculaire, il prend un anticoagulant.
+n|das Kammerflimmern|fibrillation ventriculaire|C1|a|Beim Kammerflimmern muss sofort defibrilliert werden.|En cas de fibrillation ventriculaire, il faut défibriller immédiatement.
+n|die Tachykardie|tachycardie|C1|p|Das EKG zeigt eine Tachykardie von hundertvierzig Schlägen pro Minute.|L'ECG montre une tachycardie à cent quarante battements par minute.
+n|die Bradykardie|bradycardie|C1|p|Unter dem Betablocker hat sich eine Bradykardie entwickelt.|Sous bêtabloquant, une bradycardie est apparue.
+n|der Bluthochdruck|hypertension artérielle;hypertension|B1|b|Viele Menschen wissen nicht, dass sie Bluthochdruck haben.|Beaucoup de gens ne savent pas qu'ils ont de l'hypertension.
+n|der Herzstillstand|arrêt cardiaque|B2|p|Der Patient erlitt auf der Station einen Herzstillstand.|Le patient a fait un arrêt cardiaque dans le service.
+n|der Herzfehler|malformation cardiaque;cardiopathie|B2|p|Das Baby wurde mit einem Herzfehler geboren.|Le bébé est né avec une malformation cardiaque.
+n|die Herzklappenerkrankung|valvulopathie|C1|a|Eine Herzklappenerkrankung kann zu Atemnot bei Belastung führen.|Une valvulopathie peut entraîner un essoufflement à l'effort.
+n|die Herzmuskelentzündung|myocardite|C1|p|Nach einer Grippe kann eine Herzmuskelentzündung auftreten.|Une myocardite peut survenir après une grippe.
+n|die Endokarditis|endocardite|C1|a|Die Endokarditis wird wochenlang mit Antibiotika behandelt.|L'endocardite est traitée pendant des semaines avec des antibiotiques.
+n|die Arteriosklerose|artériosclérose;athérosclérose|C1|p|Rauchen und Bluthochdruck beschleunigen die Arteriosklerose.|Le tabac et l'hypertension accélèrent l'artériosclérose.
+n|die Krampfader|varice|B2|b|Nach der zweiten Schwangerschaft bekam sie Krampfadern.|Après sa deuxième grossesse, elle a eu des varices.
+n|die Durchblutungsstörung|trouble circulatoire|B2|p|Kalte Füße können auf eine Durchblutungsstörung hinweisen.|Des pieds froids peuvent indiquer un trouble circulatoire.
+n|das Blutgerinnsel|caillot sanguin;caillot|B2|p|Ein Blutgerinnsel hat die Beinvene verstopft.|Un caillot sanguin a bouché la veine de la jambe.
+n|der Herzkatheter|cathéter cardiaque|C1|p|Über den Herzkatheter wurde ein Stent eingesetzt.|Un stent a été posé par cathéter cardiaque.
+n|der Stent|stent|B2|p|Nach dem Infarkt bekam sie zwei Stents.|Après l'infarctus, elle a reçu deux stents.
+n|der Bypass|pontage|B2|p|Der Chirurg legt einen Bypass um die verengte Stelle.|Le chirurgien réalise un pontage autour de la zone rétrécie.
+n|der Defibrillator|défibrillateur|B2|p|Im Bahnhof hängt ein Defibrillator für Notfälle.|Dans la gare, il y a un défibrillateur pour les urgences.
+n|der Ruhepuls|pouls au repos;fréquence cardiaque au repos|B2|p|Ihr Ruhepuls liegt bei etwa sechzig Schlägen.|Son pouls au repos est d'environ soixante battements.
+n|der Blutdruckwert|valeur de tension artérielle|B2|p|Die Blutdruckwerte schwanken im Laufe des Tages stark.|Les valeurs de tension artérielle varient fortement au cours de la journée.
+n|die Kardiologie|cardiologie|B2|p|Die Patientin wird zur weiteren Abklärung in die Kardiologie verlegt.|La patiente est transférée en cardiologie pour un bilan complémentaire.
+n|der Kardiologe|cardiologue|B2|p|Der Kardiologe bespricht das Ergebnis des Herzultraschalls.|Le cardiologue discute du résultat de l'échographie cardiaque.
+n|der Herzultraschall|échographie cardiaque|B2|p|Beim Herzultraschall sieht man, wie gut das Herz pumpt.|L'échographie cardiaque montre si le cœur pompe bien.
+n|die Herzleistung|fonction cardiaque;performance cardiaque|C1|p|Die Herzleistung ist nach dem Infarkt deutlich eingeschränkt.|La fonction cardiaque est nettement réduite après l'infarctus.
+n|die Venenentzündung|phlébite|B2|p|An der Stelle des alten Zugangs hat sich eine Venenentzündung gebildet.|Une phlébite s'est formée à l'endroit de l'ancienne voie veineuse.
+n|die Gefäßverengung|rétrécissement vasculaire;sténose|C1|p|Im Ultraschall zeigt sich eine Gefäßverengung an der Halsschlagader.|L'échographie montre un rétrécissement vasculaire de la carotide.
+n|der Kreislaufstillstand|arrêt circulatoire|C1|p|Bei einem Kreislaufstillstand zählt jede Minute.|En cas d'arrêt circulatoire, chaque minute compte.
+n|der Herzinfarktpatient|patient victime d'un infarctus|C1|p|Herzinfarktpatienten sollen früh wieder mobilisiert werden.|Les patients victimes d'un infarctus doivent être remobilisés tôt.
+a|kardial|cardiaque|C1|a|Die Atemnot ist wahrscheinlich kardial bedingt.|L'essoufflement est probablement d'origine cardiaque.
+a|herzkrank|cardiaque;malade du cœur|B2|b|Ihr Vater ist herzkrank und darf sich nicht anstrengen.|Son père est malade du cœur et ne doit pas faire d'efforts.
+a|unregelmäßig|irrégulier|B1|b|Der Puls ist schwach und unregelmäßig.|Le pouls est faible et irrégulier.
+@sub pneumology
+n|die Lungenentzündung|pneumonie;infection pulmonaire|B1|b|Der alte Mann liegt mit einer Lungenentzündung im Krankenhaus.|Le vieil homme est hospitalisé pour une pneumonie.
+n|die Lungenfunktion|fonction pulmonaire|C1|p|Vor der Operation wird die Lungenfunktion getestet.|Avant l'opération, la fonction pulmonaire est testée.
+n|die Lungenfibrose|fibrose pulmonaire|C1|a|Die Lungenfibrose macht das Lungengewebe steif.|La fibrose pulmonaire rend le tissu pulmonaire rigide.
+n|das Lungenemphysem|emphysème pulmonaire;emphysème|C1|a|Jahrzehntelanges Rauchen hat zu einem Lungenemphysem geführt.|Des décennies de tabagisme ont entraîné un emphysème pulmonaire.
+n|der Lungenkrebs|cancer du poumon|B2|b|Rauchen ist die häufigste Ursache für Lungenkrebs.|Le tabac est la cause la plus fréquente du cancer du poumon.
+n|der Pleuraerguss|épanchement pleural|C1|a|Der Pleuraerguss wurde unter Ultraschall punktiert.|L'épanchement pleural a été ponctionné sous échographie.
+n|der Keuchhusten|coqueluche|B2|b|Gegen Keuchhusten sollten auch Erwachsene geimpft werden.|Les adultes aussi devraient être vaccinés contre la coqueluche.
+n|der Reizhusten|toux sèche;toux d'irritation|B2|b|Der trockene Reizhusten hält sie nachts wach.|La toux sèche l'empêche de dormir la nuit.
+n|der Heuschnupfen|rhume des foins|B1|b|Im Frühling leidet sie unter Heuschnupfen.|Au printemps, elle souffre du rhume des foins.
+n|die Schlafapnoe|apnée du sommeil|C1|p|Wegen seiner Schlafapnoe schläft er mit einer Atemmaske.|À cause de son apnée du sommeil, il dort avec un masque respiratoire.
+n|das Atemgeräusch|bruit respiratoire|C1|p|Über der rechten Lunge ist das Atemgeräusch abgeschwächt.|Au niveau du poumon droit, le bruit respiratoire est diminué.
+n|das Asthmaspray|spray pour l'asthme;inhalateur|B1|b|Sie hat ihr Asthmaspray immer in der Handtasche.|Elle a toujours son inhalateur dans son sac à main.
+n|der Atemzug|respiration;inspiration|B2|b|Bitte machen Sie einen tiefen Atemzug und halten Sie die Luft an.|Prenez une grande inspiration et retenez votre souffle, s'il vous plaît.
+n|die Sauerstoffbrille|lunettes à oxygène|C1|p|Zu Hause bekommt sie Sauerstoff über eine Sauerstoffbrille.|À la maison, elle reçoit de l'oxygène par des lunettes à oxygène.
+n|das Sauerstoffgerät|appareil à oxygène;concentrateur d'oxygène|B2|p|Das Sauerstoffgerät brummt die ganze Nacht neben dem Bett.|L'appareil à oxygène ronronne toute la nuit à côté du lit.
+n|der Peak-Flow-Wert|débit expiratoire de pointe|C1|a|Der Peak-Flow-Wert ist heute schlechter als gestern.|Le débit expiratoire de pointe est moins bon aujourd'hui qu'hier.
+n|die Atemwegsinfektion|infection respiratoire|B2|p|Im Winter häufen sich die Atemwegsinfektionen.|En hiver, les infections respiratoires se multiplient.
+n|der Pseudokrupp|laryngite striduleuse;faux croup|C1|p|Mit bellendem Husten und Pseudokrupp kam das Kind in die Notaufnahme.|Avec une toux aboyante et une laryngite striduleuse, l'enfant est arrivé aux urgences.
+a|pulmonal|pulmonaire|C1|a|Die Beschwerden haben eine pulmonale Ursache.|Les troubles ont une cause pulmonaire.
+v|einatmen|inspirer|B1|b|Atmen Sie bitte tief durch die Nase ein.|Inspirez profondément par le nez, s'il vous plaît.
+v|ausatmen|expirer|B1|b|Jetzt langsam durch den Mund ausatmen.|Maintenant, expirez lentement par la bouche.
+v|inhalieren|inhaler|B2|p|Zweimal täglich soll das Kind mit Kochsalzlösung inhalieren.|Deux fois par jour, l'enfant doit inhaler une solution saline.
+v|abhusten|expectorer|C1|p|Der Patient kann den zähen Schleim kaum abhusten.|Le patient arrive à peine à expectorer le mucus épais.
+v|röcheln|râler|C1|p|Die Sterbende röchelt leise beim Atmen.|La mourante râle doucement en respirant.

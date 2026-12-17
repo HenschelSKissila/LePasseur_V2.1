@@ -1,0 +1,115 @@
+# Lot 1 — Medizin · chirurgie, anesthésie, soins intensifs, urgences
+@src lot1-2026-12
+@dom medizin
+@sub surgery
+n|die Operation|opération;intervention chirurgicale|A2|b|Die Operation am Knie verlief ohne Komplikationen.|L'opération du genou s'est déroulée sans complication.
+n|der Eingriff|intervention|B2|p|Der kleine Eingriff wird ambulant durchgeführt.|La petite intervention est réalisée en ambulatoire.
+n|die Narbe|cicatrice|B1|b|Von der Blinddarmoperation ist nur eine kleine Narbe geblieben.|De l'opération de l'appendicite, il ne reste qu'une petite cicatrice.
+n|die Naht|suture;points de suture|B2|p|Die Naht wird nach zehn Tagen gezogen.|Les points de suture sont retirés au bout de dix jours.
+n|der Faden|fil|B1|b|Die Fäden lösen sich nach einigen Wochen von selbst auf.|Les fils se résorbent d'eux-mêmes au bout de quelques semaines.
+n|die Klammer|agrafe|B2|p|Die Wunde wurde mit Klammern verschlossen.|La plaie a été fermée avec des agrafes.
+n|der Schnitt|incision;coupure|B2|p|Der Chirurg setzt einen kleinen Schnitt unter dem Nabel.|Le chirurgien pratique une petite incision sous le nombril.
+n|die Schlüssellochoperation|chirurgie mini-invasive;cœlioscopie|C1|p|Die Gallenblase wird per Schlüssellochoperation entfernt.|La vésicule biliaire est retirée par cœlioscopie.
+n|die Bauchspiegelung|cœlioscopie;laparoscopie|C1|p|Bei der Bauchspiegelung wurde eine Zyste entdeckt.|Lors de la cœlioscopie, un kyste a été découvert.
+n|die Gelenkspiegelung|arthroscopie|C1|p|Nach der Gelenkspiegelung darf er das Knie bald wieder belasten.|Après l'arthroscopie, il pourra bientôt reprendre appui sur le genou.
+n|die Amputation|amputation|C1|p|Wegen der Durchblutungsstörung war eine Amputation des Zehs nötig.|À cause du trouble circulatoire, une amputation de l'orteil a été nécessaire.
+n|die Prothese|prothèse|B2|p|Nach dem Unfall lernt er, mit der Prothese zu gehen.|Après l'accident, il apprend à marcher avec la prothèse.
+n|das künstliche Gelenk|articulation artificielle;prothèse articulaire|C1|p|Ein künstliches Gelenk hält oft zwanzig Jahre.|Une prothèse articulaire tient souvent vingt ans.
+n|die Blinddarmoperation|appendicectomie;opération de l'appendicite|B2|b|Nach der Blinddarmoperation durfte er nach drei Tagen nach Hause.|Après l'appendicectomie, il a pu rentrer chez lui au bout de trois jours.
+n|der Kaiserschnitt|césarienne|B2|b|Das Baby kam per Kaiserschnitt auf die Welt.|Le bébé est né par césarienne.
+n|der Chirurg|chirurgien|B1|b|Die Chirurgin erklärt dem Patienten den Ablauf der Operation.|La chirurgienne explique au patient le déroulement de l'opération.
+n|die Chirurgie|chirurgie|B2|p|Nach dem Unfall wird er in die Chirurgie verlegt.|Après l'accident, il est transféré en chirurgie.
+n|die Unfallchirurgie|chirurgie traumatologique;traumatologie|C1|p|Die Unfallchirurgie versorgt den Beinbruch noch heute.|La traumatologie prend en charge la fracture de la jambe dès aujourd'hui.
+n|der Operationstermin|date de l'opération|B2|b|Der Operationstermin wurde um eine Woche verschoben.|La date de l'opération a été repoussée d'une semaine.
+n|die Nachblutung|saignement postopératoire;hémorragie secondaire|C1|p|Nach der Mandeloperation kam es zu einer Nachblutung.|Après l'amygdalectomie, il y a eu un saignement postopératoire.
+n|die Wundheilungsstörung|trouble de la cicatrisation|C1|p|Bei Diabetikern treten häufiger Wundheilungsstörungen auf.|Chez les diabétiques, les troubles de la cicatrisation sont plus fréquents.
+n|der Gips|plâtre|A2|b|Mit dem Gips am Bein kann er nicht Auto fahren.|Avec le plâtre à la jambe, il ne peut pas conduire.
+n|die Schiene|attelle|B1|b|Der Finger wird für drei Wochen mit einer Schiene ruhiggestellt.|Le doigt est immobilisé trois semaines avec une attelle.
+n|die Nachsorge|suivi post-traitement;suivi|C1|p|Die Nachsorge übernimmt der Hausarzt.|Le suivi est assuré par le médecin traitant.
+n|die Transplantation|transplantation;greffe|C1|p|Sie wartet seit zwei Jahren auf eine Transplantation.|Elle attend une greffe depuis deux ans.
+n|das Spenderorgan|organe de donneur;greffon|C1|p|Das Spenderorgan wird per Hubschrauber gebracht.|L'organe du donneur est apporté par hélicoptère.
+n|der Organspendeausweis|carte de donneur d'organes|C1|b|In seiner Brieftasche hat er einen Organspendeausweis.|Il a une carte de donneur d'organes dans son portefeuille.
+v|operieren|opérer|B1|b|Der Bruch muss noch heute operiert werden.|La fracture doit être opérée aujourd'hui même.
+v|nähen|recoudre;suturer|B1|b|Die Platzwunde am Kopf muss genäht werden.|La plaie à la tête doit être recousue.
+v|entfernen|retirer;enlever|B1|b|Der Arzt entfernt den Splitter aus dem Finger.|Le médecin retire l'écharde du doigt.
+v|einrenken|remettre en place;réduire|C1|p|Die ausgekugelte Schulter wurde in Narkose eingerenkt.|L'épaule luxée a été remise en place sous anesthésie.
+v|ruhigstellen|immobiliser|C1|p|Man muss das gebrochene Handgelenk sechs Wochen ruhigstellen.|Il faut immobiliser le poignet cassé pendant six semaines.
+v|amputieren|amputer|C1|p|Das Bein musste unterhalb des Knies amputiert werden.|La jambe a dû être amputée sous le genou.
+@sub anesthesia_icu
+n|die Narkose|anesthésie générale;anesthésie|B1|b|Vor der Narkose darf man sechs Stunden nichts essen.|Avant l'anesthésie, on ne doit rien manger pendant six heures.
+n|die Vollnarkose|anesthésie générale|B2|b|Die Operation findet in Vollnarkose statt.|L'opération a lieu sous anesthésie générale.
+n|die örtliche Betäubung|anesthésie locale|B2|b|Der Leberfleck wird unter örtlicher Betäubung entfernt.|Le grain de beauté est retiré sous anesthésie locale.
+n|die Betäubung|anesthésie;insensibilisation|B2|b|Die Betäubung lässt nach etwa zwei Stunden nach.|L'anesthésie se dissipe au bout de deux heures environ.
+n|die Spinalanästhesie|rachianesthésie|C1|a|Für den Kaiserschnitt bekommt sie eine Spinalanästhesie.|Pour la césarienne, elle reçoit une rachianesthésie.
+n|die Periduralanästhesie|péridurale;anesthésie péridurale|C1|a|Gegen die Wehenschmerzen bekam sie eine Periduralanästhesie.|Contre les douleurs des contractions, elle a reçu une péridurale.
+n|der Anästhesist|anesthésiste|B2|p|Der Anästhesist bespricht mit ihr die Risiken der Narkose.|L'anesthésiste discute avec elle des risques de l'anesthésie.
+n|die Anästhesie|anesthésiologie;anesthésie|C1|p|In der Anästhesie arbeiten Ärzte und Fachpflegekräfte eng zusammen.|En anesthésie, médecins et infirmiers spécialisés travaillent en étroite collaboration.
+n|der Aufwachraum|salle de réveil|B2|p|Nach der Operation bleibt sie eine Stunde im Aufwachraum.|Après l'opération, elle reste une heure en salle de réveil.
+n|das Beatmungsgerät|respirateur;ventilateur|C1|p|Der Patient hängt seit drei Tagen am Beatmungsgerät.|Le patient est sous respirateur depuis trois jours.
+n|die Intensivpflege|soins intensifs|C1|p|Nach der großen Operation braucht er Intensivpflege.|Après la grosse opération, il a besoin de soins intensifs.
+n|das künstliche Koma|coma artificiel|C1|p|Der Verletzte wurde in ein künstliches Koma versetzt.|Le blessé a été plongé dans un coma artificiel.
+n|der Luftröhrenschnitt|trachéotomie|C1|a|Wegen der langen Beatmung bekam er einen Luftröhrenschnitt.|À cause de la ventilation prolongée, il a eu une trachéotomie.
+n|die Kreislaufüberwachung|surveillance hémodynamique|C1|a|Nach der Operation ist eine engmaschige Kreislaufüberwachung nötig.|Après l'opération, une surveillance hémodynamique rapprochée est nécessaire.
+n|der Überwachungsmonitor|moniteur de surveillance|C1|p|Der Überwachungsmonitor piept, weil der Puls zu hoch ist.|Le moniteur de surveillance bipe parce que le pouls est trop élevé.
+n|der arterielle Zugang|cathéter artériel;ligne artérielle|C1|a|Über den arteriellen Zugang wird der Blutdruck dauerhaft gemessen.|La tension est mesurée en continu par le cathéter artériel.
+n|die Prämedikation|prémédication|C1|a|Die Prämedikation beruhigt den Patienten vor dem Eingriff.|La prémédication calme le patient avant l'intervention.
+n|die Aufwachphase|phase de réveil|C1|p|In der Aufwachphase sind viele Patienten noch verwirrt.|Pendant la phase de réveil, beaucoup de patients sont encore confus.
+a|beatmet|ventilé;sous ventilation|C1|p|Der Patient ist intubiert und beatmet.|Le patient est intubé et ventilé.
+a|narkotisiert|anesthésié|C1|p|Erst wenn die Patientin narkotisiert ist, beginnt der Chirurg.|Le chirurgien ne commence que lorsque la patiente est anesthésiée.
+v|betäuben|anesthésier;insensibiliser|B2|b|Der Zahnarzt betäubt den Zahn vor dem Bohren.|Le dentiste anesthésie la dent avant de la fraiser.
+v|beatmen|ventiler;assister la respiration|C1|p|Der Notarzt muss den Patienten mit dem Beutel beatmen.|Le médecin urgentiste doit ventiler le patient au ballon.
+v|intubieren|intuber|C1|a|Vor der Operation wird die Patientin intubiert.|Avant l'opération, la patiente est intubée.
+v|extubieren|extuber|C1|a|Am nächsten Morgen konnte der Patient extubiert werden.|Le lendemain matin, le patient a pu être extubé.
+v|aufwachen|se réveiller|A2|b|Nach der Operation wacht sie langsam auf.|Après l'opération, elle se réveille lentement.
+@sub emergency
+n|der Notfall|urgence|A2|b|Bei einem Notfall wählen Sie die Nummer 112.|En cas d'urgence, composez le 112.
+n|die Notaufnahme|service des urgences;urgences|B1|b|Mit dem gebrochenen Arm fuhr er direkt in die Notaufnahme.|Avec son bras cassé, il est allé directement aux urgences.
+n|der Notarzt|médecin urgentiste;médecin du SAMU|B1|b|Der Notarzt war nach acht Minuten da.|Le médecin urgentiste est arrivé au bout de huit minutes.
+n|der Rettungsdienst|service d'aide médicale urgente;secours|B2|b|Der Rettungsdienst bringt den Verletzten ins Krankenhaus.|Les secours emmènent le blessé à l'hôpital.
+n|der Rettungswagen|ambulance|B1|b|Der Rettungswagen fährt mit Blaulicht zur Unfallstelle.|L'ambulance se rend sur les lieux de l'accident avec son gyrophare.
+n|der Rettungshubschrauber|hélicoptère de secours|B2|b|Der Schwerverletzte wurde mit dem Rettungshubschrauber geflogen.|Le blessé grave a été transporté en hélicoptère de secours.
+n|der Sanitäter|secouriste;ambulancier|B1|b|Die Sanitäter legen den Mann vorsichtig auf die Trage.|Les secouristes posent l'homme avec précaution sur le brancard.
+n|die Trage|brancard;civière|B1|b|Der Verletzte wird auf einer Trage zum Wagen gebracht.|Le blessé est porté sur un brancard jusqu'au véhicule.
+n|die Erste Hilfe|premiers secours;premiers soins|A2|b|Jeder Autofahrer sollte Erste Hilfe leisten können.|Tout conducteur devrait savoir porter les premiers secours.
+n|der Erste-Hilfe-Kurs|formation aux premiers secours|B1|b|Für den Führerschein muss man einen Erste-Hilfe-Kurs machen.|Pour le permis de conduire, il faut suivre une formation aux premiers secours.
+n|die stabile Seitenlage|position latérale de sécurité|B2|b|Die bewusstlose Frau wurde in die stabile Seitenlage gebracht.|La femme inconsciente a été mise en position latérale de sécurité.
+n|die Herzdruckmassage|massage cardiaque|B2|b|Bis der Rettungsdienst kommt, macht er eine Herzdruckmassage.|En attendant les secours, il fait un massage cardiaque.
+n|die Wiederbelebung|réanimation|B2|p|Die Wiederbelebung war nach zwanzig Minuten erfolgreich.|La réanimation a réussi au bout de vingt minutes.
+n|die Mund-zu-Mund-Beatmung|bouche-à-bouche|B2|b|Bei Kindern ist die Mund-zu-Mund-Beatmung besonders wichtig.|Chez les enfants, le bouche-à-bouche est particulièrement important.
+n|der Unfall|accident|A2|b|Bei dem Unfall wurden zwei Personen verletzt.|Deux personnes ont été blessées dans l'accident.
+n|die Verletzung|blessure|B1|b|Die Verletzung am Kopf blutet stark.|La blessure à la tête saigne beaucoup.
+n|der Knochenbruch|fracture|B1|b|Der Knochenbruch heilt bei Kindern schneller.|Chez les enfants, la fracture guérit plus vite.
+n|die Platzwunde|plaie ouverte;plaie contuse|B2|b|Die Platzwunde an der Stirn wird geklebt.|La plaie ouverte au front est collée.
+n|die Schnittwunde|coupure;plaie par coupure|B1|b|Die tiefe Schnittwunde an der Hand muss genäht werden.|La profonde coupure à la main doit être recousue.
+n|die Verbrennung|brûlure|B1|b|Bei einer Verbrennung kühlt man die Haut mit lauwarmem Wasser.|En cas de brûlure, on refroidit la peau avec de l'eau tiède.
+n|die Verbrühung|brûlure par liquide chaud;ébouillantage|C1|p|Das Kind erlitt eine Verbrühung durch heißen Tee.|L'enfant s'est brûlé avec du thé chaud.
+n|die Erfrierung|gelure|C1|p|Der Bergsteiger hat Erfrierungen an den Zehen.|L'alpiniste a des gelures aux orteils.
+n|die Vergiftung|intoxication;empoisonnement|B2|b|Bei Verdacht auf Vergiftung ruft man den Giftnotruf an.|En cas de suspicion d'intoxication, on appelle le centre antipoison.
+n|der Giftnotruf|centre antipoison|C1|b|Der Giftnotruf hilft auch nachts weiter.|Le centre antipoison répond aussi la nuit.
+n|der Hitzschlag|coup de chaleur|B2|b|Bei über dreißig Grad bekam der Arbeiter einen Hitzschlag.|Par plus de trente degrés, l'ouvrier a eu un coup de chaleur.
+n|der Sonnenstich|insolation|B1|b|Ohne Mütze hat das Kind einen Sonnenstich bekommen.|Sans casquette, l'enfant a attrapé une insolation.
+n|die Unterkühlung|hypothermie|C1|p|Der Mann wurde mit starker Unterkühlung aus dem See gerettet.|L'homme a été sauvé du lac en hypothermie sévère.
+n|das Polytrauma|polytraumatisme|C1|a|Nach dem Motorradunfall wird ein Polytrauma im Schockraum versorgt.|Après l'accident de moto, un polytraumatisme est pris en charge en salle de déchocage.
+n|der Schockraum|salle de déchocage|C1|a|Der Schwerverletzte wird direkt in den Schockraum gebracht.|Le blessé grave est amené directement en salle de déchocage.
+n|die Triage|triage|C1|p|Bei der Triage wird festgelegt, wer zuerst behandelt wird.|Lors du triage, on détermine qui est soigné en premier.
+n|der Atemstillstand|arrêt respiratoire|C1|p|Bei einem Atemstillstand muss sofort beatmet werden.|En cas d'arrêt respiratoire, il faut ventiler immédiatement.
+n|die Blutung|hémorragie;saignement|B1|b|Die Blutung konnte mit einem Druckverband gestoppt werden.|L'hémorragie a pu être arrêtée avec un pansement compressif.
+n|der Druckverband|pansement compressif|B2|p|Der Sanitäter legt einen Druckverband am Unterarm an.|Le secouriste pose un pansement compressif sur l'avant-bras.
+n|die Halskrause|collier cervical|C1|p|Nach dem Unfall bekommt der Fahrer eine Halskrause.|Après l'accident, le conducteur reçoit un collier cervical.
+n|der Insektenstich|piqûre d'insecte|B1|b|Ein Insektenstich im Mund kann gefährlich werden.|Une piqûre d'insecte dans la bouche peut devenir dangereuse.
+n|der Biss|morsure|B1|b|Der Biss des Hundes muss ärztlich versorgt werden.|La morsure du chien doit être soignée par un médecin.
+n|der Notruf|appel d'urgence;numéro d'urgence|A2|b|Sie wählte sofort den Notruf.|Elle a immédiatement appelé le numéro d'urgence.
+n|die Rettungsstelle|service des urgences|B2|b|Am Wochenende ist die Rettungsstelle besonders voll.|Le week-end, les urgences sont particulièrement pleines.
+a|lebensgefährlich|mortel;qui met la vie en danger|B1|b|Der Mann wurde bei dem Unfall lebensgefährlich verletzt.|L'homme a été grièvement blessé dans l'accident, sa vie est en danger.
+a|schwer verletzt|grièvement blessé|B1|b|Zwei Insassen sind schwer verletzt.|Deux occupants sont grièvement blessés.
+a|leicht verletzt|légèrement blessé|B1|b|Die Radfahrerin wurde bei dem Sturz nur leicht verletzt.|La cycliste n'a été que légèrement blessée dans la chute.
+a|stabil|stable|B2|p|Der Zustand des Patienten ist inzwischen stabil.|L'état du patient est désormais stable.
+a|kritisch|critique|B2|p|Nach dem Unfall war ihr Zustand kritisch.|Après l'accident, son état était critique.
+v|wiederbeleben|réanimer|B2|p|Die Sanitäter konnten den Mann wiederbeleben.|Les secouristes ont pu réanimer l'homme.
+v|retten|sauver|A2|b|Die schnelle Hilfe hat ihm das Leben gerettet.|L'aide rapide lui a sauvé la vie.
+v|sich verletzen|se blesser|A2|b|Beim Fußball hat sich der Torwart am Knie verletzt.|Au football, le gardien s'est blessé au genou.
+v|sich verbrennen|se brûler|A2|b|Am heißen Herd hat sie sich die Hand verbrannt.|Elle s'est brûlé la main sur la cuisinière chaude.
+v|sich verstauchen|se fouler|B1|b|Er hat sich beim Basketball den Knöchel verstaucht.|Il s'est foulé la cheville au basket.
+v|ausrenken|déboîter;luxer|C1|p|Beim Sturz hat er sich die Schulter ausgerenkt.|En tombant, il s'est déboîté l'épaule.
+v|alarmieren|alerter|B2|p|Die Nachbarin alarmierte sofort den Rettungsdienst.|La voisine a immédiatement alerté les secours.
+v|abbinden|faire un garrot;ligaturer|C1|p|Bei starker Blutung kann man den Arm abbinden.|En cas de forte hémorragie, on peut faire un garrot au bras.

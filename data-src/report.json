@@ -1,0 +1,41 @@
+{
+  "entreesBrutes": 11873,
+  "trous": 2,
+  "motsUniques": 8535,
+  "fusions": 3336,
+  "parDomaineNiveau": {
+    "general:A1": 696,
+    "general:A2": 940,
+    "general:B1": 1266,
+    "general:B2": 2474,
+    "general:C1": 942,
+    "general:C2": 1036,
+    "pflege:B1": 391,
+    "pflege:B2": 12,
+    "pflege:A1": 180,
+    "technik:B2": 538,
+    "technik:B1": 42,
+    "technik:C1": 13,
+    "technik:A2": 5
+  },
+  "parNature": {
+    "prep": 50,
+    "conj": 20,
+    "verb": 1058,
+    "noun": 6272,
+    "other": 159,
+    "adv": 198,
+    "adj": 772,
+    "pron": 4,
+    "phrase": 2
+  },
+  "expressionsBrutes": 3121,
+  "expressionsUniques": 3085,
+  "motsSansBonnePhrase": 898,
+  "drapeaux": {
+    "mot-absent": 121,
+    "phrase-partagee": 417,
+    "trop-courte": 399
+  },
+  "exprFrTronque": 59
+}

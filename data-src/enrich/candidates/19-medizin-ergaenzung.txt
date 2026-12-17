@@ -1,0 +1,93 @@
+# Lot 1 — Medizin · compléments (termes cliniques fréquents, procédures, médicaments, matériel)
+@src lot1-2026-12
+@dom medizin
+@sub pathology
+n|die Hirnhautentzündung|méningite|B2|b|Bei Verdacht auf Hirnhautentzündung wird sofort Nervenwasser untersucht.|En cas de suspicion de méningite, on analyse immédiatement le liquide céphalorachidien.
+n|die Blinddarmentzündung|appendicite|B1|b|Mit einer Blinddarmentzündung muss man meist operiert werden.|Avec une appendicite, il faut le plus souvent être opéré.
+n|die Gallenblasenentzündung|cholécystite|C1|p|Die Gallenblasenentzündung verursacht Schmerzen im rechten Oberbauch.|La cholécystite provoque des douleurs dans la partie supérieure droite de l'abdomen.
+n|die Bauchspeicheldrüsenentzündung|pancréatite|C1|p|Alkohol ist eine häufige Ursache der Bauchspeicheldrüsenentzündung.|L'alcool est une cause fréquente de pancréatite.
+n|die Lungenembolie-Gefahr|risque d'embolie pulmonaire|C1|p|Nach langen Flügen besteht eine erhöhte Lungenembolie-Gefahr.|Après de longs vols, le risque d'embolie pulmonaire est accru.
+n|die Kopfverletzung|blessure à la tête;traumatisme crânien|B2|b|Bei jeder Kopfverletzung muss das Kind beobachtet werden.|Après toute blessure à la tête, l'enfant doit être surveillé.
+n|das Schädel-Hirn-Trauma|traumatisme crânien|C1|p|Der Radfahrer erlitt ein schweres Schädel-Hirn-Trauma.|Le cycliste a subi un grave traumatisme crânien.
+n|die Wirbelsäulenverletzung|lésion de la colonne vertébrale|C1|p|Bei Verdacht auf eine Wirbelsäulenverletzung wird der Patient nicht bewegt.|En cas de suspicion de lésion de la colonne vertébrale, on ne bouge pas le patient.
+n|der Beinbruch|fracture de la jambe|B1|b|Nach dem Beinbruch ging sie sechs Wochen an Krücken.|Après sa fracture de la jambe, elle a marché six semaines avec des béquilles.
+n|der Armbruch|fracture du bras|B1|b|Der Armbruch des Kindes wurde eingegipst.|La fracture du bras de l'enfant a été plâtrée.
+n|der Oberschenkelhalsbruch|fracture du col du fémur|C1|p|Ältere Frauen erleiden häufig einen Oberschenkelhalsbruch.|Les femmes âgées subissent souvent une fracture du col du fémur.
+n|der Rippenbruch|fracture de côte|B2|b|Mit einem Rippenbruch schmerzt jeder Atemzug.|Avec une côte cassée, chaque respiration fait mal.
+n|die Wirbelfraktur|fracture vertébrale|C1|p|Wegen der Osteoporose kam es zu einer Wirbelfraktur.|À cause de l'ostéoporose, une fracture vertébrale est survenue.
+n|der Kreuzbandriss|rupture du ligament croisé|C1|p|Nach dem Kreuzbandriss braucht er monatelang Physiotherapie.|Après la rupture du ligament croisé, il a besoin de kinésithérapie pendant des mois.
+n|die Herzschwäche|insuffisance cardiaque|B2|b|Wegen ihrer Herzschwäche hat sie dicke Beine.|À cause de son insuffisance cardiaque, elle a les jambes gonflées.
+n|die Nierenschwäche|insuffisance rénale|B2|b|Bei Nierenschwäche muss die Dosis angepasst werden.|En cas d'insuffisance rénale, la dose doit être adaptée.
+n|die Altersschwäche|sénilité;faiblesse due à l'âge|C1|b|Die alte Frau ist an Altersschwäche gestorben.|La vieille dame est morte de vieillesse.
+n|die Kinderlähmung|poliomyélite|C1|p|Dank der Impfung ist die Kinderlähmung in Europa fast verschwunden.|Grâce à la vaccination, la poliomyélite a presque disparu en Europe.
+n|die Mangelerscheinung|symptôme de carence|C1|p|Müdigkeit kann eine Mangelerscheinung sein.|La fatigue peut être un symptôme de carence.
+n|der Bluthochdruckpatient|patient hypertendu|C1|p|Bluthochdruckpatienten sollen wenig Salz essen.|Les patients hypertendus doivent manger peu de sel.
+n|die Pollenallergie|allergie au pollen|B2|b|Mit ihrer Pollenallergie meidet sie im Mai Spaziergänge.|À cause de son allergie au pollen, elle évite les promenades en mai.
+n|die Nussallergie|allergie aux noix;allergie aux fruits à coque|B2|b|Wegen seiner Nussallergie trägt er immer ein Notfallset bei sich.|À cause de son allergie aux fruits à coque, il a toujours une trousse d'urgence sur lui.
+n|der Asthmaanfall|crise d'asthme|B2|b|Beim Sport bekam das Mädchen einen Asthmaanfall.|Pendant le sport, la fillette a fait une crise d'asthme.
+n|der Gichtanfall|crise de goutte|C1|p|Nach dem Festessen hatte er einen Gichtanfall.|Après le repas de fête, il a fait une crise de goutte.
+n|der Herzanfall|crise cardiaque|B1|b|Der Mann hatte beim Joggen einen Herzanfall.|L'homme a fait une crise cardiaque en courant.
+n|der Hustenanfall|quinte de toux|B2|b|Ein heftiger Hustenanfall weckte sie mitten in der Nacht.|Une violente quinte de toux l'a réveillée en pleine nuit.
+n|der Schwindelanfall|crise de vertige|B2|b|Nach dem Aufstehen hatte sie einen Schwindelanfall.|Après s'être levée, elle a eu une crise de vertige.
+n|die Lungenkrankheit|maladie pulmonaire|B2|b|Bergleute litten früher oft an einer Lungenkrankheit.|Autrefois, les mineurs souffraient souvent d'une maladie pulmonaire.
+n|die Herzkrankheit|maladie cardiaque|B2|b|In ihrer Familie gibt es mehrere Fälle von Herzkrankheit.|Il y a plusieurs cas de maladie cardiaque dans sa famille.
+n|die Hautkrankheit|maladie de peau|B2|b|Die Hautkrankheit ist nicht ansteckend.|La maladie de peau n'est pas contagieuse.
+n|die Volkskrankheit|maladie de civilisation;maladie répandue|C1|b|Diabetes ist in Deutschland zu einer Volkskrankheit geworden.|En Allemagne, le diabète est devenu une maladie très répandue.
+n|die Infektionskrankheit|maladie infectieuse|B2|p|Masern sind eine meldepflichtige Infektionskrankheit.|La rougeole est une maladie infectieuse à déclaration obligatoire.
+n|die Kreislaufschwäche|faiblesse circulatoire;malaise|B2|b|Bei Hitze leiden viele Menschen unter Kreislaufschwäche.|Quand il fait chaud, beaucoup de gens souffrent de malaises.
+n|der Kreislaufkollaps|collapsus circulatoire;malaise|C1|p|In der vollen Kirche erlitt sie einen Kreislaufkollaps.|Dans l'église bondée, elle a fait un malaise.
+n|die Organspende|don d'organes|B2|b|Er hat sich nach langem Nachdenken für die Organspende entschieden.|Après une longue réflexion, il s'est décidé pour le don d'organes.
+n|die Blutspende|don de sang|B1|b|Zur Blutspende sollte man gut gegessen haben.|Pour un don de sang, il faut avoir bien mangé.
+n|die Fettleibigkeit|obésité|C1|b|Fettleibigkeit erhöht das Risiko für Diabetes.|L'obésité augmente le risque de diabète.
+n|die Magersucht|anorexie|B2|b|Das Mädchen wird wegen Magersucht in einer Klinik behandelt.|La jeune fille est soignée dans une clinique pour anorexie.
+n|die Kopfschmerztablette|comprimé contre le mal de tête|B1|b|Gegen den Kater hat er eine Kopfschmerztablette genommen.|Contre la gueule de bois, il a pris un comprimé contre le mal de tête.
+@sub surgery
+n|die Knieoperation|opération du genou|B1|b|Nach der Knieoperation braucht sie zwei Wochen Krücken.|Après l'opération du genou, elle a besoin de béquilles pendant deux semaines.
+n|die Hüftoperation|opération de la hanche|B1|b|Nach der Hüftoperation folgt eine Reha.|L'opération de la hanche est suivie d'une rééducation.
+n|die Herzoperation|opération du cœur|B2|b|Die Herzoperation dauerte sechs Stunden.|L'opération du cœur a duré six heures.
+n|die Augenoperation|opération des yeux;chirurgie oculaire|B2|b|Nach der Augenoperation darf er eine Woche nicht Auto fahren.|Après l'opération des yeux, il ne peut pas conduire pendant une semaine.
+n|die Mandeloperation|amygdalectomie|C1|b|Nach der Mandeloperation darf das Kind nur Eis und Brei essen.|Après l'amygdalectomie, l'enfant ne peut manger que de la glace et de la bouillie.
+n|die Schönheitsoperation|chirurgie esthétique|B2|b|Viele Schönheitsoperationen werden im Ausland gemacht.|Beaucoup d'opérations de chirurgie esthétique sont faites à l'étranger.
+n|der Operationssaal|salle d'opération;bloc opératoire|B2|p|Der Patient wird in den Operationssaal gefahren.|Le patient est conduit en salle d'opération.
+n|die OP-Schwester|infirmière de bloc opératoire|B2|p|Die OP-Schwester reicht dem Chirurgen die Instrumente.|L'infirmière de bloc tend les instruments au chirurgien.
+n|das Operationsrisiko|risque opératoire|C1|p|Bei älteren Patienten ist das Operationsrisiko höher.|Chez les patients âgés, le risque opératoire est plus élevé.
+n|der Wundschmerz|douleur de la plaie;douleur postopératoire|C1|p|Gegen den Wundschmerz bekommt er alle sechs Stunden ein Mittel.|Contre la douleur de la plaie, il reçoit un médicament toutes les six heures.
+n|die Wunddrainage|drain de plaie;drainage de la plaie|C1|p|Die Wunddrainage wird am zweiten Tag entfernt.|Le drain de plaie est retiré le deuxième jour.
+n|die Hauttransplantation|greffe de peau|C1|p|Nach der schweren Verbrennung war eine Hauttransplantation nötig.|Après la grave brûlure, une greffe de peau a été nécessaire.
+@sub pharmacology
+n|das Blutdruckmittel|antihypertenseur;médicament contre l'hypertension|B2|b|Das Blutdruckmittel wird morgens eingenommen.|Le médicament contre l'hypertension se prend le matin.
+n|das Abnehmmittel|coupe-faim;médicament amaigrissant|C1|b|Von Abnehmmitteln aus dem Internet raten Ärzte ab.|Les médecins déconseillent les médicaments amaigrissants achetés sur Internet.
+n|das Fiebermittel|antipyrétique;médicament contre la fièvre|B1|b|Bei über neununddreißig Grad gibt man ein Fiebermittel.|Au-dessus de trente-neuf degrés, on donne un médicament contre la fièvre.
+n|das Schlafmittel|somnifère|B1|b|Schlafmittel können schon nach wenigen Wochen abhängig machen.|Les somnifères peuvent rendre dépendant au bout de quelques semaines seulement.
+n|das Abführzäpfchen|suppositoire laxatif|C1|p|Am dritten Tag ohne Stuhlgang bekommt sie ein Abführzäpfchen.|Au troisième jour sans selles, elle reçoit un suppositoire laxatif.
+n|das Nasenspray|spray nasal|A2|b|Das Nasenspray sollte man nicht länger als eine Woche benutzen.|Il ne faut pas utiliser le spray nasal plus d'une semaine.
+n|die Wundsalbe|pommade cicatrisante|B2|b|Auf die trockene Haut kommt eine Wundsalbe.|On applique une pommade cicatrisante sur la peau sèche.
+n|der Säureblocker|anti-acide;inhibiteur d'acidité|C1|p|Zusammen mit dem Schmerzmittel bekommt sie einen Säureblocker.|Avec l'antidouleur, elle reçoit un inhibiteur d'acidité.
+n|das Vitaminpräparat|complément vitaminique|C1|b|Im Winter nimmt er ein Vitaminpräparat.|En hiver, il prend un complément vitaminique.
+n|die Tagesdosis|dose journalière;dose quotidienne|C1|p|Die Tagesdosis darf vier Gramm nicht überschreiten.|La dose journalière ne doit pas dépasser quatre grammes.
+n|die Darreichungsform|forme galénique|C1|a|Das Medikament gibt es in verschiedenen Darreichungsformen.|Le médicament existe sous différentes formes galéniques.
+n|die Halbwertszeit|demi-vie|C1|a|Das Mittel hat eine lange Halbwertszeit.|Le produit a une longue demi-vie.
+n|die Abhängigkeit|dépendance|B2|b|Starke Schmerzmittel können zu einer Abhängigkeit führen.|Les antidouleurs puissants peuvent entraîner une dépendance.
+@sub devices
+n|der Elektrorollstuhl|fauteuil roulant électrique|C1|b|Mit dem Elektrorollstuhl kann er allein einkaufen.|Avec le fauteuil roulant électrique, il peut faire ses courses seul.
+n|die Beatmungsmaske|masque de ventilation|C1|p|Die Beatmungsmaske muss dicht auf dem Gesicht sitzen.|Le masque de ventilation doit bien adhérer au visage.
+n|der Blasenkatheter-Beutel|poche de sonde urinaire|C1|p|Der Blasenkatheter-Beutel darf nicht auf dem Boden liegen.|La poche de la sonde urinaire ne doit pas toucher le sol.
+n|das Fieberzäpfchen|suppositoire contre la fièvre|B1|b|Das Fieberzäpfchen wirkt nach etwa einer halben Stunde.|Le suppositoire contre la fièvre agit au bout d'une demi-heure environ.
+n|die Krankenliege|brancard;lit d'examen|C1|p|Der Patient wird auf der Krankenliege in den Untersuchungsraum gebracht.|Le patient est amené en salle d'examen sur le brancard.
+n|der Verbandkasten|trousse de premiers secours|B1|b|Im Auto muss immer ein Verbandkasten liegen.|Il doit toujours y avoir une trousse de premiers secours dans la voiture.
+n|die Lesebrille|lunettes de lecture|B1|b|Ohne Lesebrille kann die Großmutter den Beipackzettel nicht lesen.|Sans ses lunettes de lecture, la grand-mère ne peut pas lire la notice.
+n|die Einlage|semelle orthopédique|B2|b|Wegen seiner Plattfüße trägt er Einlagen.|À cause de ses pieds plats, il porte des semelles orthopédiques.
+n|die Bandage|bandage;orthèse|B2|b|Nach der Zerrung trägt sie eine Bandage am Knie.|Après l'élongation, elle porte une orthèse au genou.
+n|die Orthese|orthèse|C1|p|Die Orthese stabilisiert das Sprunggelenk.|L'orthèse stabilise la cheville.
+n|die Kanülenabwurfbox|collecteur d'aiguilles|C1|p|Die volle Kanülenabwurfbox wird fest verschlossen.|Le collecteur d'aiguilles plein est fermé hermétiquement.
+@sub patient_record
+n|die Patientenverfügung|directives anticipées|C1|p|In ihrer Patientenverfügung lehnt sie lebensverlängernde Maßnahmen ab.|Dans ses directives anticipées, elle refuse l'acharnement thérapeutique.
+n|der Notfallausweis|carte d'urgence médicale|C1|b|Im Notfallausweis stehen ihre Allergien.|Ses allergies figurent sur sa carte d'urgence médicale.
+n|die Anmeldung|accueil;inscription|A2|b|Bitte melden Sie sich zuerst an der Anmeldung.|Présentez-vous d'abord à l'accueil, s'il vous plaît.
+n|die Wartezeit|temps d'attente|B1|b|In der Notaufnahme beträgt die Wartezeit drei Stunden.|Aux urgences, le temps d'attente est de trois heures.
+n|die Zuzahlung|participation financière;ticket modérateur|C1|p|Für jedes Medikament leistet er eine Zuzahlung von fünf Euro.|Pour chaque médicament, il paie une participation de cinq euros.
+n|die Datenschutzerklärung|déclaration de protection des données|C1|b|Bei der Aufnahme unterschreibt der Patient die Datenschutzerklärung.|À l'admission, le patient signe la déclaration de protection des données.
+n|die Fallbesprechung|réunion de synthèse;discussion de cas|C1|p|In der Fallbesprechung entscheidet das Team über die Therapie.|Lors de la discussion de cas, l'équipe décide du traitement.
+n|die Aufnahmeuntersuchung|examen d'admission|C1|p|Die Aufnahmeuntersuchung macht der Stationsarzt.|L'examen d'admission est fait par le médecin du service.
+n|der Krankenschein|feuille de maladie;bon de soins|C1|b|Früher brauchte man für jeden Arztbesuch einen Krankenschein.|Autrefois, il fallait une feuille de maladie pour chaque consultation.
+n|der Rücktransport|rapatriement;transport retour|C1|b|Die Versicherung zahlt den Rücktransport aus dem Ausland.|L'assurance paie le rapatriement depuis l'étranger.

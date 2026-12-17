@@ -1,0 +1,112 @@
+# Lot 1 — Medizin · physiologie, symptômes et signes cliniques
+@src lot1-2026-12
+@dom medizin
+@sub physiology
+n|der Stoffwechsel|métabolisme|B2|p|Im Alter wird der Stoffwechsel langsamer.|Avec l'âge, le métabolisme ralentit.
+n|die Verdauung|digestion|B1|b|Ballaststoffe sind gut für die Verdauung.|Les fibres sont bonnes pour la digestion.
+n|die Atmung|respiration|B1|b|Die Atmung des Patienten ist flach und schnell.|La respiration du patient est superficielle et rapide.
+n|der Kreislauf|circulation;tension|B1|b|Nach dem langen Stehen machte ihr Kreislauf schlapp.|Après être restée longtemps debout, elle a eu un malaise circulatoire.
+n|die Durchblutung|irrigation sanguine;circulation sanguine|B2|p|Rauchen verschlechtert die Durchblutung der Beine.|Le tabac dégrade la circulation sanguine dans les jambes.
+n|der Herzschlag|battement de cœur;battement cardiaque|B1|b|Über den Monitor hört man den Herzschlag des Babys.|Sur le moniteur, on entend les battements de cœur du bébé.
+n|die Herzfrequenz|fréquence cardiaque|B2|p|Beim Sport steigt die Herzfrequenz deutlich an.|Pendant le sport, la fréquence cardiaque augmente nettement.
+n|die Atemfrequenz|fréquence respiratoire|B2|p|Die Atemfrequenz liegt bei zwanzig Zügen pro Minute.|La fréquence respiratoire est de vingt cycles par minute.
+n|die Körpertemperatur|température corporelle|B1|b|Die Körpertemperatur steigt abends leicht an.|La température corporelle augmente légèrement le soir.
+n|der Blutzucker|glycémie;taux de sucre dans le sang|B1|b|Vor dem Essen misst er seinen Blutzucker.|Avant le repas, il mesure sa glycémie.
+n|das Immunsystem|système immunitaire|B1|b|Nach der Chemotherapie ist das Immunsystem geschwächt.|Après la chimiothérapie, le système immunitaire est affaibli.
+n|die Abwehrkraft|défenses immunitaires|B2|b|Viel Schlaf stärkt die Abwehrkräfte.|Beaucoup de sommeil renforce les défenses immunitaires.
+n|der Wasserhaushalt|équilibre hydrique|C1|p|Die Nieren regeln den Wasserhaushalt des Körpers.|Les reins régulent l'équilibre hydrique du corps.
+n|der Reflex|réflexe|B2|p|Die Ärztin prüft mit dem Hämmerchen die Reflexe am Knie.|La médecin teste les réflexes du genou avec le petit marteau.
+n|das Gleichgewicht|équilibre|B1|b|Seit der Ohrentzündung hat er Probleme mit dem Gleichgewicht.|Depuis son otite, il a des problèmes d'équilibre.
+n|die Wundheilung|cicatrisation|B2|p|Bei Rauchern ist die Wundheilung oft verzögert.|Chez les fumeurs, la cicatrisation est souvent retardée.
+n|die Blutgerinnung|coagulation sanguine;coagulation|B2|p|Das Medikament hemmt die Blutgerinnung.|Le médicament inhibe la coagulation sanguine.
+n|der Eisprung|ovulation|B2|p|Der Eisprung findet etwa in der Mitte des Zyklus statt.|L'ovulation a lieu à peu près au milieu du cycle.
+n|die Menstruation|menstruation;règles|B1|b|Während der Menstruation hat sie starke Bauchkrämpfe.|Pendant ses règles, elle a de fortes crampes abdominales.
+n|die Wechseljahre|ménopause|B2|b|In den Wechseljahren leiden viele Frauen unter Hitzewallungen.|À la ménopause, beaucoup de femmes souffrent de bouffées de chaleur.
+n|das Wachstum|croissance|B1|b|Der Kinderarzt kontrolliert regelmäßig das Wachstum des Mädchens.|Le pédiatre contrôle régulièrement la croissance de la fillette.
+n|der Grundumsatz|métabolisme de base|C1|a|Muskeln erhöhen den Grundumsatz des Körpers.|Les muscles augmentent le métabolisme de base du corps.
+n|die Sauerstoffsättigung|saturation en oxygène|B2|p|Die Sauerstoffsättigung ist auf achtundachtzig Prozent gefallen.|La saturation en oxygène est tombée à quatre-vingt-huit pour cent.
+@sub symptoms
+n|das Symptom|symptôme|B1|b|Welche Symptome haben Sie seit gestern bemerkt?|Quels symptômes avez-vous remarqués depuis hier ?
+n|der Durchfall|diarrhée|A2|b|Das Kind hat seit zwei Tagen Durchfall.|L'enfant a la diarrhée depuis deux jours.
+n|die Verstopfung|constipation|B1|b|Viele Schmerzmittel verursachen Verstopfung.|Beaucoup d'antidouleurs provoquent une constipation.
+n|die Blähung|flatulence;ballonnement|B2|b|Nach dem Kohl hatte er starke Blähungen.|Après le chou, il avait de fortes flatulences.
+n|das Sodbrennen|brûlures d'estomac;pyrosis|B1|b|Nach fettem Essen bekomme ich Sodbrennen.|Après un repas gras, j'ai des brûlures d'estomac.
+n|der Juckreiz|démangeaison;prurit|B2|b|Die Salbe lindert den Juckreiz.|La pommade soulage les démangeaisons.
+n|der Ausschlag|éruption cutanée;éruption|B1|b|Nach dem Antibiotikum bekam sie einen roten Ausschlag.|Après l'antibiotique, elle a eu une éruption rouge.
+n|die Schwellung|gonflement;enflure|B1|b|Die Schwellung am Knöchel geht langsam zurück.|Le gonflement de la cheville diminue lentement.
+n|die Rötung|rougeur|B2|b|Rund um die Einstichstelle sieht man eine Rötung.|On voit une rougeur autour du point de ponction.
+n|der Krampf|crampe|B1|b|Beim Schwimmen bekam er plötzlich einen Krampf im Bein.|En nageant, il a soudain eu une crampe à la jambe.
+n|die Bewusstlosigkeit|perte de connaissance;inconscience|B2|p|Nach dem Sturz kam es zu einer kurzen Bewusstlosigkeit.|Après la chute, il y a eu une brève perte de connaissance.
+n|die Ohnmacht|évanouissement|B2|b|In der Hitze ist sie in Ohnmacht gefallen.|Avec la chaleur, elle s'est évanouie.
+n|das Herzrasen|tachycardie;cœur qui s'emballe|B2|b|Nachts wacht sie mit Herzrasen auf.|La nuit, elle se réveille avec le cœur qui s'emballe.
+n|das Herzstolpern|palpitations;extrasystoles|C1|p|Nach zu viel Kaffee spürt er manchmal Herzstolpern.|Après trop de café, il ressent parfois des palpitations.
+n|die Heiserkeit|enrouement|B2|b|Die Heiserkeit hält schon seit drei Wochen an.|L'enrouement dure déjà depuis trois semaines.
+n|die Halsschmerzen|mal de gorge|A2|b|Mit Halsschmerzen sollte man viel Tee trinken.|Quand on a mal à la gorge, il faut boire beaucoup de thé.
+n|die Bauchschmerzen|mal de ventre;douleurs abdominales|A2|b|Seit dem Mittagessen hat er starke Bauchschmerzen.|Depuis le déjeuner, il a de fortes douleurs abdominales.
+n|die Ohrenschmerzen|mal d'oreille;otalgie|A2|b|Das Baby weint, weil es Ohrenschmerzen hat.|Le bébé pleure parce qu'il a mal aux oreilles.
+n|die Zahnschmerzen|mal de dents|A2|b|Wegen der Zahnschmerzen konnte sie die ganze Nacht nicht schlafen.|À cause de son mal de dents, elle n'a pas pu dormir de la nuit.
+n|der Brustschmerz|douleur thoracique|B2|p|Bei akutem Brustschmerz muss sofort ein EKG geschrieben werden.|En cas de douleur thoracique aiguë, il faut faire tout de suite un ECG.
+n|die Migräne|migraine|B1|b|Bei einer Migräne braucht sie einen dunklen, ruhigen Raum.|Pendant une migraine, elle a besoin d'une pièce sombre et calme.
+n|die Schlaflosigkeit|insomnie|B2|b|Schichtarbeit führt oft zu Schlaflosigkeit.|Le travail posté entraîne souvent de l'insomnie.
+n|die Unruhe|agitation|B2|p|In der Nacht zeigt der Patient eine starke Unruhe.|Pendant la nuit, le patient présente une forte agitation.
+n|die Verwirrtheit|confusion|B2|p|Die plötzliche Verwirrtheit kann ein Zeichen für Flüssigkeitsmangel sein.|La confusion soudaine peut être le signe d'un manque d'hydratation.
+n|das Taubheitsgefühl|engourdissement;sensation d'engourdissement|B2|p|Sie hat ein Taubheitsgefühl in den Fingern der linken Hand.|Elle a une sensation d'engourdissement dans les doigts de la main gauche.
+n|das Kribbeln|fourmillements;picotements|B2|b|Das Kribbeln in den Füßen kommt vom Diabetes.|Les fourmillements dans les pieds viennent du diabète.
+n|die Lähmung|paralysie|B2|p|Nach dem Schlaganfall blieb eine Lähmung des rechten Arms.|Après l'AVC, une paralysie du bras droit est restée.
+n|das Zittern|tremblement|B1|b|Das Zittern der Hände wird bei Aufregung stärker.|Le tremblement des mains augmente avec l'émotion.
+n|die Sehstörung|trouble de la vision;trouble visuel|B2|p|Plötzliche Sehstörungen müssen sofort abgeklärt werden.|Des troubles visuels soudains doivent être examinés immédiatement.
+n|der Tinnitus|acouphène|C1|p|Seit dem Konzert hört er ein ständiges Pfeifen, einen Tinnitus.|Depuis le concert, il entend un sifflement permanent, un acouphène.
+n|der Hörverlust|perte auditive|B2|p|Der plötzliche Hörverlust auf einem Ohr ist ein Notfall.|La perte auditive soudaine d'une oreille est une urgence.
+n|die Kurzatmigkeit|essoufflement|B2|b|Schon beim Treppensteigen leidet sie unter Kurzatmigkeit.|Rien qu'en montant l'escalier, elle souffre d'essoufflement.
+n|die Hitzewallung|bouffée de chaleur|B2|b|Gegen die Hitzewallungen hilft ihr ein Ventilator am Bett.|Contre les bouffées de chaleur, un ventilateur près du lit l'aide.
+n|der Gewichtsanstieg|prise de poids|B2|p|Der rasche Gewichtsanstieg deutet auf Wassereinlagerungen hin.|La prise de poids rapide indique une rétention d'eau.
+n|der Blutverlust|perte de sang|B2|p|Durch den Unfall hatte der Mann viel Blutverlust.|À cause de l'accident, l'homme avait perdu beaucoup de sang.
+n|das Nasenbluten|saignement de nez;épistaxis|B1|b|Bei Nasenbluten soll man den Kopf nach vorne beugen.|En cas de saignement de nez, il faut pencher la tête en avant.
+n|die Gelbsucht|jaunisse|B2|b|Das Neugeborene hat eine leichte Gelbsucht.|Le nouveau-né a une légère jaunisse.
+n|die Inkontinenz|incontinence|B2|p|Nach der Prostataoperation leidet er unter Inkontinenz.|Après l'opération de la prostate, il souffre d'incontinence.
+n|der Harndrang|besoin d'uriner;envie d'uriner|B2|p|Bei einer Blasenentzündung hat man ständig Harndrang.|En cas de cystite, on a constamment envie d'uriner.
+n|die Atembeschwerden|troubles respiratoires;difficultés respiratoires|B2|b|Bei Atembeschwerden sofort den Notruf wählen.|En cas de difficultés respiratoires, appeler immédiatement les urgences.
+n|der Bluthusten|toux sanglante;hémoptysie|C1|p|Bluthusten muss bei einem Raucher genau untersucht werden.|Chez un fumeur, une toux sanglante doit être examinée de près.
+n|die Abgeschlagenheit|abattement;épuisement|C1|p|Neben dem Fieber klagt die Patientin über starke Abgeschlagenheit.|En plus de la fièvre, la patiente se plaint d'un grand abattement.
+n|der Kältereiz|stimulus froid|C1|a|Ein Kältereiz kann bei manchen Menschen Asthma auslösen.|Un stimulus froid peut déclencher de l'asthme chez certaines personnes.
+n|der Druckschmerz|douleur à la pression|C1|p|Im rechten Unterbauch besteht ein deutlicher Druckschmerz.|Il existe une nette douleur à la pression dans le bas-ventre droit.
+n|die Bewegungseinschränkung|limitation des mouvements;mobilité réduite|C1|p|Nach dem Sturz besteht eine Bewegungseinschränkung in der Schulter.|Après la chute, il existe une limitation des mouvements de l'épaule.
+n|der Muskelkater|courbatures|B1|b|Nach dem ersten Training hatte sie zwei Tage Muskelkater.|Après le premier entraînement, elle a eu des courbatures pendant deux jours.
+n|der Hexenschuss|lumbago;tour de reins|B2|b|Beim Heben der Kiste bekam er einen Hexenschuss.|En soulevant la caisse, il s'est fait un tour de reins.
+n|die Benommenheit|étourdissement;somnolence|C1|p|Das Medikament kann eine leichte Benommenheit verursachen.|Le médicament peut provoquer un léger étourdissement.
+n|der Bluterguss|hématome;bleu|B1|b|Nach dem Stoß hatte er einen großen Bluterguss am Bein.|Après le choc, il avait un gros hématome à la jambe.
+n|die Blase|ampoule;cloque|A2|b|Von den neuen Schuhen habe ich eine Blase an der Ferse.|À cause des chaussures neuves, j'ai une ampoule au talon.
+n|der Schüttelkrampf|convulsion|C1|p|Das Kind bekam bei hohem Fieber einen Schüttelkrampf.|L'enfant a eu une convulsion à cause de la forte fièvre.
+a|schwindlig|pris de vertiges;étourdi|A2|b|Wenn ich schnell aufstehe, wird mir schwindlig.|Quand je me lève trop vite, j'ai la tête qui tourne.
+a|übel|nauséeux;mal au cœur|A2|b|Im Bus wird dem Kind oft übel.|Dans le bus, l'enfant a souvent mal au cœur.
+a|heiser|enroué|B1|b|Nach dem Fußballspiel war er völlig heiser.|Après le match de football, il était complètement enroué.
+a|geschwollen|enflé;gonflé|B1|b|Ihre Beine sind abends oft geschwollen.|Le soir, ses jambes sont souvent enflées.
+a|blass|pâle|A2|b|Das Kind sieht heute sehr blass aus.|L'enfant a l'air très pâle aujourd'hui.
+a|benommen|hébété;dans le brouillard|B2|b|Nach der Narkose war er noch ganz benommen.|Après l'anesthésie, il était encore tout hébété.
+a|bewusstlos|inconscient;sans connaissance|B1|b|Der Mann lag bewusstlos auf dem Gehweg.|L'homme gisait inconscient sur le trottoir.
+a|chronisch|chronique|B2|p|Er leidet an chronischen Rückenschmerzen.|Il souffre de douleurs dorsales chroniques.
+a|akut|aigu|B2|p|Die akuten Beschwerden begannen heute Morgen.|Les troubles aigus ont commencé ce matin.
+a|stechend|lancinant;en coup de poignard|B2|b|Sie beschreibt einen stechenden Schmerz in der Brust.|Elle décrit une douleur lancinante dans la poitrine.
+a|dumpf|sourd|B2|b|Seit Tagen hat er einen dumpfen Druck im Kopf.|Depuis des jours, il a une pression sourde dans la tête.
+a|pochend|pulsatile|C1|p|Der pochende Schmerz im Finger deutet auf eine Entzündung hin.|La douleur pulsatile dans le doigt indique une inflammation.
+a|krampfartig|en forme de crampes;spasmodique|C1|p|Die Schmerzen im Bauch sind krampfartig und kommen in Wellen.|Les douleurs abdominales sont spasmodiques et viennent par vagues.
+a|ausstrahlend|irradiant|C1|p|Der Schmerz ist in den linken Arm ausstrahlend.|La douleur irradie dans le bras gauche.
+a|fiebrig|fiévreux|B2|b|Das Kind wirkt fiebrig und will nichts essen.|L'enfant a l'air fiévreux et ne veut rien manger.
+a|kurzatmig|essoufflé|B2|b|Beim Gehen wird der alte Herr schnell kurzatmig.|En marchant, le vieux monsieur est vite essoufflé.
+a|appetitlos|sans appétit|B2|b|Seit der Erkältung ist sie ganz appetitlos.|Depuis son rhume, elle n'a plus d'appétit du tout.
+a|teilnahmslos|apathique|C1|p|Der Patient wirkt heute teilnahmslos und antwortet kaum.|Le patient semble apathique aujourd'hui et répond à peine.
+v|sich übergeben|vomir|B1|b|Nach der Narkose musste sie sich mehrmals übergeben.|Après l'anesthésie, elle a vomi plusieurs fois.
+v|husten|tousser|A2|b|Er hustet seit einer Woche vor allem nachts.|Il tousse depuis une semaine, surtout la nuit.
+v|niesen|éternuer|A2|b|Bei Heuschnupfen muss sie ständig niesen.|Avec son rhume des foins, elle éternue sans arrêt.
+v|bluten|saigner|A2|b|Die Wunde am Knie blutet noch stark.|La plaie au genou saigne encore beaucoup.
+v|jucken|démanger|B1|b|Der Mückenstich am Knöchel juckt furchtbar.|La piqûre de moustique à la cheville démange terriblement.
+v|schwitzen|transpirer|A2|b|Nachts schwitzt er so stark, dass er das Hemd wechseln muss.|La nuit, il transpire tellement qu'il doit changer de chemise.
+v|zittern|trembler|B1|b|Vor Kälte zittert die alte Frau am ganzen Körper.|La vieille dame tremble de froid de tout son corps.
+v|ohnmächtig werden|s'évanouir|B1|b|Beim Anblick von Blut wird er manchmal ohnmächtig.|À la vue du sang, il s'évanouit parfois.
+v|anschwellen|enfler;gonfler|B2|b|Nach einem Bienenstich kann die Hand stark anschwellen.|Après une piqûre d'abeille, la main peut beaucoup enfler.
+v|ausstrahlen|irradier|C1|p|Strahlt der Schmerz in den Rücken aus?|Est-ce que la douleur irradie dans le dos ?
+v|schmerzen|faire mal|B1|b|Mein Rücken schmerzt nach der langen Autofahrt.|Mon dos me fait mal après le long trajet en voiture.
+v|frieren|avoir froid|A2|b|Trotz der Decke friert der Patient.|Malgré la couverture, le patient a froid.
+v|erbrechen|vomir|B2|p|Der Patient hat zweimal gallig erbrochen.|Le patient a vomi deux fois de la bile.
+v|sich verschlucken|avaler de travers|B1|b|Beim Trinken hat sich der Großvater verschluckt.|En buvant, le grand-père a avalé de travers.
+v|kollabieren|faire un malaise;s'effondrer|C1|p|Der Läufer ist kurz vor dem Ziel kollabiert.|Le coureur s'est effondré juste avant l'arrivée.

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="116" fill="#FFFFFF"/><g transform="translate(25.599999999999994 25.599999999999994) scale(0.9)"><circle cx="256" cy="256" r="225" fill="none" stroke="#022358" stroke-width="22"/>
+  <!-- arc rouge effilé (croissant) sur la gauche de l'anneau -->
+  <path d="M307 67 A196 196 0 0 0 173 434 A197.6 197.6 0 0 1 307 67 Z" fill="#D9081C"/>
+  <!-- L à empattements, son pied rejoint le P -->
+  <path d="M140 112 H230 V128 H208 V262 H262 V280 H140 V264 H164 V128 H140 Z" fill="#022358"/>
+  <!-- P : fût, empattements et panse -->
+  <path fill="#022358" fill-rule="evenodd" d="
+    M226 184 H332 C408 184 412 286 332 288 H298 V398 H322 V416 H226 V398 H252 V202 H226 Z
+    M298 204 V268 H326 C368 268 368 204 326 204 Z"/>
+  <!-- vague-flèche : liseré blanc, ruban marine, filet rouge -->
+  <path d="M104 352 C170 292 250 300 312 316 C356 328 394 314 424 288" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round"/>
+  <path d="M104 352 C170 292 250 300 312 316 C356 328 394 314 424 288" fill="none" stroke="#022358" stroke-width="15" stroke-linecap="round"/>
+  <path d="M122 372 C184 334 250 336 304 346 C334 352 360 350 386 342" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M122 372 C184 334 250 336 304 346 C334 352 360 350 386 342" fill="none" stroke="#D9081C" stroke-width="8" stroke-linecap="round"/>
+  <path d="M452 262 L404 272 L430 306 Z" fill="#022358" stroke="#022358" stroke-width="6" stroke-linejoin="round"/></g></svg>

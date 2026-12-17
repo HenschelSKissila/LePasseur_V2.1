@@ -1,0 +1,69 @@
+# Lot 1 — Pflege · hygiène, mobilisation, transferts
+@src lot1-2026-12
+@dom pflege
+@sub hygiene
+n|die Händedesinfektion|désinfection des mains|B1|p|Vor jedem Patientenkontakt ist eine Händedesinfektion Pflicht.|Avant chaque contact avec un patient, la désinfection des mains est obligatoire.
+n|die Hygiene|hygiène|B1|b|Auf der Station wird streng auf Hygiene geachtet.|Dans le service, on veille strictement à l'hygiène.
+n|der Hygieneplan|plan d'hygiène|B2|p|Im Hygieneplan steht, wie oft die Flächen gereinigt werden.|Le plan d'hygiène indique à quelle fréquence les surfaces sont nettoyées.
+n|die Hygienefachkraft|infirmier hygiéniste;infirmière hygiéniste|C1|p|Die Hygienefachkraft schult das Team zum Umgang mit Keimen.|L'infirmière hygiéniste forme l'équipe à la gestion des germes.
+n|die Schutzkleidung|tenue de protection;vêtements de protection|B1|b|Vor dem Isolierzimmer zieht die Pflegerin Schutzkleidung an.|Devant la chambre d'isolement, l'infirmière enfile une tenue de protection.
+n|der Schutzkittel|blouse de protection;surblouse|B2|p|Der Schutzkittel wird nach dem Verlassen des Zimmers entsorgt.|La surblouse est jetée après avoir quitté la chambre.
+n|die Schutzbrille|lunettes de protection|B1|b|Beim Absaugen trägt der Pfleger eine Schutzbrille.|Pendant l'aspiration, l'infirmier porte des lunettes de protection.
+n|der Einmalhandschuh|gant à usage unique|B1|p|Für die Intimpflege werden Einmalhandschuhe getragen.|Pour la toilette intime, on porte des gants à usage unique.
+n|die FFP2-Maske|masque FFP2|B1|b|Bei Tuberkulose ist eine FFP2-Maske vorgeschrieben.|En cas de tuberculose, le masque FFP2 est obligatoire.
+n|die Flächendesinfektion|désinfection des surfaces|B2|p|Nach der Entlassung erfolgt eine Flächendesinfektion des Zimmers.|Après la sortie, on procède à la désinfection des surfaces de la chambre.
+n|die Sterilisation|stérilisation|C1|p|Die Instrumente werden nach Gebrauch zur Sterilisation gebracht.|Après usage, les instruments sont apportés à la stérilisation.
+n|die Isolierung|isolement|B2|p|Wegen des Keims bleibt die Isolierung bis zum negativen Abstrich bestehen.|À cause du germe, l'isolement est maintenu jusqu'à un prélèvement négatif.
+n|das Isolierzimmer|chambre d'isolement|B2|p|Vor dem Isolierzimmer steht ein Wagen mit Schutzkleidung.|Devant la chambre d'isolement, il y a un chariot avec des tenues de protection.
+n|der Keim|germe|B2|b|Durch die Hände werden die meisten Keime übertragen.|La plupart des germes sont transmis par les mains.
+n|die Kontamination|contamination|C1|p|Um eine Kontamination zu vermeiden, wird steril gearbeitet.|Pour éviter une contamination, on travaille de manière stérile.
+n|der Abwurfbehälter|collecteur pour objets piquants;conteneur à aiguilles|C1|p|Benutzte Kanülen kommen sofort in den Abwurfbehälter.|Les aiguilles usagées vont immédiatement dans le collecteur.
+n|die Nadelstichverletzung|piqûre accidentelle;accident d'exposition au sang|C1|p|Eine Nadelstichverletzung muss sofort dem Betriebsarzt gemeldet werden.|Une piqûre accidentelle doit être signalée immédiatement au médecin du travail.
+n|der Hautschutz|protection de la peau|B2|p|Regelmäßiger Hautschutz verhindert rissige Hände beim Personal.|Une protection régulière de la peau évite les mains gercées chez le personnel.
+n|die Wäschesammlung|ramassage du linge;collecte du linge|C1|p|Infektiöse Wäsche kommt getrennt in die Wäschesammlung.|Le linge infectieux est mis à part pour la collecte du linge.
+a|steril|stérile|B2|p|Für den Katheter wird ein steriles Set geöffnet.|Pour la sonde, on ouvre un set stérile.
+a|keimfrei|exempt de germes;stérile|C1|p|Das Wasser für die Inhalation muss keimfrei sein.|L'eau pour l'inhalation doit être exempte de germes.
+a|unsteril|non stérile|C1|p|Die Handschuhe sind unsteril und nur für den Eigenschutz.|Les gants sont non stériles et servent seulement à se protéger soi-même.
+a|hygienisch|hygiénique|B1|b|Die Haare werden aus hygienischen Gründen zusammengebunden.|Les cheveux sont attachés pour des raisons d'hygiène.
+v|desinfizieren|désinfecter|B1|p|Vor der Injektion wird die Haut desinfiziert.|Avant l'injection, la peau est désinfectée.
+v|sterilisieren|stériliser|C1|p|Die Scheren werden nach dem Verbandwechsel sterilisiert.|Les ciseaux sont stérilisés après le changement de pansement.
+v|entsorgen|éliminer;jeter|B1|b|Benutzte Verbände werden im gelben Sack entsorgt.|Les pansements usagés sont jetés dans le sac jaune.
+v|anziehen|mettre;enfiler|A2|b|Vor dem Zimmer zieht er Kittel und Handschuhe an.|Devant la chambre, il enfile une blouse et des gants.
+@sub mobilisation
+n|der Transfer|transfert|B2|p|Der Transfer vom Bett in den Rollstuhl klappt heute gut.|Le transfert du lit au fauteuil roulant se passe bien aujourd'hui.
+n|die Bettruhe|repos au lit;alitement|B1|b|Nach der Operation hat er zwei Tage strenge Bettruhe.|Après l'opération, il doit rester strictement au lit pendant deux jours.
+n|die Bettlägerigkeit|alitement|C1|p|Lange Bettlägerigkeit führt zum Abbau der Muskeln.|Un alitement prolongé entraîne une fonte musculaire.
+n|die Frühmobilisation|mobilisation précoce|C1|p|Die Frühmobilisation beginnt schon am Tag nach der Operation.|La mobilisation précoce commence dès le lendemain de l'opération.
+n|die Gehübung|exercice de marche|B2|p|Zweimal täglich macht die Patientin Gehübungen auf dem Flur.|Deux fois par jour, la patiente fait des exercices de marche dans le couloir.
+n|der Gehwagen|déambulateur|B2|b|Am Gehwagen schafft er schon zehn Meter.|Avec le déambulateur, il fait déjà dix mètres.
+n|das Rutschbrett|planche de transfert|C1|p|Mit dem Rutschbrett gelingt der Transfer ohne Heben.|Avec la planche de transfert, le transfert se fait sans soulever.
+n|der Patientenlifter|lève-personne;lève-malade|C1|p|Den schweren Patienten bewegen wir nur mit dem Patientenlifter.|Le patient lourd n'est déplacé qu'avec le lève-personne.
+n|die Seitenlage|position latérale;décubitus latéral|B2|p|Zur Entlastung wird der Patient in die Seitenlage gebracht.|Pour le soulager, le patient est mis en position latérale.
+n|die Rückenlage|position dorsale;décubitus dorsal|B2|p|Säuglinge sollen in Rückenlage schlafen.|Les nourrissons doivent dormir sur le dos.
+n|die Bauchlage|position ventrale;décubitus ventral|B2|p|Bei schwerem Lungenversagen hilft manchmal die Bauchlage.|En cas de défaillance pulmonaire grave, la position ventrale aide parfois.
+n|die Oberkörperhochlagerung|position demi-assise;surélévation du buste|C1|p|Bei Atemnot hilft eine Oberkörperhochlagerung.|En cas d'essoufflement, la surélévation du buste aide.
+n|die Mikrolagerung|micro-positionnement|C1|a|Durch Mikrolagerung wird der Druck auf die Haut verringert.|Le micro-positionnement réduit la pression sur la peau.
+n|das Lagerungskissen|coussin de positionnement|B2|p|Ein Lagerungskissen zwischen den Knien verhindert Druckstellen.|Un coussin de positionnement entre les genoux évite les points de pression.
+n|der Lagerungsplan|plan de positionnement;plan de retournement|C1|p|Laut Lagerungsplan wird der Patient alle zwei Stunden umgelagert.|Selon le plan de positionnement, le patient est repositionné toutes les deux heures.
+n|der Sturz|chute|B1|b|Nach dem Sturz in der Nacht wird die Patientin genau beobachtet.|Après la chute de la nuit, la patiente est étroitement surveillée.
+n|das Sturzrisiko|risque de chute|B2|p|Wegen der Schlaftabletten ist das Sturzrisiko erhöht.|À cause des somnifères, le risque de chute est accru.
+n|die Hüftschutzhose|culotte de protection de hanche|C1|p|Die Hüftschutzhose schützt bei einem Sturz vor einem Bruch.|La culotte de protection de hanche protège d'une fracture en cas de chute.
+n|die Bettkante|bord du lit|B2|b|Zuerst setzt sich die Patientin an die Bettkante.|D'abord, la patiente s'assoit au bord du lit.
+n|der Haltegriff|poignée de maintien;barre d'appui|B2|b|Im Bad hilft ein Haltegriff beim Aufstehen.|Dans la salle de bains, une barre d'appui aide à se relever.
+n|die Bewegungsfähigkeit|capacité de mouvement;mobilité|C1|p|Die Bewegungsfähigkeit im rechten Arm ist eingeschränkt.|La mobilité du bras droit est limitée.
+n|die Mobilität|mobilité|B2|p|Ziel der Pflege ist es, die Mobilität zu erhalten.|L'objectif des soins est de préserver la mobilité.
+n|die Bewegungsübung|exercice de mobilisation|B2|p|Die Physiotherapeutin zeigt einfache Bewegungsübungen für das Bett.|La kinésithérapeute montre des exercices simples à faire au lit.
+n|der Spitzfuß|pied équin|C1|a|Ohne Lagerung kann sich bei Bettlägerigen ein Spitzfuß entwickeln.|Sans positionnement, un pied équin peut se développer chez les personnes alitées.
+a|bettlägerig|alité|B2|p|Der Bewohner ist seit Monaten bettlägerig.|Le résident est alité depuis des mois.
+a|gehfähig|capable de marcher|C1|p|Mit Hilfe ist die Patientin wieder gehfähig.|Avec de l'aide, la patiente peut de nouveau marcher.
+a|sturzgefährdet|à risque de chute|C1|p|Sturzgefährdete Bewohner bekommen eine Klingel in Reichweite.|Les résidents à risque de chute reçoivent une sonnette à portée de main.
+a|selbstständig|autonome|B1|b|Er kann sich wieder selbstständig waschen.|Il peut de nouveau se laver de manière autonome.
+v|mobilisieren|mobiliser|B2|p|Am ersten Tag nach der Operation wird der Patient mobilisiert.|Le premier jour après l'opération, le patient est mobilisé.
+v|lagern|installer;positionner|B2|p|Die Pflegekraft lagert das gelähmte Bein auf einem Kissen.|L'infirmière installe la jambe paralysée sur un coussin.
+v|umlagern|repositionner;changer de position|C1|p|Der Patient wird nachts alle drei Stunden umgelagert.|La nuit, le patient est repositionné toutes les trois heures.
+v|stützen|soutenir|B1|b|Die Pflegerin stützt die alte Dame beim Gehen.|L'infirmière soutient la vieille dame pendant la marche.
+v|aufsetzen|asseoir;mettre en position assise|B2|p|Zum Essen wird der Patient im Bett aufgesetzt.|Pour manger, le patient est assis dans son lit.
+v|hochziehen|remonter;tirer vers le haut|B2|b|Wir müssen den Patienten zu zweit im Bett hochziehen.|Nous devons remonter le patient dans le lit à deux.
+v|stürzen|tomber;faire une chute|B1|b|Die Bewohnerin ist auf dem Weg zur Toilette gestürzt.|La résidente est tombée en allant aux toilettes.
+v|heben|soulever|A2|b|Schwere Patienten soll man nicht allein heben.|Il ne faut pas soulever seul des patients lourds.
+v|begleiten|accompagner|B1|b|Ich begleite Sie zur Röntgenabteilung.|Je vous accompagne au service de radiologie.

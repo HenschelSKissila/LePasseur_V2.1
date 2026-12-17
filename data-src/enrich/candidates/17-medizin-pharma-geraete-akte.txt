@@ -1,0 +1,116 @@
+# Lot 1 — Medizin · pharmacologie, dispositifs médicaux, dossier patient et communication clinique
+@src lot1-2026-12
+@dom medizin
+@sub pharmacology
+n|das Medikament|médicament|A2|b|Nehmen Sie das Medikament bitte nach dem Essen.|Prenez le médicament après le repas, s'il vous plaît.
+n|das Arzneimittel|médicament|B2|p|Arzneimittel müssen außer Reichweite von Kindern aufbewahrt werden.|Les médicaments doivent être conservés hors de portée des enfants.
+n|der Wirkstoff|principe actif;substance active|B2|p|Beide Tabletten enthalten denselben Wirkstoff.|Les deux comprimés contiennent le même principe actif.
+n|die Nebenwirkung|effet secondaire;effet indésirable|B1|b|Müdigkeit ist eine häufige Nebenwirkung des Medikaments.|La fatigue est un effet secondaire fréquent du médicament.
+n|die Wechselwirkung|interaction médicamenteuse;interaction|C1|p|Der Apotheker prüft mögliche Wechselwirkungen zwischen den Medikamenten.|Le pharmacien vérifie les interactions possibles entre les médicaments.
+n|die Dosierung|posologie;dosage|B2|p|Die Dosierung richtet sich nach dem Körpergewicht.|La posologie dépend du poids corporel.
+n|die Dosis|dose|B2|p|Die Ärztin hat die Dosis halbiert.|La médecin a réduit la dose de moitié.
+n|die Überdosis|surdose;overdose|B2|b|Er wurde nach einer Überdosis Schlaftabletten eingeliefert.|Il a été hospitalisé après une surdose de somnifères.
+n|die Unverträglichkeit|intolérance|C1|p|Wegen einer Unverträglichkeit wurde das Medikament abgesetzt.|À cause d'une intolérance, le médicament a été arrêté.
+n|die Gegenanzeige|contre-indication|C1|p|Eine Schwangerschaft ist eine Gegenanzeige für dieses Mittel.|La grossesse est une contre-indication à ce produit.
+n|das Rezept|ordonnance|A2|b|Für das Antibiotikum brauchen Sie ein Rezept.|Pour l'antibiotique, il vous faut une ordonnance.
+n|die Apotheke|pharmacie|A1|b|Die Apotheke am Bahnhof hat heute Notdienst.|La pharmacie de la gare est de garde aujourd'hui.
+n|der Apotheker|pharmacien|A2|b|Der Apotheker erklärt, wie man das Spray benutzt.|Le pharmacien explique comment utiliser le spray.
+n|das Schmerzmittel|antidouleur;analgésique|A2|b|Nach der Zahnbehandlung nahm sie ein Schmerzmittel.|Après les soins dentaires, elle a pris un antidouleur.
+n|die Schlaftablette|somnifère|B1|b|Schlaftabletten sollte man nicht lange einnehmen.|Il ne faut pas prendre de somnifères longtemps.
+n|das Beruhigungsmittel|calmant;tranquillisant|B2|b|Vor der Untersuchung bekam der Patient ein Beruhigungsmittel.|Avant l'examen, le patient a reçu un calmant.
+n|der Blutverdünner|anticoagulant;fluidifiant sanguin|B2|b|Wegen des Blutverdünners bekommt er schnell blaue Flecken.|À cause de l'anticoagulant, il a vite des bleus.
+n|das Insulin|insuline|B2|p|Vor jeder Mahlzeit spritzt sie Insulin.|Avant chaque repas, elle s'injecte de l'insuline.
+n|das Kortison|cortisone|B2|p|Die Kortisonsalbe darf nur kurz angewendet werden.|La pommade à la cortisone ne doit être utilisée que peu de temps.
+n|das Hustenmittel|médicament contre la toux;antitussif|B1|b|Das Hustenmittel macht ein bisschen müde.|Le médicament contre la toux fatigue un peu.
+n|der Hustensaft|sirop contre la toux|B1|b|Der Kinderarzt verschreibt einen Hustensaft.|Le pédiatre prescrit un sirop contre la toux.
+n|die Kapsel|gélule;capsule|B1|b|Die Kapsel wird unzerkaut mit Wasser geschluckt.|La gélule s'avale sans la croquer avec de l'eau.
+n|die Brausetablette|comprimé effervescent|B1|b|Die Brausetablette löst man in einem Glas Wasser auf.|On dissout le comprimé effervescent dans un verre d'eau.
+n|der Tropfen|goutte|A2|b|Geben Sie dreimal täglich zehn Tropfen in etwas Wasser.|Donnez dix gouttes dans un peu d'eau trois fois par jour.
+n|das Schmerzpflaster|patch antidouleur|C1|p|Das Schmerzpflaster klebt auf ihrem Oberarm.|Le patch antidouleur est collé sur le haut de son bras.
+n|das Generikum|médicament générique;générique|C1|p|Die Apotheke gibt ein günstigeres Generikum heraus.|La pharmacie délivre un générique moins cher.
+n|die Packungsbeilage|notice;notice d'utilisation|B2|b|Lesen Sie vor der Einnahme die Packungsbeilage.|Lisez la notice avant de prendre le médicament.
+n|die Einnahme|prise|B2|p|Die Einnahme erfolgt morgens auf nüchternen Magen.|La prise se fait le matin à jeun.
+n|der Medikamentenplan|plan de médication;plan de traitement|B2|p|Auf dem Medikamentenplan stehen alle Tabletten mit Uhrzeit.|Le plan de médication indique tous les comprimés avec l'heure.
+n|die Wirkung|effet|B1|b|Die Wirkung setzt nach etwa einer halben Stunde ein.|L'effet se fait sentir au bout d'une demi-heure environ.
+n|das Placebo|placebo|C1|p|Die Hälfte der Teilnehmer bekam nur ein Placebo.|La moitié des participants n'a reçu qu'un placebo.
+n|die Chemotherapie|chimiothérapie|C1|p|Während der Chemotherapie fallen ihr die Haare aus.|Pendant la chimiothérapie, elle perd ses cheveux.
+n|das Betäubungsmittel|stupéfiant|C1|p|Morphium gehört zu den Betäubungsmitteln und wird im Tresor aufbewahrt.|La morphine fait partie des stupéfiants et est conservée dans le coffre-fort.
+n|das Morphium|morphine|C1|p|Gegen die starken Schmerzen bekommt sie Morphium.|Contre les fortes douleurs, elle reçoit de la morphine.
+n|das Paracetamol|paracétamol|B1|b|Bei Fieber gibt man dem Kind Paracetamol.|En cas de fièvre, on donne du paracétamol à l'enfant.
+n|das Ibuprofen|ibuprofène|B1|b|Gegen die Rückenschmerzen nimmt er Ibuprofen.|Contre le mal de dos, il prend de l'ibuprofène.
+n|das Penicillin|pénicilline|C1|p|Gegen Penicillin ist der Patient allergisch.|Le patient est allergique à la pénicilline.
+a|rezeptpflichtig|soumis à ordonnance|C1|p|Dieses starke Schlafmittel ist in Deutschland rezeptpflichtig.|Ce somnifère puissant est soumis à ordonnance en Allemagne.
+a|verschreibungspflichtig|délivré uniquement sur ordonnance|C1|p|Antibiotika sind in Deutschland verschreibungspflichtig.|En Allemagne, les antibiotiques ne sont délivrés que sur ordonnance.
+a|rezeptfrei|sans ordonnance;en vente libre|B2|b|Leichte Kopfschmerztabletten bekommt man in der Apotheke rezeptfrei.|En pharmacie, les comprimés légers contre le mal de tête s'achètent sans ordonnance.
+a|wirksam|efficace|B2|b|Die Impfung ist sehr wirksam.|Le vaccin est très efficace.
+v|einnehmen|prendre|B1|b|Wie oft am Tag soll ich die Tabletten einnehmen?|Combien de fois par jour dois-je prendre les comprimés ?
+v|verschreiben|prescrire|B1|b|Die Ärztin verschreibt ihm ein Antibiotikum.|La médecin lui prescrit un antibiotique.
+v|absetzen|arrêter;interrompre|C1|p|Das Medikament darf nicht plötzlich abgesetzt werden.|Le médicament ne doit pas être arrêté brusquement.
+v|dosieren|doser|C1|p|Bei Kindern wird das Medikament nach Gewicht dosiert.|Chez les enfants, le médicament est dosé selon le poids.
+v|wirken|agir;faire effet|B1|b|Das Schmerzmittel wirkt leider nicht.|Malheureusement, l'antidouleur ne fait pas effet.
+v|lindern|soulager;atténuer|B2|b|Kühle Umschläge lindern den Schmerz.|Les compresses froides soulagent la douleur.
+@sub devices
+n|der Herzschrittmacher-Ausweis|carte de porteur de pacemaker|C1|p|Am Flughafen zeigt er seinen Herzschrittmacher-Ausweis.|À l'aéroport, il montre sa carte de porteur de pacemaker.
+n|das Pulsoximeter|oxymètre de pouls;saturomètre|C1|p|Das Pulsoximeter zeigt eine Sättigung von fünfundneunzig Prozent.|L'oxymètre de pouls indique une saturation de quatre-vingt-quinze pour cent.
+n|das Blutzuckermessgerät|lecteur de glycémie|B2|p|Das Blutzuckermessgerät braucht nur einen kleinen Tropfen Blut.|Le lecteur de glycémie n'a besoin que d'une petite goutte de sang.
+n|die Lanzette|lancette|C1|p|Mit der Lanzette sticht man in die Fingerkuppe.|On pique le bout du doigt avec la lancette.
+n|das Hörgerät|appareil auditif|B1|b|Ohne sein Hörgerät versteht der Großvater fast nichts.|Sans son appareil auditif, le grand-père ne comprend presque rien.
+n|die Zahnspange|appareil dentaire;appareil orthodontique|B1|b|Die Tochter muss zwei Jahre eine Zahnspange tragen.|La fille doit porter un appareil dentaire pendant deux ans.
+n|die Zahnprothese|prothèse dentaire;dentier|B2|b|Abends legt die alte Dame ihre Zahnprothese in ein Glas.|Le soir, la vieille dame met son dentier dans un verre.
+n|der Rollator|déambulateur à roues;rollator|B2|b|Mit dem Rollator geht die Patientin allein über den Flur.|Avec le déambulateur, la patiente traverse seule le couloir.
+n|der Gehstock|canne|B1|b|Seit der Hüftoperation geht er am Gehstock.|Depuis son opération de la hanche, il marche avec une canne.
+n|das Inhaliergerät|inhalateur;nébuliseur|C1|p|Das Inhaliergerät wird nach jedem Gebrauch gereinigt.|Le nébuliseur est nettoyé après chaque utilisation.
+n|die Blutdruckmanschette|brassard de tensiomètre|C1|p|Die Blutdruckmanschette wird am Oberarm angelegt.|Le brassard du tensiomètre est placé sur le haut du bras.
+n|das Implantat|implant|C1|p|Das Zahnimplantat wächst in den Kieferknochen ein.|L'implant dentaire s'intègre dans l'os de la mâchoire.
+n|die Ernährungspumpe|pompe de nutrition entérale|C1|p|Die Sondennahrung läuft über eine Ernährungspumpe.|L'alimentation par sonde passe par une pompe de nutrition entérale.
+n|das Absauggerät|aspirateur de mucosités;appareil d'aspiration|C1|p|Das Absauggerät steht immer bereit neben dem Bett.|L'appareil d'aspiration est toujours prêt à côté du lit.
+n|der Port|chambre implantable;port-à-cath|C1|a|Die Chemotherapie läuft über einen Port unter dem Schlüsselbein.|La chimiothérapie passe par une chambre implantable sous la clavicule.
+n|das Einmalprodukt|produit à usage unique|C1|p|Spritzen und Kanülen sind Einmalprodukte.|Les seringues et les aiguilles sont des produits à usage unique.
+n|der Herzmonitor|moniteur cardiaque|C1|p|Am Herzmonitor sieht man jeden Herzschlag.|Sur le moniteur cardiaque, on voit chaque battement.
+n|das Notfallarmband|bracelet d'urgence;bracelet médical|C1|b|Auf ihrem Notfallarmband steht, dass sie Diabetikerin ist.|Sur son bracelet médical, il est indiqué qu'elle est diabétique.
+n|der Hausnotruf|téléassistance;système d'alarme à domicile|C1|b|Über den Hausnotruf kann die alte Dame jederzeit Hilfe holen.|Grâce à la téléassistance, la vieille dame peut appeler à l'aide à tout moment.
+n|das Pflegebett|lit médicalisé|B2|b|Für zu Hause bekommt er ein elektrisches Pflegebett.|Pour la maison, il reçoit un lit médicalisé électrique.
+@sub patient_record
+n|der Patient|patient|A2|b|Der Patient in Zimmer vier hat starke Schmerzen.|Le patient de la chambre quatre a de fortes douleurs.
+n|die Krankenakte|dossier médical|B2|p|Alle Befunde werden in der Krankenakte gesammelt.|Tous les résultats sont rassemblés dans le dossier médical.
+n|die Patientenakte|dossier patient|B2|p|Die elektronische Patientenakte soll den Austausch erleichtern.|Le dossier patient électronique doit faciliter les échanges.
+n|die Krankmeldung|arrêt maladie;certificat d'arrêt de travail|B1|b|Die Krankmeldung muss am dritten Tag beim Arbeitgeber sein.|L'arrêt maladie doit parvenir à l'employeur le troisième jour.
+n|die Arbeitsunfähigkeitsbescheinigung|certificat d'arrêt de travail|C1|p|Der Arzt stellt eine Arbeitsunfähigkeitsbescheinigung für eine Woche aus.|Le médecin établit un certificat d'arrêt de travail d'une semaine.
+n|die Krankschreibung|arrêt de travail;arrêt maladie|B2|b|Die Krankschreibung gilt bis Freitag.|L'arrêt de travail est valable jusqu'à vendredi.
+n|die Versichertenkarte|carte d'assuré|B1|b|Bitte geben Sie am Empfang Ihre Versichertenkarte ab.|Donnez votre carte d'assuré à l'accueil, s'il vous plaît.
+n|der Termin|rendez-vous|A1|b|Der nächste freie Termin beim Hautarzt ist in vier Wochen.|Le prochain rendez-vous libre chez le dermatologue est dans quatre semaines.
+n|die Sprechstunde|consultation;heures de consultation|B1|b|Die Sprechstunde beginnt um acht Uhr.|Les consultations commencent à huit heures.
+n|das Wartezimmer|salle d'attente|A2|b|Im Wartezimmer sitzen schon zehn Patienten.|Dix patients sont déjà assis dans la salle d'attente.
+n|die Visite|visite médicale;tournée des médecins|B2|p|Bei der Visite bespricht das Team jeden Patienten.|Lors de la visite, l'équipe discute de chaque patient.
+n|die Chefarztvisite|visite du médecin-chef|C1|p|Am Mittwoch ist Chefarztvisite auf der Station.|Le mercredi, c'est la visite du médecin-chef dans le service.
+n|die Aufklärung|information du patient|C1|p|Vor jeder Operation ist eine schriftliche Aufklärung nötig.|Avant chaque opération, une information écrite du patient est nécessaire.
+n|der Aufklärungsbogen|formulaire d'information et de consentement|C1|p|Die Patientin unterschreibt den Aufklärungsbogen für die Narkose.|La patiente signe le formulaire d'information pour l'anesthésie.
+n|die Entlassung|sortie;sortie d'hôpital|B2|p|Die Entlassung ist für Donnerstag geplant.|La sortie est prévue pour jeudi.
+n|der Entlassungsbrief|lettre de sortie|C1|p|Der Entlassungsbrief geht an den Hausarzt.|La lettre de sortie est envoyée au médecin traitant.
+n|die Einweisung|hospitalisation;admission|B2|p|Der Hausarzt schreibt eine Einweisung ins Krankenhaus.|Le médecin traitant rédige une demande d'hospitalisation.
+n|die Verlegung|transfert|B2|p|Die Verlegung auf die Normalstation erfolgt morgen.|Le transfert en service de médecine classique a lieu demain.
+n|der Behandlungsplan|plan de traitement|B2|p|Der Behandlungsplan wird mit der Patientin besprochen.|Le plan de traitement est discuté avec la patiente.
+n|die Vorerkrankung|antécédent médical;maladie préexistante|C1|p|Haben Sie Vorerkrankungen wie Diabetes oder Asthma?|Avez-vous des antécédents comme le diabète ou l'asthme ?
+n|die Krankengeschichte|antécédents médicaux;histoire de la maladie|B2|p|Die Ärztin fragt nach der Krankengeschichte der Familie.|La médecin pose des questions sur les antécédents médicaux de la famille.
+n|die ärztliche Schweigepflicht|secret médical|C1|p|Die ärztliche Schweigepflicht gilt auch gegenüber dem Arbeitgeber.|Le secret médical s'applique aussi vis-à-vis de l'employeur.
+n|die Zweitmeinung|second avis|C1|b|Vor der großen Operation holt er eine Zweitmeinung ein.|Avant la grosse opération, il demande un second avis.
+n|der Hausarzt|médecin traitant;médecin généraliste|A2|b|Mit Fieber geht man zuerst zum Hausarzt.|Avec de la fièvre, on va d'abord chez le médecin traitant.
+n|die Hausärztin|médecin traitante;médecin généraliste|A2|b|Die Hausärztin kennt die Familie seit Jahren.|La médecin traitante connaît la famille depuis des années.
+n|die Arztpraxis|cabinet médical|A2|b|Die Arztpraxis ist mittwochs nachmittags geschlossen.|Le cabinet médical est fermé le mercredi après-midi.
+n|das Krankenhaus|hôpital|A1|b|Nach dem Unfall musste er ins Krankenhaus.|Après l'accident, il a dû aller à l'hôpital.
+n|die Klinik|clinique;hôpital|B1|b|Die Klinik hat eine eigene Abteilung für Kinder.|La clinique a son propre service pour enfants.
+n|die Reha|rééducation;cure de rééducation|B1|b|Nach der Knieoperation macht sie drei Wochen Reha.|Après l'opération du genou, elle fait trois semaines de rééducation.
+n|die Rehabilitation|rééducation;réadaptation|C1|p|Die Rehabilitation nach dem Schlaganfall dauert Monate.|La rééducation après l'AVC dure des mois.
+n|die Krankenversicherung|assurance maladie|B1|b|Die Krankenversicherung übernimmt die Kosten der Behandlung.|L'assurance maladie prend en charge les frais du traitement.
+n|der Behandlungsfehler|erreur médicale|C1|p|Die Familie vermutet einen Behandlungsfehler.|La famille soupçonne une erreur médicale.
+n|die Diagnoseverschlüsselung|codage des diagnostics|C1|a|Für die Abrechnung ist eine genaue Diagnoseverschlüsselung nötig.|Pour la facturation, un codage précis des diagnostics est nécessaire.
+n|der Befundbericht|compte rendu;rapport d'examen|C1|p|Der Befundbericht des Radiologen kommt per Fax.|Le compte rendu du radiologue arrive par fax.
+v|einweisen|hospitaliser;adresser à l'hôpital|C1|p|Der Hausarzt will sie sofort ins Krankenhaus einweisen.|Le médecin traitant veut la faire hospitaliser immédiatement.
+v|entlassen|faire sortir;laisser sortir|B2|p|Der Patient kann morgen entlassen werden.|Le patient pourra sortir demain.
+v|verlegen|transférer|B2|p|Die Patientin wird auf die Intensivstation verlegt.|La patiente est transférée en soins intensifs.
+v|überweisen|adresser;envoyer chez un spécialiste|B1|b|Der Hausarzt überweist ihn zum Kardiologen.|Le médecin traitant l'adresse au cardiologue.
+v|aufklären|informer|C1|p|Vor der Operation wird der Patient über die Risiken aufgeklärt.|Avant l'opération, le patient est informé des risques.
+v|krankschreiben|mettre en arrêt maladie|B1|b|Kann die Ärztin ihn für eine Woche krankschreiben?|La médecin peut-elle le mettre en arrêt maladie pour une semaine ?
+v|behandeln|soigner;traiter|B1|b|Die Wunde muss sofort behandelt werden.|La plaie doit être soignée immédiatement.
+v|heilen|guérir|B1|b|Der Bruch ist gut geheilt.|La fracture a bien guéri.
+v|sich erholen|se rétablir;se remettre|B1|b|Nach der Operation braucht sie Zeit, um sich zu erholen.|Après l'opération, elle a besoin de temps pour se rétablir.

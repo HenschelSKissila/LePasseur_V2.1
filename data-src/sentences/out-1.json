@@ -1,0 +1,962 @@
+[
+ {
+  "key": "w9",
+  "status": "new",
+  "de": "Alle Kinder spielen im Garten.",
+  "fr": "Tous les enfants jouent dans le jardin."
+ },
+ {
+  "key": "w18",
+  "status": "keep",
+  "de": "Der Unterricht fängt gleich an.",
+  "fr": "Le cours commence tout de suite."
+ },
+ {
+  "key": "w39",
+  "status": "keep",
+  "de": "Ein Pfund Äpfel, bitte!",
+  "fr": "Une livre de pommes, s'il vous plaît !"
+ },
+ {
+  "key": "w40",
+  "status": "new",
+  "de": "Nach dem Sport habe ich großen Appetit.",
+  "fr": "Après le sport, j'ai un gros appétit."
+ },
+ {
+  "key": "w46",
+  "status": "new",
+  "de": "Ich bin krank und gehe heute zum Arzt.",
+  "fr": "Je suis malade et je vais chez le médecin aujourd'hui."
+ },
+ {
+  "key": "w65",
+  "status": "new",
+  "de": "Du siehst heute sehr müde aus.",
+  "fr": "Tu as l'air très fatigué aujourd'hui."
+ },
+ {
+  "key": "w103",
+  "status": "new",
+  "de": "Das ist mein bester Freund.",
+  "fr": "C'est mon meilleur ami."
+ },
+ {
+  "key": "w121",
+  "status": "new",
+  "de": "Ich kaufe meiner Mutter rote Blumen.",
+  "fr": "J'achète des fleurs rouges à ma mère."
+ },
+ {
+  "key": "w132",
+  "status": "keep",
+  "de": "Gute Bücher sind oft sehr teuer.",
+  "fr": "Les bons livres sont souvent très chers."
+ },
+ {
+  "key": "w150",
+  "status": "keep",
+  "de": "Ist das dein Auto?",
+  "fr": "Est-ce ta voiture ?"
+ },
+ {
+  "key": "w152",
+  "status": "new",
+  "de": "Der Mann, die Frau und das Kind warten.",
+  "fr": "L'homme, la femme et l'enfant attendent."
+ },
+ {
+  "key": "w154",
+  "status": "keep",
+  "de": "Ich nehme lieber diesen Kuchen.",
+  "fr": "Je préfère prendre ce gâteau."
+ },
+ {
+  "key": "w155",
+  "status": "new",
+  "de": "Ich helfe dir gern bei den Hausaufgaben.",
+  "fr": "Je t'aide volontiers pour les devoirs."
+ },
+ {
+  "key": "w176",
+  "status": "keep",
+  "de": "Ich nehme ein Bier.",
+  "fr": "Je prends une bière."
+ },
+ {
+  "key": "w200",
+  "status": "new",
+  "de": "Es ist schon spät, ich gehe nach Hause.",
+  "fr": "Il est déjà tard, je rentre à la maison."
+ },
+ {
+  "key": "w256",
+  "status": "new",
+  "de": "Die neue Wohnung gefällt mir sehr gut.",
+  "fr": "Le nouvel appartement me plaît beaucoup."
+ },
+ {
+  "key": "w291",
+  "status": "keep",
+  "de": "Viele Grüße an Ihre Frau.",
+  "fr": "Bien des salutations à votre épouse."
+ },
+ {
+  "key": "w340",
+  "status": "keep",
+  "de": "Blumen kannst du in jedem Bahnhof kaufen.",
+  "fr": "Tu peux acheter des fleurs dans chaque gare."
+ },
+ {
+  "key": "w352",
+  "status": "keep",
+  "de": "Es gibt keine Eintrittskarten mehr.",
+  "fr": "Il n'y a plus de billets d'entrée."
+ },
+ {
+  "key": "w367",
+  "status": "keep",
+  "de": "Ich kann Deutsch und Russisch.",
+  "fr": "Je sais parler allemand et russe."
+ },
+ {
+  "key": "w401",
+  "status": "keep",
+  "de": "Morgen ist der letzte Kurstag.",
+  "fr": "Demain est le dernier jour de cours."
+ },
+ {
+  "key": "w404",
+  "status": "keep",
+  "de": "Liebe Susanne, lieber Hans,",
+  "fr": "Chère Susanne, cher Hans,"
+ },
+ {
+  "key": "w411",
+  "status": "new",
+  "de": "Der Lkw liefert die Möbel heute Nachmittag.",
+  "fr": "Le camion livre les meubles cet après-midi."
+ },
+ {
+  "key": "w422",
+  "status": "new",
+  "de": "Meine Schwester wohnt in Berlin.",
+  "fr": "Ma sœur habite à Berlin."
+ },
+ {
+  "key": "w436",
+  "status": "keep",
+  "de": "Magst du Kaffee oder Tee?",
+  "fr": "Aimes-tu le café ou le thé ?"
+ },
+ {
+  "key": "w442",
+  "status": "keep",
+  "de": "Ich muss jeden Tag von 8 Uhr bis 18 Uhr arbeiten.",
+  "fr": "Je dois travailler tous les jours de 8h à 18h."
+ },
+ {
+  "key": "w542",
+  "status": "keep",
+  "de": "Das ist sein Auto.",
+  "fr": "C'est sa voiture."
+ },
+ {
+  "key": "w550",
+  "status": "new",
+  "de": "Heute scheint die Sonne, wir gehen in den Park.",
+  "fr": "Aujourd'hui, le soleil brille, nous allons au parc."
+ },
+ {
+  "key": "w581",
+  "status": "new",
+  "de": "Das Telefon klingelt, kannst du bitte rangehen?",
+  "fr": "Le téléphone sonne, peux-tu répondre, s'il te plaît ?"
+ },
+ {
+  "key": "w593",
+  "status": "new",
+  "de": "Morgens trinke ich immer einen Kaffee.",
+  "fr": "Le matin, je bois toujours un café."
+ },
+ {
+  "key": "w636",
+  "status": "new",
+  "de": "Bei Hitze trinke ich viel Wasser.",
+  "fr": "Quand il fait chaud, je bois beaucoup d'eau."
+ },
+ {
+  "key": "w637",
+  "status": "new",
+  "de": "Nach dem Sport tun mir die Beine weh.",
+  "fr": "Après le sport, j'ai mal aux jambes."
+ },
+ {
+  "key": "w642",
+  "status": "new",
+  "de": "Welchen Bus nimmst du zur Arbeit?",
+  "fr": "Quel bus prends-tu pour aller au travail ?"
+ },
+ {
+  "key": "w651",
+  "status": "new",
+  "de": "Wie viel kostet ein Ticket nach München?",
+  "fr": "Combien coûte un billet pour Munich ?"
+ },
+ {
+  "key": "w680",
+  "status": "new",
+  "de": "Ob wir grillen, hängt vom Wetter ab.",
+  "fr": "Que nous fassions un barbecue ou non dépend du temps."
+ },
+ {
+  "key": "w760",
+  "status": "new",
+  "de": "Die Zahl der Plätze im Kurs ist begrenzt.",
+  "fr": "Le nombre de places dans le cours est limité."
+ },
+ {
+  "key": "w771",
+  "status": "keep",
+  "de": "Der Hund hat mich gebissen.",
+  "fr": "Le chien m'a mordu."
+ },
+ {
+  "key": "w782",
+  "status": "keep",
+  "de": "Der Anwalt berät seinen Klienten.",
+  "fr": "L'avocat conseille son client."
+ },
+ {
+  "key": "w921",
+  "status": "new",
+  "de": "Bist du mit dem Termin am Montag einverstanden?",
+  "fr": "Es-tu d'accord avec le rendez-vous de lundi ?"
+ },
+ {
+  "key": "w936",
+  "status": "new",
+  "de": "Ich erinnere mich gern an meinen ersten Schultag.",
+  "fr": "Je me souviens avec plaisir de mon premier jour d'école."
+ },
+ {
+  "key": "w940",
+  "status": "new",
+  "de": "Im Zug ist Rauchen nicht erlaubt.",
+  "fr": "Il n'est pas permis de fumer dans le train."
+ },
+ {
+  "key": "w969",
+  "status": "new",
+  "de": "Mach bitte das Fenster zu, es ist kalt.",
+  "fr": "Ferme la fenêtre, s'il te plaît, il fait froid."
+ },
+ {
+  "key": "w973",
+  "status": "new",
+  "de": "Bist du fertig? Der Bus kommt gleich.",
+  "fr": "Tu es prêt ? Le bus arrive tout de suite."
+ },
+ {
+  "key": "w1041",
+  "status": "new",
+  "de": "Opa erzählt den Kindern eine spannende Geschichte.",
+  "fr": "Papi raconte une histoire passionnante aux enfants."
+ },
+ {
+  "key": "w1051",
+  "status": "new",
+  "de": "Mein Bruder spielt seit fünf Jahren Gitarre.",
+  "fr": "Mon frère joue de la guitare depuis cinq ans."
+ },
+ {
+  "key": "w1079",
+  "status": "new",
+  "de": "Vergiss dein Handtuch nicht, wir gehen ins Schwimmbad.",
+  "fr": "N'oublie pas ta serviette, nous allons à la piscine."
+ },
+ {
+  "key": "w1081",
+  "status": "new",
+  "de": "Ich hänge die Jacke an den Haken.",
+  "fr": "J'accroche la veste au portemanteau."
+ },
+ {
+  "key": "w1097",
+  "status": "new",
+  "de": "Bei schönem Wetter gehen die Kinder raus.",
+  "fr": "Quand il fait beau, les enfants vont dehors."
+ },
+ {
+  "key": "w1098",
+  "status": "new",
+  "de": "Es regnet, komm schnell rein!",
+  "fr": "Il pleut, entre vite !"
+ },
+ {
+  "key": "w1151",
+  "status": "new",
+  "de": "Ich schreibe den Termin in meinen Kalender.",
+  "fr": "J'écris le rendez-vous dans mon calendrier."
+ },
+ {
+  "key": "w1160",
+  "status": "new",
+  "de": "Heute habe ich leider keine Zeit.",
+  "fr": "Aujourd'hui, je n'ai malheureusement pas le temps."
+ },
+ {
+  "key": "w1165",
+  "status": "new",
+  "de": "Sie trägt eine silberne Kette um den Hals.",
+  "fr": "Elle porte un collier en argent autour du cou."
+ },
+ {
+  "key": "w1233",
+  "status": "new",
+  "de": "Es tut mir leid, dass ich zu spät komme.",
+  "fr": "Je suis désolé d'arriver en retard."
+ },
+ {
+  "key": "w1255",
+  "status": "new",
+  "de": "Am Wochenende machen wir einen Ausflug.",
+  "fr": "Le week-end, nous faisons une excursion."
+ },
+ {
+  "key": "w1282",
+  "status": "new",
+  "de": "Ich schneide das Brot mit einem Messer.",
+  "fr": "Je coupe le pain avec un couteau."
+ },
+ {
+  "key": "w1348",
+  "status": "new",
+  "de": "Die Apotheke ist bis 20 Uhr offen.",
+  "fr": "La pharmacie est ouverte jusqu'à 20 heures."
+ },
+ {
+  "key": "w1447",
+  "status": "new",
+  "de": "Er schenkt ihr zur Hochzeit einen Ring.",
+  "fr": "Il lui offre une bague pour le mariage."
+ },
+ {
+  "key": "w1456",
+  "status": "new",
+  "de": "Wir sitzen an einem runden Tisch.",
+  "fr": "Nous sommes assis à une table ronde."
+ },
+ {
+  "key": "w1466",
+  "status": "new",
+  "de": "Die Milch ist sauer, ich kaufe neue.",
+  "fr": "Le lait est aigre, j'en rachète."
+ },
+ {
+  "key": "w1471",
+  "status": "new",
+  "de": "Vorsicht, die Schere ist sehr scharf!",
+  "fr": "Attention, les ciseaux sont très tranchants !"
+ },
+ {
+  "key": "w1491",
+  "status": "new",
+  "de": "Im Winter liegt in den Bergen viel Schnee.",
+  "fr": "En hiver, il y a beaucoup de neige à la montagne."
+ },
+ {
+  "key": "w1564",
+  "status": "new",
+  "de": "Mein Großvater ist letztes Jahr gestorben.",
+  "fr": "Mon grand-père est mort l'année dernière."
+ },
+ {
+  "key": "w1588",
+  "status": "new",
+  "de": "Am Abend surfe ich oft im Internet.",
+  "fr": "Le soir, je surfe souvent sur Internet."
+ },
+ {
+  "key": "w1624",
+  "status": "new",
+  "de": "Zum Geburtstag backt Oma eine Torte mit Erdbeeren.",
+  "fr": "Pour l'anniversaire, mamie fait un gâteau aux fraises."
+ },
+ {
+  "key": "w1630",
+  "status": "keep",
+  "de": "Sie trägt eine Tasche.",
+  "fr": "Elle porte un sac."
+ },
+ {
+  "key": "w1637",
+  "status": "new",
+  "de": "Der Aufzug ist kaputt, wir nehmen die Treppe.",
+  "fr": "L'ascenseur est en panne, nous prenons l'escalier."
+ },
+ {
+  "key": "w1673",
+  "status": "new",
+  "de": "Ich bin schon unterwegs und komme in zehn Minuten.",
+  "fr": "Je suis déjà en route et j'arrive dans dix minutes."
+ },
+ {
+  "key": "w1700",
+  "status": "new",
+  "de": "Am Morgen singt ein Vogel vor meinem Fenster.",
+  "fr": "Le matin, un oiseau chante devant ma fenêtre."
+ },
+ {
+  "key": "w1701",
+  "status": "new",
+  "de": "Der Bus ist so voll, ich nehme den nächsten.",
+  "fr": "Le bus est tellement plein que je prends le suivant."
+ },
+ {
+  "key": "w1736",
+  "status": "new",
+  "de": "Mein Zahn tut seit gestern weh.",
+  "fr": "J'ai mal à la dent depuis hier."
+ },
+ {
+  "key": "w1745",
+  "status": "new",
+  "de": "Sie möchte einmal um die ganze Welt reisen.",
+  "fr": "Elle aimerait un jour voyager autour du monde entier."
+ },
+ {
+  "key": "w1774",
+  "status": "new",
+  "de": "Im Sommer wollen wir nach Spanien fahren.",
+  "fr": "Cet été, nous voulons aller en Espagne."
+ },
+ {
+  "key": "w1777",
+  "status": "new",
+  "de": "Ich wünsche dir viel Erfolg bei der Prüfung.",
+  "fr": "Je te souhaite beaucoup de succès pour l'examen."
+ },
+ {
+  "key": "w1793",
+  "status": "new",
+  "de": "Ich trinke heißen Tee mit Zitrone und Honig.",
+  "fr": "Je bois du thé chaud avec du citron et du miel."
+ },
+ {
+  "key": "w2014",
+  "status": "new",
+  "de": "Ich brauche ein neues Handy und spare dafür jeden Monat Geld.",
+  "fr": "J'ai besoin d'un nouveau portable et j'économise de l'argent pour cela chaque mois."
+ },
+ {
+  "key": "w2024",
+  "status": "keep",
+  "de": "Das Bild stellt eine Landschaft dar.",
+  "fr": "Le tableau représente un paysage."
+ },
+ {
+  "key": "w2042",
+  "status": "new",
+  "de": "Wegen des dichten Nebels fahren alle Autos langsam.",
+  "fr": "À cause du brouillard épais, toutes les voitures roulent lentement."
+ },
+ {
+  "key": "w2047",
+  "status": "new",
+  "de": "Letztes Jahr habe ich verloren, aber diesmal gewinne ich bestimmt.",
+  "fr": "L'année dernière, j'ai perdu, mais cette fois, je vais sûrement gagner."
+ },
+ {
+  "key": "w2061",
+  "status": "new",
+  "de": "Es blitzt und donnert, wir bleiben lieber im Haus.",
+  "fr": "Il y a des éclairs et il tonne, nous préférons rester à la maison."
+ },
+ {
+  "key": "w2088",
+  "status": "new",
+  "de": "Nach dem langen Lauf war ich sehr durstig.",
+  "fr": "Après la longue course, j'avais très soif."
+ },
+ {
+  "key": "w2091",
+  "status": "new",
+  "de": "In unserem Team duzen sich alle Kollegen.",
+  "fr": "Dans notre équipe, tous les collègues se tutoient."
+ },
+ {
+  "key": "w2105",
+  "status": "new",
+  "de": "Der Zug fährt gleich ab, wir müssen zum Bahnsteig eilen.",
+  "fr": "Le train va partir, nous devons nous hâter vers le quai."
+ },
+ {
+  "key": "w2120",
+  "status": "new",
+  "de": "Nehmen Sie die Tabletten bitte nach dem Essen ein.",
+  "fr": "Veuillez prendre les comprimés après le repas."
+ },
+ {
+  "key": "w2133",
+  "status": "keep",
+  "de": "Sie tritt in den Raum ein.",
+  "fr": "Elle entre dans la pièce."
+ },
+ {
+  "key": "w2135",
+  "status": "new",
+  "de": "Der Chef ist mit unserem Vorschlag einverstanden.",
+  "fr": "Le chef est d'accord avec notre proposition."
+ },
+ {
+  "key": "w2157",
+  "status": "new",
+  "de": "Mit Solarzellen auf dem Dach produzieren wir unsere eigene Energie.",
+  "fr": "Avec des panneaux solaires sur le toit, nous produisons notre propre énergie."
+ },
+ {
+  "key": "w2165",
+  "status": "new",
+  "de": "Dieser Orangensaft enthält viel Vitamin C.",
+  "fr": "Ce jus d'orange contient beaucoup de vitamine C."
+ },
+ {
+  "key": "w2176",
+  "status": "new",
+  "de": "Zum Mittagessen gibt es Schnitzel mit gekochten Erdäpfeln.",
+  "fr": "Au déjeuner, il y a une escalope avec des pommes de terre bouillies."
+ },
+ {
+  "key": "w2182",
+  "status": "new",
+  "de": "Wer hat eigentlich das Telefon erfunden?",
+  "fr": "Qui a inventé le téléphone, au juste ?"
+ },
+ {
+  "key": "w2196",
+  "status": "new",
+  "de": "Kannst du mich morgen an den Arzttermin erinnern?",
+  "fr": "Peux-tu me rappeler demain mon rendez-vous chez le médecin ?"
+ },
+ {
+  "key": "w2211",
+  "status": "new",
+  "de": "Eine ausgewogene Ernährung mit viel Gemüse hält uns gesund.",
+  "fr": "Une alimentation équilibrée avec beaucoup de légumes nous maintient en bonne santé."
+ },
+ {
+  "key": "w2241",
+  "status": "new",
+  "de": "Das Frühstück im Hotel kostet zehn Euro extra.",
+  "fr": "Le petit-déjeuner à l'hôtel coûte dix euros en plus."
+ },
+ {
+  "key": "w2278",
+  "status": "new",
+  "de": "Nach Feierabend gehe ich oft noch ins Fitnessstudio.",
+  "fr": "Après le travail, je vais souvent encore à la salle de sport."
+ },
+ {
+  "key": "w2285",
+  "status": "new",
+  "de": "Heute Abend kommt im Fernsehen ein spannender Krimi.",
+  "fr": "Ce soir, il y a un polar passionnant à la télévision."
+ },
+ {
+  "key": "w2293",
+  "status": "keep",
+  "de": "Die Polizei hat den Dieb festgenommen.",
+  "fr": "La police a arrêté le voleur."
+ },
+ {
+  "key": "w2311",
+  "status": "new",
+  "de": "Für seine Fitness geht er dreimal pro Woche joggen.",
+  "fr": "Pour sa forme physique, il va courir trois fois par semaine."
+ },
+ {
+  "key": "w2321",
+  "status": "keep",
+  "de": "Sie sind aus dem Land geflohen.",
+  "fr": "Ils ont fui le pays."
+ },
+ {
+  "key": "w2323",
+  "status": "new",
+  "de": "Der Rhein fließt durch mehrere Länder Europas.",
+  "fr": "Le Rhin coule à travers plusieurs pays d'Europe."
+ },
+ {
+  "key": "w2326",
+  "status": "new",
+  "de": "Meine Tochter lernt in der Musikschule Flöte.",
+  "fr": "Ma fille apprend la flûte à l'école de musique."
+ },
+ {
+  "key": "w2345",
+  "status": "keep",
+  "de": "Wir setzen die Arbeit fort.",
+  "fr": "Nous poursuivons le travail."
+ },
+ {
+  "key": "w2347",
+  "status": "new",
+  "de": "Im Forum geben andere Nutzer hilfreiche Tipps zu Computerproblemen.",
+  "fr": "Sur le forum, d'autres utilisateurs donnent des conseils utiles sur les problèmes informatiques."
+ },
+ {
+  "key": "w2360",
+  "status": "new",
+  "de": "Unsere Katze frisst am liebsten Fisch.",
+  "fr": "Ce que notre chat préfère manger, c'est du poisson."
+ },
+ {
+  "key": "w2373",
+  "status": "keep",
+  "de": "Im Sommer sind die Früchte reif.",
+  "fr": "En été, les fruits sont mûrs."
+ },
+ {
+  "key": "w2374",
+  "status": "new",
+  "de": "Auf dem Markt kaufe ich frische Früchte für den Obstsalat.",
+  "fr": "Au marché, j'achète des fruits frais pour la salade de fruits."
+ },
+ {
+  "key": "w2384",
+  "status": "new",
+  "de": "Seit dem Update funktioniert mein Drucker nicht mehr.",
+  "fr": "Depuis la mise à jour, mon imprimante ne fonctionne plus."
+ },
+ {
+  "key": "w2435",
+  "status": "new",
+  "de": "Der Kuchen ist mir heute besonders gut gelungen.",
+  "fr": "J'ai particulièrement bien réussi le gâteau aujourd'hui."
+ },
+ {
+  "key": "w2436",
+  "status": "keep",
+  "de": "Das Gesetz gilt für alle.",
+  "fr": "La loi est valable pour tous."
+ },
+ {
+  "key": "w2447",
+  "status": "new",
+  "de": "Zwei Stunden Vorbereitung genügen für diese Prüfung nicht.",
+  "fr": "Deux heures de préparation ne suffisent pas pour cet examen."
+ },
+ {
+  "key": "w2457",
+  "status": "new",
+  "de": "Niemand weiß genau, wie der Unfall geschehen ist.",
+  "fr": "Personne ne sait exactement comment l'accident s'est produit."
+ },
+ {
+  "key": "w2475",
+  "status": "new",
+  "de": "Die Gewerkschaft fordert mehr Lohn für die Beschäftigten.",
+  "fr": "Le syndicat réclame des salaires plus élevés pour les employés."
+ },
+ {
+  "key": "w2495",
+  "status": "new",
+  "de": "„Ich wünsche Ihnen schöne Feiertage!“ – „Danke, gleichfalls!“",
+  "fr": "« Je vous souhaite de bonnes fêtes ! » – « Merci, de même ! »"
+ },
+ {
+  "key": "w2496",
+  "status": "new",
+  "de": "In unserer Firma sind Frauen und Männer gleichberechtigt.",
+  "fr": "Dans notre entreprise, les femmes et les hommes ont les mêmes droits."
+ },
+ {
+  "key": "w2502",
+  "status": "new",
+  "de": "Der Preis für Gold ist in diesem Jahr stark gestiegen.",
+  "fr": "Le prix de l'or a fortement augmenté cette année."
+ },
+ {
+  "key": "w2503",
+  "status": "new",
+  "de": "Am Wochenende spielt mein Chef gern Golf mit Kunden.",
+  "fr": "Le week-end, mon patron aime jouer au golf avec des clients."
+ },
+ {
+  "key": "w2518",
+  "status": "new",
+  "de": "Aus welchem Grund hast du den Termin abgesagt?",
+  "fr": "Pour quelle raison as-tu annulé le rendez-vous ?"
+ },
+ {
+  "key": "w2523",
+  "status": "new",
+  "de": "Grüß bitte deine Eltern von mir!",
+  "fr": "Salue tes parents de ma part, s'il te plaît !"
+ },
+ {
+  "key": "w2524",
+  "status": "new",
+  "de": "Wollen wir heute Abend zusammen einen Film gucken?",
+  "fr": "On regarde un film ensemble ce soir ?"
+ },
+ {
+  "key": "w2527",
+  "status": "new",
+  "de": "Jeden Morgen mache ich zehn Minuten Gymnastik.",
+  "fr": "Chaque matin, je fais dix minutes de gymnastique."
+ },
+ {
+  "key": "w2529",
+  "status": "new",
+  "de": "Für die Bolognese brauche ich 500 Gramm Hackfleisch.",
+  "fr": "Pour la bolognaise, j'ai besoin de 500 grammes de viande hachée."
+ },
+ {
+  "key": "w2531",
+  "status": "new",
+  "de": "Gestern hat es so stark gehagelt, dass das Auto jetzt Dellen hat.",
+  "fr": "Hier, il a tellement grêlé que la voiture est maintenant cabossée."
+ },
+ {
+  "key": "w2535",
+  "status": "new",
+  "de": "Seit der Geburt ihres Kindes arbeitet sie nur noch halbtags.",
+  "fr": "Depuis la naissance de son enfant, elle ne travaille plus qu'à mi-temps."
+ },
+ {
+  "key": "w2554",
+  "status": "new",
+  "de": "Ich hasse es, morgens früh aufzustehen.",
+  "fr": "Je déteste me lever tôt le matin."
+ },
+ {
+  "key": "w2564",
+  "status": "new",
+  "de": "Wer eine Frage hat, hebt bitte die Hand.",
+  "fr": "Que ceux qui ont une question lèvent la main, s'il vous plaît."
+ },
+ {
+  "key": "w2570",
+  "status": "new",
+  "de": "In den ersten Wochen im Ausland hatte ich starkes Heimweh.",
+  "fr": "Les premières semaines à l'étranger, j'avais terriblement le mal du pays."
+ },
+ {
+  "key": "w2580",
+  "status": "new",
+  "de": "Im Wirtshaus bestellen wir ein halbes Hendl mit Pommes.",
+  "fr": "À l'auberge, nous commandons un demi-poulet avec des frites."
+ },
+ {
+  "key": "w2582",
+  "status": "new",
+  "de": "Die Tür ist offen, kommen Sie bitte herein!",
+  "fr": "La porte est ouverte, entrez, je vous prie !"
+ },
+ {
+  "key": "w2585",
+  "status": "new",
+  "de": "Nach dem Treppensteigen schlägt mein Herz sehr schnell.",
+  "fr": "Après avoir monté les escaliers, mon cœur bat très vite."
+ },
+ {
+  "key": "w2588",
+  "status": "new",
+  "de": "In der heutigen Zeitung steht ein Artikel über unsere Stadt.",
+  "fr": "Dans le journal d'aujourd'hui, il y a un article sur notre ville."
+ },
+ {
+  "key": "w2590",
+  "status": "new",
+  "de": "Wie lange brauchst du mit dem Fahrrad bis hierher?",
+  "fr": "Combien de temps te faut-il à vélo pour venir jusqu'ici ?"
+ },
+ {
+  "key": "w2595",
+  "status": "new",
+  "de": "Bei dieser Hitze bleiben wir lieber im Schatten.",
+  "fr": "Par cette chaleur, nous préférons rester à l'ombre."
+ },
+ {
+  "key": "w2599",
+  "status": "new",
+  "de": "Kannst du die Urlaubsfotos in die Cloud hochladen?",
+  "fr": "Peux-tu télécharger les photos de vacances vers le cloud ?"
+ },
+ {
+  "key": "w2605",
+  "status": "new",
+  "de": "Die Ärzte haben noch Hoffnung, dass er wieder gesund wird.",
+  "fr": "Les médecins ont encore l'espoir qu'il guérisse."
+ },
+ {
+  "key": "w2609",
+  "status": "new",
+  "de": "Zum Frühstück esse ich Brot mit Butter und Honig.",
+  "fr": "Au petit-déjeuner, je mange du pain avec du beurre et du miel."
+ },
+ {
+  "key": "w2619",
+  "status": "new",
+  "de": "Der Fahrer hupt, weil ein Kind auf die Straße läuft.",
+  "fr": "Le conducteur klaxonne parce qu'un enfant court sur la route."
+ },
+ {
+  "key": "w2626",
+  "status": "new",
+  "de": "Es ist illegal, ohne Führerschein Auto zu fahren.",
+  "fr": "Il est illégal de conduire sans permis."
+ },
+ {
+  "key": "w2636",
+  "status": "new",
+  "de": "Als Ingenieur entwickelt er neue Motoren für Elektroautos.",
+  "fr": "En tant qu'ingénieur, il développe de nouveaux moteurs pour voitures électriques."
+ },
+ {
+  "key": "w2640",
+  "status": "new",
+  "de": "Die Ärztin untersucht die inneren Organe mit Ultraschall.",
+  "fr": "La médecin examine les organes internes par échographie."
+ },
+ {
+  "key": "w2641",
+  "status": "new",
+  "de": "Bitte bezahlen Sie die Rechnung innerhalb von zwei Wochen.",
+  "fr": "Veuillez payer la facture dans un délai de deux semaines."
+ },
+ {
+  "key": "w2654",
+  "status": "new",
+  "de": "Sie ist sehr an Kunst und Geschichte interessiert.",
+  "fr": "Elle est très intéressée par l'art et l'histoire."
+ },
+ {
+  "key": "w2662",
+  "status": "new",
+  "de": "Entschuldigung, ich habe mich in der Hausnummer geirrt.",
+  "fr": "Excusez-moi, je me suis trompé de numéro de maison."
+ },
+ {
+  "key": "w2664",
+  "status": "new",
+  "de": "Zur Jause gibt es Brot, Käse und einen Apfel.",
+  "fr": "Pour le goûter, il y a du pain, du fromage et une pomme."
+ },
+ {
+  "key": "w2684",
+  "status": "new",
+  "de": "Nach dem Schlittenfahren trinken die Kinder einen heißen Kakao.",
+  "fr": "Après la luge, les enfants boivent un cacao chaud."
+ },
+ {
+  "key": "w2698",
+  "status": "new",
+  "de": "Im Februar feiert man in Köln Karneval mit bunten Kostümen.",
+  "fr": "En février, on fête le carnaval à Cologne avec des costumes colorés."
+ },
+ {
+  "key": "w2720",
+  "status": "new",
+  "de": "Beim Stromausfall zünden wir eine Kerze an.",
+  "fr": "Pendant la panne de courant, nous allumons une bougie."
+ },
+ {
+  "key": "w2728",
+  "status": "new",
+  "de": "Ich brauche noch ein weiches Kissen für das Sofa.",
+  "fr": "J'ai encore besoin d'un coussin moelleux pour le canapé."
+ },
+ {
+  "key": "w2743",
+  "status": "new",
+  "de": "Mit einem Klick können Sie die Bestellung bestätigen.",
+  "fr": "En un clic, vous pouvez confirmer la commande."
+ },
+ {
+  "key": "w2744",
+  "status": "new",
+  "de": "Das Klima am Mittelmeer ist im Winter mild.",
+  "fr": "Le climat méditerranéen est doux en hiver."
+ },
+ {
+  "key": "w2745",
+  "status": "new",
+  "de": "Im Sommer läuft im Büro den ganzen Tag die Klimaanlage.",
+  "fr": "En été, la climatisation fonctionne toute la journée au bureau."
+ },
+ {
+  "key": "w2747",
+  "status": "new",
+  "de": "Dein Vorschlag klingt gut, lass uns das so machen.",
+  "fr": "Ta proposition semble bonne, faisons comme ça."
+ },
+ {
+  "key": "w2749",
+  "status": "new",
+  "de": "Zum Sonntagsbraten gibt es Klöße mit Soße.",
+  "fr": "Avec le rôti du dimanche, il y a des quenelles en sauce."
+ },
+ {
+  "key": "w2755",
+  "status": "new",
+  "de": "In Österreich isst man gern Knödel zum Schweinsbraten.",
+  "fr": "En Autriche, on mange volontiers des quenelles avec le rôti de porc."
+ },
+ {
+  "key": "w2758",
+  "status": "new",
+  "de": "Der Koch probiert die Suppe, bevor er sie serviert.",
+  "fr": "Le cuisinier goûte la soupe avant de la servir."
+ },
+ {
+  "key": "w2777",
+  "status": "new",
+  "de": "Zum Frühstück esse ich ein Brötchen mit Konfitüre.",
+  "fr": "Au petit-déjeuner, je mange un petit pain avec de la confiture."
+ },
+ {
+  "key": "w2788",
+  "status": "new",
+  "de": "Bitte prüfen Sie, ob Ihre Adresse korrekt ist.",
+  "fr": "Veuillez vérifier si votre adresse est correcte."
+ },
+ {
+  "key": "w2796",
+  "status": "new",
+  "de": "Nach der Grippe fehlt mir noch die Kraft für Sport.",
+  "fr": "Après la grippe, je n'ai pas encore la force de faire du sport."
+ },
+ {
+  "key": "w2797",
+  "status": "new",
+  "de": "Nach dem Regen weht jetzt ein kräftiger Wind.",
+  "fr": "Après la pluie, un vent fort souffle maintenant."
+ },
+ {
+  "key": "w2804",
+  "status": "new",
+  "de": "Der Krankenpfleger misst jeden Morgen den Blutdruck der Patienten.",
+  "fr": "L'infirmier mesure chaque matin la tension artérielle des patients."
+ },
+ {
+  "key": "w2819",
+  "status": "new",
+  "de": "Sie nimmt Kritik von Kollegen immer offen an.",
+  "fr": "Elle accepte toujours ouvertement les critiques de ses collègues."
+ },
+ {
+  "key": "w2846",
+  "status": "new",
+  "de": "Die Verkäuferin lächelt jeden Kunden freundlich an.",
+  "fr": "La vendeuse sourit aimablement à chaque client."
+ },
+ {
+  "key": "w2860",
+  "status": "new",
+  "de": "Ohne Handy langweilen sich die Kinder schnell.",
+  "fr": "Sans téléphone, les enfants s'ennuient vite."
+ }
+]

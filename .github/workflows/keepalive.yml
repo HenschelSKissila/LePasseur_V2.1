@@ -1,0 +1,39 @@
+# Ping régulier : garde le site et, si elle est utilisée, une base Supabase actifs.
+# Netlify + Netlify Blobs ne se mettent jamais en pause : ce ping sert surtout de vérification de santé.
+# Supabase (offre gratuite) met en pause un projet après 7 jours sans activité : le ping tous les 3 jours l'évite.
+# Secrets GitHub (Settings → Secrets and variables → Actions) :
+#   SITE_URL           ex. https://lepasseur-deutsch.netlify.app   (obligatoire)
+#   SUPABASE_URL       ex. https://xxxx.supabase.co                (facultatif)
+#   SUPABASE_ANON_KEY  clé publique « anon »                       (facultatif)
+name: keepalive
+
+on:
+  schedule:
+    - cron: '17 6 */3 * *'   # tous les 3 jours à 06:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping /api/health
+        env:
+          SITE_URL: ${{ secrets.SITE_URL }}
+        run: |
+          if [ -z "$SITE_URL" ]; then echo "SITE_URL non défini — étape ignorée"; exit 0; fi
+          curl -fsS --retry 3 --retry-delay 10 "$SITE_URL/api/health"
+      - name: Ping Supabase (si configuré)
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then echo "Supabase non utilisé — étape ignorée"; exit 0; fi
+          curl -fsS --retry 3 --retry-delay 10 "$SUPABASE_URL/rest/v1/" -H "apikey: $SUPABASE_ANON_KEY" -o /dev/null
+          echo "Supabase réveillé"
+      - name: Garder le workflow actif
+        # GitHub désactive les tâches planifiées après 60 jours sans commit : on le signale dans le journal
+        run: echo "OK $(date -u)"

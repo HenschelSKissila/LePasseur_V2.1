@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "e288",
+  "fr": "Pardon, où sont les toilettes ?",
+  "exFr": "Excusez-moi, où sont les toilettes, s'il vous plaît ?"
+ },
+ {
+  "id": "e289",
+  "fr": "Je voudrais payer, s'il vous plaît.",
+  "exFr": "Nous voudrions payer, s'il vous plaît."
+ },
+ {
+  "id": "e291",
+  "fr": "J'ai besoin d'aide.",
+  "exFr": "J'ai besoin d'aide, je ne comprends pas."
+ },
+ {
+  "id": "e293",
+  "fr": "Je prends un verre d'eau, s'il vous plaît.",
+  "exFr": "Je prends un verre d'eau, s'il vous plaît."
+ },
+ {
+  "id": "e295",
+  "fr": "J'habite à Berlin.",
+  "exFr": "Où habites-tu ? – J'habite à Berlin."
+ },
+ {
+  "id": "e299",
+  "fr": "Je m'appelle Peter.",
+  "exFr": "Je m'appelle Peter, et toi ?"
+ },
+ {
+  "id": "e302",
+  "fr": "J'ai deux enfants.",
+  "exFr": "Avez-vous des enfants ? – Oui, j'ai deux enfants."
+ },
+ {
+  "id": "e305",
+  "fr": "J'ai une sœur.",
+  "exFr": "J'ai une sœur, elle s'appelle Anna."
+ },
+ {
+  "id": "e306",
+  "fr": "Mon hobby, c'est la lecture.",
+  "exFr": "Quel est ton hobby ? – Mon hobby, c'est la lecture."
+ },
+ {
+  "id": "e307",
+  "fr": "J'aime jouer au foot.",
+  "exFr": "Aimes-tu jouer au foot ? – Oui, j'aime jouer au foot."
+ },
+ {
+  "id": "e308",
+  "fr": "J'aime la musique.",
+  "exFr": "Tu aimes la musique ? – Oui, j'aime la musique."
+ },
+ {
+  "id": "e315",
+  "fr": "Appelez un médecin !",
+  "exFr": "Appelez un médecin, s'il vous plaît !"
+ },
+ {
+  "id": "e316",
+  "fr": "Je cherche l'arrêt de bus.",
+  "exFr": "Pardon, je cherche l'arrêt de bus."
+ },
+ {
+  "id": "e318",
+  "fr": "Un aller-retour, s'il vous plaît.",
+  "exFr": "Un aller-retour pour Hambourg, s'il vous plaît."
+ },
+ {
+  "id": "e328",
+  "fr": "Où est l'entrée ?",
+  "exFr": "Excusez-moi, où est l'entrée ? – Juste ici, à gauche."
+ },
+ {
+  "id": "e336",
+  "fr": "Comment s'est passée ta journée ?",
+  "exFr": "Comment s'est passée ta journée ? – Bien, merci !"
+ },
+ {
+  "id": "e337",
+  "fr": "J'ai beaucoup à faire aujourd'hui.",
+  "exFr": "J'ai beaucoup à faire aujourd'hui, je viendrai plus tard."
+ },
+ {
+  "id": "e338",
+  "fr": "Peux-tu m'aider, s'il te plaît ?",
+  "exFr": "Peux-tu m'aider, s'il te plaît ? Je ne comprends pas ça."
+ },
+ {
+  "id": "e341",
+  "fr": "Pourriez-vous m'aider ?",
+  "exFr": "Pourriez-vous m'aider ? Je cherche la gare."
+ },
+ {
+  "id": "e344",
+  "fr": "Je voudrais l'addition.",
+  "exFr": "Je voudrais l'addition, s'il vous plaît."
+ },
+ {
+  "id": "e347",
+  "fr": "Où habites-tu ?",
+  "exFr": "Où habites-tu ? – J'habite à Berlin."
+ },
+ {
+  "id": "e348",
+  "fr": "J'habite dans un appartement.",
+  "exFr": "J'habite dans un appartement au centre-ville."
+ },
+ {
+  "id": "e350",
+  "fr": "J'ai un rendez-vous.",
+  "exFr": "J'ai un rendez-vous chez le médecin."
+ },
+ {
+  "id": "e351",
+  "fr": "Je dois faire des courses.",
+  "exFr": "Je dois faire des courses. Nous n'avons rien à manger."
+ },
+ {
+  "id": "e353",
+  "fr": "J'ai froid.",
+  "exFr": "J'ai froid. Allume le chauffage, s'il te plaît."
+ },
+ {
+  "id": "e354",
+  "fr": "J'ai chaud.",
+  "exFr": "J'ai chaud. Je peux ouvrir la fenêtre ?"
+ },
+ {
+  "id": "e356",
+  "fr": "Je dois aller chez le médecin.",
+  "exFr": "Je dois aller chez le médecin. J'ai de la fièvre."
+ },
+ {
+  "id": "e359",
+  "fr": "C'est trop cher pour moi.",
+  "exFr": "C'est trop cher pour moi. Vous avez quelque chose de moins cher ?"
+ },
+ {
+  "id": "e361",
+  "fr": "Puis-je l'essayer ?",
+  "exFr": "Puis-je essayer la chemise ?"
+ },
+ {
+  "id": "e366",
+  "fr": "Le reçu, s'il vous plaît.",
+  "exFr": "Le reçu, s'il vous plaît. Merci !"
+ },
+ {
+  "id": "e457",
+  "fr": "Peux-tu m'aider ?",
+  "exFr": "Peux-tu m'aider à faire mes devoirs ?"
+ },
+ {
+  "id": "e458",
+  "fr": "C'est très gentil de ta part.",
+  "exFr": "C'est très gentil de ta part de venir me chercher."
+ },
+ {
+  "id": "e459",
+  "fr": "Je suis d'accord.",
+  "exFr": "Je suis d'accord avec ta proposition."
+ },
+ {
+  "id": "e461",
+  "fr": "Je suis désolé(e), mais ...",
+  "exFr": "Je suis désolé, mais je n'ai pas le temps."
+ },
+ {
+  "id": "e462",
+  "fr": "Je suis d'avis que ...",
+  "exFr": "Je suis d'avis que nous devrions partir plus tôt."
+ },
+ {
+  "id": "e464",
+  "fr": "Tu as raison.",
+  "exFr": "Tu as raison, je n'y avais pas pensé."
+ },
+ {
+  "id": "e465",
+  "fr": "C'est vrai.",
+  "exFr": "C'est vrai, les prix ont augmenté."
+ },
+ {
+  "id": "e466",
+  "fr": "Exactement !",
+  "exFr": "Exactement, c'était aussi mon idée."
+ },
+ {
+  "id": "e467",
+  "fr": "D'un côté ..., de l'autre ...",
+  "exFr": "D'un côté, l'appartement est cher, de l'autre, il est très central."
+ },
+ {
+  "id": "e468",
+  "fr": "Je ne suis pas de ton avis.",
+  "exFr": "Je ne suis pas de ton avis, je pense que c'est faux."
+ },
+ {
+  "id": "e472",
+  "fr": "Peux-tu expliquer cela ?",
+  "exFr": "Peux-tu expliquer cela, s'il te plaît ? Je n'ai pas compris."
+ },
+ {
+  "id": "e475",
+  "fr": "C'est une bonne idée.",
+  "exFr": "C'est une bonne idée, faisons-le !"
+ },
+ {
+  "id": "e477",
+  "fr": "Je suis contre.",
+  "exFr": "Je suis contre, parce que c'est trop cher."
+ },
+ {
+  "id": "e478",
+  "fr": "Cela dépend.",
+  "exFr": "Cela dépend du temps qu'il fera."
+ },
+ {
+  "id": "e481",
+  "fr": "Je crois que ...",
+  "exFr": "Je crois qu'il a raison."
+ },
+ {
+  "id": "e482",
+  "fr": "Un point important est que ...",
+  "exFr": "Un point important est que nous devons être à l'heure."
+ },
+ {
+  "id": "e483",
+  "fr": "En outre ...",
+  "exFr": "En outre, ce n'est pas loin d'ici."
+ },
+ {
+  "id": "e699",
+  "fr": "Ouvert à.",
+  "exFr": "Il est ouvert aux nouvelles idées."
+ },
+ {
+  "id": "e1015",
+  "fr": "ne rien changer",
+  "exFr": "Ne change rien, c'est bien comme ça."
+ },
+ {
+  "id": "e1020",
+  "fr": "venir en aide à qn",
+  "exFr": "Les pompiers ont apporté de l'aide."
+ },
+ {
+  "id": "e1042",
+  "fr": "jeter un coup d'œil à",
+  "exFr": "Peux-tu jeter un coup d'œil à mon texte ?"
+ },
+ {
+  "id": "e1054",
+  "fr": "prendre une résolution",
+  "exFr": "Elle a pris la résolution d'arrêter de fumer."
+ },
+ {
+  "id": "e1058",
+  "fr": "venir en aide à quelqu'un",
+  "exFr": "Les pompiers ont apporté de l'aide."
+ },
+ {
+  "id": "e1060",
+  "fr": "s'asseoir, prendre place",
+  "exFr": "Asseyez-vous, je vous prie !"
+ },
+ {
+  "id": "e1061",
+  "fr": "se mettre au travail",
+  "exFr": "Après la pause, il s'est mis au travail."
+ },
+ {
+  "id": "e1062",
+  "fr": "mettre fin à",
+  "exFr": "Elle a mis fin à la relation."
+ },
+ {
+  "id": "e1107",
+  "fr": "demander des comptes à",
+  "exFr": "Le chef lui demanda des comptes pour le retard."
+ },
+ {
+  "id": "e1171",
+  "fr": "se référer à",
+  "exFr": "Je me réfère à votre courrier."
+ },
+ {
+  "id": "e1181",
+  "fr": "faire opposition à",
+  "exFr": "L'avocat a fait opposition au jugement."
+ },
+ {
+  "id": "e1194",
+  "fr": "veiller à",
+  "exFr": "Veuillez veiller à l'ordre."
+ },
+ {
+  "id": "e1309",
+  "fr": "demander des comptes à",
+  "exFr": "Le public demandera des comptes aux responsables."
+ },
+ {
+  "id": "e1311",
+  "fr": "penser à",
+  "exFr": "Je pense à toi."
+ },
+ {
+  "id": "e1315",
+  "fr": "téléphoner à",
+  "exFr": "Je téléphone à ma mère."
+ },
+ {
+  "id": "e1317",
+  "fr": "inviter à",
+  "exFr": "Je t'invite à dîner."
+ },
+ {
+  "id": "e1318",
+  "fr": "appartenir à",
+  "exFr": "Ce livre m'appartient."
+ },
+ {
+  "id": "e1322",
+  "fr": "participer à",
+  "exFr": "Je participe au cours."
+ },
+ {
+  "id": "e1331",
+  "fr": "dire au revoir à",
+  "exFr": "Je dis au revoir à mes amis."
+ },
+ {
+  "id": "e1332",
+  "fr": "faire attention à",
+  "exFr": "Fais attention à la circulation !"
+ },
+ {
+  "id": "e1336",
+  "fr": "aspirer à",
+  "exFr": "J'aspire au calme."
+ },
+ {
+  "id": "e1338",
+  "fr": "écrire à",
+  "exFr": "J'écris une lettre à ma grand-mère."
+ },
+ {
+  "id": "e1340",
+  "fr": "préparer à",
+  "exFr": "Je me prépare à l'examen."
+ },
+ {
+  "id": "e1355",
+  "fr": "écouter (qqn)",
+  "exFr": "Écoute-moi, s'il te plaît !"
+ },
+ {
+  "id": "e1368",
+  "fr": "s'intéresser à",
+  "exFr": "Elle s'intéresse à la technique."
+ },
+ {
+  "id": "e1370",
+  "fr": "se préparer à",
+  "exFr": "Je me prépare à l'examen."
+ },
+ {
+  "id": "e1372",
+  "fr": "se fier à",
+  "exFr": "Tu peux te fier à moi."
+ },
+ {
+  "id": "e1373",
+  "fr": "répondre à",
+  "exFr": "Il a répondu à ma question."
+ },
+ {
+  "id": "e1374",
+  "fr": "réagir à",
+  "exFr": "Comment a-t-elle réagi à la nouvelle ?"
+ },
+ {
+  "id": "e1376",
+  "fr": "s'excuser auprès de qn pour qch",
+  "exFr": "Je m'excuse auprès de toi pour le retard."
+ },
+ {
+  "id": "e1377",
+  "fr": "s'inquiéter pour",
+  "exFr": "Je m'inquiète pour ma santé."
+ },
+ {
+  "id": "e1378",
+  "fr": "travailler à",
+  "exFr": "Il travaille à un nouveau projet."
+ },
+ {
+  "id": "e1380",
+  "fr": "mourir de",
+  "exFr": "Il est mort d'un cancer."
+ },
+ {
+  "id": "e1381",
+  "fr": "s'énerver de / à cause de",
+  "exFr": "Je m'énerve à cause du bruit."
+ },
+ {
+  "id": "e1383",
+  "fr": "réfléchir à",
+  "exFr": "Je réfléchis au problème."
+ },
+ {
+  "id": "e1385",
+  "fr": "s'étonner de",
+  "exFr": "Je m'étonne de son comportement."
+ },
+ {
+  "id": "e1387",
+  "fr": "s'adapter à",
+  "exFr": "Les enfants s'adaptent vite à de nouveaux environnements."
+ },
+ {
+  "id": "e1393",
+  "fr": "renouer avec / faire suite à",
+  "exFr": "Je voudrais faire suite à notre dernière conversation."
+ },
+ {
+  "id": "e1396",
+  "fr": "faire participer à / associer à",
+  "exFr": "Nous devrions associer tous les collaborateurs à la décision."
+ },
+ {
+  "id": "e1407",
+  "fr": "hésiter à",
+  "exFr": "Pourquoi hésites-tu à prendre la décision ?"
+ },
+ {
+  "id": "e1411",
+  "fr": "s'habituer à",
+  "exFr": "Je dois d'abord m'habituer aux nouveaux horaires de travail."
+ },
+ {
+  "id": "e1413",
+  "fr": "renoncer à",
+  "exFr": "Il a dû renoncer à ses vacances."
+ },
+ {
+  "id": "e1422",
+  "fr": "participer à",
+  "exFr": "Beaucoup d'étudiants participent aux grèves."
+ },
+ {
+  "id": "e1423",
+  "fr": "postuler à",
+  "exFr": "Elle postule à un poste de secrétaire."
+ },
+ {
+  "id": "e1424",
+  "fr": "se référer à",
+  "exFr": "Ma question se réfère à votre offre."
+ },
+ {
+  "id": "e1427",
+  "fr": "se décider à",
+  "exFr": "Karl se décide à faire des études."
+ },
+ {
+  "id": "e1431",
+  "fr": "reconnaître à",
+  "exFr": "On reconnaît Pinocchio à son long nez."
+ },
+ {
+  "id": "e1440",
+  "fr": "objecter à",
+  "exFr": "Avez-vous quelque chose à objecter à la proposition ?"
+ },
+ {
+  "id": "e1441",
+  "fr": "se préparer à / s'adapter à",
+  "exFr": "Nous devons nous préparer à des temps d'attente plus longs."
+ },
+ {
+  "id": "e1442",
+  "fr": "revenir à / incomber à",
+  "exFr": "La part du lion revient aux frais de personnel."
+ },
+ {
+  "id": "e1443",
+  "fr": "s'étendre à",
+  "exFr": "Le règlement s'étend aussi aux employés à temps partiel."
+ },
+ {
+  "id": "e1450",
+  "fr": "participer à / avoir part à",
+  "exFr": "Tous doivent avoir part à la prospérité."
+ },
+ {
+  "id": "e1451",
+  "fr": "renvoyer à / faire référence à",
+  "exFr": "L'auteur fait référence à des études plus anciennes."
+ },
+ {
+  "id": "e1453",
+  "fr": "attribuer à / faire remonter à",
+  "exFr": "L'accident est attribuable à une erreur humaine."
+ },
+ {
+  "id": "e1459",
+  "fr": "Conduire à, aboutir à.",
+  "exFr": "Les négociations aboutissent à un accord."
+ },
+ {
+  "id": "e1461",
+  "fr": "Aborder, répondre à.",
+  "exFr": "Il a répondu à toutes les questions."
+ },
+ {
+  "id": "e1463",
+  "fr": "Contribuer à.",
+  "exFr": "Chacun peut contribuer à la protection de l'environnement."
+ },
+ {
+  "id": "e1471",
+  "fr": "concerner / en venir à",
+  "exFr": "En ce qui concerne ce point, je suis d'un autre avis."
+ },
+ {
+  "id": "e1476",
+  "fr": "contribuer à",
+  "exFr": "Chacun devrait contribuer au buffet."
+ },
+ {
+  "id": "e1480",
+  "fr": "se soustraire à",
+  "exFr": "Il se soustrayait à sa responsabilité."
+ },
+ {
+  "id": "e1481",
+  "fr": "sortir de / ne plus être adapté à",
+  "exFr": "Les enfants sont trop grands pour ces jouets."
+ },
+ {
+  "id": "e1484",
+  "fr": "parvenir à",
+  "exFr": "Nous parvînmes finalement à un accord."
+ },
+ {
+  "id": "e1490",
+  "fr": "résider à",
+  "exFr": "L'ambassadeur réside dans un palais."
+ },
+ {
+  "id": "e1497",
+  "fr": "se distinguer de, se délimiter par rapport à",
+  "exFr": "Ce problème doit être distingué des autres."
+ },
+ {
+  "id": "e1505",
+  "fr": "se référer à, rapporter à",
+  "exFr": "Cela se réfère à la conversation d'hier."
+ },
+ {
+  "id": "e1507",
+  "fr": "insister sur, pousser à",
+  "exFr": "Il insiste sur une décision."
+ },
+ {
+  "id": "e1508",
+  "fr": "être apte à, convenir à",
+  "exFr": "Il est apte à ce poste."
+ },
+ {
+  "id": "e1519",
+  "fr": "fuir devant, échapper à",
+  "exFr": "Elle fuit devant la responsabilité."
+ },
+ {
+  "id": "e1522",
+  "fr": "s'habituer à",
+  "exFr": "Je dois m'habituer à la nouvelle situation."
+ },
+ {
+  "id": "e1534",
+  "fr": "être dû à",
+  "exFr": "Le succès est dû à ton travail."
+ },
+ {
+  "id": "e1536",
+  "fr": "compter sur, s'attendre à",
+  "exFr": "Nous nous attendons à des difficultés."
+ },
+ {
+  "id": "e1543",
+  "fr": "s'occuper de, veiller à",
+  "exFr": "Elle s'occupe de ses enfants."
+ },
+ {
+  "id": "e1552",
+  "fr": "compter sur, se fier à",
+  "exFr": "Je compte sur toi."
+ },
+ {
+  "id": "e1558",
+  "fr": "se rebiffer contre / résister à",
+  "exFr": "Elle se rebiffe contre la tutelle."
+ },
+ {
+  "id": "e1559",
+  "fr": "se vouer à / se consacrer à",
+  "exFr": "Il s'est voué entièrement à la science."
+ },
+ {
+  "id": "e1571",
+  "fr": "méditer sur / réfléchir profondément à",
+  "exFr": "Il méditait sur le sens de la vie."
+ },
+ {
+  "id": "e1582",
+  "fr": "être marié(e) à",
+  "exFr": "Je suis mariée à un Français."
+ },
+ {
+  "id": "e1588",
+  "fr": "donner une réponse à",
+  "exFr": "Peux-tu me donner une réponse à mon e-mail ?"
+ },
+ {
+  "id": "e1589",
+  "fr": "recevoir une invitation à",
+  "exFr": "J'ai reçu une invitation pour l'anniversaire."
+ },
+ {
+  "id": "e1596",
+  "fr": "riche en",
+  "exFr": "Le jus d'orange est riche en vitamine C."
+ },
+ {
+  "id": "e1611",
+  "fr": "marié(e) à",
+  "exFr": "Elle est mariée à un médecin."
+ },
+ {
+  "id": "e1626",
+  "fr": "être adapté à",
+  "exFr": "Le film n'est pas adapté aux enfants."
+ },
+ {
+  "id": "e1627",
+  "fr": "être d'humeur à",
+  "exFr": "Je ne suis pas d'humeur à travailler aujourd'hui."
+ },
+ {
+  "id": "e1634",
+  "fr": "adapté à",
+  "exFr": "Le film n'est pas adapté aux enfants."
+ },
+ {
+  "id": "e1635",
+  "fr": "prêt à",
+  "exFr": "Je suis prêt à un entretien."
+ },
+ {
+  "id": "e1638",
+  "fr": "semblable à",
+  "exFr": "Le fils ressemble beaucoup à son père."
+ },
+ {
+  "id": "e1640",
+  "fr": "habitué à",
+  "exFr": "Je suis habitué à me lever tôt."
+ },
+ {
+  "id": "e1655",
+  "fr": "fiancé à",
+  "exFr": "Elle est fiancée à un musicien."
+ },
+ {
+  "id": "e1658",
+  "fr": "résolu à",
+  "exFr": "Elle est résolue à prendre un nouveau départ."
+ },
+ {
+  "id": "e1660",
+  "fr": "apparenté à",
+  "exFr": "Es-tu apparenté aux Müller ?"
+ },
+ {
+  "id": "e1661",
+  "fr": "nuisible à",
+  "exFr": "Fumer est nuisible aux poumons."
+ },
+ {
+  "id": "e1662",
+  "fr": "ouvert à",
+  "exFr": "Nous sommes ouverts à de nouvelles propositions."
+ },
+ {
+  "id": "e1663",
+  "fr": "sensible à",
+  "exFr": "Ma peau est sensible au soleil."
+ },
+ {
+  "id": "e1664",
+  "fr": "allergique à",
+  "exFr": "Je suis allergique aux noix."
+ },
+ {
+  "id": "e1669",
+  "fr": "occupé à",
+  "exFr": "Il est occupé à la préparation."
+ },
+ {
+  "id": "e1673",
+  "fr": "réservé quant à",
+  "exFr": "Il est réservé quant à la critique."
+ },
+ {
+  "id": "e1678",
+  "fr": "lié à",
+  "exFr": "Le déménagement est lié à des coûts élevés."
+ },
+ {
+  "id": "e1689",
+  "fr": "indifférent à",
+  "exFr": "Il reste indifférent à la souffrance d'autrui."
+ },
+ {
+  "id": "e1691",
+  "fr": "approprié à",
+  "exFr": "La réaction était appropriée à la situation."
+ },
+ {
+  "id": "e1692",
+  "fr": "supérieur à",
+  "exFr": "Elle est techniquement supérieure à ses concurrents."
+ },
+ {
+  "id": "e1693",
+  "fr": "accessible à",
+  "exFr": "Le bâtiment est accessible aux fauteuils roulants."
+ },
+ {
+  "id": "e1697",
+  "fr": "En ce qui concerne, par rapport à.",
+  "exFr": "En ce qui concerne votre demande..."
+ },
+ {
+  "id": "e1705",
+  "fr": "indispensable à",
+  "exFr": "La discipline est indispensable à la réussite."
+ },
+ {
+  "id": "e1711",
+  "fr": "résistant à",
+  "exFr": "Les bactéries sont résistantes aux antibiotiques."
+ },
+ {
+  "id": "e1727",
+  "fr": "avoir du plaisir à",
+  "exFr": "J'ai du plaisir à danser."
+ },
+ {
+  "id": "e1736",
+  "fr": "le plaisir à",
+  "exFr": "Je prends plaisir au travail."
+ },
+ {
+  "id": "e1738",
+  "fr": "la réponse à",
+  "exFr": "Je n'ai pas de réponse à cette question."
+ },
+ {
+  "id": "e1739",
+  "fr": "l'invitation à",
+  "exFr": "Merci pour l'invitation à la fête !"
+ },
+ {
+  "id": "e1745",
+  "fr": "avoir une demande à adresser à",
+  "exFr": "J'ai une demande à t'adresser : pourrais-tu m'aider ?"
+ },
+ {
+  "id": "e1768",
+  "fr": "le droit à",
+  "exFr": "Chacun a droit à l'éducation."
+ },
+ {
+  "id": "e1770",
+  "fr": "la réaction à",
+  "exFr": "Sa réaction à la critique fut calme."
+ },
+ {
+  "id": "e1776",
+  "fr": "la participation à",
+  "exFr": "La participation au cours est gratuite."
+ },
+ {
+  "id": "e1780",
+  "fr": "le renoncement à",
+  "exFr": "Renoncer au sucre est difficile."
+ },
+ {
+  "id": "e1781",
+  "fr": "la préparation à",
+  "exFr": "La préparation à l'examen est en cours."
+ },
+ {
+  "id": "e1786",
+  "fr": "le droit à",
+  "exFr": "Elle a droit à des congés."
+ },
+ {
+  "id": "e1787",
+  "fr": "l'inscription à",
+  "exFr": "L'inscription au cours est possible en ligne."
+ },
+ {
+  "id": "e1793",
+  "fr": "la dépendance à",
+  "exFr": "La dépendance au pétrole est un problème."
+ },
+ {
+  "id": "e1794",
+  "fr": "la référence à",
+  "exFr": "En référence à votre demande, je réponds volontiers."
+ },
+ {
+  "id": "e1797",
+  "fr": "le penchant à",
+  "exFr": "Il a un penchant pour l'exagération."
+ },
+ {
+  "id": "e1798",
+  "fr": "la disposition à",
+  "exFr": "La disposition au compromis manque."
+ },
+ {
+  "id": "e1801",
+  "fr": "la condition préalable à",
+  "exFr": "Un diplôme est la condition préalable à l'emploi."
+ },
+ {
+  "id": "e1803",
+  "fr": "la contribution à",
+  "exFr": "Sa contribution au débat était précieuse."
+ },
+ {
+  "id": "e1806",
+  "fr": "la satisfaction quant à",
+  "exFr": "La satisfaction quant au service est élevée."
+ },
+ {
+  "id": "e1807",
+  "fr": "la résistance à",
+  "exFr": "La résistance à la réforme est forte."
+ },
+ {
+  "id": "e1810",
+  "fr": "la participation à",
+  "exFr": "La participation au scrutin était faible."
+ },
+ {
+  "id": "e1811",
+  "fr": "le renvoi à",
+  "exFr": "En renvoyant à la loi, il a refusé."
+ },
+ {
+  "id": "e1818",
+  "fr": "l'attachement à",
+  "exFr": "Son attachement à sa patrie est fort."
+ },
+ {
+  "id": "e1819",
+  "fr": "l'ouverture à",
+  "exFr": "L'ouverture à la nouveauté est importante au travail."
+ },
+ {
+  "id": "e1828",
+  "fr": "la sensibilité à",
+  "exFr": "Sa sensibilité aux questions de société est connue."
+ },
+ {
+  "id": "e1897",
+  "fr": "ne pas voir l'évidence",
+  "exFr": "La clé est juste là ! Tu ne vois rien ?"
+ },
+ {
+  "id": "e1994",
+  "fr": "Je n'y comprends rien.",
+  "exFr": "Quand il a expliqué les règles, je n'y ai rien compris."
+ },
+ {
+  "id": "e1995",
+  "fr": "Ce n'est pas mon problème.",
+  "exFr": "Qu'elle démissionne ou non, ce n'est pas mon problème."
+ },
+ {
+  "id": "e1997",
+  "fr": "Ça bouge, c'est la fête.",
+  "exFr": "Ce week-end, j'étais à Berlin – ça bougeait vraiment !"
+ },
+ {
+  "id": "e2004",
+  "fr": "apporter de l'eau à la rivière",
+  "exFr": "Lui offrir encore plus de livres, c'est comme apporter de l'eau à la rivière."
+ },
+ {
+  "id": "e2006",
+  "fr": "n'avoir rien à voir avec ça",
+  "exFr": "Je n'ai rien à voir avec ce projet."
+ },
+ {
+  "id": "e2008",
+  "fr": "rire sous cape",
+  "exFr": "Elle a ri sous cape quand il a fait l'erreur."
+ },
+ {
+  "id": "e2057",
+  "fr": "c'est dû à",
+  "exFr": "C'est dû au temps que nous annulions."
+ },
+ {
+  "id": "e2799",
+  "fr": "partir (véhicule)",
+  "exFr": "Le train est parti à l'heure."
+ },
+ {
+  "id": "e2803",
+  "fr": "s'habiller",
+  "exFr": "Elle s'est habillée chaudement."
+ },
+ {
+  "id": "e2806",
+  "fr": "dépenser",
+  "exFr": "Il a dépensé beaucoup d'argent."
+ },
+ {
+  "id": "e2808",
+  "fr": "avoir l'air",
+  "exFr": "Elle a l'air fatiguée."
+ },
+ {
+  "id": "e2810",
+  "fr": "descendre (d'un véhicule)",
+  "exFr": "Il est descendu à l'arrêt."
+ },
+ {
+  "id": "e2815",
+  "fr": "demander",
+  "exFr": "Il a demandé de l'aide."
+ },
+ {
+  "id": "e2818",
+  "fr": "s'endormir",
+  "exFr": "Il s'est endormi pendant le film."
+ },
+ {
+  "id": "e2835",
+  "fr": "nommer, appeler",
+  "exFr": "Comment l'as-tu appelé ?"
+ },
+ {
+  "id": "e2840",
+  "fr": "mourir",
+  "exFr": "Elle est morte d'un cancer."
+ },
+ {
+  "id": "e2850",
+  "fr": "apporter",
+  "exFr": "As-tu apporté l'argent ?"
+ },
+ {
+  "id": "e2852",
+  "fr": "voler (avion)",
+  "exFr": "Elle a pris l'avion pour l'Espagne."
+ },
+ {
+  "id": "e2854",
+  "fr": "créer",
+  "exFr": "Il a créé une œuvre d'art."
+ },
+ {
+  "id": "e2864",
+  "fr": "partir (véhicule)",
+  "exFr": "Le train est parti à l'heure."
+ },
+ {
+  "id": "e2872",
+  "fr": "dépenser",
+  "exFr": "Il a dépensé beaucoup d'argent."
+ },
+ {
+  "id": "e2876",
+  "fr": "demander",
+  "exFr": "Il a demandé de l'aide."
+ },
+ {
+  "id": "e2884",
+  "fr": "mourir",
+  "exFr": "Elle est morte d'un cancer."
+ },
+ {
+  "id": "e2960",
+  "fr": "correspondre à",
+  "exFr": "Le résultat ne correspond pas à nos attentes."
+ },
+ {
+  "id": "e3056",
+  "fr": "ressembler à",
+  "exFr": "Cela ressemble à un miracle."
+ }
+]

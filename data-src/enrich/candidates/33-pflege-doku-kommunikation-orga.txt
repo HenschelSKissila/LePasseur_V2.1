@@ -1,0 +1,114 @@
+# Lot 1 — Pflege · documentation, transmissions, communication, organisation, palliatif, gériatrie
+@src lot1-2026-12
+@dom pflege
+@sub documentation
+n|die Übergabe|transmissions;relève|B1|p|Bei der Übergabe berichtet der Nachtdienst über jeden Patienten.|Lors des transmissions, l'équipe de nuit fait le point sur chaque patient.
+n|der Pflegebericht|rapport de soins;transmissions écrites|B2|p|Im Pflegebericht steht, dass die Patientin schlecht geschlafen hat.|Le rapport de soins indique que la patiente a mal dormi.
+n|die Pflegeanamnese|recueil de données infirmier|C1|p|Bei der Aufnahme wird die Pflegeanamnese erhoben.|Lors de l'admission, on réalise le recueil de données infirmier.
+n|das Pflegeziel|objectif de soins|C1|p|Das Pflegeziel ist, dass der Patient allein zur Toilette geht.|L'objectif de soins est que le patient aille seul aux toilettes.
+n|die Pflegemaßnahme|intervention de soins;soin infirmier|C1|p|Jede Pflegemaßnahme wird mit Uhrzeit und Handzeichen dokumentiert.|Chaque intervention de soins est documentée avec l'heure et le paraphe.
+n|das Handzeichen|paraphe;signature abrégée|C1|p|Nach der Gabe setzt die Pflegekraft ihr Handzeichen in die Kurve.|Après l'administration, l'infirmière appose son paraphe sur la feuille de surveillance.
+n|der Bilanzbogen|feuille de bilan hydrique|C1|p|Alle Getränke werden auf dem Bilanzbogen notiert.|Toutes les boissons sont notées sur la feuille de bilan hydrique.
+n|das Sturzprotokoll|fiche de déclaration de chute|C1|p|Nach jedem Sturz wird ein Sturzprotokoll ausgefüllt.|Après chaque chute, on remplit une fiche de déclaration de chute.
+n|das Formular|formulaire|A2|b|Die Patientin hat das Formular für die Aufnahme noch nicht ausgefüllt.|La patiente n'a pas encore rempli le formulaire d'admission.
+n|der Eintrag|inscription;note|B1|b|Der letzte Eintrag in der Akte ist von heute Morgen.|La dernière note dans le dossier date de ce matin.
+n|die Schichtübergabe|relève;transmissions entre équipes|B2|p|Die Schichtübergabe findet im Stationszimmer statt.|La relève a lieu dans le bureau infirmier.
+n|der Pflegeprozess|démarche de soins;processus de soins|C1|a|Der Pflegeprozess beginnt mit der Informationssammlung.|La démarche de soins commence par le recueil d'informations.
+n|die Pflegediagnose|diagnostic infirmier|C1|a|Die Pflegediagnose lautet hier Sturzgefahr.|Ici, le diagnostic infirmier est un risque de chute.
+n|die Risikoeinschätzung|évaluation des risques|C1|p|Die Risikoeinschätzung für Dekubitus erfolgt bei der Aufnahme.|L'évaluation du risque d'escarre se fait à l'admission.
+v|eintragen|inscrire;noter|B1|b|Bitte tragen Sie den Blutdruck in die Kurve ein.|Notez la tension sur la feuille de surveillance, s'il vous plaît.
+v|ausfüllen|remplir|A2|b|Der Angehörige füllt den Aufnahmebogen aus.|Le proche remplit la feuille d'admission.
+v|unterschreiben|signer|A2|b|Vor der Operation muss die Patientin die Einwilligung unterschreiben.|Avant l'opération, la patiente doit signer le consentement.
+v|berichten|rapporter;faire un compte rendu|B1|b|Die Pflegerin berichtet der Ärztin von den nächtlichen Schmerzen.|L'infirmière rapporte à la médecin les douleurs nocturnes.
+@sub communication
+n|der Angehörige|proche;membre de la famille|B1|b|Die Angehörigen dürfen bis zwanzig Uhr zu Besuch kommen.|Les proches peuvent venir en visite jusqu'à vingt heures.
+n|das Angehörigengespräch|entretien avec la famille|C1|p|Im Angehörigengespräch wird die weitere Versorgung besprochen.|Lors de l'entretien avec la famille, on discute de la suite de la prise en charge.
+n|der Dolmetscher|interprète|B1|b|Für das Aufklärungsgespräch wird ein Dolmetscher bestellt.|Un interprète est demandé pour l'entretien d'information.
+n|die Sprachbarriere|barrière de la langue|B2|b|Die Sprachbarriere macht die Anamnese schwierig.|La barrière de la langue rend l'anamnèse difficile.
+n|die Rückfrage|question de précision;demande de précision|C1|p|Bei Unklarheiten in der Verordnung hält die Pflegekraft Rückfrage beim Arzt.|En cas d'ordonnance peu claire, l'infirmière demande des précisions au médecin.
+n|die Beschwerde|plainte;réclamation|B1|b|Die Familie hat eine Beschwerde über das Essen eingereicht.|La famille a déposé une réclamation au sujet des repas.
+n|das Vertrauen|confiance|B1|b|Mit der Zeit hat der Patient Vertrauen zur Pflegerin gefasst.|Avec le temps, le patient a pris confiance en l'infirmière.
+n|die Geduld|patience|B1|b|Bei Menschen mit Demenz braucht man viel Geduld.|Avec les personnes atteintes de démence, il faut beaucoup de patience.
+n|die Gesprächsführung|conduite d'entretien|C1|p|In der Ausbildung lernen Pflegekräfte professionelle Gesprächsführung.|Pendant leur formation, les soignants apprennent la conduite d'entretien professionnelle.
+n|die Körpersprache|langage corporel|B2|b|Auch die Körpersprache verrät, dass der Patient Angst hat.|Le langage corporel montre aussi que le patient a peur.
+n|der Blickkontakt|contact visuel|B2|b|Beim Sprechen sucht die Pflegerin den Blickkontakt.|En parlant, l'infirmière cherche le contact visuel.
+n|die Berührung|toucher;contact physique|B2|b|Eine sanfte Berührung kann beruhigen.|Un toucher doux peut apaiser.
+n|die Wertschätzung|considération;estime|C1|p|Wertschätzung ist die Grundlage jeder Pflegebeziehung.|La considération est la base de toute relation de soins.
+n|das Missverständnis|malentendu|B1|b|Wegen eines Missverständnisses kam der Sohn zur falschen Zeit.|À cause d'un malentendu, le fils est venu au mauvais moment.
+a|einfühlsam|empathique;compréhensif|B2|b|Die neue Kollegin ist sehr einfühlsam im Umgang mit Sterbenden.|La nouvelle collègue est très empathique avec les mourants.
+a|verständnisvoll|compréhensif|B2|b|Der Arzt hört der besorgten Mutter verständnisvoll zu.|Le médecin écoute la mère inquiète avec compréhension.
+v|beruhigen|calmer;rassurer|B1|b|Die Pflegerin beruhigt das weinende Kind.|L'infirmière calme l'enfant qui pleure.
+v|trösten|consoler|B1|b|Die Schwester tröstet die Witwe am Bett ihres Mannes.|L'infirmière console la veuve au chevet de son mari.
+v|nachfragen|demander des précisions;se renseigner|B1|b|Wenn etwas unklar ist, fragen Sie bitte nach.|Si quelque chose n'est pas clair, demandez des précisions, s'il vous plaît.
+v|zuhören|écouter|A2|b|Die Pflegerin hört dem alten Mann geduldig zu.|L'aide-soignante écoute patiemment le vieil homme.
+@sub organisation
+n|der Frühdienst|service du matin;équipe du matin|B1|b|Der Frühdienst beginnt um sechs Uhr.|Le service du matin commence à six heures.
+n|der Spätdienst|service du soir;équipe de l'après-midi|B1|b|Im Spätdienst sind wir heute nur zu dritt.|Aujourd'hui, nous ne sommes que trois au service de l'après-midi.
+n|der Nachtdienst|service de nuit;garde de nuit|B1|b|Im Nachtdienst ist eine Pflegekraft für zwanzig Patienten zuständig.|Pendant le service de nuit, un infirmier s'occupe de vingt patients.
+n|der Schichtdienst|travail posté;travail en équipes|B2|b|Der Schichtdienst ist für Familien mit Kindern anstrengend.|Le travail posté est fatigant pour les familles avec enfants.
+n|die Schicht|poste;équipe|B1|b|Meine Schicht endet heute um vierzehn Uhr.|Mon poste se termine à quatorze heures aujourd'hui.
+n|der Bereitschaftsdienst|astreinte;service de garde|C1|p|Am Wochenende hat die Ärztin Bereitschaftsdienst.|Le week-end, la médecin est d'astreinte.
+n|die Überstunde|heure supplémentaire|B1|b|Diesen Monat hat sie zwanzig Überstunden gemacht.|Ce mois-ci, elle a fait vingt heures supplémentaires.
+n|der Personalmangel|manque de personnel|B2|b|Wegen Personalmangel werden Betten gesperrt.|À cause du manque de personnel, des lits sont fermés.
+n|die Pflegefachkraft|infirmier diplômé;infirmière diplômée|B2|p|Die Pflegefachkraft übernimmt die Verantwortung für die Medikamente.|L'infirmière diplômée prend la responsabilité des médicaments.
+n|der Auszubildende|apprenti;élève infirmier|B1|b|Der Auszubildende darf heute zum ersten Mal Blut abnehmen.|L'élève infirmier a le droit de faire une prise de sang pour la première fois aujourd'hui.
+n|die Praxisanleitung|tutorat;encadrement pratique|C1|p|Die Praxisanleitung findet zweimal pro Woche statt.|Le tutorat a lieu deux fois par semaine.
+n|die Stationsleitung|cadre de santé;responsable de service|B2|p|Die Stationsleitung erstellt den Dienstplan.|La cadre de santé établit le planning.
+n|das Stationszimmer|bureau infirmier;poste de soins|B2|p|Die Akten liegen im Stationszimmer.|Les dossiers sont dans le bureau infirmier.
+n|die Teambesprechung|réunion d'équipe|B2|b|Jeden Dienstag gibt es eine Teambesprechung.|Chaque mardi, il y a une réunion d'équipe.
+n|die Fortbildung|formation continue|B2|b|Die Fortbildung zum Thema Wundversorgung ist Pflicht.|La formation continue sur les soins de plaies est obligatoire.
+n|der Pflegestandard|protocole de soins;standard de soins|C1|p|Nach dem Pflegestandard wird der Katheter alle vier Wochen gewechselt.|Selon le protocole de soins, la sonde est changée toutes les quatre semaines.
+n|die Verordnung|prescription|C1|p|Ohne ärztliche Verordnung darf kein Medikament gegeben werden.|Aucun médicament ne peut être donné sans prescription médicale.
+n|der Pflegedienst|service de soins à domicile|B1|b|Der ambulante Pflegedienst kommt morgens und abends.|Le service de soins à domicile passe le matin et le soir.
+n|das Pflegeheim|maison de retraite médicalisée;EHPAD|B1|b|Seit einem Jahr lebt ihre Mutter im Pflegeheim.|Depuis un an, sa mère vit en maison de retraite médicalisée.
+n|das Altenheim|maison de retraite|B1|b|Im Altenheim gibt es jeden Nachmittag Kaffee und Kuchen.|À la maison de retraite, il y a café et gâteau chaque après-midi.
+n|der Bewohner|résident|B1|b|Die Bewohner essen gemeinsam im Speisesaal.|Les résidents mangent ensemble dans la salle à manger.
+n|die Altenpflegerin|aide-soignante en gériatrie;infirmière en gériatrie|B1|b|Die Altenpflegerin kennt die Gewohnheiten jedes Bewohners.|L'aide-soignante en gériatrie connaît les habitudes de chaque résident.
+n|die Pflegekasse|caisse d'assurance dépendance|C1|p|Die Pflegekasse übernimmt einen Teil der Kosten.|La caisse d'assurance dépendance prend en charge une partie des frais.
+n|die Pflegeberatung|conseil en soins;conseil aux aidants|C1|p|Die Familie nutzt die kostenlose Pflegeberatung.|La famille utilise le service gratuit de conseil en soins.
+n|der pflegende Angehörige|aidant familial;proche aidant|C1|p|Pflegende Angehörige brauchen auch Entlastung.|Les proches aidants ont aussi besoin de répit.
+n|die Verhinderungspflege|soins de répit|C1|a|Während des Urlaubs der Tochter wird Verhinderungspflege genutzt.|Pendant les vacances de la fille, on a recours aux soins de répit.
+a|zuständig|responsable;compétent|B1|b|Wer ist heute für Zimmer sieben zuständig?|Qui est responsable de la chambre sept aujourd'hui ?
+a|ambulant|ambulatoire;à domicile|B2|p|Die Wunde wird ambulant weiterbehandelt.|La plaie continue d'être soignée en ambulatoire.
+a|stationär|hospitalier;en hospitalisation|B2|p|Die Patientin muss stationär aufgenommen werden.|La patiente doit être hospitalisée.
+v|einspringen|remplacer;dépanner|B2|b|Kannst du am Sonntag für die kranke Kollegin einspringen?|Peux-tu remplacer la collègue malade dimanche ?
+v|anleiten|guider;encadrer|C1|p|Die Praxisanleiterin leitet die Schülerin beim Verbandwechsel an.|La tutrice guide l'élève pendant le changement de pansement.
+v|delegieren|déléguer|C1|p|Der Arzt delegiert die Blutentnahme an die Pflege.|Le médecin délègue la prise de sang aux infirmiers.
+@sub palliative
+n|die Palliativstation|unité de soins palliatifs|C1|p|Die Patientin wird auf die Palliativstation verlegt.|La patiente est transférée en unité de soins palliatifs.
+n|das Hospiz|établissement de soins palliatifs;hospice|C1|p|Die letzten Wochen verbrachte er in einem Hospiz.|Il a passé ses dernières semaines dans un établissement de soins palliatifs.
+n|die Sterbebegleitung|accompagnement de fin de vie|C1|p|Zur Sterbebegleitung gehören auch Gespräche mit den Angehörigen.|L'accompagnement de fin de vie comprend aussi des entretiens avec les proches.
+n|die Sterbephase|phase terminale;phase de fin de vie|C1|p|In der Sterbephase steht die Linderung der Beschwerden im Vordergrund.|En phase terminale, le soulagement des symptômes est prioritaire.
+n|die Sterbende|mourante|C1|p|Die Sterbende möchte ihre Enkel noch einmal sehen.|La mourante voudrait voir ses petits-enfants une dernière fois.
+n|der Tod|mort;décès|A2|b|Nach dem Tod des Patienten wird die Familie benachrichtigt.|Après le décès du patient, la famille est prévenue.
+n|der Verstorbene|défunt|B2|b|Die Angehörigen dürfen sich in Ruhe von dem Verstorbenen verabschieden.|Les proches peuvent prendre congé du défunt dans le calme.
+n|die Trauer|deuil;chagrin|B1|b|Die Trauer der Familie ist groß.|Le chagrin de la famille est immense.
+n|der Leichnam|dépouille;corps du défunt|C1|p|Der Leichnam wird nach zwei Stunden in die Pathologie gebracht.|La dépouille est conduite au service de pathologie au bout de deux heures.
+n|der Totenschein|certificat de décès|C1|p|Der Arzt stellt den Totenschein aus.|Le médecin établit le certificat de décès.
+n|die Lebensqualität|qualité de vie|B2|b|Ziel der Palliativpflege ist eine gute Lebensqualität.|L'objectif des soins palliatifs est une bonne qualité de vie.
+n|die Schmerzpumpe|pompe à analgésie;pompe antidouleur|C1|p|Über die Schmerzpumpe bekommt er kontinuierlich Morphium.|Par la pompe antidouleur, il reçoit de la morphine en continu.
+n|die Seelsorge|aumônerie;accompagnement spirituel|C1|p|Auf Wunsch kommt die Seelsorge ans Krankenbett.|Sur demande, l'aumônerie vient au chevet du malade.
+a|sterbend|mourant|C1|p|Die sterbende Frau atmet ruhig.|La femme mourante respire calmement.
+a|verstorben|décédé|B2|b|Der Patient ist heute früh verstorben.|Le patient est décédé tôt ce matin.
+a|palliativ|palliatif|C1|p|Die Behandlung ist inzwischen nur noch palliativ.|Le traitement n'est désormais plus que palliatif.
+v|versterben|décéder|C1|p|Viele alte Menschen möchten lieber zu Hause versterben.|Beaucoup de personnes âgées préféreraient décéder chez elles.
+@sub geriatrics
+n|das Alter|vieillesse;âge|A2|b|Im Alter lässt das Durstgefühl nach.|Avec l'âge, la sensation de soif diminue.
+n|der Senior|senior;personne âgée|B1|b|Viele Senioren leben allein.|Beaucoup de seniors vivent seuls.
+n|die Gebrechlichkeit|fragilité;syndrome de fragilité|C1|a|Gebrechlichkeit erhöht das Risiko für Stürze.|La fragilité augmente le risque de chute.
+n|die Vergesslichkeit|tendance à l'oubli;troubles de mémoire|B2|b|Die Vergesslichkeit des Vaters macht der Familie Sorgen.|Les oublis du père inquiètent la famille.
+n|die Weglauftendenz|tendance à la fugue;déambulation|C1|a|Wegen ihrer Weglauftendenz trägt die Bewohnerin einen Sender.|À cause de sa tendance à la fugue, la résidente porte un émetteur.
+n|die Biografiearbeit|travail biographique|C1|a|Durch Biografiearbeit lernt das Team die Lebensgeschichte kennen.|Grâce au travail biographique, l'équipe découvre l'histoire de vie du résident.
+n|die Tagesstruktur|structure de la journée;rythme quotidien|C1|p|Eine klare Tagesstruktur hilft Menschen mit Demenz.|Une structure de journée claire aide les personnes atteintes de démence.
+n|die Gedächtnisübung|exercice de mémoire|B2|b|Nach dem Kaffee macht die Gruppe Gedächtnisübungen.|Après le café, le groupe fait des exercices de mémoire.
+n|die Vereinsamung|isolement social;solitude|C1|p|Besuche schützen alte Menschen vor Vereinsamung.|Les visites protègent les personnes âgées de l'isolement.
+n|die Betreuungskraft|accompagnateur social;animateur|C1|p|Die Betreuungskraft liest den Bewohnern aus der Zeitung vor.|L'animatrice lit le journal aux résidents.
+n|die Freiheitsbeschränkung|mesure de contention;restriction de liberté|C1|a|Jede Freiheitsbeschränkung braucht eine richterliche Genehmigung.|Toute mesure de contention nécessite une autorisation du juge.
+n|die Fixierung|contention|C1|p|Eine Fixierung im Bett ist nur im Notfall erlaubt.|Une contention au lit n'est autorisée qu'en cas d'urgence.
+n|das Bettgitter|barrière de lit|B2|p|Das Bettgitter darf nur mit Einwilligung hochgezogen werden.|La barrière de lit ne peut être relevée qu'avec consentement.
+a|vergesslich|distrait;qui oublie facilement|B1|b|Mein Opa ist in letzter Zeit sehr vergesslich.|Ces derniers temps, mon grand-père oublie beaucoup de choses.
+a|gebrechlich|fragile;frêle|B2|b|Die gebrechliche Frau kann nicht mehr allein einkaufen.|La femme fragile ne peut plus faire ses courses seule.
+a|dement|dément;atteint de démence|C1|p|Ihr Mann ist seit zwei Jahren dement.|Son mari est atteint de démence depuis deux ans.
+a|hochbetagt|très âgé|C1|p|Die hochbetagte Dame feiert ihren hundertsten Geburtstag.|La dame très âgée fête ses cent ans.
+v|vergessen|oublier|A2|b|Der Bewohner hat vergessen, ob er schon gegessen hat.|Le résident a oublié s'il avait déjà mangé.
+v|fixieren|attacher;immobiliser|C1|p|Der unruhige Patient darf nicht ohne Anordnung fixiert werden.|Le patient agité ne doit pas être attaché sans prescription.

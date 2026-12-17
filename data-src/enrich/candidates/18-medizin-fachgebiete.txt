@@ -1,0 +1,111 @@
+# Lot 1 — Medizin · gynécologie-obstétrique, pédiatrie, dermatologie, ophtalmologie/ORL, pathologies générales
+@src lot1-2026-12
+@dom medizin
+@sub gynecology_obstetrics
+n|die Schwangerschaft|grossesse|A2|b|In der Schwangerschaft sollte man keinen Alkohol trinken.|Pendant la grossesse, il ne faut pas boire d'alcool.
+n|die Schwangere|femme enceinte|B1|b|Die Schwangere kommt zur Vorsorge in die Praxis.|La femme enceinte vient au cabinet pour son suivi.
+n|die Geburt|naissance;accouchement|A2|b|Die Geburt hat zwölf Stunden gedauert.|L'accouchement a duré douze heures.
+n|die Entbindung|accouchement|B2|p|Für die Entbindung hat sie sich ein kleines Krankenhaus ausgesucht.|Pour l'accouchement, elle a choisi une petite maternité.
+n|die Hebamme|sage-femme|B1|b|Die Hebamme besucht die junge Mutter nach der Geburt zu Hause.|La sage-femme rend visite à la jeune mère à la maison après la naissance.
+n|die Wehe|contraction|B2|b|Die Wehen kommen jetzt alle fünf Minuten.|Les contractions arrivent maintenant toutes les cinq minutes.
+n|der Geburtstermin|date prévue d'accouchement;terme|B1|b|Der Geburtstermin ist Mitte März.|Le terme est prévu à la mi-mars.
+n|die Frühgeburt|naissance prématurée;accouchement prématuré|B2|p|Nach der Frühgeburt lag das Baby sechs Wochen im Brutkasten.|Après la naissance prématurée, le bébé est resté six semaines en couveuse.
+n|die Fehlgeburt|fausse couche|B2|b|Nach der Fehlgeburt brauchte das Paar viel Unterstützung.|Après la fausse couche, le couple a eu besoin de beaucoup de soutien.
+n|der Mutterpass|carnet de maternité|C1|p|Alle Untersuchungen werden im Mutterpass eingetragen.|Tous les examens sont notés dans le carnet de maternité.
+n|der Frauenarzt|gynécologue|A2|b|Einmal im Jahr geht sie zum Frauenarzt.|Une fois par an, elle va chez le gynécologue.
+n|die Gynäkologie|gynécologie|C1|p|Die Patientin wird zur Abklärung in die Gynäkologie gebracht.|La patiente est conduite en gynécologie pour un bilan.
+n|das Stillen|allaitement|B2|b|Die Hebamme gibt Tipps zum Stillen.|La sage-femme donne des conseils sur l'allaitement.
+n|der Brustkrebs|cancer du sein|B2|b|Früh erkannt ist Brustkrebs oft heilbar.|Détecté tôt, le cancer du sein est souvent guérissable.
+n|die Verhütung|contraception|B2|b|Die Ärztin berät die junge Frau zur Verhütung.|La médecin conseille la jeune femme sur la contraception.
+n|die Spirale|stérilet|B2|b|Die Spirale wird vom Frauenarzt eingesetzt.|Le stérilet est posé par le gynécologue.
+n|die Nachgeburt|délivrance;placenta expulsé|C1|p|Nach der Nachgeburt kontrolliert die Hebamme die Blutung.|Après la délivrance, la sage-femme contrôle le saignement.
+n|das Neugeborene|nouveau-né|B1|b|Das Neugeborene wiegt dreitausendzweihundert Gramm.|Le nouveau-né pèse trois mille deux cents grammes.
+n|der Wochenfluss|lochies|C1|a|Der Wochenfluss dauert einige Wochen nach der Geburt.|Les lochies durent quelques semaines après l'accouchement.
+n|die Wochenbettdepression|dépression post-partum|C1|p|Eine Wochenbettdepression muss ernst genommen werden.|Une dépression post-partum doit être prise au sérieux.
+a|schwanger|enceinte|A2|b|Sie ist im vierten Monat schwanger.|Elle est enceinte de quatre mois.
+v|entbinden|accoucher|C1|p|Die Frau wird wahrscheinlich heute Nacht entbinden.|La femme va probablement accoucher cette nuit.
+v|stillen|allaiter|B2|b|Sie möchte ihr Kind sechs Monate stillen.|Elle voudrait allaiter son enfant pendant six mois.
+@sub pediatrics
+n|der Kinderarzt|pédiatre|A2|b|Mit dem Säugling geht sie regelmäßig zum Kinderarzt.|Avec le nourrisson, elle va régulièrement chez le pédiatre.
+n|der Säugling|nourrisson|B2|b|Säuglinge brauchen eine konstante Raumtemperatur.|Les nourrissons ont besoin d'une température ambiante constante.
+n|die Kinderkrankheit|maladie infantile|B2|b|Röteln sind eine typische Kinderkrankheit.|La rubéole est une maladie infantile typique.
+n|der Brutkasten|couveuse;incubateur|B2|b|Das Frühchen liegt noch im Brutkasten.|Le prématuré est encore en couveuse.
+n|das Frühchen|prématuré;bébé prématuré|B2|b|Das Frühchen kam in der dreißigsten Woche zur Welt.|Le prématuré est né à la trentième semaine.
+n|der plötzliche Kindstod|mort subite du nourrisson|C1|p|Rückenlage senkt das Risiko für den plötzlichen Kindstod.|Le couchage sur le dos réduit le risque de mort subite du nourrisson.
+n|die Röteln|rubéole|C1|b|Gegen Röteln werden Kinder schon im ersten Jahr geimpft.|Les enfants sont vaccinés contre la rubéole dès la première année.
+n|der Fieberkrampf|convulsion fébrile|C1|p|Ein Fieberkrampf sieht dramatisch aus, ist aber meist harmlos.|Une convulsion fébrile semble dramatique, mais elle est le plus souvent bénigne.
+n|die Kinderklinik|hôpital pour enfants;hôpital pédiatrique|B2|b|Das Kind wurde in die Kinderklinik gebracht.|L'enfant a été emmené à l'hôpital pour enfants.
+n|die Pädiatrie|pédiatrie|C1|p|Auf der Pädiatrie dürfen die Eltern beim Kind übernachten.|En pédiatrie, les parents peuvent passer la nuit auprès de leur enfant.
+n|die Zahnung|poussée dentaire;dentition|C1|b|Während der Zahnung ist das Baby oft unruhig.|Pendant la poussée dentaire, le bébé est souvent agité.
+@sub dermatology
+n|der Hautarztbesuch|consultation chez le dermatologue|C1|b|Beim Hautarztbesuch werden alle Muttermale kontrolliert.|Lors de la consultation chez le dermatologue, tous les grains de beauté sont contrôlés.
+n|das Muttermal|grain de beauté|B1|b|Das Muttermal am Rücken hat sich verändert.|Le grain de beauté dans le dos s'est modifié.
+n|der Leberfleck|grain de beauté|B1|b|Der Hautarzt entfernt einen auffälligen Leberfleck.|Le dermatologue retire un grain de beauté suspect.
+n|der Hautkrebs|cancer de la peau|B2|b|Sonnenbrand in der Kindheit erhöht das Risiko für Hautkrebs.|Les coups de soleil pendant l'enfance augmentent le risque de cancer de la peau.
+n|der Sonnenbrand|coup de soleil|A2|b|Nach dem Tag am Strand hatte er einen schlimmen Sonnenbrand.|Après la journée à la plage, il avait un gros coup de soleil.
+n|die Neurodermitis|dermatite atopique;eczéma atopique|C1|p|Wegen ihrer Neurodermitis cremt sie sich zweimal täglich ein.|À cause de sa dermatite atopique, elle se met de la crème deux fois par jour.
+n|die Schuppenflechte|psoriasis|C1|p|Die Schuppenflechte an den Ellbogen juckt stark.|Le psoriasis aux coudes démange beaucoup.
+n|das Ekzem|eczéma|C1|p|Das Ekzem an den Händen kommt von den Reinigungsmitteln.|L'eczéma des mains vient des produits de nettoyage.
+n|die Akne|acné|B2|b|In der Pubertät hatte er starke Akne.|À la puberté, il avait une forte acné.
+n|die Warze|verrue|B1|b|Die Warze am Fuß wird vereist.|La verrue au pied est traitée par le froid.
+n|der Fußpilz|mycose du pied;pied d'athlète|B2|b|Fußpilz holt man sich oft im Schwimmbad.|On attrape souvent une mycose du pied à la piscine.
+n|die Nesselsucht|urticaire|C1|p|Nach den Erdbeeren bekam das Kind eine Nesselsucht.|Après les fraises, l'enfant a eu de l'urticaire.
+n|die Hautrötung|rougeur cutanée;érythème|C1|p|Die Hautrötung am Gesäß ist ein erstes Warnzeichen.|La rougeur cutanée aux fesses est un premier signe d'alerte.
+n|die Pustel|pustule|C1|p|Im Gesicht haben sich kleine Pusteln gebildet.|De petites pustules se sont formées sur le visage.
+@sub ophthalmology_ent
+n|der Augenarztbesuch|consultation chez l'ophtalmologue|C1|b|Beim Augenarztbesuch wird auch der Augendruck gemessen.|Lors de la consultation chez l'ophtalmologue, on mesure aussi la tension oculaire.
+n|der graue Star|cataracte|C1|p|Der graue Star wird mit einer kleinen Operation behandelt.|La cataracte est traitée par une petite opération.
+n|der grüne Star|glaucome|C1|p|Beim grünen Star ist der Augendruck zu hoch.|Dans le glaucome, la pression oculaire est trop élevée.
+n|die Bindehautentzündung|conjonctivite|B2|b|Die Bindehautentzündung ist sehr ansteckend.|La conjonctivite est très contagieuse.
+n|die Kurzsichtigkeit|myopie|B2|b|Wegen ihrer Kurzsichtigkeit trägt sie eine Brille.|À cause de sa myopie, elle porte des lunettes.
+n|die Weitsichtigkeit|hypermétropie;presbytie|C1|b|Mit dem Alter nimmt die Weitsichtigkeit zu.|Avec l'âge, la presbytie augmente.
+n|der Augendruck|pression oculaire;tension oculaire|C1|p|Der Augendruck wird einmal im Jahr gemessen.|La tension oculaire est mesurée une fois par an.
+n|die Mittelohrentzündung|otite moyenne;otite|B2|b|Das Kind hat Fieber und eine Mittelohrentzündung.|L'enfant a de la fièvre et une otite.
+n|die Mandelentzündung|angine;amygdalite|B2|b|Mit der Mandelentzündung kann sie kaum schlucken.|Avec son angine, elle peut à peine avaler.
+n|die Nebenhöhlenentzündung|sinusite|B2|b|Bei einer Nebenhöhlenentzündung drückt es hinter der Stirn.|En cas de sinusite, on sent une pression derrière le front.
+n|der Hörsturz|surdité brusque|C1|p|Nach dem Stress auf der Arbeit hatte er einen Hörsturz.|Après le stress au travail, il a eu une surdité brusque.
+n|die Schwerhörigkeit|surdité partielle;hypoacousie|B2|p|Die Schwerhörigkeit nimmt im Alter oft zu.|La surdité partielle augmente souvent avec l'âge.
+n|das Ohrenschmalz|cérumen|C1|b|Das Ohrenschmalz hat den Gehörgang verstopft.|Le cérumen a bouché le conduit auditif.
+a|kurzsichtig|myope|B1|b|Ohne Brille ist er stark kurzsichtig.|Sans lunettes, il est très myope.
+a|schwerhörig|malentendant|B1|b|Der Großvater ist schwerhörig und braucht ein Hörgerät.|Le grand-père est malentendant et a besoin d'un appareil auditif.
+a|blind|aveugle|A2|b|Seit dem Unfall ist er auf einem Auge blind.|Depuis l'accident, il est aveugle d'un œil.
+a|taub|sourd|B1|b|Das Mädchen ist von Geburt an taub.|La fillette est sourde de naissance.
+@sub pathology
+n|die Krankheit|maladie|A2|b|Die Krankheit verläuft bei Kindern meist harmlos.|Chez les enfants, la maladie évolue le plus souvent sans gravité.
+n|die Erkrankung|maladie;affection|B1|b|Herz-Kreislauf-Erkrankungen sind die häufigste Todesursache.|Les maladies cardiovasculaires sont la première cause de décès.
+n|der Krebs|cancer|B1|b|Ihr Onkel ist an Krebs gestorben.|Son oncle est mort d'un cancer.
+n|die Krebserkrankung|cancer;maladie cancéreuse|B2|p|Nach der Krebserkrankung ist er seit fünf Jahren gesund.|Après son cancer, il est en bonne santé depuis cinq ans.
+n|die Onkologie|oncologie|C1|p|Die Patientin wird auf der Onkologie behandelt.|La patiente est soignée en oncologie.
+n|der Knoten|nodule;grosseur|B2|p|Beim Abtasten der Brust fand sie einen Knoten.|En palpant son sein, elle a trouvé une grosseur.
+n|die Zyste|kyste|C1|p|Die Zyste am Eierstock ist harmlos.|Le kyste de l'ovaire est bénin.
+n|das Rheuma|rhumatisme|B2|b|Wegen ihres Rheumas sind die Finger morgens steif.|À cause de ses rhumatismes, ses doigts sont raides le matin.
+n|der Bandscheibenschaden|lésion discale|C1|p|Der Bandscheibenschaden verursacht Schmerzen bis ins Bein.|La lésion discale provoque des douleurs jusque dans la jambe.
+n|der Tennisarm|épicondylite;tennis-elbow|C1|b|Vom vielen Tippen hat sie einen Tennisarm bekommen.|À force de taper, elle a eu une épicondylite.
+n|der Bänderriss|rupture ligamentaire|B2|b|Beim Fußball hat er sich einen Bänderriss zugezogen.|Au football, il s'est fait une rupture ligamentaire.
+n|die Prellung|contusion|B2|b|Zum Glück ist es nur eine Prellung und kein Bruch.|Heureusement, c'est seulement une contusion et pas une fracture.
+n|die Zerrung|élongation;claquage|B2|b|Nach dem Sprint spürt er eine Zerrung im Oberschenkel.|Après le sprint, il sent une élongation dans la cuisse.
+n|der Muskelfaserriss|déchirure musculaire|C1|p|Ein Muskelfaserriss braucht mehrere Wochen Pause.|Une déchirure musculaire nécessite plusieurs semaines de repos.
+n|die Sehnenentzündung|tendinite|C1|p|Wegen einer Sehnenentzündung darf sie nicht joggen.|À cause d'une tendinite, elle ne doit pas courir.
+n|die Blutarmut|anémie|B2|b|Bei Blutarmut fühlt man sich oft schlapp.|En cas d'anémie, on se sent souvent faible.
+n|der Eisenmangel|carence en fer|B2|b|Wegen Eisenmangel nimmt sie Tabletten.|À cause d'une carence en fer, elle prend des comprimés.
+n|die Bluterkrankheit|hémophilie|C1|p|Bei der Bluterkrankheit gerinnt das Blut schlecht.|Dans l'hémophilie, le sang coagule mal.
+n|die Lymphknotenschwellung|adénopathie;ganglion gonflé|C1|p|Eine schmerzlose Lymphknotenschwellung muss abgeklärt werden.|Un ganglion gonflé indolore doit faire l'objet d'un bilan.
+n|die Unterernährung|dénutrition;sous-alimentation|C1|p|Viele alte Menschen leiden unbemerkt an Unterernährung.|Beaucoup de personnes âgées souffrent de dénutrition sans que personne ne le remarque.
+n|der Flüssigkeitsmangel|déshydratation;manque de liquide|B2|p|Im Sommer droht älteren Menschen ein Flüssigkeitsmangel.|En été, les personnes âgées risquent la déshydratation.
+n|die Erbkrankheit|maladie héréditaire|C1|p|Mukoviszidose ist eine Erbkrankheit, die vor allem die Lunge betrifft.|La mucoviscidose est une maladie héréditaire qui touche surtout les poumons.
+n|die Behinderung|handicap|B1|b|Trotz ihrer Behinderung lebt sie selbstständig.|Malgré son handicap, elle vit de manière autonome.
+n|die Pflegebedürftigkeit|dépendance;besoin de soins|C1|p|Nach dem Schlaganfall besteht eine dauerhafte Pflegebedürftigkeit.|Après l'AVC, il existe une dépendance durable.
+n|die Rückfallquote|taux de rechute|C1|a|Die Rückfallquote nach dem Entzug ist hoch.|Le taux de rechute après le sevrage est élevé.
+n|der Rückfall|rechute|B2|p|Nach drei Jahren ohne Alkohol kam es zu einem Rückfall.|Après trois ans sans alcool, il y a eu une rechute.
+n|die Heilung|guérison|B1|b|Die Heilung des Knochens dauert etwa sechs Wochen.|La guérison de l'os prend environ six semaines.
+n|die Genesung|convalescence;rétablissement|C1|p|Wir wünschen Ihnen eine schnelle Genesung.|Nous vous souhaitons un prompt rétablissement.
+n|die Komplikation|complication|B2|p|Nach der Operation traten keine Komplikationen auf.|Aucune complication n'est survenue après l'opération.
+n|die Todesursache|cause du décès|B2|p|Die Todesursache war ein Herzinfarkt.|La cause du décès était un infarctus.
+a|unheilbar|incurable|B2|b|Die Krankheit ist leider unheilbar.|Malheureusement, la maladie est incurable.
+a|harmlos|bénin;sans gravité|B1|b|Der Ausschlag ist harmlos und verschwindet von selbst.|L'éruption est bénigne et disparaît d'elle-même.
+a|angeboren|congénital;inné|C1|p|Der Herzfehler des kleinen Jungen ist angeboren.|La malformation cardiaque du petit garçon est congénitale.
+a|erblich|héréditaire|C1|p|Die Neigung zu Bluthochdruck ist teilweise erblich.|La tendance à l'hypertension est en partie héréditaire.
+a|pflegebedürftig|dépendant;qui a besoin de soins|B2|p|Seit dem Sturz ist die alte Dame pflegebedürftig.|Depuis sa chute, la vieille dame est dépendante.
+v|erkranken|tomber malade|B2|b|Im Winter erkranken viele Kinder an Grippe.|En hiver, beaucoup d'enfants tombent malades de la grippe.
+v|sterben|mourir|A2|b|Der Patient ist heute Nacht friedlich gestorben.|Le patient est mort paisiblement cette nuit.
+v|leiden|souffrir|B1|b|Er leidet seit Jahren an Migräne.|Il souffre de migraines depuis des années.

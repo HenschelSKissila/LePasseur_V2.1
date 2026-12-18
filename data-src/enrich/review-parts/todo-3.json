@@ -1,0 +1,3196 @@
+[
+ {
+  "key": "technik|aussteifen",
+  "de": "aussteifen",
+  "kind": "v",
+  "fr": "raidir ; rigidifier",
+  "niv": "C1",
+  "exDe": "Der Rahmen wurde mit zwei Diagonalstreben ausgesteift.",
+  "exFr": "Le bâti a été rigidifié avec deux entretoises diagonales.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|hochfest",
+  "de": "hochfest",
+  "kind": "a",
+  "fr": "à haute résistance",
+  "niv": "C1",
+  "exDe": "Für die Verbindung sind hochfeste Schrauben der Klasse 10.9 vorgeschrieben.",
+  "exFr": "Des vis à haute résistance de classe 10.9 sont prescrites pour l'assemblage.",
+  "sourcesFr": [
+   "hautement résistant"
+  ]
+ },
+ {
+  "key": "technik|warmfest",
+  "de": "warmfest",
+  "kind": "a",
+  "fr": "résistant à chaud",
+  "niv": "C1",
+  "exDe": "Turbinenschaufeln müssen aus besonders warmfesten Legierungen bestehen.",
+  "exFr": "Les aubes de turbine doivent être en alliages particulièrement résistants à chaud.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|temperaturbeständig",
+  "de": "temperaturbeständig",
+  "kind": "a",
+  "fr": "résistant à la température",
+  "niv": "B2",
+  "exDe": "Die Dichtung ist bis 200 Grad temperaturbeständig.",
+  "exFr": "Le joint résiste à la température jusqu'à 200 degrés.",
+  "sourcesFr": [
+   "thermorésistant"
+  ]
+ },
+ {
+  "key": "technik|gehärtet",
+  "de": "gehärtet",
+  "kind": "a",
+  "fr": "trempé",
+  "niv": "B2",
+  "exDe": "Die Führungsbahnen sind gehärtet und geschliffen.",
+  "exFr": "Les glissières sont trempées et rectifiées.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|legiert",
+  "de": "legiert",
+  "kind": "a",
+  "fr": "allié",
+  "niv": "C1",
+  "exDe": "Legierte Stähle sind teurer, aber deutlich belastbarer.",
+  "exFr": "Les aciers alliés sont plus chers, mais nettement plus résistants.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|glasfaserverstärkt",
+  "de": "glasfaserverstärkt",
+  "kind": "a",
+  "fr": "renforcé de fibres de verre",
+  "niv": "C1",
+  "exDe": "Das Gehäuse des Elektrowerkzeugs besteht aus glasfaserverstärktem Polyamid.",
+  "exFr": "Le boîtier de l'outil électrique est en polyamide renforcé de fibres de verre.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|schwingungsarm",
+  "de": "schwingungsarm",
+  "kind": "a",
+  "fr": "à faibles vibrations",
+  "niv": "C1",
+  "exDe": "Der neue Lüfter läuft deutlich schwingungsarmer als das alte Modell.",
+  "exFr": "Le nouveau ventilateur génère nettement moins de vibrations que l'ancien modèle.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|biegesteif",
+  "de": "biegesteif",
+  "kind": "a",
+  "fr": "rigide en flexion",
+  "niv": "C1",
+  "exDe": "Ein Hohlprofil ist bei gleichem Gewicht biegesteifer als ein Flachstahl.",
+  "exFr": "À poids égal, un profilé creux est plus rigide en flexion qu'un fer plat.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verwindungssteif",
+  "de": "verwindungssteif",
+  "kind": "a",
+  "fr": "rigide en torsion",
+  "niv": "C1",
+  "exDe": "Der Maschinenrahmen muss verwindungssteif sein, damit die Achsen genau bleiben.",
+  "exFr": "Le bâti doit être rigide en torsion pour que les axes restent précis.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|bruchfest",
+  "de": "bruchfest",
+  "kind": "a",
+  "fr": "résistant à la rupture",
+  "niv": "B2",
+  "exDe": "Das Seil ist bis zu einer Last von zwei Tonnen bruchfest.",
+  "exFr": "Le câble résiste à la rupture jusqu'à une charge de deux tonnes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|schlagfest",
+  "de": "schlagfest",
+  "kind": "a",
+  "fr": "résistant aux chocs",
+  "niv": "B2",
+  "exDe": "Das Gehäuse besteht aus schlagfestem Kunststoff.",
+  "exFr": "Le boîtier est en plastique résistant aux chocs.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|abriebfest",
+  "de": "abriebfest",
+  "kind": "a",
+  "fr": "résistant à l'abrasion",
+  "niv": "C1",
+  "exDe": "Für die Förderrinne wird eine besonders abriebfeste Beschichtung verwendet.",
+  "exFr": "Pour la goulotte, on utilise un revêtement particulièrement résistant à l'abrasion.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|planparallel",
+  "de": "planparallel",
+  "kind": "a",
+  "fr": "à faces parallèles",
+  "niv": "C1",
+  "exDe": "Die Unterlegplatten werden planparallel geschliffen.",
+  "exFr": "Les cales sont rectifiées avec des faces parallèles.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Kolbenstange",
+  "de": "die Kolbenstange",
+  "kind": "n",
+  "fr": "tige de piston",
+  "niv": "B2",
+  "exDe": "Die Kolbenstange ist verchromt, damit die Dichtungen nicht verschleißen.",
+  "exFr": "La tige de piston est chromée pour que les joints ne s'usent pas.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Druckbegrenzungsventil",
+  "de": "das Druckbegrenzungsventil",
+  "kind": "n",
+  "fr": "limiteur de pression",
+  "niv": "C1",
+  "exDe": "Das Druckbegrenzungsventil öffnet bei 160 bar und schützt so die Anlage.",
+  "exFr": "Le limiteur de pression s'ouvre à 160 bars et protège ainsi l'installation.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Drosselventil",
+  "de": "das Drosselventil",
+  "kind": "n",
+  "fr": "valve d'étranglement ; étrangleur",
+  "niv": "C1",
+  "exDe": "Mit dem Drosselventil wird die Ausfahrgeschwindigkeit des Zylinders eingestellt.",
+  "exFr": "La valve d'étranglement permet de régler la vitesse de sortie du vérin.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Proportionalventil",
+  "de": "das Proportionalventil",
+  "kind": "n",
+  "fr": "distributeur proportionnel",
+  "niv": "C2",
+  "exDe": "Ein Proportionalventil regelt den Volumenstrom stufenlos über ein elektrisches Signal.",
+  "exFr": "Un distributeur proportionnel règle le débit en continu au moyen d'un signal électrique.",
+  "sourcesFr": [
+   "vanne proportionnelle"
+  ]
+ },
+ {
+  "key": "technik|die Kolbenpumpe",
+  "de": "die Kolbenpumpe",
+  "kind": "n",
+  "fr": "pompe à pistons",
+  "niv": "B2",
+  "exDe": "Für sehr hohe Drücke setzt man eine Kolbenpumpe ein.",
+  "exFr": "Pour des pressions très élevées, on utilise une pompe à pistons.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Hydraulikaggregat",
+  "de": "das Hydraulikaggregat",
+  "kind": "n",
+  "fr": "groupe hydraulique ; centrale hydraulique",
+  "niv": "C1",
+  "exDe": "Das Hydraulikaggregat steht neben der Presse und versorgt alle Zylinder.",
+  "exFr": "La centrale hydraulique se trouve à côté de la presse et alimente tous les vérins.",
+  "sourcesFr": [
+   "Pompe oléohydraulique",
+   "Pompe hydraulique",
+   "Pompe oleohydraulique",
+   "Pompes hydrauliques"
+  ]
+ },
+ {
+  "key": "technik|das Druckluftnetz",
+  "de": "das Druckluftnetz",
+  "kind": "n",
+  "fr": "réseau d'air comprimé",
+  "niv": "B2",
+  "exDe": "Undichtigkeiten im Druckluftnetz kosten jedes Jahr viel Energie.",
+  "exFr": "Les fuites du réseau d'air comprimé coûtent beaucoup d'énergie chaque année.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Hydraulikschlauch",
+  "de": "der Hydraulikschlauch",
+  "kind": "n",
+  "fr": "flexible hydraulique",
+  "niv": "B2",
+  "exDe": "Ein geplatzter Hydraulikschlauch hat den Bagger lahmgelegt.",
+  "exFr": "Un flexible hydraulique éclaté a immobilisé la pelleteuse.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Druckspeicher",
+  "de": "der Druckspeicher",
+  "kind": "n",
+  "fr": "accumulateur hydraulique",
+  "niv": "C1",
+  "exDe": "Vor Arbeiten an der Hydraulik muss der Druckspeicher entladen werden.",
+  "exFr": "Avant toute intervention sur l'hydraulique, l'accumulateur doit être déchargé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Systemdruck",
+  "de": "der Systemdruck",
+  "kind": "n",
+  "fr": "pression du système",
+  "niv": "B2",
+  "exDe": "Der Systemdruck ist über Nacht von 200 auf 150 bar gefallen.",
+  "exFr": "La pression du système est tombée de 200 à 150 bars pendant la nuit.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Schnellkupplung",
+  "de": "die Schnellkupplung",
+  "kind": "n",
+  "fr": "raccord rapide",
+  "niv": "B2",
+  "exDe": "Über die Schnellkupplung lässt sich der Druckluftschlauch in Sekunden wechseln.",
+  "exFr": "Grâce au raccord rapide, le tuyau d'air comprimé se change en quelques secondes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Verschraubung",
+  "de": "die Verschraubung",
+  "kind": "n",
+  "fr": "raccord vissé",
+  "niv": "B2",
+  "exDe": "Die Verschraubung an der Pumpe tropft und muss erneuert werden.",
+  "exFr": "Le raccord vissé de la pompe goutte et doit être remplacé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Saugleitung",
+  "de": "die Saugleitung",
+  "kind": "n",
+  "fr": "conduite d'aspiration",
+  "niv": "B2",
+  "exDe": "Luft in der Saugleitung lässt die Pumpe laut und unruhig laufen.",
+  "exFr": "De l'air dans la conduite d'aspiration fait fonctionner la pompe de façon bruyante et irrégulière.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Druckleitung",
+  "de": "die Druckleitung",
+  "kind": "n",
+  "fr": "conduite de refoulement",
+  "niv": "B2",
+  "exDe": "Die Druckleitung hinter der Pumpe muss für 250 bar ausgelegt sein.",
+  "exFr": "La conduite de refoulement en aval de la pompe doit être dimensionnée pour 250 bars.",
+  "sourcesFr": [
+   "conduite forcée",
+   "galerie d'amenée",
+   "galerie d'amenée des eaux",
+   "puits blindé"
+  ]
+ },
+ {
+  "key": "technik|das Schauglas",
+  "de": "das Schauglas",
+  "kind": "n",
+  "fr": "voyant de niveau",
+  "niv": "C1",
+  "exDe": "Durch das Schauglas kann man den Ölstand im Getriebe kontrollieren.",
+  "exFr": "Le voyant de niveau permet de contrôler le niveau d'huile dans le réducteur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Dichtheitsprüfung",
+  "de": "die Dichtheitsprüfung",
+  "kind": "n",
+  "fr": "essai d'étanchéité",
+  "niv": "C1",
+  "exDe": "Nach dem Zusammenbau wird das Ventil einer Dichtheitsprüfung unterzogen.",
+  "exFr": "Après l'assemblage, la vanne est soumise à un essai d'étanchéité.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Undichtigkeit",
+  "de": "die Undichtigkeit",
+  "kind": "n",
+  "fr": "défaut d'étanchéité ; fuite",
+  "niv": "B2",
+  "exDe": "Mit Lecksuchspray lässt sich jede Undichtigkeit an den Leitungen schnell finden.",
+  "exFr": "Avec un spray détecteur de fuites, on trouve rapidement chaque fuite sur les conduites.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Ölkühler",
+  "de": "der Ölkühler",
+  "kind": "n",
+  "fr": "refroidisseur d'huile",
+  "niv": "B2",
+  "exDe": "Bei hohen Außentemperaturen schaltet sich der Lüfter am Ölkühler zu.",
+  "exFr": "Par fortes températures extérieures, le ventilateur du refroidisseur d'huile s'enclenche.",
+  "sourcesFr": [
+   "refroidissement à huile"
+  ]
+ },
+ {
+  "key": "technik|der Kühlkreislauf",
+  "de": "der Kühlkreislauf",
+  "kind": "n",
+  "fr": "circuit de refroidissement",
+  "niv": "B2",
+  "exDe": "Im Kühlkreislauf der Spritzgießmaschine zirkuliert ein Wasser-Glykol-Gemisch.",
+  "exFr": "Un mélange eau-glycol circule dans le circuit de refroidissement de la presse à injecter.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Betriebstemperatur",
+  "de": "die Betriebstemperatur",
+  "kind": "n",
+  "fr": "température de service",
+  "niv": "B2",
+  "exDe": "Das Öl erreicht seine Betriebstemperatur erst nach etwa 20 Minuten.",
+  "exFr": "L'huile n'atteint sa température de service qu'au bout d'environ 20 minutes.",
+  "sourcesFr": [
+   "température de fonctionnement"
+  ]
+ },
+ {
+  "key": "technik|der Kolbenring",
+  "de": "der Kolbenring",
+  "kind": "n",
+  "fr": "segment de piston",
+  "niv": "B2",
+  "exDe": "Verschlissene Kolbenringe erhöhen den Ölverbrauch deutlich.",
+  "exFr": "Des segments de piston usés augmentent nettement la consommation d'huile.",
+  "sourcesFr": [
+   "segmentation"
+  ]
+ },
+ {
+  "key": "technik|das Laufrad",
+  "de": "das Laufrad",
+  "kind": "n",
+  "fr": "roue (de pompe) ; rotor",
+  "niv": "C1",
+  "exDe": "Das Laufrad der Pumpe war durch Fremdkörper beschädigt.",
+  "exFr": "La roue de la pompe avait été endommagée par des corps étrangers.",
+  "sourcesFr": [
+   "roue de vélo",
+   "roue de bicyclette",
+   "cage d'écureuil",
+   "Laufrad",
+   "galet de roulement"
+  ]
+ },
+ {
+  "key": "technik|das Lüfterrad",
+  "de": "das Lüfterrad",
+  "kind": "n",
+  "fr": "hélice de ventilateur",
+  "niv": "B2",
+  "exDe": "Am Lüfterrad hatte sich eine dicke Staubschicht abgesetzt.",
+  "exFr": "Une épaisse couche de poussière s'était déposée sur l'hélice du ventilateur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Ringschlüssel",
+  "de": "der Ringschlüssel",
+  "kind": "n",
+  "fr": "clé polygonale",
+  "niv": "B1",
+  "exDe": "Der Ringschlüssel rutscht bei festsitzenden Muttern nicht so leicht ab.",
+  "exFr": "La clé polygonale ripe moins facilement sur les écrous grippés.",
+  "sourcesFr": [
+   "clé",
+   "clef",
+   "clé à molette",
+   "clé anglaise",
+   "clé de serrage",
+   "clef à molette",
+   "clef à tube",
+   "clef anglaise",
+   "wrench"
+  ]
+ },
+ {
+  "key": "technik|der Steckschlüssel",
+  "de": "der Steckschlüssel",
+  "kind": "n",
+  "fr": "clé à douille",
+  "niv": "B1",
+  "exDe": "Für die versenkten Muttern braucht man einen langen Steckschlüssel.",
+  "exFr": "Pour les écrous en retrait, il faut une longue clé à douille.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Schlagschrauber",
+  "de": "der Schlagschrauber",
+  "kind": "n",
+  "fr": "clé à chocs",
+  "niv": "B2",
+  "exDe": "Mit dem Schlagschrauber lösen sich auch festgerostete Radmuttern.",
+  "exFr": "Avec la clé à chocs, même les écrous de roue rouillés se desserrent.",
+  "sourcesFr": [
+   "tournevis à frapper"
+  ]
+ },
+ {
+  "key": "technik|die Spitzzange",
+  "de": "die Spitzzange",
+  "kind": "n",
+  "fr": "pince à bec long",
+  "niv": "B1",
+  "exDe": "Mit der Spitzzange kommt man auch an kleine Teile in engen Ecken.",
+  "exFr": "Avec la pince à bec long, on atteint même les petites pièces dans les coins étroits.",
+  "sourcesFr": [
+   "pince à long bec"
+  ]
+ },
+ {
+  "key": "technik|die Rohrzange",
+  "de": "die Rohrzange",
+  "kind": "n",
+  "fr": "clé serre-tube",
+  "niv": "B2",
+  "exDe": "Die festsitzende Muffe wurde mit der Rohrzange gelöst.",
+  "exFr": "Le manchon bloqué a été desserré avec la clé serre-tube.",
+  "sourcesFr": [
+   "clé suédoise",
+   "clé de plombier"
+  ]
+ },
+ {
+  "key": "technik|die Sicherungsringzange",
+  "de": "die Sicherungsringzange",
+  "kind": "n",
+  "fr": "pince à circlips",
+  "niv": "B2",
+  "exDe": "Der Sicherungsring lässt sich nur mit einer Sicherungsringzange sauber ausbauen.",
+  "exFr": "Le circlip ne se démonte proprement qu'avec une pince à circlips.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Meißel",
+  "de": "der Meißel",
+  "kind": "n",
+  "fr": "burin",
+  "niv": "B2",
+  "exDe": "Den abgerissenen Schraubenkopf haben wir mit einem Meißel entfernt.",
+  "exFr": "Nous avons enlevé la tête de vis cassée au burin.",
+  "sourcesFr": [
+   "ciseau"
+  ]
+ },
+ {
+  "key": "technik|der Splinttreiber",
+  "de": "der Splinttreiber",
+  "kind": "n",
+  "fr": "chasse-goupille",
+  "niv": "C1",
+  "exDe": "Mit dem Splinttreiber wird der Spannstift aus der Bohrung geschlagen.",
+  "exFr": "On chasse la goupille élastique du perçage avec le chasse-goupille.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Blechschere",
+  "de": "die Blechschere",
+  "kind": "n",
+  "fr": "cisaille à tôle",
+  "niv": "B2",
+  "exDe": "Dünnes Blech kann man mit der Blechschere zuschneiden.",
+  "exFr": "On peut découper de la tôle fine avec la cisaille à tôle.",
+  "sourcesFr": [
+   "cisailles"
+  ]
+ },
+ {
+  "key": "technik|der Anschlagwinkel",
+  "de": "der Anschlagwinkel",
+  "kind": "n",
+  "fr": "équerre à chapeau",
+  "niv": "B2",
+  "exDe": "Mit dem Anschlagwinkel prüft man, ob die Kante genau rechtwinklig ist.",
+  "exFr": "Avec l'équerre à chapeau, on vérifie que l'arête est parfaitement d'équerre.",
+  "sourcesFr": [
+   "équerre à épaulement"
+  ]
+ },
+ {
+  "key": "technik|der Abzieher",
+  "de": "der Abzieher",
+  "kind": "n",
+  "fr": "extracteur",
+  "niv": "B2",
+  "exDe": "Das festsitzende Lager wird mit einem Abzieher von der Welle gezogen.",
+  "exFr": "Le roulement bloqué est retiré de l'arbre à l'aide d'un extracteur.",
+  "sourcesFr": [
+   "racloir",
+   "arrache-pignon",
+   "Arrache-moyeu",
+   "raclette",
+   "Abzieher"
+  ]
+ },
+ {
+  "key": "technik|die Reißnadel",
+  "de": "die Reißnadel",
+  "kind": "n",
+  "fr": "pointe à tracer",
+  "niv": "B2",
+  "exDe": "Mit der Reißnadel werden die Bohrungsmitten auf dem Blech markiert.",
+  "exFr": "Les centres des perçages sont marqués sur la tôle avec la pointe à tracer.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Werkstattwagen",
+  "de": "der Werkstattwagen",
+  "kind": "n",
+  "fr": "servante d'atelier",
+  "niv": "B2",
+  "exDe": "Im Werkstattwagen liegen alle Schlüssel sortiert in Schubladen.",
+  "exFr": "Dans la servante d'atelier, toutes les clés sont rangées dans des tiroirs.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Ölkanne",
+  "de": "die Ölkanne",
+  "kind": "n",
+  "fr": "burette d'huile",
+  "niv": "B1",
+  "exDe": "Mit der Ölkanne gibt man ein paar Tropfen auf jede Gelenkstelle.",
+  "exFr": "Avec la burette d'huile, on met quelques gouttes sur chaque articulation.",
+  "sourcesFr": [
+   "burette huile"
+  ]
+ },
+ {
+  "key": "technik|absperren",
+  "de": "absperren",
+  "kind": "v",
+  "fr": "fermer ; couper (une conduite)",
+  "niv": "B2",
+  "exDe": "Vor dem Filterwechsel muss die Druckluftzufuhr abgesperrt werden.",
+  "exFr": "Avant le remplacement du filtre, il faut couper l'arrivée d'air comprimé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|ankörnen",
+  "de": "ankörnen",
+  "kind": "v",
+  "fr": "pointer",
+  "niv": "C1",
+  "exDe": "Vor dem Bohren muss jede Bohrungsmitte angekörnt werden.",
+  "exFr": "Avant le perçage, chaque centre de perçage doit être pointé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|anreißen",
+  "de": "anreißen",
+  "kind": "v",
+  "fr": "tracer",
+  "niv": "C1",
+  "exDe": "Die Umrisse des Ausschnitts werden mit der Reißnadel auf das Blech angerissen.",
+  "exFr": "Les contours de la découpe sont tracés sur la tôle avec la pointe à tracer.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|meißeln",
+  "de": "meißeln",
+  "kind": "v",
+  "fr": "buriner",
+  "niv": "B2",
+  "exDe": "Der alte Mörtel um die Ankerschraube muss vorsichtig weggemeißelt werden.",
+  "exFr": "Le vieux mortier autour du boulon d'ancrage doit être buriné prudemment.",
+  "sourcesFr": [
+   "ciseler"
+  ]
+ },
+ {
+  "key": "technik|lockern",
+  "de": "lockern",
+  "kind": "v",
+  "fr": "desserrer",
+  "niv": "B1",
+  "exDe": "Zuerst die Radmuttern lockern, dann das Auto anheben.",
+  "exFr": "D'abord desserrer les écrous de roue, puis soulever la voiture.",
+  "sourcesFr": [
+   "relâcher",
+   "se relâcher"
+  ]
+ },
+ {
+  "key": "technik|instand setzen",
+  "de": "instand setzen",
+  "kind": "v",
+  "fr": "remettre en état",
+  "niv": "C1",
+  "exDe": "Die defekte Pumpe wird in der eigenen Werkstatt instand gesetzt.",
+  "exFr": "La pompe défectueuse est remise en état dans notre propre atelier.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|festklemmen",
+  "de": "festklemmen",
+  "kind": "v",
+  "fr": "bloquer ; coincer",
+  "niv": "B2",
+  "exDe": "Das Werkstück wird mit zwei Schrauben auf dem Tisch festgeklemmt.",
+  "exFr": "La pièce est bloquée sur la table avec deux vis.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|abschrauben",
+  "de": "abschrauben",
+  "kind": "v",
+  "fr": "dévisser",
+  "niv": "A2",
+  "exDe": "Du musst nur die vier Schrauben abschrauben, dann geht der Deckel ab.",
+  "exFr": "Tu dois seulement dévisser les quatre vis, ensuite le couvercle s'enlève.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|aufbocken",
+  "de": "aufbocken",
+  "kind": "v",
+  "fr": "mettre sur cales ; caler",
+  "niv": "C1",
+  "exDe": "Vor dem Radwechsel muss der Anhänger sicher aufgebockt werden.",
+  "exFr": "Avant le changement de roue, la remorque doit être calée en toute sécurité.",
+  "sourcesFr": [
+   "soulever",
+   "avec",
+   "un",
+   "cric",
+   "jacker",
+   "béquiller"
+  ]
+ },
+ {
+  "key": "technik|aufhebeln",
+  "de": "aufhebeln",
+  "kind": "v",
+  "fr": "forcer avec un levier",
+  "niv": "C1",
+  "exDe": "Der Deckel klemmt und muss mit einem Schraubendreher aufgehebelt werden.",
+  "exFr": "Le couvercle coince et doit être ouvert en faisant levier avec un tournevis.",
+  "sourcesFr": [
+   "soulever"
+  ]
+ },
+ {
+  "key": "technik|druckfest",
+  "de": "druckfest",
+  "kind": "a",
+  "fr": "résistant à la pression",
+  "niv": "C1",
+  "exDe": "Der Behälter ist bis 16 bar druckfest.",
+  "exFr": "Le réservoir résiste à une pression de 16 bars.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|wassergekühlt",
+  "de": "wassergekühlt",
+  "kind": "a",
+  "fr": "refroidi par eau",
+  "niv": "B2",
+  "exDe": "Der wassergekühlte Motor bleibt auch unter Volllast kühl.",
+  "exFr": "Le moteur refroidi par eau reste froid même à pleine charge.",
+  "sourcesFr": [
+   "refroidi à l'eau"
+  ]
+ },
+ {
+  "key": "technik|luftgekühlt",
+  "de": "luftgekühlt",
+  "kind": "a",
+  "fr": "refroidi par air",
+  "niv": "B2",
+  "exDe": "Ältere Motorräder haben oft einen luftgekühlten Motor.",
+  "exFr": "Les motos anciennes ont souvent un moteur refroidi par air.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verstellbar",
+  "de": "verstellbar",
+  "kind": "a",
+  "fr": "réglable",
+  "niv": "B1",
+  "exDe": "Die Höhe der Werkbank ist stufenweise verstellbar.",
+  "exFr": "La hauteur de l'établi est réglable par crans.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|ausgeschlagen",
+  "de": "ausgeschlagen",
+  "kind": "a",
+  "fr": "ovalisé ; qui a du jeu",
+  "niv": "C1",
+  "exDe": "Die Lagerbuchse ist ausgeschlagen, deshalb wackelt der Hebel.",
+  "exFr": "La bague de palier est ovalisée, c'est pourquoi le levier a du jeu.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|zweistufig",
+  "de": "zweistufig",
+  "kind": "a",
+  "fr": "à deux étages",
+  "niv": "B2",
+  "exDe": "Der zweistufige Kompressor erreicht höhere Drücke bei weniger Wärme.",
+  "exFr": "Le compresseur à deux étages atteint des pressions plus élevées en chauffant moins.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|handfest",
+  "de": "handfest",
+  "kind": "a",
+  "fr": "serré à la main",
+  "niv": "B2",
+  "exDe": "Die Verschraubung zunächst nur handfest anziehen und dann eine Viertelumdrehung nachziehen.",
+  "exFr": "Serrer d'abord le raccord à la main, puis ajouter un quart de tour.",
+  "sourcesFr": [
+   "robuste",
+   "solide",
+   "consistant",
+   "consistante"
+  ]
+ },
+ {
+  "key": "technik|abgedichtet",
+  "de": "abgedichtet",
+  "kind": "a",
+  "fr": "étanche ; étanchéifié",
+  "niv": "B2",
+  "exDe": "Der Motor ist gegen Staub und Strahlwasser abgedichtet.",
+  "exFr": "Le moteur est étanche à la poussière et aux jets d'eau.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|auseinanderbauen",
+  "de": "auseinanderbauen",
+  "kind": "v",
+  "fr": "démonter",
+  "niv": "B1",
+  "exDe": "Um das Laufrad zu prüfen, müssen wir die Pumpe auseinanderbauen.",
+  "exFr": "Pour contrôler la roue, nous devons démonter la pompe.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Fehlerbehandlung",
+  "de": "die Fehlerbehandlung",
+  "kind": "n",
+  "fr": "gestion des erreurs",
+  "niv": "B2",
+  "exDe": "Ohne saubere Fehlerbehandlung stürzt die Anwendung bei falschen Eingaben sofort ab.",
+  "exFr": "Sans gestion propre des erreurs, l'application plante immédiatement en cas de saisie incorrecte.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Rückgabewert",
+  "de": "der Rückgabewert",
+  "kind": "n",
+  "fr": "valeur de retour",
+  "niv": "B2",
+  "exDe": "Der Rückgabewert der Methode zeigt an, ob das Speichern erfolgreich war.",
+  "exFr": "La valeur de retour de la méthode indique si l'enregistrement a réussi.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Funktionsaufruf",
+  "de": "der Funktionsaufruf",
+  "kind": "n",
+  "fr": "appel de fonction",
+  "niv": "B2",
+  "exDe": "Jeder Funktionsaufruf legt einen neuen Eintrag auf dem Stapelspeicher an.",
+  "exFr": "Chaque appel de fonction crée une nouvelle entrée sur la pile.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Oberklasse",
+  "de": "die Oberklasse",
+  "kind": "n",
+  "fr": "superclasse ; classe mère",
+  "niv": "C1",
+  "exDe": "Die Klasse Auto erbt Attribute und Methoden von der Oberklasse Fahrzeug.",
+  "exFr": "La classe Voiture hérite des attributs et des méthodes de la superclasse Véhicule.",
+  "sourcesFr": [
+   "automobile de luxe",
+   "auto de luxe",
+   "voiture haut-de-gamme",
+   "voiture de luxe",
+   "Segment E",
+   "Grande routière"
+  ]
+ },
+ {
+  "key": "technik|der Laufzeitfehler",
+  "de": "der Laufzeitfehler",
+  "kind": "n",
+  "fr": "erreur d'exécution",
+  "niv": "B2",
+  "exDe": "Die Division durch null verursacht einen Laufzeitfehler, den der Compiler nicht erkennt.",
+  "exFr": "La division par zéro provoque une erreur d'exécution que le compilateur ne détecte pas.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|debuggen",
+  "de": "debuggen",
+  "kind": "v",
+  "fr": "déboguer",
+  "niv": "B2",
+  "exDe": "Wir haben den ganzen Nachmittag gebraucht, um die Schnittstelle zu debuggen.",
+  "exFr": "Il nous a fallu tout l'après-midi pour déboguer l'interface.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Einrückung",
+  "de": "die Einrückung",
+  "kind": "n",
+  "fr": "indentation",
+  "niv": "B2",
+  "exDe": "In Python bestimmt die Einrückung, welche Zeilen zu einem Block gehören.",
+  "exFr": "En Python, l'indentation détermine quelles lignes appartiennent à un bloc.",
+  "sourcesFr": [
+   "édition"
+  ]
+ },
+ {
+  "key": "technik|die Zeitkomplexität",
+  "de": "die Zeitkomplexität",
+  "kind": "n",
+  "fr": "complexité temporelle",
+  "niv": "C2",
+  "exDe": "Die Zeitkomplexität dieses Verfahrens wächst quadratisch mit der Anzahl der Elemente.",
+  "exFr": "La complexité temporelle de cette méthode croît de façon quadratique avec le nombre d'éléments.",
+  "sourcesFr": [
+   "complexité en temps"
+  ]
+ },
+ {
+  "key": "technik|die Ausnahmebehandlung",
+  "de": "die Ausnahmebehandlung",
+  "kind": "n",
+  "fr": "gestion des exceptions",
+  "niv": "C1",
+  "exDe": "Die Ausnahmebehandlung sorgt dafür, dass eine fehlende Datei sauber gemeldet wird.",
+  "exFr": "La gestion des exceptions garantit qu'un fichier manquant est signalé proprement.",
+  "sourcesFr": [
+   "système de gestion d'exceptions",
+   "gestion d'exceptions",
+   "systeme de gestion d'exceptions",
+   "système de gestion d’exceptions"
+  ]
+ },
+ {
+  "key": "technik|initialisieren",
+  "de": "initialisieren",
+  "kind": "v",
+  "fr": "initialiser",
+  "niv": "B2",
+  "exDe": "Vergisst man, den Zähler zu initialisieren, enthält er einen zufälligen Wert.",
+  "exFr": "Si l'on oublie d'initialiser le compteur, il contient une valeur aléatoire.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|ausführbar",
+  "de": "ausführbar",
+  "kind": "a",
+  "fr": "exécutable",
+  "niv": "B2",
+  "exDe": "Nach dem Kompilieren liegt eine ausführbare Datei im Ordner für die Ausgabe.",
+  "exFr": "Après la compilation, un fichier exécutable se trouve dans le dossier de sortie.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Maschinencode",
+  "de": "der Maschinencode",
+  "kind": "n",
+  "fr": "code machine",
+  "niv": "B2",
+  "exDe": "Der Prozessor versteht ausschließlich Maschinencode aus Nullen und Einsen.",
+  "exFr": "Le processeur ne comprend que le code machine fait de zéros et de uns.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Hochsprache",
+  "de": "die Hochsprache",
+  "kind": "n",
+  "fr": "langage de haut niveau",
+  "niv": "C1",
+  "exDe": "Eine Hochsprache nimmt dem Entwickler die Verwaltung der Register ab.",
+  "exFr": "Un langage de haut niveau décharge le développeur de la gestion des registres.",
+  "sourcesFr": [
+   "Hochsprache",
+   "langue standard"
+  ]
+ },
+ {
+  "key": "technik|der Überlauf",
+  "de": "der Überlauf",
+  "kind": "n",
+  "fr": "dépassement (de capacité)",
+  "niv": "C1",
+  "exDe": "Bei Werten über 32 767 kommt es in dieser Variable zu einem Überlauf.",
+  "exFr": "Au-delà de 32 767, cette variable subit un dépassement de capacité.",
+  "sourcesFr": [
+   "Überlauf",
+   "défection",
+   "défecteur",
+   "Gałęzinowo"
+  ]
+ },
+ {
+  "key": "technik|der Hintergrundprozess",
+  "de": "der Hintergrundprozess",
+  "kind": "n",
+  "fr": "processus d'arrière-plan",
+  "niv": "B2",
+  "exDe": "Ein Hintergrundprozess sichert jede Nacht automatisch die Projektdaten.",
+  "exFr": "Un processus d'arrière-plan sauvegarde automatiquement les données du projet chaque nuit.",
+  "sourcesFr": [
+   "tâche de fond",
+   "toile de fond"
+  ]
+ },
+ {
+  "key": "technik|der Betriebssystemkern",
+  "de": "der Betriebssystemkern",
+  "kind": "n",
+  "fr": "noyau du système d'exploitation",
+  "niv": "C1",
+  "exDe": "Der Betriebssystemkern verteilt die Rechenzeit auf alle laufenden Prozesse.",
+  "exFr": "Le noyau du système d'exploitation répartit le temps de calcul entre tous les processus en cours.",
+  "sourcesFr": [
+   "noyau de système d'exploitation"
+  ]
+ },
+ {
+  "key": "technik|der Hauptspeicher",
+  "de": "der Hauptspeicher",
+  "kind": "n",
+  "fr": "mémoire principale",
+  "niv": "B2",
+  "exDe": "Beim Programmstart wird der Code von der Festplatte in den Hauptspeicher geladen.",
+  "exFr": "Au lancement du programme, le code est chargé du disque dur vers la mémoire principale.",
+  "sourcesFr": [
+   "mémoire informatique"
+  ]
+ },
+ {
+  "key": "technik|der Speicherplatz",
+  "de": "der Speicherplatz",
+  "kind": "n",
+  "fr": "espace de stockage",
+  "niv": "B1",
+  "exDe": "Auf dem Laptop ist kaum noch Speicherplatz für neue Projekte frei.",
+  "exFr": "Il ne reste presque plus d'espace de stockage libre sur l'ordinateur portable pour de nouveaux projets.",
+  "sourcesFr": [
+   "capacité de stockage",
+   "capacité de mémoire de stockage",
+   "taille de la mémoire de masse",
+   "taille du disque dur",
+   "taille du stockage flash",
+   "taille du stockage NVMe",
+   "taille du stockage SSD",
+   "capacité de mémoire",
+   "taille de mémoire"
+  ]
+ },
+ {
+  "key": "technik|deinstallieren",
+  "de": "deinstallieren",
+  "kind": "v",
+  "fr": "désinstaller",
+  "niv": "B1",
+  "exDe": "Alte Programme sollte man deinstallieren, statt nur das Symbol zu löschen.",
+  "exFr": "Il faut désinstaller les anciens programmes au lieu de seulement supprimer l'icône.",
+  "sourcesFr": [
+   "déinstaller",
+   "démonter"
+  ]
+ },
+ {
+  "key": "technik|die Speicherverwaltung",
+  "de": "die Speicherverwaltung",
+  "kind": "n",
+  "fr": "gestion de la mémoire",
+  "niv": "C1",
+  "exDe": "Die automatische Speicherverwaltung gibt nicht mehr benötigte Objekte selbstständig frei.",
+  "exFr": "La gestion automatique de la mémoire libère d'elle-même les objets qui ne sont plus utilisés.",
+  "sourcesFr": [
+   "allocation de mémoire",
+   "allocation de memoire"
+  ]
+ },
+ {
+  "key": "technik|der virtuelle Speicher",
+  "de": "der virtuelle Speicher",
+  "kind": "n",
+  "fr": "mémoire virtuelle",
+  "niv": "C1",
+  "exDe": "Reicht der Arbeitsspeicher nicht aus, lagert das System Daten in den virtuellen Speicher aus.",
+  "exFr": "Si la mémoire vive ne suffit pas, le système déplace des données vers la mémoire virtuelle.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die virtuelle Maschine",
+  "de": "die virtuelle Maschine",
+  "kind": "n",
+  "fr": "machine virtuelle",
+  "niv": "B2",
+  "exDe": "Die alte Buchhaltungssoftware läuft nur noch in einer virtuellen Maschine.",
+  "exFr": "L'ancien logiciel de comptabilité ne fonctionne plus que dans une machine virtuelle.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|komprimieren",
+  "de": "komprimieren",
+  "kind": "v",
+  "fr": "compresser",
+  "niv": "B2",
+  "exDe": "Große Bilddateien sollten vor dem Versand komprimiert werden.",
+  "exFr": "Les gros fichiers d'images doivent être compressés avant l'envoi.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|einrücken",
+  "de": "einrücken",
+  "kind": "v",
+  "fr": "indenter",
+  "niv": "C1",
+  "exDe": "Der Inhalt der Schleife muss um vier Leerzeichen eingerückt werden.",
+  "exFr": "Le contenu de la boucle doit être indenté de quatre espaces.",
+  "sourcesFr": [
+   "entrer",
+   "partir pour le service",
+   "rentrer",
+   "renfoncer"
+  ]
+ },
+ {
+  "key": "technik|die Rechenzeit",
+  "de": "die Rechenzeit",
+  "kind": "n",
+  "fr": "temps de calcul",
+  "niv": "B2",
+  "exDe": "Die Simulation benötigt auf dem Laborrechner etwa drei Stunden Rechenzeit.",
+  "exFr": "La simulation nécessite environ trois heures de temps de calcul sur l'ordinateur du labo.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verschachteln",
+  "de": "verschachteln",
+  "kind": "v",
+  "fr": "imbriquer",
+  "niv": "C1",
+  "exDe": "Zu tief verschachtelte Schleifen machen den Code schwer lesbar.",
+  "exFr": "Des boucles trop profondément imbriquées rendent le code difficile à lire.",
+  "sourcesFr": [
+   "enchevêtrer"
+  ]
+ },
+ {
+  "key": "technik|zurückgeben",
+  "de": "zurückgeben",
+  "kind": "v",
+  "fr": "renvoyer (une valeur)",
+  "niv": "B2",
+  "exDe": "Die Funktion soll den Mittelwert aller Messungen zurückgeben.",
+  "exFr": "La fonction doit renvoyer la moyenne de toutes les mesures.",
+  "sourcesFr": [
+   "rendre",
+   "restituer"
+  ]
+ },
+ {
+  "key": "technik|der Arbeitsplatzrechner",
+  "de": "der Arbeitsplatzrechner",
+  "kind": "n",
+  "fr": "poste de travail",
+  "niv": "B2",
+  "exDe": "Jeder Arbeitsplatzrechner im Konstruktionsbüro hat zwei große Monitore.",
+  "exFr": "Chaque poste de travail du bureau d'études dispose de deux grands écrans.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Steckplatz",
+  "de": "der Steckplatz",
+  "kind": "n",
+  "fr": "emplacement (slot) ; connecteur d'extension",
+  "niv": "B2",
+  "exDe": "Auf der Hauptplatine ist noch ein Steckplatz für weiteren Arbeitsspeicher frei.",
+  "exFr": "Il reste un emplacement libre sur la carte mère pour de la mémoire vive supplémentaire.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Übertragungsrate",
+  "de": "die Übertragungsrate",
+  "kind": "n",
+  "fr": "débit de transmission",
+  "niv": "B2",
+  "exDe": "Über das neue Glasfaserkabel steigt die Übertragungsrate auf ein Gigabit pro Sekunde.",
+  "exFr": "Avec le nouveau câble en fibre optique, le débit de transmission monte à un gigabit par seconde.",
+  "sourcesFr": [
+   "taux de transfert de données",
+   "débit de transfert",
+   "taux de transfert"
+  ]
+ },
+ {
+  "key": "technik|das Netzwerkkabel",
+  "de": "das Netzwerkkabel",
+  "kind": "n",
+  "fr": "câble réseau",
+  "niv": "B1",
+  "exDe": "Das Netzwerkkabel war nur halb eingesteckt, deshalb gab es keine Verbindung.",
+  "exFr": "Le câble réseau n'était qu'à moitié branché, c'est pourquoi il n'y avait pas de connexion.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Verbindungsaufbau",
+  "de": "der Verbindungsaufbau",
+  "kind": "n",
+  "fr": "établissement de la connexion",
+  "niv": "B2",
+  "exDe": "Der Verbindungsaufbau zum Server dauert ungewöhnlich lange.",
+  "exFr": "L'établissement de la connexion au serveur prend un temps inhabituellement long.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Verbindungsabbruch",
+  "de": "der Verbindungsabbruch",
+  "kind": "n",
+  "fr": "coupure de connexion",
+  "niv": "B2",
+  "exDe": "Nach jedem Verbindungsabbruch muss man sich erneut am Portal anmelden.",
+  "exFr": "Après chaque coupure de connexion, il faut se reconnecter au portail.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Glasfaseranschluss",
+  "de": "der Glasfaseranschluss",
+  "kind": "n",
+  "fr": "raccordement à la fibre optique",
+  "niv": "B2",
+  "exDe": "Seit dem Glasfaseranschluss dauern große Uploads nur noch wenige Minuten.",
+  "exFr": "Depuis le raccordement à la fibre optique, les gros téléversements ne prennent plus que quelques minutes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Suchanfrage",
+  "de": "die Suchanfrage",
+  "kind": "n",
+  "fr": "requête de recherche",
+  "niv": "B1",
+  "exDe": "Eine genauere Suchanfrage liefert meist bessere Treffer.",
+  "exFr": "Une requête de recherche plus précise donne généralement de meilleurs résultats.",
+  "sourcesFr": [
+   "langage de requête",
+   "langage d'interrogation de données"
+  ]
+ },
+ {
+  "key": "technik|der öffentliche Schlüssel",
+  "de": "der öffentliche Schlüssel",
+  "kind": "n",
+  "fr": "clé publique",
+  "niv": "C1",
+  "exDe": "Den öffentlichen Schlüssel darf jeder kennen, er dient nur zum Verschlüsseln.",
+  "exFr": "Tout le monde peut connaître la clé publique, elle ne sert qu'à chiffrer.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der private Schlüssel",
+  "de": "der private Schlüssel",
+  "kind": "n",
+  "fr": "clé privée",
+  "niv": "C1",
+  "exDe": "Der private Schlüssel darf den Rechner des Besitzers niemals verlassen.",
+  "exFr": "La clé privée ne doit jamais quitter l'ordinateur de son propriétaire.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|authentifizieren",
+  "de": "authentifizieren",
+  "kind": "v",
+  "fr": "authentifier",
+  "niv": "C1",
+  "exDe": "Jeder Nutzer muss sich am Server mit seinem Firmenkonto authentifizieren.",
+  "exFr": "Chaque utilisateur doit s'authentifier sur le serveur avec son compte d'entreprise.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Sicherheitsupdate",
+  "de": "das Sicherheitsupdate",
+  "kind": "n",
+  "fr": "mise à jour de sécurité",
+  "niv": "B2",
+  "exDe": "Das Sicherheitsupdate wird heute Nacht auf allen Servern eingespielt.",
+  "exFr": "La mise à jour de sécurité sera installée cette nuit sur tous les serveurs.",
+  "sourcesFr": [
+   "correctif",
+   "retouche",
+   "correctif de code",
+   "rustine",
+   "rustine logicielle"
+  ]
+ },
+ {
+  "key": "technik|sich einloggen",
+  "de": "sich einloggen",
+  "kind": "v",
+  "fr": "se connecter",
+  "niv": "A2",
+  "exDe": "Morgens muss ich mich zuerst ins Firmenportal einloggen.",
+  "exFr": "Le matin, je dois d'abord me connecter au portail de l'entreprise.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Anforderungsanalyse",
+  "de": "die Anforderungsanalyse",
+  "kind": "n",
+  "fr": "analyse des besoins",
+  "niv": "C1",
+  "exDe": "In der Anforderungsanalyse wird festgelegt, was die Software später leisten muss.",
+  "exFr": "L'analyse des besoins définit ce que le logiciel devra accomplir.",
+  "sourcesFr": [
+   "analyse des exigences",
+   "Anforderungsanalyse"
+  ]
+ },
+ {
+  "key": "technik|der Testfall",
+  "de": "der Testfall",
+  "kind": "n",
+  "fr": "cas de test",
+  "niv": "B2",
+  "exDe": "Jeder Testfall beschreibt die Eingabe und das erwartete Ergebnis.",
+  "exFr": "Chaque cas de test décrit l'entrée et le résultat attendu.",
+  "sourcesFr": [
+   "essai de fiabilité"
+  ]
+ },
+ {
+  "key": "technik|die Testabdeckung",
+  "de": "die Testabdeckung",
+  "kind": "n",
+  "fr": "couverture de test",
+  "niv": "C1",
+  "exDe": "Die Testabdeckung des Moduls liegt inzwischen bei über achtzig Prozent.",
+  "exFr": "La couverture de test du module dépasse désormais quatre-vingts pour cent.",
+  "sourcesFr": [
+   "couverture de code",
+   "Code Coverage"
+  ]
+ },
+ {
+  "key": "technik|der Fehlerbericht",
+  "de": "der Fehlerbericht",
+  "kind": "n",
+  "fr": "rapport de bug ; rapport d'erreur",
+  "niv": "B2",
+  "exDe": "Bitte beschreibe im Fehlerbericht genau, welche Schritte zum Absturz geführt haben.",
+  "exFr": "Décris précisément dans le rapport de bug les étapes qui ont conduit au plantage.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Testumgebung",
+  "de": "die Testumgebung",
+  "kind": "n",
+  "fr": "environnement de test",
+  "niv": "B2",
+  "exDe": "Neue Versionen werden zuerst in der Testumgebung ausprobiert.",
+  "exFr": "Les nouvelles versions sont d'abord essayées dans l'environnement de test.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Produktivumgebung",
+  "de": "die Produktivumgebung",
+  "kind": "n",
+  "fr": "environnement de production",
+  "niv": "C1",
+  "exDe": "Änderungen an der Produktivumgebung sind nur nach Freigabe des Teamleiters erlaubt.",
+  "exFr": "Les modifications de l'environnement de production ne sont autorisées qu'après validation du chef d'équipe.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Branch",
+  "de": "der Branch",
+  "kind": "n",
+  "fr": "branche",
+  "niv": "B2",
+  "exDe": "Die neue Funktion wird in einem eigenen Branch entwickelt und später übernommen.",
+  "exFr": "La nouvelle fonctionnalité est développée dans une branche à part puis intégrée plus tard.",
+  "sourcesFr": [
+   "Branch",
+   "William Roy Branch",
+   "Bill Branch",
+   "W. R. Branch"
+  ]
+ },
+ {
+  "key": "technik|zusammenführen",
+  "de": "zusammenführen",
+  "kind": "v",
+  "fr": "fusionner",
+  "niv": "B2",
+  "exDe": "Nach dem Review können die beiden Branches zusammengeführt werden.",
+  "exFr": "Après la revue, les deux branches peuvent être fusionnées.",
+  "sourcesFr": [
+   "réunir"
+  ]
+ },
+ {
+  "key": "technik|die Versionsnummer",
+  "de": "die Versionsnummer",
+  "kind": "n",
+  "fr": "numéro de version",
+  "niv": "B1",
+  "exDe": "Die Versionsnummer steht im Fenster unter Hilfe und Info.",
+  "exFr": "Le numéro de version figure dans la fenêtre Aide et À propos.",
+  "sourcesFr": [
+   "versionnage d'un logiciel",
+   "versionnage logiciel",
+   "versionnement",
+   "versionnement logiciel"
+  ]
+ },
+ {
+  "key": "technik|der Cloud-Speicher",
+  "de": "der Cloud-Speicher",
+  "kind": "n",
+  "fr": "stockage en ligne",
+  "niv": "B1",
+  "exDe": "Im Cloud-Speicher kann das ganze Team auf dieselben Dokumente zugreifen.",
+  "exFr": "Dans le stockage en ligne, toute l'équipe peut accéder aux mêmes documents.",
+  "sourcesFr": [
+   "stockage nuagique",
+   "cloud storage"
+  ]
+ },
+ {
+  "key": "technik|der Serverraum",
+  "de": "der Serverraum",
+  "kind": "n",
+  "fr": "salle des serveurs",
+  "niv": "B1",
+  "exDe": "Der Serverraum wird ständig auf zwanzig Grad gekühlt.",
+  "exFr": "La salle des serveurs est refroidie en permanence à vingt degrés.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Ausfallsicherheit",
+  "de": "die Ausfallsicherheit",
+  "kind": "n",
+  "fr": "tolérance aux pannes ; sûreté de fonctionnement",
+  "niv": "C1",
+  "exDe": "Zwei gespiegelte Server erhöhen die Ausfallsicherheit des Onlineshops.",
+  "exFr": "Deux serveurs en miroir augmentent la tolérance aux pannes de la boutique en ligne.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Fernzugriff",
+  "de": "der Fernzugriff",
+  "kind": "n",
+  "fr": "accès à distance",
+  "niv": "B2",
+  "exDe": "Per Fernzugriff kann der Support direkt auf deinen Bildschirm schauen.",
+  "exFr": "Grâce à l'accès à distance, le support peut voir directement ton écran.",
+  "sourcesFr": [
+   "télémaintenance",
+   "télé maintenance",
+   "télé-maintenance",
+   "telemaintenance"
+  ]
+ },
+ {
+  "key": "technik|flashen",
+  "de": "flashen",
+  "kind": "v",
+  "fr": "flasher",
+  "niv": "C1",
+  "exDe": "Mit dem Programmiergerät kann die neue Software auf den Chip geflasht werden.",
+  "exFr": "Avec le programmateur, le nouveau logiciel peut être flashé sur la puce.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Bildschirmauflösung",
+  "de": "die Bildschirmauflösung",
+  "kind": "n",
+  "fr": "résolution d'écran",
+  "niv": "B1",
+  "exDe": "Bei niedriger Bildschirmauflösung passen die Tabellen nicht mehr aufs Display.",
+  "exFr": "Avec une faible résolution d'écran, les tableaux ne tiennent plus à l'écran.",
+  "sourcesFr": [
+   "dpi du format original",
+   "définition d'écran",
+   "résolution d'affichage"
+  ]
+ },
+ {
+  "key": "technik|der Mauszeiger",
+  "de": "der Mauszeiger",
+  "kind": "n",
+  "fr": "pointeur de la souris",
+  "niv": "A2",
+  "exDe": "Wenn du den Mauszeiger über das Symbol bewegst, erscheint eine kurze Erklärung.",
+  "exFr": "Quand tu passes le pointeur de la souris sur l'icône, une brève explication apparaît.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Bedienelement",
+  "de": "das Bedienelement",
+  "kind": "n",
+  "fr": "élément de commande",
+  "niv": "B2",
+  "exDe": "Alle Bedienelemente der App sind auch mit Handschuhen gut zu treffen.",
+  "exFr": "Tous les éléments de commande de l'application sont faciles à toucher même avec des gants.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|scrollen",
+  "de": "scrollen",
+  "kind": "v",
+  "fr": "faire défiler",
+  "niv": "A2",
+  "exDe": "Du musst ganz nach unten scrollen, um den Button zu sehen.",
+  "exFr": "Tu dois faire défiler tout en bas pour voir le bouton.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Zwischenablage",
+  "de": "die Zwischenablage",
+  "kind": "n",
+  "fr": "presse-papiers",
+  "niv": "B1",
+  "exDe": "Der kopierte Text liegt jetzt in der Zwischenablage und kann eingefügt werden.",
+  "exFr": "Le texte copié se trouve maintenant dans le presse-papiers et peut être collé.",
+  "sourcesFr": [
+   "presse-papier"
+  ]
+ },
+ {
+  "key": "technik|die Datenmenge",
+  "de": "die Datenmenge",
+  "kind": "n",
+  "fr": "volume de données",
+  "niv": "B2",
+  "exDe": "Die Datenmenge der Sensoren wächst jeden Tag um mehrere Gigabyte.",
+  "exFr": "Le volume de données des capteurs augmente de plusieurs gigaoctets chaque jour.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das maschinelle Lernen",
+  "de": "das maschinelle Lernen",
+  "kind": "n",
+  "fr": "apprentissage automatique",
+  "niv": "B2",
+  "exDe": "Mit maschinellem Lernen erkennt das System Verschleiß an den Lagern frühzeitig.",
+  "exFr": "Grâce à l'apprentissage automatique, le système détecte précocement l'usure des roulements.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das neuronale Netz",
+  "de": "das neuronale Netz",
+  "kind": "n",
+  "fr": "réseau de neurones",
+  "niv": "C1",
+  "exDe": "Das neuronale Netz wurde mit zehntausend Fotos fehlerhafter Bauteile trainiert.",
+  "exFr": "Le réseau de neurones a été entraîné avec dix mille photos de pièces défectueuses.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Datenbereinigung",
+  "de": "die Datenbereinigung",
+  "kind": "n",
+  "fr": "nettoyage des données",
+  "niv": "C1",
+  "exDe": "Vor der Auswertung entfernt die Datenbereinigung doppelte und unvollständige Einträge.",
+  "exFr": "Avant l'analyse, le nettoyage des données supprime les entrées en double et incomplètes.",
+  "sourcesFr": [
+   "nettoyage de données",
+   "normalisation de données"
+  ]
+ },
+ {
+  "key": "technik|der Zeichensatz",
+  "de": "der Zeichensatz",
+  "kind": "n",
+  "fr": "jeu de caractères",
+  "niv": "C1",
+  "exDe": "Der Zeichensatz enthält neben lateinischen auch griechische und kyrillische Buchstaben.",
+  "exFr": "Le jeu de caractères contient, outre les lettres latines, des lettres grecques et cyrilliques.",
+  "sourcesFr": [
+   "jeu de caractère"
+  ]
+ },
+ {
+  "key": "technik|parsen",
+  "de": "parsen",
+  "kind": "v",
+  "fr": "analyser (syntaxiquement) ; parser",
+  "niv": "C1",
+  "exDe": "Das Programm muss die Konfigurationsdatei beim Start parsen.",
+  "exFr": "Le programme doit analyser le fichier de configuration au démarrage.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Protokolldatei",
+  "de": "die Protokolldatei",
+  "kind": "n",
+  "fr": "fichier journal",
+  "niv": "B2",
+  "exDe": "In der Protokolldatei steht genau, wann der Dienst gestoppt wurde.",
+  "exFr": "Le fichier journal indique précisément quand le service a été arrêté.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Statusmeldung",
+  "de": "die Statusmeldung",
+  "kind": "n",
+  "fr": "message d'état",
+  "niv": "B2",
+  "exDe": "Unten im Fenster zeigt eine Statusmeldung den Fortschritt des Imports an.",
+  "exFr": "En bas de la fenêtre, un message d'état affiche la progression de l'importation.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Speicherbedarf",
+  "de": "der Speicherbedarf",
+  "kind": "n",
+  "fr": "besoin en mémoire",
+  "niv": "B2",
+  "exDe": "Der Speicherbedarf der Anwendung hat sich seit der letzten Version verdoppelt.",
+  "exFr": "Le besoin en mémoire de l'application a doublé depuis la dernière version.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Codezeile",
+  "de": "die Codezeile",
+  "kind": "n",
+  "fr": "ligne de code",
+  "niv": "B2",
+  "exDe": "Das gesamte Projekt umfasst rund zwanzigtausend Codezeilen.",
+  "exFr": "L'ensemble du projet comprend environ vingt mille lignes de code.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Netzlaufwerk",
+  "de": "das Netzlaufwerk",
+  "kind": "n",
+  "fr": "lecteur réseau",
+  "niv": "B1",
+  "exDe": "Speichere die Zeichnungen bitte auf dem Netzlaufwerk, nicht auf dem Desktop.",
+  "exFr": "Enregistre les plans sur le lecteur réseau, s'il te plaît, pas sur le bureau.",
+  "sourcesFr": [
+   "Partage de ressources"
+  ]
+ },
+ {
+  "key": "technik|der Fachinformatiker",
+  "de": "der Fachinformatiker",
+  "kind": "n",
+  "fr": "informaticien qualifié (formation professionnelle)",
+  "niv": "B2",
+  "exDe": "Die Ausbildung zum Fachinformatiker dauert in der Regel drei Jahre.",
+  "exFr": "La formation d'informaticien qualifié dure en général trois ans.",
+  "sourcesFr": [
+   "chercheur ou chercheuse en informatique",
+   "chercheur en informatique",
+   "chercheuse en informatique"
+  ]
+ },
+ {
+  "key": "technik|die Anwendungsentwicklung",
+  "de": "die Anwendungsentwicklung",
+  "kind": "n",
+  "fr": "développement d'applications",
+  "niv": "B2",
+  "exDe": "In der Anwendungsentwicklung lernen die Auszubildenden, eigene Programme zu schreiben.",
+  "exFr": "Dans le développement d'applications, les apprentis apprennent à écrire leurs propres programmes.",
+  "sourcesFr": [
+   "génie logiciel",
+   "genie logiciel",
+   "ingénierie du logiciel",
+   "ingénierie logicielle"
+  ]
+ },
+ {
+  "key": "technik|die Systemintegration",
+  "de": "die Systemintegration",
+  "kind": "n",
+  "fr": "intégration de systèmes",
+  "niv": "C1",
+  "exDe": "Die Fachrichtung Systemintegration kümmert sich um Netzwerke und Server.",
+  "exFr": "La spécialité intégration de systèmes s'occupe des réseaux et des serveurs.",
+  "sourcesFr": [
+   "systémier",
+   "assembleur",
+   "Intégration de système",
+   "Systemintegration"
+  ]
+ },
+ {
+  "key": "technik|die IT-Abteilung",
+  "de": "die IT-Abteilung",
+  "kind": "n",
+  "fr": "service informatique",
+  "niv": "A2",
+  "exDe": "Bei Problemen mit dem Passwort wende dich an die IT-Abteilung.",
+  "exFr": "En cas de problème de mot de passe, adresse-toi au service informatique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|decodieren",
+  "de": "decodieren",
+  "kind": "v",
+  "fr": "décoder",
+  "niv": "B2",
+  "exDe": "Der Empfänger muss das Signal zuerst decodieren, bevor er es anzeigen kann.",
+  "exFr": "Le récepteur doit d'abord décoder le signal avant de pouvoir l'afficher.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Posteingang",
+  "de": "der Posteingang",
+  "kind": "n",
+  "fr": "boîte de réception",
+  "niv": "A2",
+  "exDe": "Im Posteingang warten schon wieder zwanzig ungelesene Nachrichten.",
+  "exFr": "Vingt messages non lus attendent de nouveau dans la boîte de réception.",
+  "sourcesFr": [
+   "Posteingang"
+  ]
+ },
+ {
+  "key": "technik|das Suchergebnis",
+  "de": "das Suchergebnis",
+  "kind": "n",
+  "fr": "résultat de recherche",
+  "niv": "B1",
+  "exDe": "Das erste Suchergebnis führt direkt zur Bedienungsanleitung des Geräts.",
+  "exFr": "Le premier résultat de recherche mène directement au mode d'emploi de l'appareil.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Breitbandanschluss",
+  "de": "der Breitbandanschluss",
+  "kind": "n",
+  "fr": "connexion haut débit",
+  "niv": "B2",
+  "exDe": "Auch im Gewerbegebiet gibt es inzwischen einen schnellen Breitbandanschluss.",
+  "exFr": "Même dans la zone d'activités, il y a désormais une connexion haut débit rapide.",
+  "sourcesFr": [
+   "Accès à internet à haut débit"
+  ]
+ },
+ {
+  "key": "technik|überschreiben",
+  "de": "überschreiben",
+  "kind": "v",
+  "fr": "écraser (un fichier)",
+  "niv": "B2",
+  "exDe": "Pass auf, dass du beim Speichern nicht die alte Version überschreibst.",
+  "exFr": "Fais attention à ne pas écraser l'ancienne version en enregistrant.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|booten",
+  "de": "booten",
+  "kind": "v",
+  "fr": "démarrer (booter)",
+  "niv": "B2",
+  "exDe": "Der Rechner lässt sich zur Reparatur auch vom USB-Stick booten.",
+  "exFr": "Pour la réparation, l'ordinateur peut aussi démarrer depuis une clé USB.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|konfigurieren",
+  "de": "konfigurieren",
+  "kind": "v",
+  "fr": "configurer",
+  "niv": "B2",
+  "exDe": "Der Router muss vor dem ersten Einsatz richtig konfiguriert werden.",
+  "exFr": "Le routeur doit être correctement configuré avant sa première utilisation.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verlinken",
+  "de": "verlinken",
+  "kind": "v",
+  "fr": "mettre un lien (vers)",
+  "niv": "B1",
+  "exDe": "Im Bericht sollst du die Messdaten direkt verlinken, statt sie anzuhängen.",
+  "exFr": "Dans le rapport, tu dois mettre un lien direct vers les données de mesure au lieu de les joindre.",
+  "sourcesFr": [
+   "hyperlier",
+   "lier"
+  ]
+ },
+ {
+  "key": "technik|zwischenspeichern",
+  "de": "zwischenspeichern",
+  "kind": "v",
+  "fr": "mettre en cache ; enregistrer temporairement",
+  "niv": "C1",
+  "exDe": "Der Webserver soll häufig abgefragte Ergebnisse zwischenspeichern, um die Datenbank zu entlasten.",
+  "exFr": "Le serveur web doit mettre en cache les résultats fréquemment demandés pour soulager la base de données.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|hacken",
+  "de": "hacken",
+  "kind": "v",
+  "fr": "pirater",
+  "niv": "B2",
+  "exDe": "Das Konto des Geschäftsführers wurde gehackt und für Spam missbraucht.",
+  "exFr": "Le compte du directeur a été piraté et utilisé à des fins de spam.",
+  "sourcesFr": [
+   "fendre",
+   "picorer",
+   "hacker",
+   "hacking",
+   "bidouille informatique"
+  ]
+ },
+ {
+  "key": "technik|virtualisieren",
+  "de": "virtualisieren",
+  "kind": "v",
+  "fr": "virtualiser",
+  "niv": "C1",
+  "exDe": "Wir wollen die alten Server virtualisieren, um Strom und Platz zu sparen.",
+  "exFr": "Nous voulons virtualiser les anciens serveurs pour économiser de l'électricité et de la place.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|instanziieren",
+  "de": "instanziieren",
+  "kind": "v",
+  "fr": "instancier",
+  "niv": "C2",
+  "exDe": "Eine abstrakte Klasse lässt sich nicht direkt instanziieren.",
+  "exFr": "Une classe abstraite ne peut pas être instanciée directement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|kapseln",
+  "de": "kapseln",
+  "kind": "v",
+  "fr": "encapsuler",
+  "niv": "C2",
+  "exDe": "Der Zugriff auf die Hardware wird in einer eigenen Klasse gekapselt.",
+  "exFr": "L'accès au matériel est encapsulé dans une classe dédiée.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|proprietär",
+  "de": "proprietär",
+  "kind": "a",
+  "fr": "propriétaire (non libre)",
+  "niv": "C1",
+  "exDe": "Das proprietäre Dateiformat lässt sich nur mit der Software des Herstellers öffnen.",
+  "exFr": "Le format de fichier propriétaire ne peut être ouvert qu'avec le logiciel du fabricant.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|fehlertolerant",
+  "de": "fehlertolerant",
+  "kind": "a",
+  "fr": "tolérant aux pannes",
+  "niv": "C1",
+  "exDe": "Das System ist fehlertolerant und läuft auch beim Ausfall einer Festplatte weiter.",
+  "exFr": "Le système est tolérant aux pannes et continue de fonctionner en cas de défaillance d'un disque dur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das verteilte System",
+  "de": "das verteilte System",
+  "kind": "n",
+  "fr": "système distribué",
+  "niv": "C1",
+  "exDe": "In einem verteilten System arbeiten viele Rechner gemeinsam an einer Aufgabe.",
+  "exFr": "Dans un système distribué, de nombreux ordinateurs travaillent ensemble à une même tâche.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|objektorientiert",
+  "de": "objektorientiert",
+  "kind": "a",
+  "fr": "orienté objet",
+  "niv": "B2",
+  "exDe": "Java ist eine objektorientierte Sprache, in der fast alles ein Objekt ist.",
+  "exFr": "Java est un langage orienté objet dans lequel presque tout est un objet.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|nichtflüchtig",
+  "de": "nichtflüchtig",
+  "kind": "a",
+  "fr": "non volatile",
+  "niv": "C2",
+  "exDe": "Nichtflüchtige Speicher behalten ihre Daten auch nach dem Abschalten.",
+  "exFr": "Les mémoires non volatiles conservent leurs données même après l'extinction.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|cloudbasiert",
+  "de": "cloudbasiert",
+  "kind": "a",
+  "fr": "basé sur le cloud",
+  "niv": "B2",
+  "exDe": "Das Unternehmen nutzt eine cloudbasierte Lösung für die Zeiterfassung.",
+  "exFr": "L'entreprise utilise une solution basée sur le cloud pour la saisie des heures.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|webbasiert",
+  "de": "webbasiert",
+  "kind": "a",
+  "fr": "basé sur le web",
+  "niv": "B2",
+  "exDe": "Die webbasierte Wartungsplanung lässt sich von jedem Rechner aus öffnen.",
+  "exFr": "La planification de maintenance basée sur le web peut être ouverte depuis n'importe quel ordinateur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|speicherintensiv",
+  "de": "speicherintensiv",
+  "kind": "a",
+  "fr": "gourmand en mémoire",
+  "niv": "C1",
+  "exDe": "Die Bildverarbeitung ist sehr speicherintensiv und braucht viel Arbeitsspeicher.",
+  "exFr": "Le traitement d'images est très gourmand en mémoire et nécessite beaucoup de mémoire vive.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|rechenintensiv",
+  "de": "rechenintensiv",
+  "kind": "a",
+  "fr": "gourmand en calcul",
+  "niv": "C1",
+  "exDe": "Rechenintensive Simulationen laufen nachts auf dem Großrechner.",
+  "exFr": "Les simulations gourmandes en calcul tournent la nuit sur l'ordinateur central.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|zeitkritisch",
+  "de": "zeitkritisch",
+  "kind": "a",
+  "fr": "critique en temps",
+  "niv": "C1",
+  "exDe": "Zeitkritische Aufgaben wie die Motorsteuerung haben immer Vorrang.",
+  "exFr": "Les tâches critiques en temps comme la commande du moteur sont toujours prioritaires.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|schreibgeschützt",
+  "de": "schreibgeschützt",
+  "kind": "a",
+  "fr": "protégé en écriture ; en lecture seule",
+  "niv": "B2",
+  "exDe": "Die Vorlage ist schreibgeschützt, damit niemand sie versehentlich ändert.",
+  "exFr": "Le modèle est protégé en écriture pour que personne ne le modifie par erreur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Fallbeschleunigung",
+  "de": "die Fallbeschleunigung",
+  "kind": "n",
+  "fr": "accélération de la pesanteur",
+  "niv": "B2",
+  "exDe": "Die Fallbeschleunigung beträgt in Mitteleuropa etwa 9,81 Meter pro Sekunde zum Quadrat.",
+  "exFr": "En Europe centrale, l'accélération de la pesanteur vaut environ 9,81 mètres par seconde carrée.",
+  "sourcesFr": [
+   "accélération due à la pesanteur",
+   "accélération en chute libre"
+  ]
+ },
+ {
+  "key": "technik|der freie Fall",
+  "de": "der freie Fall",
+  "kind": "n",
+  "fr": "chute libre",
+  "niv": "B2",
+  "exDe": "Beim freien Fall im Vakuum fallen Feder und Kugel gleich schnell.",
+  "exFr": "En chute libre dans le vide, la plume et la bille tombent à la même vitesse.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Gleitreibung",
+  "de": "die Gleitreibung",
+  "kind": "n",
+  "fr": "frottement de glissement",
+  "niv": "B2",
+  "exDe": "Die Gleitreibung ist meist kleiner als die Haftreibung.",
+  "exFr": "Le frottement de glissement est généralement plus faible que le frottement statique.",
+  "sourcesFr": [
+   "friction de glissement",
+   "force de frottement cinétique",
+   "force de frottement dynamique"
+  ]
+ },
+ {
+  "key": "technik|der Luftwiderstand",
+  "de": "der Luftwiderstand",
+  "kind": "n",
+  "fr": "résistance de l'air",
+  "niv": "B1",
+  "exDe": "Bei hohen Geschwindigkeiten steigt der Luftwiderstand stark an.",
+  "exFr": "À grande vitesse, la résistance de l'air augmente fortement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Kreisbewegung",
+  "de": "die Kreisbewegung",
+  "kind": "n",
+  "fr": "mouvement circulaire",
+  "niv": "B2",
+  "exDe": "Bei einer gleichförmigen Kreisbewegung ändert sich ständig die Richtung der Geschwindigkeit.",
+  "exFr": "Dans un mouvement circulaire uniforme, la direction de la vitesse change constamment.",
+  "sourcesFr": [
+   "rotation vectorielle"
+  ]
+ },
+ {
+  "key": "technik|die Kräftezerlegung",
+  "de": "die Kräftezerlegung",
+  "kind": "n",
+  "fr": "décomposition des forces",
+  "niv": "C1",
+  "exDe": "Die Kräftezerlegung zeigt, welcher Anteil der Last auf das Seil wirkt.",
+  "exFr": "La décomposition des forces montre quelle part de la charge agit sur le câble.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Kräfteparallelogramm",
+  "de": "das Kräfteparallelogramm",
+  "kind": "n",
+  "fr": "parallélogramme des forces",
+  "niv": "C1",
+  "exDe": "Die resultierende Kraft lässt sich zeichnerisch mit dem Kräfteparallelogramm ermitteln.",
+  "exFr": "La force résultante peut être déterminée graphiquement avec le parallélogramme des forces.",
+  "sourcesFr": [
+   "méthode du parallélogramme"
+  ]
+ },
+ {
+  "key": "technik|die Gegenkraft",
+  "de": "die Gegenkraft",
+  "kind": "n",
+  "fr": "réaction ; force opposée",
+  "niv": "B2",
+  "exDe": "Jede Kraft erzeugt eine gleich große Gegenkraft in entgegengesetzter Richtung.",
+  "exFr": "Toute force engendre une réaction de même intensité dans le sens opposé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Schwingungsdauer",
+  "de": "die Schwingungsdauer",
+  "kind": "n",
+  "fr": "période (d'oscillation)",
+  "niv": "B2",
+  "exDe": "Wir messen die Schwingungsdauer über zehn Perioden, um den Fehler zu verringern.",
+  "exFr": "Nous mesurons la période sur dix oscillations pour réduire l'erreur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das hookesche Gesetz",
+  "de": "das hookesche Gesetz",
+  "kind": "n",
+  "fr": "loi de Hooke",
+  "niv": "C1",
+  "exDe": "Im elastischen Bereich gilt das hookesche Gesetz für die Feder.",
+  "exFr": "Dans le domaine élastique, la loi de Hooke s'applique au ressort.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der absolute Nullpunkt",
+  "de": "der absolute Nullpunkt",
+  "kind": "n",
+  "fr": "zéro absolu",
+  "niv": "B2",
+  "exDe": "Der absolute Nullpunkt liegt bei minus 273,15 Grad Celsius.",
+  "exFr": "Le zéro absolu se situe à moins 273,15 degrés Celsius.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Verdampfung",
+  "de": "die Verdampfung",
+  "kind": "n",
+  "fr": "vaporisation ; évaporation",
+  "niv": "B2",
+  "exDe": "Bei der Verdampfung nimmt das Wasser viel Energie auf.",
+  "exFr": "Lors de la vaporisation, l'eau absorbe beaucoup d'énergie.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Verdampfungswärme",
+  "de": "die Verdampfungswärme",
+  "kind": "n",
+  "fr": "chaleur latente de vaporisation",
+  "niv": "C2",
+  "exDe": "Die hohe Verdampfungswärme des Wassers wird in Kühltürmen genutzt.",
+  "exFr": "La forte chaleur latente de vaporisation de l'eau est exploitée dans les tours de refroidissement.",
+  "sourcesFr": [
+   "énergie de vaporisation",
+   "enthalpie d'évaporation",
+   "enthalpie de vaporisation",
+   "chaleur latente d'évaporation"
+  ]
+ },
+ {
+  "key": "technik|das ideale Gas",
+  "de": "das ideale Gas",
+  "kind": "n",
+  "fr": "gaz parfait",
+  "niv": "C1",
+  "exDe": "Luft kann bei Normaldruck näherungsweise als ideales Gas behandelt werden.",
+  "exFr": "À pression normale, l'air peut être traité approximativement comme un gaz parfait.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Sammellinse",
+  "de": "die Sammellinse",
+  "kind": "n",
+  "fr": "lentille convergente",
+  "niv": "B2",
+  "exDe": "Eine Sammellinse erzeugt auf dem Schirm ein umgekehrtes, reelles Bild.",
+  "exFr": "Une lentille convergente forme sur l'écran une image réelle et inversée.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Zerstreuungslinse",
+  "de": "die Zerstreuungslinse",
+  "kind": "n",
+  "fr": "lentille divergente",
+  "niv": "B2",
+  "exDe": "Eine Zerstreuungslinse erzeugt nur virtuelle Bilder.",
+  "exFr": "Une lentille divergente ne forme que des images virtuelles.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die optische Achse",
+  "de": "die optische Achse",
+  "kind": "n",
+  "fr": "axe optique",
+  "niv": "C1",
+  "exDe": "Die Lampe muss genau auf der optischen Achse stehen.",
+  "exFr": "La lampe doit se trouver exactement sur l'axe optique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die optische Bank",
+  "de": "die optische Bank",
+  "kind": "n",
+  "fr": "banc d'optique",
+  "niv": "C1",
+  "exDe": "Linse, Blende und Schirm werden auf der optischen Bank ausgerichtet.",
+  "exFr": "La lentille, le diaphragme et l'écran sont alignés sur le banc d'optique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Ausbreitungsgeschwindigkeit",
+  "de": "die Ausbreitungsgeschwindigkeit",
+  "kind": "n",
+  "fr": "vitesse de propagation",
+  "niv": "B2",
+  "exDe": "Die Ausbreitungsgeschwindigkeit von Schall in Stahl ist viel höher als in Luft.",
+  "exFr": "La vitesse de propagation du son dans l'acier est bien plus élevée que dans l'air.",
+  "sourcesFr": [
+   "propagation des ondes",
+   "propagation d'une onde"
+  ]
+ },
+ {
+  "key": "technik|der Infraschall",
+  "de": "der Infraschall",
+  "kind": "n",
+  "fr": "infrasons",
+  "niv": "B2",
+  "exDe": "Infraschall liegt unterhalb der menschlichen Hörschwelle.",
+  "exFr": "Les infrasons se situent en dessous du seuil d'audition humain.",
+  "sourcesFr": [
+   "infrason",
+   "Infra basse",
+   "Infra son",
+   "Infrabasse"
+  ]
+ },
+ {
+  "key": "technik|bündeln",
+  "de": "bündeln",
+  "kind": "v",
+  "fr": "concentrer ; focaliser",
+  "niv": "B2",
+  "exDe": "Der Hohlspiegel bündelt die Strahlen in seinem Brennpunkt.",
+  "exFr": "Le miroir concave concentre les rayons en son foyer.",
+  "sourcesFr": [
+   "combiner",
+   "regrouper",
+   "rassembler",
+   "unir",
+   "fusionner",
+   "lier"
+  ]
+ },
+ {
+  "key": "technik|sich ausbreiten",
+  "de": "sich ausbreiten",
+  "kind": "v",
+  "fr": "se propager",
+  "niv": "B2",
+  "exDe": "Schall breitet sich in Wasser viel schneller aus als in Luft.",
+  "exFr": "Le son se propage beaucoup plus vite dans l'eau que dans l'air.",
+  "sourcesFr": [
+   "étaler",
+   "répandre"
+  ]
+ },
+ {
+  "key": "technik|sich ausdehnen",
+  "de": "sich ausdehnen",
+  "kind": "v",
+  "fr": "se dilater",
+  "niv": "B1",
+  "exDe": "Beim Erwärmen dehnt sich die Metallstange um einige Millimeter aus.",
+  "exFr": "En chauffant, la barre métallique se dilate de quelques millimètres.",
+  "sourcesFr": [
+   "étendre",
+   "élargir"
+  ]
+ },
+ {
+  "key": "technik|erstarren",
+  "de": "erstarren",
+  "kind": "v",
+  "fr": "se solidifier",
+  "niv": "B2",
+  "exDe": "Das flüssige Blei erstarrt in der Form innerhalb weniger Minuten.",
+  "exFr": "Le plomb liquide se solidifie dans le moule en quelques minutes.",
+  "sourcesFr": [
+   "se figer"
+  ]
+ },
+ {
+  "key": "technik|auslenken",
+  "de": "auslenken",
+  "kind": "v",
+  "fr": "écarter (de la position d'équilibre)",
+  "niv": "C1",
+  "exDe": "Das Pendel wird um zehn Grad ausgelenkt und dann losgelassen.",
+  "exFr": "Le pendule est écarté de dix degrés puis lâché.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|reibungsfrei",
+  "de": "reibungsfrei",
+  "kind": "a",
+  "fr": "sans frottement",
+  "niv": "B2",
+  "exDe": "In der Rechnung nehmen wir an, dass die Rolle reibungsfrei läuft.",
+  "exFr": "Dans le calcul, nous supposons que la poulie tourne sans frottement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|monochromatisch",
+  "de": "monochromatisch",
+  "kind": "a",
+  "fr": "monochromatique",
+  "niv": "C1",
+  "exDe": "Für den Versuch brauchen wir monochromatisches Licht aus einem Laser.",
+  "exFr": "Pour l'expérience, nous avons besoin de lumière monochromatique provenant d'un laser.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das elektrische Feld",
+  "de": "das elektrische Feld",
+  "kind": "n",
+  "fr": "champ électrique",
+  "niv": "B2",
+  "exDe": "Zwischen den Kondensatorplatten herrscht ein homogenes elektrisches Feld.",
+  "exFr": "Entre les plaques du condensateur règne un champ électrique uniforme.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Feldstärke",
+  "de": "die Feldstärke",
+  "kind": "n",
+  "fr": "intensité du champ",
+  "niv": "B2",
+  "exDe": "Die Feldstärke nimmt mit dem Abstand zur Ladung schnell ab.",
+  "exFr": "L'intensité du champ diminue rapidement avec la distance à la charge.",
+  "sourcesFr": [
+   "grandeur de champ",
+   "intensité de champ"
+  ]
+ },
+ {
+  "key": "technik|die Induktionsspannung",
+  "de": "die Induktionsspannung",
+  "kind": "n",
+  "fr": "tension induite",
+  "niv": "C1",
+  "exDe": "Je schneller der Magnet bewegt wird, desto größer ist die Induktionsspannung.",
+  "exFr": "Plus l'aimant est déplacé rapidement, plus la tension induite est grande.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Coulombsche Gesetz",
+  "de": "das Coulombsche Gesetz",
+  "kind": "n",
+  "fr": "loi de Coulomb",
+  "niv": "C1",
+  "exDe": "Mit dem Coulombschen Gesetz berechnen wir die Kraft zwischen zwei Ladungen.",
+  "exFr": "Avec la loi de Coulomb, nous calculons la force entre deux charges.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Elektronenhülle",
+  "de": "die Elektronenhülle",
+  "kind": "n",
+  "fr": "cortège électronique ; nuage électronique",
+  "niv": "C1",
+  "exDe": "Die Elektronen in der Elektronenhülle sind auf verschiedene Schalen verteilt.",
+  "exFr": "Les électrons du cortège électronique sont répartis sur différentes couches.",
+  "sourcesFr": [
+   "couche électronique",
+   "Couche electronique"
+  ]
+ },
+ {
+  "key": "technik|der systematische Fehler",
+  "de": "der systematische Fehler",
+  "kind": "n",
+  "fr": "erreur systématique",
+  "niv": "C1",
+  "exDe": "Eine falsch kalibrierte Waage verursacht einen systematischen Fehler.",
+  "exFr": "Une balance mal étalonnée provoque une erreur systématique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der zufällige Fehler",
+  "de": "der zufällige Fehler",
+  "kind": "n",
+  "fr": "erreur aléatoire",
+  "niv": "C1",
+  "exDe": "Zufällige Fehler lassen sich durch viele Wiederholungen verringern.",
+  "exFr": "Les erreurs aléatoires peuvent être réduites par de nombreuses répétitions.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Ablesegenauigkeit",
+  "de": "die Ablesegenauigkeit",
+  "kind": "n",
+  "fr": "précision de lecture",
+  "niv": "B2",
+  "exDe": "Die Ablesegenauigkeit des Lineals beträgt einen halben Millimeter.",
+  "exFr": "La précision de lecture de la règle est d'un demi-millimètre.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Ausreißer",
+  "de": "der Ausreißer",
+  "kind": "n",
+  "fr": "valeur aberrante",
+  "niv": "B2",
+  "exDe": "Den offensichtlichen Ausreißer streichen wir nach Rücksprache aus der Messreihe.",
+  "exFr": "Après concertation, nous retirons la valeur aberrante évidente de la série de mesures.",
+  "sourcesFr": [
+   "fuyard",
+   "baroudeur",
+   "donnée aberrante",
+   "Observations aberrantes (statistique)",
+   "Observations extrêmes aberrantes (statistique)",
+   "Valeurs extrêmes (statistique)",
+   "La Fugueuse"
+  ]
+ },
+ {
+  "key": "technik|die Ausgleichsgerade",
+  "de": "die Ausgleichsgerade",
+  "kind": "n",
+  "fr": "droite de régression ; droite d'ajustement",
+  "niv": "C1",
+  "exDe": "Durch die Messpunkte wird eine Ausgleichsgerade gelegt.",
+  "exFr": "On trace une droite d'ajustement passant au mieux par les points de mesure.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Versuchsaufbau",
+  "de": "der Versuchsaufbau",
+  "kind": "n",
+  "fr": "montage expérimental",
+  "niv": "B2",
+  "exDe": "Bevor wir messen, prüft die Lehrkraft den gesamten Versuchsaufbau.",
+  "exFr": "Avant que nous mesurions, l'enseignant vérifie l'ensemble du montage expérimental.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Versuchsdurchführung",
+  "de": "die Versuchsdurchführung",
+  "kind": "n",
+  "fr": "déroulement de l'expérience ; mode opératoire",
+  "niv": "B2",
+  "exDe": "Die Versuchsdurchführung wird im Protokoll Schritt für Schritt beschrieben.",
+  "exFr": "Le déroulement de l'expérience est décrit pas à pas dans le compte rendu.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Laborordnung",
+  "de": "die Laborordnung",
+  "kind": "n",
+  "fr": "règlement du laboratoire",
+  "niv": "B1",
+  "exDe": "Zu Beginn des Praktikums unterschreiben alle die Laborordnung.",
+  "exFr": "Au début des travaux pratiques, tout le monde signe le règlement du laboratoire.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|streuen",
+  "de": "streuen",
+  "kind": "v",
+  "fr": "être dispersé ; diffuser",
+  "niv": "C1",
+  "exDe": "Die Messwerte streuen stark, weil der Startzeitpunkt ungenau ist.",
+  "exFr": "Les valeurs mesurées sont très dispersées parce que l'instant de départ est imprécis.",
+  "sourcesFr": [
+   "épandre",
+   "répandre"
+  ]
+ },
+ {
+  "key": "technik|abschirmen",
+  "de": "abschirmen",
+  "kind": "v",
+  "fr": "blinder ; faire écran",
+  "niv": "C1",
+  "exDe": "Die Messleitung muss gegen äußere Störfelder abgeschirmt werden.",
+  "exFr": "Le câble de mesure doit être blindé contre les champs parasites extérieurs.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|zerfallen",
+  "de": "zerfallen",
+  "kind": "v",
+  "fr": "se désintégrer",
+  "niv": "B2",
+  "exDe": "Die instabilen Kerne zerfallen unter Aussendung von Strahlung.",
+  "exFr": "Les noyaux instables se désintègrent en émettant un rayonnement.",
+  "sourcesFr": [
+   "tomber en ruine",
+   "désintégration radioactive"
+  ]
+ },
+ {
+  "key": "technik|sich verformen",
+  "de": "sich verformen",
+  "kind": "v",
+  "fr": "se déformer",
+  "niv": "B2",
+  "exDe": "Unter der hohen Last verformt sich der Träger sichtbar.",
+  "exFr": "Sous la forte charge, la poutre se déforme visiblement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|umgekehrt proportional",
+  "de": "umgekehrt proportional",
+  "kind": "a",
+  "fr": "inversement proportionnel",
+  "niv": "C1",
+  "exDe": "Der Druck eines Gases ist bei konstanter Temperatur umgekehrt proportional zum Volumen.",
+  "exFr": "À température constante, la pression d'un gaz est inversement proportionnelle au volume.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|näherungsweise",
+  "de": "näherungsweise",
+  "kind": "a",
+  "fr": "approximativement",
+  "niv": "C1",
+  "exDe": "Bei kleinen Winkeln gilt die Formel für das Pendel näherungsweise.",
+  "exFr": "Pour de petits angles, la formule du pendule s'applique approximativement.",
+  "sourcesFr": [
+   "circa",
+   "cette",
+   "ca",
+   "autour de cette date",
+   "aux environs de cette date",
+   "c.",
+   "cette.",
+   "env.",
+   "vers cette date",
+   "environ"
+  ]
+ },
+ {
+  "key": "technik|die Hangabtriebskraft",
+  "de": "die Hangabtriebskraft",
+  "kind": "n",
+  "fr": "composante du poids parallèle à la pente",
+  "niv": "C1",
+  "exDe": "Je steiler die Rampe ist, desto größer wird die Hangabtriebskraft.",
+  "exFr": "Plus la rampe est raide, plus la composante du poids parallèle à la pente devient grande.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Hohlspiegel",
+  "de": "der Hohlspiegel",
+  "kind": "n",
+  "fr": "miroir concave",
+  "niv": "B2",
+  "exDe": "Im Scheinwerfer sorgt ein Hohlspiegel für ein paralleles Lichtbündel.",
+  "exFr": "Dans le phare, un miroir concave produit un faisceau lumineux parallèle.",
+  "sourcesFr": [
+   "Hohlbügel"
+  ]
+ },
+ {
+  "key": "technik|der Literaturwert",
+  "de": "der Literaturwert",
+  "kind": "n",
+  "fr": "valeur de référence ; valeur tabulée",
+  "niv": "B2",
+  "exDe": "Unser Ergebnis weicht nur um drei Prozent vom Literaturwert ab.",
+  "exFr": "Notre résultat ne s'écarte que de trois pour cent de la valeur de référence.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Einzelmessung",
+  "de": "die Einzelmessung",
+  "kind": "n",
+  "fr": "mesure individuelle",
+  "niv": "B2",
+  "exDe": "Jede Einzelmessung wird mit Datum und Uhrzeit dokumentiert.",
+  "exFr": "Chaque mesure individuelle est documentée avec la date et l'heure.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Nullpunktfehler",
+  "de": "der Nullpunktfehler",
+  "kind": "n",
+  "fr": "erreur de zéro",
+  "niv": "C1",
+  "exDe": "Vor der Messung korrigieren wir den Nullpunktfehler der Waage durch Tarieren.",
+  "exFr": "Avant la mesure, nous corrigeons l'erreur de zéro de la balance en tarant.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verdunsten",
+  "de": "verdunsten",
+  "kind": "v",
+  "fr": "s'évaporer",
+  "niv": "B1",
+  "exDe": "Bei warmem Wetter verdunstet das Wasser aus der offenen Schale schnell.",
+  "exFr": "Par temps chaud, l'eau de la coupelle ouverte s'évapore rapidement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|extrapolieren",
+  "de": "extrapolieren",
+  "kind": "v",
+  "fr": "extrapoler",
+  "niv": "C1",
+  "exDe": "Aus der Ausgleichsgeraden extrapolieren wir den Wert beim absoluten Nullpunkt.",
+  "exFr": "À partir de la droite d'ajustement, nous extrapolons la valeur au zéro absolu.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|ferromagnetisch",
+  "de": "ferromagnetisch",
+  "kind": "a",
+  "fr": "ferromagnétique",
+  "niv": "C1",
+  "exDe": "Nur ferromagnetische Werkstoffe werden vom Haftmagneten festgehalten.",
+  "exFr": "Seuls les matériaux ferromagnétiques sont retenus par l'aimant de fixation.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|mitschwingen",
+  "de": "mitschwingen",
+  "kind": "v",
+  "fr": "vibrer par résonance ; entrer en résonance",
+  "niv": "C1",
+  "exDe": "Bei bestimmten Drehzahlen beginnt das Gehäuse hörbar mitzuschwingen.",
+  "exFr": "À certaines vitesses de rotation, le carter commence à vibrer par résonance de façon audible.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|aussenden",
+  "de": "aussenden",
+  "kind": "v",
+  "fr": "émettre",
+  "niv": "B2",
+  "exDe": "Angeregte Atome senden Licht einer bestimmten Wellenlänge aus, wenn sie zurückfallen.",
+  "exFr": "Les atomes excités émettent une lumière d'une longueur d'onde déterminée lorsqu'ils retombent.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|auftreffen",
+  "de": "auftreffen",
+  "kind": "v",
+  "fr": "frapper ; arriver sur",
+  "niv": "B2",
+  "exDe": "Das Licht muss senkrecht auf den Sensor auftreffen.",
+  "exFr": "La lumière doit frapper le capteur perpendiculairement.",
+  "sourcesFr": [
+   "heurter",
+   "rencontrer",
+   "tomber"
+  ]
+ },
+ {
+  "key": "technik|polarisieren",
+  "de": "polarisieren",
+  "kind": "v",
+  "fr": "polariser",
+  "niv": "C1",
+  "exDe": "Der Filter soll das Licht der Lampe linear polarisieren.",
+  "exFr": "Le filtre doit polariser linéairement la lumière de la lampe.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|gedämpft",
+  "de": "gedämpft",
+  "kind": "a",
+  "fr": "amorti",
+  "niv": "B2",
+  "exDe": "Die gedämpfte Schwingung kommt nach wenigen Perioden zur Ruhe.",
+  "exFr": "L'oscillation amortie s'arrête au bout de quelques périodes.",
+  "sourcesFr": [
+   "à la vapeur"
+  ]
+ },
+ {
+  "key": "technik|dimensionslos",
+  "de": "dimensionslos",
+  "kind": "a",
+  "fr": "sans dimension ; adimensionnel",
+  "niv": "C1",
+  "exDe": "Die Reibungszahl ist eine dimensionslose Größe.",
+  "exFr": "Le coefficient de frottement est une grandeur sans dimension.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die speicherprogrammierbare Steuerung",
+  "de": "die speicherprogrammierbare Steuerung",
+  "kind": "n",
+  "fr": "automate programmable industriel ; API",
+  "niv": "B2",
+  "exDe": "Die speicherprogrammierbare Steuerung überwacht alle Förderbänder der Verpackungslinie.",
+  "exFr": "L'automate programmable industriel surveille tous les convoyeurs de la ligne d'emballage.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Steuerungstechnik",
+  "de": "die Steuerungstechnik",
+  "kind": "n",
+  "fr": "technique de commande",
+  "niv": "B2",
+  "exDe": "Im zweiten Lehrjahr beschäftigen sich die Azubis intensiv mit Steuerungstechnik.",
+  "exFr": "En deuxième année d'apprentissage, les apprentis travaillent intensivement la technique de commande.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Steuerungsprogramm",
+  "de": "das Steuerungsprogramm",
+  "kind": "n",
+  "fr": "programme de commande ; programme automate",
+  "niv": "B2",
+  "exDe": "Nach dem Umbau musste das Steuerungsprogramm an die neuen Sensoren angepasst werden.",
+  "exFr": "Après la transformation, le programme automate a dû être adapté aux nouveaux capteurs.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Funktionsbaustein",
+  "de": "der Funktionsbaustein",
+  "kind": "n",
+  "fr": "bloc fonctionnel",
+  "niv": "B2",
+  "exDe": "Für jeden Motor wird derselbe Funktionsbaustein mit eigenen Parametern aufgerufen.",
+  "exFr": "Pour chaque moteur, le même bloc fonctionnel est appelé avec ses propres paramètres.",
+  "sourcesFr": [
+   "Boîtes fonctionnelles",
+   "Boites fonctionnelles"
+  ]
+ },
+ {
+  "key": "technik|der Funktionsplan",
+  "de": "der Funktionsplan",
+  "kind": "n",
+  "fr": "logigramme ; diagramme de blocs fonctionnels",
+  "niv": "B2",
+  "exDe": "Die Verriegelung der beiden Pumpen ist im Funktionsplan übersichtlich dargestellt.",
+  "exFr": "Le verrouillage des deux pompes est représenté clairement dans le logigramme.",
+  "sourcesFr": [
+   "Funktionsplan"
+  ]
+ },
+ {
+  "key": "technik|die Ablaufsteuerung",
+  "de": "die Ablaufsteuerung",
+  "kind": "n",
+  "fr": "commande séquentielle",
+  "niv": "B2",
+  "exDe": "Die Ablaufsteuerung schaltet erst weiter, wenn der Zylinder seine Endlage erreicht hat.",
+  "exFr": "La commande séquentielle ne passe à l'étape suivante que lorsque le vérin a atteint sa fin de course.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Verknüpfungssteuerung",
+  "de": "die Verknüpfungssteuerung",
+  "kind": "n",
+  "fr": "commande combinatoire",
+  "niv": "C2",
+  "exDe": "Eine einfache Verknüpfungssteuerung kommt ohne Merker und Zeitglieder aus.",
+  "exFr": "Une commande combinatoire simple se passe de mémentos et de temporisations.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Schrittkette",
+  "de": "die Schrittkette",
+  "kind": "n",
+  "fr": "séquence d'étapes ; grafcet",
+  "niv": "B2",
+  "exDe": "Bei einer Störung bleibt die Schrittkette im aktuellen Schritt stehen.",
+  "exFr": "En cas de défaut, la séquence d'étapes s'arrête à l'étape en cours.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Merker",
+  "de": "der Merker",
+  "kind": "n",
+  "fr": "mémento ; bit interne",
+  "niv": "B2",
+  "exDe": "Der Merker speichert, ob die Anlage bereits einmal gestartet wurde.",
+  "exFr": "Le mémento enregistre si l'installation a déjà été démarrée une fois.",
+  "sourcesFr": [
+   "Merker"
+  ]
+ },
+ {
+  "key": "technik|die Zykluszeit",
+  "de": "die Zykluszeit",
+  "kind": "n",
+  "fr": "temps de cycle",
+  "niv": "B2",
+  "exDe": "Die Zykluszeit der Steuerung liegt bei etwa zehn Millisekunden.",
+  "exFr": "Le temps de cycle de l'automate est d'environ dix millisecondes.",
+  "sourcesFr": [
+   "Zykluszeit"
+  ]
+ },
+ {
+  "key": "technik|die Eingangsbaugruppe",
+  "de": "die Eingangsbaugruppe",
+  "kind": "n",
+  "fr": "module d'entrées",
+  "niv": "B2",
+  "exDe": "Alle Endschalter der Presse sind auf eine digitale Eingangsbaugruppe verdrahtet.",
+  "exFr": "Tous les interrupteurs de fin de course de la presse sont câblés sur un module d'entrées TOR.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Ausgangsbaugruppe",
+  "de": "die Ausgangsbaugruppe",
+  "kind": "n",
+  "fr": "module de sorties",
+  "niv": "B2",
+  "exDe": "Die Ausgangsbaugruppe schaltet die Magnetventile direkt mit vierundzwanzig Volt.",
+  "exFr": "Le module de sorties commande directement les électrovannes en vingt-quatre volts.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Digitaleingang",
+  "de": "der Digitaleingang",
+  "kind": "n",
+  "fr": "entrée numérique ; entrée TOR",
+  "niv": "B2",
+  "exDe": "Der Näherungsschalter liefert ein Signal an den Digitaleingang der Steuerung.",
+  "exFr": "Le détecteur de proximité envoie un signal à l'entrée TOR de l'automate.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Analogeingang",
+  "de": "der Analogeingang",
+  "kind": "n",
+  "fr": "entrée analogique",
+  "niv": "B2",
+  "exDe": "Der Drucksensor ist an einen Analogeingang mit vier bis zwanzig Milliampere angeschlossen.",
+  "exFr": "Le capteur de pression est raccordé à une entrée analogique quatre à vingt milliampères.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Analogausgang",
+  "de": "der Analogausgang",
+  "kind": "n",
+  "fr": "sortie analogique",
+  "niv": "B2",
+  "exDe": "Über einen Analogausgang gibt die Steuerung den Drehzahlsollwert an den Umrichter.",
+  "exFr": "Par une sortie analogique, l'automate transmet la consigne de vitesse au variateur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Eingangssignal",
+  "de": "das Eingangssignal",
+  "kind": "n",
+  "fr": "signal d'entrée",
+  "niv": "B1",
+  "exDe": "Fehlt das Eingangssignal vom Türschalter, darf der Roboter nicht anlaufen.",
+  "exFr": "Si le signal d'entrée de l'interrupteur de porte manque, le robot ne doit pas démarrer.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Ausgangssignal",
+  "de": "das Ausgangssignal",
+  "kind": "n",
+  "fr": "signal de sortie",
+  "niv": "B1",
+  "exDe": "Das Ausgangssignal des Sensors schwankt, weil das Kabel beschädigt ist.",
+  "exFr": "Le signal de sortie du capteur fluctue parce que le câble est endommagé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Programmiersoftware",
+  "de": "die Programmiersoftware",
+  "kind": "n",
+  "fr": "logiciel de programmation",
+  "niv": "B1",
+  "exDe": "Die Programmiersoftware zeigt den Zustand aller Kontakte online an.",
+  "exFr": "Le logiciel de programmation affiche en ligne l'état de tous les contacts.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Programmiergerät",
+  "de": "das Programmiergerät",
+  "kind": "n",
+  "fr": "console de programmation ; PC de programmation",
+  "niv": "B2",
+  "exDe": "Mit dem Programmiergerät kann man sich im laufenden Betrieb auf die Steuerung verbinden.",
+  "exFr": "Avec la console de programmation, on peut se connecter à l'automate pendant le fonctionnement.",
+  "sourcesFr": [
+   "programmateur de puce",
+   "Multicopieur",
+   "Programmateur"
+  ]
+ },
+ {
+  "key": "technik|die Selbsthaltung",
+  "de": "die Selbsthaltung",
+  "kind": "n",
+  "fr": "auto-maintien",
+  "niv": "B2",
+  "exDe": "Durch die Selbsthaltung bleibt das Schütz angezogen, nachdem der Starttaster losgelassen wurde.",
+  "exFr": "Grâce à l'auto-maintien, le contacteur reste enclenché une fois le bouton marche relâché.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die steigende Flanke",
+  "de": "die steigende Flanke",
+  "kind": "n",
+  "fr": "front montant",
+  "niv": "C1",
+  "exDe": "Der Zähler erhöht sich bei jeder steigenden Flanke des Lichtschrankensignals.",
+  "exFr": "Le compteur s'incrémente à chaque front montant du signal de la barrière lumineuse.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Öffner",
+  "de": "der Öffner",
+  "kind": "n",
+  "fr": "contact à ouverture ; contact NF",
+  "niv": "B1",
+  "exDe": "Der Not-Halt-Taster ist immer als Öffner ausgeführt.",
+  "exFr": "Le bouton d'arrêt d'urgence est toujours réalisé en contact à ouverture.",
+  "sourcesFr": [
+   "Öffner"
+  ]
+ },
+ {
+  "key": "technik|der Schließer",
+  "de": "der Schließer",
+  "kind": "n",
+  "fr": "contact à fermeture ; contact NO",
+  "niv": "B1",
+  "exDe": "Für den Starttaster verwendet man normalerweise einen Schließer.",
+  "exFr": "Pour le bouton marche, on utilise normalement un contact à fermeture.",
+  "sourcesFr": [
+   "gardien de prison",
+   "geôlier",
+   "surveillant pénitentiaire",
+   "gardienne de prison",
+   "gardiens de prison",
+   "geolier",
+   "geolière",
+   "geôlière",
+   "surveillant de prison",
+   "surveillant pénitentaire",
+   "surveillante de prison",
+   "surveillante pénitentiaire"
+  ]
+ },
+ {
+  "key": "technik|der Wahlschalter",
+  "de": "der Wahlschalter",
+  "kind": "n",
+  "fr": "commutateur de sélection ; sélecteur",
+  "niv": "B1",
+  "exDe": "Mit dem Wahlschalter stellt man zwischen Handbetrieb und Automatikbetrieb um.",
+  "exFr": "Avec le sélecteur, on bascule entre mode manuel et mode automatique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Handbetrieb",
+  "de": "der Handbetrieb",
+  "kind": "n",
+  "fr": "mode manuel",
+  "niv": "A2",
+  "exDe": "Im Handbetrieb kann jede Achse einzeln verfahren werden.",
+  "exFr": "En mode manuel, chaque axe peut être déplacé individuellement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Tippbetrieb",
+  "de": "der Tippbetrieb",
+  "kind": "n",
+  "fr": "marche par à-coups",
+  "niv": "B2",
+  "exDe": "Im Tippbetrieb bewegt sich das Band nur, solange die Taste gedrückt bleibt.",
+  "exFr": "En marche par à-coups, la bande ne bouge que tant que la touche reste enfoncée.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Grundstellung",
+  "de": "die Grundstellung",
+  "kind": "n",
+  "fr": "position initiale ; position de repos",
+  "niv": "B1",
+  "exDe": "Vor dem Automatikstart müssen alle Zylinder in Grundstellung stehen.",
+  "exFr": "Avant le démarrage automatique, tous les vérins doivent être en position initiale.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Endlage",
+  "de": "die Endlage",
+  "kind": "n",
+  "fr": "position de fin de course",
+  "niv": "B1",
+  "exDe": "Ein Magnetschalter meldet, wenn der Kolben seine Endlage erreicht.",
+  "exFr": "Un capteur magnétique signale quand le piston atteint sa position de fin de course.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Endschalter",
+  "de": "der Endschalter",
+  "kind": "n",
+  "fr": "interrupteur de fin de course",
+  "niv": "B1",
+  "exDe": "Der Endschalter stoppt den Schlitten kurz vor dem mechanischen Anschlag.",
+  "exFr": "L'interrupteur de fin de course arrête le chariot juste avant la butée mécanique.",
+  "sourcesFr": [
+   "Interrupteur de position"
+  ]
+ },
+ {
+  "key": "technik|der Näherungsschalter",
+  "de": "der Näherungsschalter",
+  "kind": "n",
+  "fr": "détecteur de proximité",
+  "niv": "B2",
+  "exDe": "Der Näherungsschalter muss nach dem Austausch neu justiert werden.",
+  "exFr": "Le détecteur de proximité doit être réajusté après le remplacement.",
+  "sourcesFr": [
+   "capteur de proximité",
+   "Capteur de proximite",
+   "Détecteur de présence",
+   "Détection de présence"
+  ]
+ },
+ {
+  "key": "technik|der induktive Sensor",
+  "de": "der induktive Sensor",
+  "kind": "n",
+  "fr": "capteur inductif",
+  "niv": "B2",
+  "exDe": "Ein induktiver Sensor reagiert nur auf metallische Gegenstände.",
+  "exFr": "Un capteur inductif ne réagit qu'aux objets métalliques.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der kapazitive Sensor",
+  "de": "der kapazitive Sensor",
+  "kind": "n",
+  "fr": "capteur capacitif",
+  "niv": "B2",
+  "exDe": "Den Füllstand im Kunststoffbehälter erfasst ein kapazitiver Sensor von außen.",
+  "exFr": "Un capteur capacitif détecte de l'extérieur le niveau dans le réservoir en plastique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der optische Sensor",
+  "de": "der optische Sensor",
+  "kind": "n",
+  "fr": "capteur optique",
+  "niv": "B1",
+  "exDe": "Staub auf der Linse kann den optischen Sensor stören.",
+  "exFr": "La poussière sur la lentille peut perturber le capteur optique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Lichtschranke",
+  "de": "die Lichtschranke",
+  "kind": "n",
+  "fr": "barrière lumineuse ; barrage photoélectrique",
+  "niv": "B1",
+  "exDe": "Sobald ein Karton die Lichtschranke unterbricht, stoppt das Förderband.",
+  "exFr": "Dès qu'un carton coupe la barrière lumineuse, le convoyeur s'arrête.",
+  "sourcesFr": [
+   "barrière lumineux",
+   "capteur photoélectrique"
+  ]
+ },
+ {
+  "key": "technik|der Reflexionslichttaster",
+  "de": "der Reflexionslichttaster",
+  "kind": "n",
+  "fr": "détecteur photoélectrique à réflexion directe",
+  "niv": "C1",
+  "exDe": "Der Reflexionslichttaster erkennt auch dunkle Teile zuverlässig, wenn die Empfindlichkeit stimmt.",
+  "exFr": "Le détecteur à réflexion directe détecte aussi les pièces sombres de façon fiable si la sensibilité est correcte.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Reflektor",
+  "de": "der Reflektor",
+  "kind": "n",
+  "fr": "réflecteur",
+  "niv": "B1",
+  "exDe": "Der Reflektor gegenüber der Lichtschranke muss sauber und gerade montiert sein.",
+  "exFr": "Le réflecteur en face de la barrière lumineuse doit être propre et monté bien droit.",
+  "sourcesFr": [
+   "Reflektor",
+   "Protection"
+  ]
+ },
+ {
+  "key": "technik|der Ultraschallsensor",
+  "de": "der Ultraschallsensor",
+  "kind": "n",
+  "fr": "capteur à ultrasons",
+  "niv": "B2",
+  "exDe": "Der Ultraschallsensor misst den Abstand zur Flüssigkeitsoberfläche im Tank.",
+  "exFr": "Le capteur à ultrasons mesure la distance jusqu'à la surface du liquide dans la cuve.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Temperatursensor",
+  "de": "der Temperatursensor",
+  "kind": "n",
+  "fr": "capteur de température",
+  "niv": "A2",
+  "exDe": "Der Temperatursensor sitzt direkt an der Lagerstelle des Motors.",
+  "exFr": "Le capteur de température est placé directement au niveau du palier du moteur.",
+  "sourcesFr": [
+   "sonde de température",
+   "capteur de temperature",
+   "Capteur thermométrique",
+   "Sonde de temperature"
+  ]
+ },
+ {
+  "key": "technik|der Inkrementalgeber",
+  "de": "der Inkrementalgeber",
+  "kind": "n",
+  "fr": "codeur incrémental",
+  "niv": "B2",
+  "exDe": "Nach einem Spannungsausfall muss eine Achse mit Inkrementalgeber neu referenziert werden.",
+  "exFr": "Après une coupure de tension, un axe équipé d'un codeur incrémental doit être référencé à nouveau.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Absolutwertgeber",
+  "de": "der Absolutwertgeber",
+  "kind": "n",
+  "fr": "codeur absolu",
+  "niv": "B2",
+  "exDe": "Ein Absolutwertgeber kennt seine Position sofort nach dem Einschalten.",
+  "exFr": "Un codeur absolu connaît sa position dès la mise sous tension.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Magnetschalter",
+  "de": "der Magnetschalter",
+  "kind": "n",
+  "fr": "capteur magnétique de vérin ; contact Reed",
+  "niv": "B2",
+  "exDe": "Am Pneumatikzylinder sind zwei Magnetschalter für die Endlagen befestigt.",
+  "exFr": "Deux capteurs magnétiques pour les fins de course sont fixés sur le vérin pneumatique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Schaltdistanz",
+  "de": "die Schaltdistanz",
+  "kind": "n",
+  "fr": "portée de détection",
+  "niv": "B2",
+  "exDe": "Die Schaltdistanz des induktiven Sensors beträgt nur vier Millimeter.",
+  "exFr": "La portée de détection du capteur inductif n'est que de quatre millimètres.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Pneumatikzylinder",
+  "de": "der Pneumatikzylinder",
+  "kind": "n",
+  "fr": "vérin pneumatique",
+  "niv": "B1",
+  "exDe": "Der Pneumatikzylinder schiebt die fertigen Teile vom Band in die Kiste.",
+  "exFr": "Le vérin pneumatique pousse les pièces finies de la bande dans le bac.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Regelventil",
+  "de": "das Regelventil",
+  "kind": "n",
+  "fr": "vanne de régulation",
+  "niv": "B2",
+  "exDe": "Das Regelventil hält den Dampfdruck konstant, auch wenn die Abnahme schwankt.",
+  "exFr": "La vanne de régulation maintient la pression de vapeur constante même si la consommation varie.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Stellglied",
+  "de": "das Stellglied",
+  "kind": "n",
+  "fr": "organe de réglage ; actionneur",
+  "niv": "C1",
+  "exDe": "Im Heizkreis ist das Mischventil das Stellglied des Regelkreises.",
+  "exFr": "Dans le circuit de chauffage, la vanne mélangeuse est l'organe de réglage de la boucle.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Regelkreis",
+  "de": "der Regelkreis",
+  "kind": "n",
+  "fr": "boucle de régulation",
+  "niv": "B1",
+  "exDe": "Im Regelkreis wird der Istwert ständig mit dem Sollwert verglichen.",
+  "exFr": "Dans la boucle de régulation, la valeur réelle est comparée en permanence à la consigne.",
+  "sourcesFr": [
+   "stratégie de régulation",
+   "Partie commande",
+   "Stratégies (topologies) de régulation",
+   "Stratégies (topologies) de régulations",
+   "Topologie de régulation"
+  ]
+ },
+ {
+  "key": "technik|der Istwert",
+  "de": "der Istwert",
+  "kind": "n",
+  "fr": "valeur réelle ; valeur mesurée",
+  "niv": "B1",
+  "exDe": "Auf dem Display werden Istwert und Sollwert nebeneinander angezeigt.",
+  "exFr": "À l'écran, la valeur réelle et la consigne sont affichées côte à côte.",
+  "sourcesFr": [
+   "Istwert"
+  ]
+ },
+ {
+  "key": "technik|die Regelgröße",
+  "de": "die Regelgröße",
+  "kind": "n",
+  "fr": "grandeur réglée",
+  "niv": "B2",
+  "exDe": "In diesem Kreis ist die Raumtemperatur die Regelgröße.",
+  "exFr": "Dans cette boucle, la température ambiante est la grandeur réglée.",
+  "sourcesFr": [
+   "mesure de contrôle"
+  ]
+ },
+ {
+  "key": "technik|die Stellgröße",
+  "de": "die Stellgröße",
+  "kind": "n",
+  "fr": "grandeur de réglage ; grandeur de commande",
+  "niv": "B2",
+  "exDe": "Die Stellgröße des Reglers ist hier die Öffnung des Heizventils in Prozent.",
+  "exFr": "La grandeur de réglage du régulateur est ici l'ouverture de la vanne de chauffage en pourcentage.",
+  "sourcesFr": [
+   "Régulation"
+  ]
+ },
+ {
+  "key": "technik|die Führungsgröße",
+  "de": "die Führungsgröße",
+  "kind": "n",
+  "fr": "grandeur de référence ; consigne",
+  "niv": "C1",
+  "exDe": "Die Führungsgröße wird vom Bediener am Bildschirm vorgegeben.",
+  "exFr": "La grandeur de référence est imposée par l'opérateur à l'écran.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Störgröße",
+  "de": "die Störgröße",
+  "kind": "n",
+  "fr": "grandeur perturbatrice ; perturbation",
+  "niv": "B2",
+  "exDe": "Eine offene Hallentür wirkt als Störgröße auf die Temperaturregelung.",
+  "exFr": "Une porte de hall ouverte agit comme perturbation sur la régulation de température.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Regelabweichung",
+  "de": "die Regelabweichung",
+  "kind": "n",
+  "fr": "écart de réglage ; erreur",
+  "niv": "B2",
+  "exDe": "Ein reiner P-Regler lässt immer eine kleine bleibende Regelabweichung zurück.",
+  "exFr": "Un régulateur purement proportionnel laisse toujours un petit écart de réglage permanent.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Regelstrecke",
+  "de": "die Regelstrecke",
+  "kind": "n",
+  "fr": "système réglé ; procédé",
+  "niv": "C1",
+  "exDe": "Vor der Reglereinstellung muss man das Verhalten der Regelstrecke kennen.",
+  "exFr": "Avant de régler le correcteur, il faut connaître le comportement du système réglé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Proportionalanteil",
+  "de": "der Proportionalanteil",
+  "kind": "n",
+  "fr": "action proportionnelle",
+  "niv": "C1",
+  "exDe": "Ein großer Proportionalanteil macht den Regelkreis schnell, aber auch unruhig.",
+  "exFr": "Une forte action proportionnelle rend la boucle rapide, mais aussi instable.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Nachstellzeit",
+  "de": "die Nachstellzeit",
+  "kind": "n",
+  "fr": "temps d'intégrale ; temps d'action intégrale",
+  "niv": "C2",
+  "exDe": "Eine zu kurze Nachstellzeit führt zu starkem Überschwingen.",
+  "exFr": "Un temps d'intégrale trop court provoque un fort dépassement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Temperaturregelung",
+  "de": "die Temperaturregelung",
+  "kind": "n",
+  "fr": "régulation de température",
+  "niv": "B1",
+  "exDe": "Die Temperaturregelung des Härteofens arbeitet auf ein Grad genau.",
+  "exFr": "La régulation de température du four de trempe est précise au degré près.",
+  "sourcesFr": []
+ }
+]

@@ -1,0 +1,143 @@
+# Lot 2 — Technik · Informatik (réseaux, sécurité, bases de données, génie logiciel, cloud, interfaces, données)
+@src lot2-technik-2026-12
+@dom technik
+@sub computer_science
+n|das Netzwerkprotokoll|protocole réseau|B2|p|Beide Geräte müssen dasselbe Netzwerkprotokoll verwenden, sonst verstehen sie sich nicht.|Les deux appareils doivent utiliser le même protocole réseau, sinon ils ne se comprennent pas.
+n|die IP-Adresse|adresse IP|B1|b|Der Drucker hat eine feste IP-Adresse, damit ihn alle Rechner finden.|L'imprimante a une adresse IP fixe pour que tous les ordinateurs la trouvent.
+n|der Router|routeur|B1|b|Wenn das Internet ausfällt, starte bitte zuerst den Router neu.|Si Internet tombe en panne, redémarre d'abord le routeur, s'il te plaît.
+n|der Switch|commutateur; switch|B2|p|Alle Rechner der Abteilung sind über einen zentralen Switch im Serverschrank verbunden.|Tous les ordinateurs du service sont reliés par un commutateur central dans la baie de serveurs.
+n|die Firewall|pare-feu|B1|b|Die Firewall blockiert alle Verbindungen, die nicht ausdrücklich erlaubt sind.|Le pare-feu bloque toutes les connexions qui ne sont pas explicitement autorisées.
+n|die Übertragungsrate|débit de transmission|B2|p|Über das neue Glasfaserkabel steigt die Übertragungsrate auf ein Gigabit pro Sekunde.|Avec le nouveau câble en fibre optique, le débit de transmission monte à un gigabit par seconde.
+n|das Datenpaket|paquet de données|B2|p|Geht ein Datenpaket unterwegs verloren, wird es automatisch erneut gesendet.|Si un paquet de données se perd en route, il est automatiquement renvoyé.
+n|das Netzwerkkabel|câble réseau|B1|b|Das Netzwerkkabel war nur halb eingesteckt, deshalb gab es keine Verbindung.|Le câble réseau n'était qu'à moitié branché, c'est pourquoi il n'y avait pas de connexion.
+n|das WLAN|wifi; réseau sans fil|A2|b|Im Besprechungsraum ist das WLAN leider sehr schwach.|Dans la salle de réunion, le wifi est malheureusement très faible.
+n|der DNS-Server|serveur DNS|B2|p|Fällt der DNS-Server aus, lassen sich Webseiten nicht mehr über ihren Namen aufrufen.|Si le serveur DNS tombe en panne, on ne peut plus accéder aux sites web par leur nom.
+n|die Subnetzmaske|masque de sous-réseau|C1|a|Mit einer falschen Subnetzmaske erreicht der Rechner die anderen Geräte im Netz nicht.|Avec un mauvais masque de sous-réseau, l'ordinateur n'atteint pas les autres appareils du réseau.
+n|das Subnetz|sous-réseau|C1|p|Die Produktionsanlagen liegen aus Sicherheitsgründen in einem eigenen Subnetz.|Pour des raisons de sécurité, les installations de production se trouvent dans un sous-réseau distinct.
+n|die Latenz|latence|C1|p|Für die Fernsteuerung des Roboters ist eine geringe Latenz entscheidend.|Pour la commande à distance du robot, une faible latence est déterminante.
+n|der Verbindungsaufbau|établissement de la connexion|B2|p|Der Verbindungsaufbau zum Server dauert ungewöhnlich lange.|L'établissement de la connexion au serveur prend un temps inhabituellement long.
+n|der Client|client|B2|p|Jeder Client fragt die aktuellen Messwerte alle zehn Sekunden beim Server ab.|Chaque client demande les valeurs de mesure actuelles au serveur toutes les dix secondes.
+n|das Client-Server-Modell|modèle client-serveur|B2|p|Das Client-Server-Modell trennt die Datenhaltung klar von der Bedienoberfläche.|Le modèle client-serveur sépare clairement le stockage des données de l'interface de commande.
+n|der Webserver|serveur web|B2|b|Der Webserver liefert die Seiten des Firmenportals an die Browser der Mitarbeiter.|Le serveur web fournit les pages du portail de l'entreprise aux navigateurs des employés.
+n|der Browser|navigateur|A2|b|Die Anwendung läuft direkt im Browser, eine Installation ist nicht nötig.|L'application fonctionne directement dans le navigateur, aucune installation n'est nécessaire.
+n|die Adressleiste|barre d'adresse|B1|b|Gib die Adresse des Intranets oben in die Adressleiste ein.|Saisis l'adresse de l'intranet en haut dans la barre d'adresse.
+n|die Lastverteilung|répartition de charge|C1|a|Die Lastverteilung leitet die Anfragen gleichmäßig an drei Webserver weiter.|La répartition de charge transmet les requêtes de façon équilibrée à trois serveurs web.
+n|die Netzwerkkarte|carte réseau|B1|b|Der Rechner hat zwei Netzwerkkarten, eine für das Büro und eine für die Maschinen.|L'ordinateur a deux cartes réseau, une pour le bureau et une pour les machines.
+n|der Verbindungsabbruch|coupure de connexion|B2|b|Nach jedem Verbindungsabbruch muss man sich erneut am Portal anmelden.|Après chaque coupure de connexion, il faut se reconnecter au portail.
+n|das Intranet|intranet|B1|b|Die aktuellen Arbeitsanweisungen findet ihr im Intranet unter Qualität.|Vous trouverez les instructions de travail actuelles dans l'intranet, rubrique Qualité.
+n|der Provider|fournisseur d'accès (à Internet)|B2|b|Der Provider hat die Störung bestätigt und arbeitet an einer Lösung.|Le fournisseur d'accès a confirmé la panne et travaille à une solution.
+n|der Glasfaseranschluss|raccordement à la fibre optique|B2|b|Seit dem Glasfaseranschluss dauern große Uploads nur noch wenige Minuten.|Depuis le raccordement à la fibre optique, les gros téléversements ne prennent plus que quelques minutes.
+n|das Modem|modem|B1|b|Das Modem verbindet das Firmennetz mit der Leitung des Providers.|Le modem relie le réseau de l'entreprise à la ligne du fournisseur d'accès.
+n|der Domainname|nom de domaine|B2|p|Der Domainname der Firma wird jedes Jahr automatisch verlängert.|Le nom de domaine de l'entreprise est renouvelé automatiquement chaque année.
+n|die Suchanfrage|requête de recherche|B1|b|Eine genauere Suchanfrage liefert meist bessere Treffer.|Une requête de recherche plus précise donne généralement de meilleurs résultats.
+n|das Cookie|cookie; témoin de connexion|B2|b|Die Webseite speichert ein Cookie, damit die Spracheinstellung erhalten bleibt.|Le site web enregistre un cookie afin de conserver le réglage de la langue.
+v|verschlüsseln|chiffrer|B2|b|Vertrauliche Konstruktionsdaten müssen vor dem Versand verschlüsselt werden.|Les données de conception confidentielles doivent être chiffrées avant l'envoi.
+v|entschlüsseln|déchiffrer|B2|b|Nur der Empfänger mit dem passenden Schlüssel kann die Nachricht entschlüsseln.|Seul le destinataire possédant la clé correspondante peut déchiffrer le message.
+n|der öffentliche Schlüssel|clé publique|C1|a|Den öffentlichen Schlüssel darf jeder kennen, er dient nur zum Verschlüsseln.|Tout le monde peut connaître la clé publique, elle ne sert qu'à chiffrer.
+n|der private Schlüssel|clé privée|C1|a|Der private Schlüssel darf den Rechner des Besitzers niemals verlassen.|La clé privée ne doit jamais quitter l'ordinateur de son propriétaire.
+n|die digitale Signatur|signature numérique|B2|p|Die digitale Signatur beweist, dass das Dokument nach dem Unterschreiben nicht verändert wurde.|La signature numérique prouve que le document n'a pas été modifié après sa signature.
+n|die Kryptografie|cryptographie|C1|a|Moderne Kryptografie beruht auf mathematischen Problemen, die schwer zu lösen sind.|La cryptographie moderne repose sur des problèmes mathématiques difficiles à résoudre.
+n|die Authentifizierung|authentification|B2|p|Für den Fernzugriff ist eine Authentifizierung mit Passwort und Code vorgeschrieben.|Pour l'accès à distance, une authentification par mot de passe et code est obligatoire.
+v|authentifizieren|authentifier|C1|p|Jeder Nutzer muss sich am Server mit seinem Firmenkonto authentifizieren.|Chaque utilisateur doit s'authentifier sur le serveur avec son compte d'entreprise.
+n|die Zwei-Faktor-Authentifizierung|authentification à deux facteurs|B2|b|Seit Januar ist für alle Konten die Zwei-Faktor-Authentifizierung Pflicht.|Depuis janvier, l'authentification à deux facteurs est obligatoire pour tous les comptes.
+n|die Schadsoftware|logiciel malveillant|B2|b|Über einen manipulierten E-Mail-Anhang gelangte Schadsoftware ins Firmennetz.|Un logiciel malveillant s'est introduit dans le réseau de l'entreprise par une pièce jointe piégée.
+n|die Sicherheitslücke|faille de sécurité|B2|b|Der Hersteller hat die Sicherheitslücke erst nach drei Wochen geschlossen.|Le fabricant n'a comblé la faille de sécurité qu'au bout de trois semaines.
+n|das Sicherheitsupdate|mise à jour de sécurité|B2|b|Das Sicherheitsupdate wird heute Nacht auf allen Servern eingespielt.|La mise à jour de sécurité sera installée cette nuit sur tous les serveurs.
+n|das Update|mise à jour|A2|b|Nach dem Update startet der Rechner zweimal neu.|Après la mise à jour, l'ordinateur redémarre deux fois.
+v|aktualisieren|mettre à jour; actualiser|B1|b|Die Virendefinitionen werden jeden Morgen automatisch aktualisiert.|Les définitions de virus sont mises à jour automatiquement chaque matin.
+n|das Phishing|hameçonnage|B2|b|Bei der Schulung lernen alle Mitarbeiter, Phishing an verdächtigen Absendern zu erkennen.|Lors de la formation, tous les employés apprennent à repérer l'hameçonnage grâce aux expéditeurs suspects.
+n|der Virenscanner|antivirus|B1|b|Der Virenscanner hat die verdächtige Datei sofort in Quarantäne verschoben.|L'antivirus a immédiatement mis le fichier suspect en quarantaine.
+n|der Benutzername|nom d'utilisateur|A2|b|Dein Benutzername besteht aus dem ersten Buchstaben des Vornamens und dem Nachnamen.|Ton nom d'utilisateur se compose de la première lettre du prénom et du nom de famille.
+n|das Benutzerkonto|compte utilisateur|B1|b|Nach fünf falschen Eingaben wird das Benutzerkonto für eine Stunde gesperrt.|Après cinq saisies erronées, le compte utilisateur est bloqué pendant une heure.
+n|das Kennwort|mot de passe|B1|b|Das Kennwort muss mindestens zwölf Zeichen und eine Ziffer enthalten.|Le mot de passe doit contenir au moins douze caractères et un chiffre.
+v|sich einloggen|se connecter|A2|b|Morgens muss ich mich zuerst ins Firmenportal einloggen.|Le matin, je dois d'abord me connecter au portail de l'entreprise.
+v|sich ausloggen|se déconnecter|A2|b|Vergiss nicht, dich am Gemeinschaftsrechner auszuloggen, bevor du gehst.|N'oublie pas de te déconnecter de l'ordinateur partagé avant de partir.
+n|die Zugriffskontrolle|contrôle d'accès|C1|p|Die Zugriffskontrolle regelt, wer die Gehaltsdaten lesen und ändern darf.|Le contrôle d'accès définit qui peut lire et modifier les données salariales.
+n|das Backup|sauvegarde|B1|b|Zum Glück hatten wir ein aktuelles Backup und haben nur eine Stunde Arbeit verloren.|Heureusement, nous avions une sauvegarde récente et n'avons perdu qu'une heure de travail.
+n|die Sicherheitskopie|copie de sauvegarde|B1|b|Lege vor der Umstellung eine Sicherheitskopie der Konfiguration an.|Fais une copie de sauvegarde de la configuration avant le changement.
+n|der Datenverlust|perte de données|B2|b|Ein defekter Speicher kann ohne Sicherung zu erheblichem Datenverlust führen.|Une mémoire défectueuse peut entraîner une perte de données considérable sans sauvegarde.
+n|der Penetrationstest|test d'intrusion|C1|a|Ein externer Dienstleister führt einmal im Jahr einen Penetrationstest durch.|Un prestataire externe effectue un test d'intrusion une fois par an.
+n|die Sicherheitsrichtlinie|politique de sécurité|C1|p|Laut Sicherheitsrichtlinie dürfen private USB-Sticks nicht angeschlossen werden.|Selon la politique de sécurité, les clés USB privées ne doivent pas être branchées.
+n|die Prüfsumme|somme de contrôle|C1|a|Anhand der Prüfsumme lässt sich feststellen, ob die Datei beim Download beschädigt wurde.|La somme de contrôle permet de vérifier si le fichier a été endommagé lors du téléchargement.
+n|die Datenintegrität|intégrité des données|C1|p|Transaktionen sichern die Datenintegrität auch bei einem plötzlichen Stromausfall.|Les transactions garantissent l'intégrité des données même en cas de coupure de courant soudaine.
+n|der Hacker|pirate informatique; hacker|B1|b|Die Hacker verschafften sich über ein schwaches Passwort Zugang zum Server.|Les pirates informatiques ont accédé au serveur grâce à un mot de passe faible.
+n|die Cybersicherheit|cybersécurité|B2|b|In die Cybersicherheit der Produktionsanlagen investiert das Werk dieses Jahr besonders viel.|Cette année, l'usine investit particulièrement dans la cybersécurité des installations de production.
+n|der Cyberangriff|cyberattaque|B2|b|Nach dem Cyberangriff stand die Produktion zwei Tage lang still.|Après la cyberattaque, la production a été à l'arrêt pendant deux jours.
+n|die Datenbank|base de données|B1|b|Alle Ersatzteile sind mit Preis und Lagerort in einer Datenbank erfasst.|Toutes les pièces de rechange sont enregistrées avec leur prix et leur emplacement dans une base de données.
+n|das Datenbankmanagementsystem|système de gestion de base de données|C1|p|Das Datenbankmanagementsystem kümmert sich um Zugriffe, Sicherung und Rechteverwaltung.|Le système de gestion de base de données s'occupe des accès, de la sauvegarde et de la gestion des droits.
+n|der Datensatz|enregistrement; jeu de données|B2|p|Für jeden Auftrag wird ein neuer Datensatz in der Tabelle angelegt.|Pour chaque commande, un nouvel enregistrement est créé dans la table.
+n|der Primärschlüssel|clé primaire|C1|p|Die Kundennummer dient als Primärschlüssel und darf nur einmal vorkommen.|Le numéro client sert de clé primaire et ne doit apparaître qu'une seule fois.
+n|der Fremdschlüssel|clé étrangère|C1|a|Über den Fremdschlüssel ist jede Bestellung genau einem Kunden zugeordnet.|Grâce à la clé étrangère, chaque commande est rattachée à un seul client.
+n|die relationale Datenbank|base de données relationnelle|C1|p|In einer relationalen Datenbank werden die Daten in verknüpften Tabellen gespeichert.|Dans une base de données relationnelle, les données sont stockées dans des tables liées entre elles.
+n|die Abfragesprache|langage de requête|C1|p|SQL ist die verbreitetste Abfragesprache für relationale Datenbanken.|SQL est le langage de requête le plus répandu pour les bases de données relationnelles.
+n|die Normalisierung|normalisation|C1|a|Durch die Normalisierung werden doppelt gespeicherte Daten in der Datenbank vermieden.|La normalisation évite les données enregistrées en double dans la base de données.
+n|der Datenbestand|données (ensemble); fonds de données|C1|p|Der gesamte Datenbestand wird vor der Umstellung auf das neue System geprüft.|L'ensemble des données est vérifié avant le passage au nouveau système.
+n|das Datenmodell|modèle de données|B2|p|Bevor die Tabellen angelegt werden, entwerfen wir ein sauberes Datenmodell.|Avant de créer les tables, nous concevons un modèle de données propre.
+n|das ER-Modell|modèle entité-association|C1|a|Im ER-Modell werden Kunden, Aufträge und ihre Beziehungen grafisch dargestellt.|Dans le modèle entité-association, les clients, les commandes et leurs relations sont représentés graphiquement.
+n|die Softwareentwicklung|développement logiciel|B1|b|Sie hat nach dem Studium direkt in der Softwareentwicklung angefangen.|Après ses études, elle a commencé directement dans le développement logiciel.
+n|der Softwareentwickler|développeur de logiciels|B1|b|Der Softwareentwickler bespricht mit dem Kunden, welche Funktionen das Programm braucht.|Le développeur de logiciels discute avec le client des fonctions dont le programme a besoin.
+n|die Anforderungsanalyse|analyse des besoins|C1|p|In der Anforderungsanalyse wird festgelegt, was die Software später leisten muss.|L'analyse des besoins définit ce que le logiciel devra accomplir.
+n|der Modultest|test unitaire|B2|p|Für jede neue Funktion schreiben wir mindestens einen Modultest.|Pour chaque nouvelle fonction, nous écrivons au moins un test unitaire.
+n|der Integrationstest|test d'intégration|C1|p|Der Integrationstest prüft, ob Datenbank und Oberfläche richtig zusammenarbeiten.|Le test d'intégration vérifie si la base de données et l'interface fonctionnent correctement ensemble.
+n|der Systemtest|test système|C1|p|Erst nach bestandenem Systemtest wird die Software an den Kunden ausgeliefert.|Ce n'est qu'après la réussite du test système que le logiciel est livré au client.
+n|der Lasttest|test de charge|C1|p|Beim Lasttest simulieren wir tausend Nutzer, die sich gleichzeitig anmelden.|Lors du test de charge, nous simulons mille utilisateurs qui se connectent en même temps.
+n|der Testfall|cas de test|B2|p|Jeder Testfall beschreibt die Eingabe und das erwartete Ergebnis.|Chaque cas de test décrit l'entrée et le résultat attendu.
+n|die Testabdeckung|couverture de test|C1|a|Die Testabdeckung des Moduls liegt inzwischen bei über achtzig Prozent.|La couverture de test du module dépasse désormais quatre-vingts pour cent.
+n|der Fehlerbericht|rapport de bug; rapport d'erreur|B2|b|Bitte beschreibe im Fehlerbericht genau, welche Schritte zum Absturz geführt haben.|Décris précisément dans le rapport de bug les étapes qui ont conduit au plantage.
+n|das Wasserfallmodell|modèle en cascade|C1|p|Im Wasserfallmodell beginnt jede Phase erst, wenn die vorherige abgeschlossen ist.|Dans le modèle en cascade, chaque phase ne commence que lorsque la précédente est terminée.
+n|die Wartbarkeit|maintenabilité|C1|a|Kurze, klar benannte Funktionen verbessern die Wartbarkeit des Codes erheblich.|Des fonctions courtes et clairement nommées améliorent considérablement la maintenabilité du code.
+n|die Skalierbarkeit|évolutivité; scalabilité|C1|a|Bei der Planung der Plattform hatte die Skalierbarkeit höchste Priorität.|Lors de la conception de la plateforme, l'évolutivité était la priorité absolue.
+n|das Entwurfsmuster|patron de conception|C1|a|Für die Benachrichtigungen haben wir ein bekanntes Entwurfsmuster verwendet.|Pour les notifications, nous avons utilisé un patron de conception connu.
+n|die Softwarearchitektur|architecture logicielle|C1|p|Eine durchdachte Softwarearchitektur erleichtert spätere Erweiterungen deutlich.|Une architecture logicielle bien pensée facilite nettement les extensions ultérieures.
+n|der Patch|correctif|B2|p|Der Hersteller stellt für die Lücke einen Patch zum Download bereit.|Le fabricant met à disposition un correctif à télécharger pour la faille.
+n|die Testumgebung|environnement de test|B2|p|Neue Versionen werden zuerst in der Testumgebung ausprobiert.|Les nouvelles versions sont d'abord essayées dans l'environnement de test.
+n|die Produktivumgebung|environnement de production|C1|p|Änderungen an der Produktivumgebung sind nur nach Freigabe des Teamleiters erlaubt.|Les modifications de l'environnement de production ne sont autorisées qu'après validation du chef d'équipe.
+n|die kontinuierliche Integration|intégration continue|C1|a|Dank kontinuierlicher Integration wird jeder Commit sofort gebaut und getestet.|Grâce à l'intégration continue, chaque commit est immédiatement compilé et testé.
+n|das Repository|dépôt|B2|p|Klone zuerst das Repository auf deinen Rechner und lege dann einen neuen Branch an.|Clone d'abord le dépôt sur ton ordinateur, puis crée une nouvelle branche.
+n|der Commit|commit|B2|p|Jeder Commit sollte eine kurze, aussagekräftige Beschreibung der Änderung enthalten.|Chaque commit devrait contenir une description courte et parlante de la modification.
+n|der Branch|branche|B2|p|Die neue Funktion wird in einem eigenen Branch entwickelt und später übernommen.|La nouvelle fonctionnalité est développée dans une branche à part puis intégrée plus tard.
+v|zusammenführen|fusionner|B2|p|Nach dem Review können die beiden Branches zusammengeführt werden.|Après la revue, les deux branches peuvent être fusionnées.
+n|die Versionsnummer|numéro de version|B1|b|Die Versionsnummer steht im Fenster unter Hilfe und Info.|Le numéro de version figure dans la fenêtre Aide et À propos.
+v|versionieren|versionner|C1|p|Auch die Konfigurationsdateien sollten versioniert werden, nicht nur der Quellcode.|Les fichiers de configuration aussi doivent être versionnés, pas seulement le code source.
+n|das Cloud-Computing|informatique en nuage; cloud computing|B2|b|Durch Cloud-Computing muss die Firma keine eigenen Server mehr betreiben.|Grâce à l'informatique en nuage, l'entreprise n'a plus besoin d'exploiter ses propres serveurs.
+n|die Cloud|nuage; cloud|B1|b|Die Fotos vom Smartphone werden automatisch in die Cloud hochgeladen.|Les photos du smartphone sont automatiquement téléversées dans le cloud.
+n|der Cloud-Speicher|stockage en ligne|B1|b|Im Cloud-Speicher kann das ganze Team auf dieselben Dokumente zugreifen.|Dans le stockage en ligne, toute l'équipe peut accéder aux mêmes documents.
+n|das Rechenzentrum|centre de données|B2|b|Das Rechenzentrum ist doppelt an das Stromnetz angeschlossen.|Le centre de données est raccordé deux fois au réseau électrique.
+n|der Serverraum|salle des serveurs|B1|b|Der Serverraum wird ständig auf zwanzig Grad gekühlt.|La salle des serveurs est refroidie en permanence à vingt degrés.
+n|die Ausfallsicherheit|tolérance aux pannes; sûreté de fonctionnement|C1|a|Zwei gespiegelte Server erhöhen die Ausfallsicherheit des Onlineshops.|Deux serveurs en miroir augmentent la tolérance aux pannes de la boutique en ligne.
+n|die Hochverfügbarkeit|haute disponibilité|C1|a|Für Hochverfügbarkeit laufen alle wichtigen Dienste an zwei Standorten.|Pour assurer la haute disponibilité, tous les services importants tournent sur deux sites.
+n|der Webdienst|service web|B2|p|Der Webdienst liefert die Wetterdaten im JSON-Format an die App.|Le service web fournit les données météo au format JSON à l'application.
+n|die Programmierschnittstelle|interface de programmation (API)|C1|p|Über die Programmierschnittstelle können andere Programme Aufträge direkt anlegen.|Grâce à l'interface de programmation, d'autres programmes peuvent créer des commandes directement.
+v|bereitstellen|déployer; mettre à disposition|B2|p|Am Wochenende wollen wir die neue Version auf den Servern bereitstellen.|Ce week-end, nous voulons déployer la nouvelle version sur les serveurs.
+n|die Datenmigration|migration de données|C1|p|Die Datenmigration ins neue System hat ein ganzes Wochenende gedauert.|La migration des données vers le nouveau système a duré tout un week-end.
+n|der Fernzugriff|accès à distance|B2|p|Per Fernzugriff kann der Support direkt auf deinen Bildschirm schauen.|Grâce à l'accès à distance, le support peut voir directement ton écran.
+n|der Systemadministrator|administrateur système|B2|b|Der Systemadministrator richtet für neue Kollegen Konten und Rechte ein.|L'administrateur système crée les comptes et les droits pour les nouveaux collègues.
+n|der Mikrocontroller|microcontrôleur|B2|p|Der Mikrocontroller liest jede Sekunde den Temperatursensor aus.|Le microcontrôleur lit le capteur de température chaque seconde.
+n|die Firmware|micrologiciel; firmware|B2|p|Vor der Inbetriebnahme muss die Firmware des Messgeräts aktualisiert werden.|Avant la mise en service, il faut mettre à jour le micrologiciel de l'appareil de mesure.
+n|das Echtzeitsystem|système temps réel|C1|a|Ein Echtzeitsystem muss auf Ereignisse innerhalb einer festen Frist reagieren.|Un système temps réel doit réagir aux événements dans un délai fixe.
+n|das Echtzeitbetriebssystem|système d'exploitation temps réel|C2|a|Auf dem Steuergerät läuft ein schlankes Echtzeitbetriebssystem.|Un système d'exploitation temps réel allégé tourne sur le calculateur.
+n|der Flash-Speicher|mémoire flash|B2|p|Die Messdaten werden im Flash-Speicher abgelegt und bleiben auch ohne Strom erhalten.|Les données de mesure sont stockées dans la mémoire flash et sont conservées même sans courant.
+v|flashen|flasher|C1|p|Mit dem Programmiergerät kann die neue Software auf den Chip geflasht werden.|Avec le programmateur, le nouveau logiciel peut être flashé sur la puce.
+n|der Festwertspeicher|mémoire morte|C1|a|Der Startcode des Geräts ist im Festwertspeicher abgelegt.|Le code de démarrage de l'appareil est stocké dans la mémoire morte.
+n|die Menüleiste|barre de menus|B1|b|Die Funktion zum Exportieren findest du in der Menüleiste unter Datei.|Tu trouveras la fonction d'exportation dans la barre de menus, sous Fichier.
+n|die Schaltfläche|bouton (d'interface)|B1|b|Klicke auf die grüne Schaltfläche, um die Bestellung abzuschicken.|Clique sur le bouton vert pour envoyer la commande.
+n|das Eingabefeld|champ de saisie|B1|b|Das Eingabefeld für die Postleitzahl akzeptiert nur Ziffern.|Le champ de saisie du code postal n'accepte que des chiffres.
+n|das Kontrollkästchen|case à cocher|B2|b|Setze ein Häkchen in das Kontrollkästchen, um die Bedingungen zu bestätigen.|Coche la case pour accepter les conditions.
+n|das Dialogfenster|boîte de dialogue|B1|b|Ein Dialogfenster fragt, ob die Änderungen gespeichert werden sollen.|Une boîte de dialogue demande s'il faut enregistrer les modifications.
+n|die Bildschirmauflösung|résolution d'écran|B1|b|Bei niedriger Bildschirmauflösung passen die Tabellen nicht mehr aufs Display.|Avec une faible résolution d'écran, les tableaux ne tiennent plus à l'écran.
+n|der Mauszeiger|pointeur de la souris|A2|b|Wenn du den Mauszeiger über das Symbol bewegst, erscheint eine kurze Erklärung.|Quand tu passes le pointeur de la souris sur l'icône, une brève explication apparaît.
+n|das Tastenkürzel|raccourci clavier|B1|b|Mit dem Tastenkürzel Strg und S speicherst du das Dokument sofort.|Avec le raccourci clavier Ctrl et S, tu enregistres immédiatement le document.
+n|die Eingabetaste|touche Entrée|A2|b|Bestätige die Eingabe mit der Eingabetaste.|Valide la saisie avec la touche Entrée.
+n|das Bedienelement|élément de commande|B2|p|Alle Bedienelemente der App sind auch mit Handschuhen gut zu treffen.|Tous les éléments de commande de l'application sont faciles à toucher même avec des gants.
+n|die Bildlaufleiste|barre de défilement|C1|p|Mit der Bildlaufleiste am rechten Rand gelangst du ans Ende der Liste.|Avec la barre de défilement sur le bord droit, tu arrives à la fin de la liste.
+v|scrollen|faire défiler|A2|b|Du musst ganz nach unten scrollen, um den Button zu sehen.|Tu dois faire défiler tout en bas pour voir le bouton.
+n|die Zwischenablage|presse-papiers|B1|b|Der kopierte Text liegt jetzt in der Zwischenablage und kann eingefügt werden.|Le texte copié se trouve maintenant dans le presse-papiers et peut être collé.
+n|der Touchscreen|écran tactile|B1|b|Die Maschine wird über einen großen Touchscreen bedient.|La machine se commande au moyen d'un grand écran tactile.
+v|doppelklicken|double-cliquer|A2|b|Um die Datei zu öffnen, musst du auf das Symbol doppelklicken.|Pour ouvrir le fichier, tu dois double-cliquer sur l'icône.
+n|die Startseite|page d'accueil|A2|b|Auf der Startseite des Portals stehen die wichtigsten Neuigkeiten.|Les principales actualités figurent sur la page d'accueil du portail.
+n|die Datenverarbeitung|traitement des données|B2|b|Für die Datenverarbeitung im Labor nutzen wir ein eigenes Auswerteprogramm.|Pour le traitement des données au labo, nous utilisons notre propre programme d'analyse.
+n|die Datenanalyse|analyse de données|B2|b|Die Datenanalyse zeigte, dass die Ausfälle immer nachts auftreten.|L'analyse des données a montré que les pannes survenaient toujours la nuit.
+n|die Datenmenge|volume de données|B2|b|Die Datenmenge der Sensoren wächst jeden Tag um mehrere Gigabyte.|Le volume de données des capteurs augmente de plusieurs gigaoctets chaque jour.
+n|der Datenaustausch|échange de données|B2|b|Der Datenaustausch mit dem Lieferanten läuft über eine gesicherte Verbindung.|L'échange de données avec le fournisseur passe par une connexion sécurisée.
+n|die Datenübertragung|transmission de données|B2|b|Während der Datenübertragung darf das Kabel nicht abgezogen werden.|Pendant la transmission des données, le câble ne doit pas être débranché.
+n|die Tabellenkalkulation|tableur|B1|b|Die Messreihen werden in einer Tabellenkalkulation ausgewertet und grafisch dargestellt.|Les séries de mesures sont analysées dans un tableur et représentées graphiquement.

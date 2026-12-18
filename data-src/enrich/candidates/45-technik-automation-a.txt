@@ -1,0 +1,144 @@
+# Lot 2 — Technik · Automatisierungstechnik
+@src lot2-technik-2026-12
+@dom technik
+@sub automation
+n|die speicherprogrammierbare Steuerung|automate programmable industriel; API|B2|b|Die speicherprogrammierbare Steuerung überwacht alle Förderbänder der Verpackungslinie.|L'automate programmable industriel surveille tous les convoyeurs de la ligne d'emballage.
+n|die Steuerungstechnik|technique de commande|B2|b|Im zweiten Lehrjahr beschäftigen sich die Azubis intensiv mit Steuerungstechnik.|En deuxième année d'apprentissage, les apprentis travaillent intensivement la technique de commande.
+n|das Steuerungsprogramm|programme de commande; programme automate|B2|p|Nach dem Umbau musste das Steuerungsprogramm an die neuen Sensoren angepasst werden.|Après la transformation, le programme automate a dû être adapté aux nouveaux capteurs.
+n|der Funktionsbaustein|bloc fonctionnel|B2|p|Für jeden Motor wird derselbe Funktionsbaustein mit eigenen Parametern aufgerufen.|Pour chaque moteur, le même bloc fonctionnel est appelé avec ses propres paramètres.
+n|der Kontaktplan|schéma à contacts; langage ladder|B2|p|Viele Instandhalter lesen den Kontaktplan lieber als strukturierten Text.|Beaucoup de techniciens de maintenance lisent plus volontiers le schéma à contacts que le texte structuré.
+n|der Funktionsplan|logigramme; diagramme de blocs fonctionnels|B2|p|Die Verriegelung der beiden Pumpen ist im Funktionsplan übersichtlich dargestellt.|Le verrouillage des deux pompes est représenté clairement dans le logigramme.
+n|die Anweisungsliste|liste d'instructions|C1|a|Ältere Programme sind oft noch in Anweisungsliste geschrieben und schwer zu lesen.|Les anciens programmes sont souvent encore écrits en liste d'instructions et difficiles à lire.
+n|die Ablaufsteuerung|commande séquentielle|B2|p|Die Ablaufsteuerung schaltet erst weiter, wenn der Zylinder seine Endlage erreicht hat.|La commande séquentielle ne passe à l'étape suivante que lorsque le vérin a atteint sa fin de course.
+n|die Verknüpfungssteuerung|commande combinatoire|C2|a|Eine einfache Verknüpfungssteuerung kommt ohne Merker und Zeitglieder aus.|Une commande combinatoire simple se passe de mémentos et de temporisations.
+n|die Schrittkette|séquence d'étapes; grafcet|B2|p|Bei einer Störung bleibt die Schrittkette im aktuellen Schritt stehen.|En cas de défaut, la séquence d'étapes s'arrête à l'étape en cours.
+n|der Merker|mémento; bit interne|B2|p|Der Merker speichert, ob die Anlage bereits einmal gestartet wurde.|Le mémento enregistre si l'installation a déjà été démarrée une fois.
+n|der Zeitgeber|temporisateur; timer|B1|p|Der Zeitgeber verzögert das Abschalten des Lüfters um zwanzig Sekunden.|Le temporisateur retarde de vingt secondes l'arrêt du ventilateur.
+n|die Zykluszeit|temps de cycle|B2|p|Die Zykluszeit der Steuerung liegt bei etwa zehn Millisekunden.|Le temps de cycle de l'automate est d'environ dix millisecondes.
+n|die Eingangsbaugruppe|module d'entrées|B2|p|Alle Endschalter der Presse sind auf eine digitale Eingangsbaugruppe verdrahtet.|Tous les interrupteurs de fin de course de la presse sont câblés sur un module d'entrées TOR.
+n|die Ausgangsbaugruppe|module de sorties|B2|p|Die Ausgangsbaugruppe schaltet die Magnetventile direkt mit vierundzwanzig Volt.|Le module de sorties commande directement les électrovannes en vingt-quatre volts.
+n|der Digitaleingang|entrée numérique; entrée TOR|B2|p|Der Näherungsschalter liefert ein Signal an den Digitaleingang der Steuerung.|Le détecteur de proximité envoie un signal à l'entrée TOR de l'automate.
+n|der Analogeingang|entrée analogique|B2|p|Der Drucksensor ist an einen Analogeingang mit vier bis zwanzig Milliampere angeschlossen.|Le capteur de pression est raccordé à une entrée analogique quatre à vingt milliampères.
+n|der Analogausgang|sortie analogique|B2|p|Über einen Analogausgang gibt die Steuerung den Drehzahlsollwert an den Umrichter.|Par une sortie analogique, l'automate transmet la consigne de vitesse au variateur.
+n|das Eingangssignal|signal d'entrée|B1|b|Fehlt das Eingangssignal vom Türschalter, darf der Roboter nicht anlaufen.|Si le signal d'entrée de l'interrupteur de porte manque, le robot ne doit pas démarrer.
+n|das Ausgangssignal|signal de sortie|B1|b|Das Ausgangssignal des Sensors schwankt, weil das Kabel beschädigt ist.|Le signal de sortie du capteur fluctue parce que le câble est endommagé.
+n|das Prozessabbild|mémoire image du processus|C2|a|Zu Beginn jedes Zyklus liest die Steuerung alle Eingänge ins Prozessabbild ein.|Au début de chaque cycle, l'automate lit toutes les entrées dans la mémoire image du processus.
+n|die Symboltabelle|table des symboles; table des mnémoniques|C1|a|In der Symboltabelle steht, welcher Eingang zu welchem Taster gehört.|La table des mnémoniques indique quelle entrée correspond à quel bouton-poussoir.
+n|die Programmiersoftware|logiciel de programmation|B1|b|Die Programmiersoftware zeigt den Zustand aller Kontakte online an.|Le logiciel de programmation affiche en ligne l'état de tous les contacts.
+n|das Programmiergerät|console de programmation; PC de programmation|B2|p|Mit dem Programmiergerät kann man sich im laufenden Betrieb auf die Steuerung verbinden.|Avec la console de programmation, on peut se connecter à l'automate pendant le fonctionnement.
+n|die Verriegelung|verrouillage; interverrouillage|B2|p|Eine Verriegelung verhindert, dass Rechtslauf und Linkslauf gleichzeitig eingeschaltet werden.|Un verrouillage empêche que la marche à droite et la marche à gauche soient enclenchées simultanément.
+n|die Selbsthaltung|auto-maintien|B2|p|Durch die Selbsthaltung bleibt das Schütz angezogen, nachdem der Starttaster losgelassen wurde.|Grâce à l'auto-maintien, le contacteur reste enclenché une fois le bouton marche relâché.
+n|die Flankenauswertung|détection de front|C1|a|Die Flankenauswertung sorgt dafür, dass jeder Tastendruck nur einmal gezählt wird.|La détection de front garantit que chaque appui sur le bouton n'est compté qu'une fois.
+n|die steigende Flanke|front montant|C1|a|Der Zähler erhöht sich bei jeder steigenden Flanke des Lichtschrankensignals.|Le compteur s'incrémente à chaque front montant du signal de la barrière lumineuse.
+n|der Öffner|contact à ouverture; contact NF|B1|p|Der Not-Halt-Taster ist immer als Öffner ausgeführt.|Le bouton d'arrêt d'urgence est toujours réalisé en contact à ouverture.
+n|der Schließer|contact à fermeture; contact NO|B1|p|Für den Starttaster verwendet man normalerweise einen Schließer.|Pour le bouton marche, on utilise normalement un contact à fermeture.
+n|der Taster|bouton-poussoir|A2|b|Nach dem Beheben der Störung muss der Bediener den blauen Taster drücken.|Après l'élimination du défaut, l'opérateur doit appuyer sur le bouton-poussoir bleu.
+n|der Wahlschalter|commutateur de sélection; sélecteur|B1|p|Mit dem Wahlschalter stellt man zwischen Handbetrieb und Automatikbetrieb um.|Avec le sélecteur, on bascule entre mode manuel et mode automatique.
+n|der Handbetrieb|mode manuel|A2|b|Im Handbetrieb kann jede Achse einzeln verfahren werden.|En mode manuel, chaque axe peut être déplacé individuellement.
+n|der Automatikbetrieb|mode automatique|A2|b|Im Automatikbetrieb läuft die Anlage ohne Eingriff des Bedieners.|En mode automatique, l'installation fonctionne sans intervention de l'opérateur.
+n|der Tippbetrieb|marche par à-coups|B2|p|Im Tippbetrieb bewegt sich das Band nur, solange die Taste gedrückt bleibt.|En marche par à-coups, la bande ne bouge que tant que la touche reste enfoncée.
+n|die Grundstellung|position initiale; position de repos|B1|p|Vor dem Automatikstart müssen alle Zylinder in Grundstellung stehen.|Avant le démarrage automatique, tous les vérins doivent être en position initiale.
+n|die Endlage|position de fin de course|B1|p|Ein Magnetschalter meldet, wenn der Kolben seine Endlage erreicht.|Un capteur magnétique signale quand le piston atteint sa position de fin de course.
+n|der Endschalter|interrupteur de fin de course|B1|b|Der Endschalter stoppt den Schlitten kurz vor dem mechanischen Anschlag.|L'interrupteur de fin de course arrête le chariot juste avant la butée mécanique.
+n|der Näherungssensor|capteur de proximité|B1|b|Der Näherungssensor erkennt Metallteile auf dem Band ohne Berührung.|Le capteur de proximité détecte les pièces métalliques sur la bande sans contact.
+n|der Näherungsschalter|détecteur de proximité|B2|b|Der Näherungsschalter muss nach dem Austausch neu justiert werden.|Le détecteur de proximité doit être réajusté après le remplacement.
+n|der induktive Sensor|capteur inductif|B2|p|Ein induktiver Sensor reagiert nur auf metallische Gegenstände.|Un capteur inductif ne réagit qu'aux objets métalliques.
+n|der kapazitive Sensor|capteur capacitif|B2|p|Den Füllstand im Kunststoffbehälter erfasst ein kapazitiver Sensor von außen.|Un capteur capacitif détecte de l'extérieur le niveau dans le réservoir en plastique.
+n|der optische Sensor|capteur optique|B1|b|Staub auf der Linse kann den optischen Sensor stören.|La poussière sur la lentille peut perturber le capteur optique.
+n|die Lichtschranke|barrière lumineuse; barrage photoélectrique|B1|b|Sobald ein Karton die Lichtschranke unterbricht, stoppt das Förderband.|Dès qu'un carton coupe la barrière lumineuse, le convoyeur s'arrête.
+n|der Reflexionslichttaster|détecteur photoélectrique à réflexion directe|C1|a|Der Reflexionslichttaster erkennt auch dunkle Teile zuverlässig, wenn die Empfindlichkeit stimmt.|Le détecteur à réflexion directe détecte aussi les pièces sombres de façon fiable si la sensibilité est correcte.
+n|der Reflektor|réflecteur|B1|b|Der Reflektor gegenüber der Lichtschranke muss sauber und gerade montiert sein.|Le réflecteur en face de la barrière lumineuse doit être propre et monté bien droit.
+n|der Ultraschallsensor|capteur à ultrasons|B2|p|Der Ultraschallsensor misst den Abstand zur Flüssigkeitsoberfläche im Tank.|Le capteur à ultrasons mesure la distance jusqu'à la surface du liquide dans la cuve.
+n|der Drucksensor|capteur de pression|B1|b|Der Drucksensor meldet einen Druckabfall in der Hydraulikleitung.|Le capteur de pression signale une chute de pression dans la conduite hydraulique.
+n|der Temperatursensor|capteur de température|A2|b|Der Temperatursensor sitzt direkt an der Lagerstelle des Motors.|Le capteur de température est placé directement au niveau du palier du moteur.
+n|der Füllstandssensor|capteur de niveau|B1|p|Fällt der Füllstandssensor aus, kann der Behälter überlaufen.|Si le capteur de niveau tombe en panne, le réservoir peut déborder.
+n|der Drehgeber|codeur rotatif|B2|p|Der Drehgeber auf der Motorwelle liefert die aktuelle Position an den Regler.|Le codeur rotatif monté sur l'arbre moteur fournit la position actuelle au régulateur.
+n|der Inkrementalgeber|codeur incrémental|B2|a|Nach einem Spannungsausfall muss eine Achse mit Inkrementalgeber neu referenziert werden.|Après une coupure de tension, un axe équipé d'un codeur incrémental doit être référencé à nouveau.
+n|der Absolutwertgeber|codeur absolu|B2|a|Ein Absolutwertgeber kennt seine Position sofort nach dem Einschalten.|Un codeur absolu connaît sa position dès la mise sous tension.
+n|der Magnetschalter|capteur magnétique de vérin; contact Reed|B2|p|Am Pneumatikzylinder sind zwei Magnetschalter für die Endlagen befestigt.|Deux capteurs magnétiques pour les fins de course sont fixés sur le vérin pneumatique.
+n|die Schaltdistanz|portée de détection|B2|a|Die Schaltdistanz des induktiven Sensors beträgt nur vier Millimeter.|La portée de détection du capteur inductif n'est que de quatre millimètres.
+n|das Magnetventil|électrovanne|B1|b|Das Magnetventil öffnet die Druckluftzufuhr zum Greifer.|L'électrovanne ouvre l'alimentation en air comprimé de la pince.
+n|das Wegeventil|distributeur|B2|p|Ein 5/2-Wegeventil steuert den doppeltwirkenden Zylinder an.|Un distributeur 5/2 pilote le vérin double effet.
+n|der Pneumatikzylinder|vérin pneumatique|B1|b|Der Pneumatikzylinder schiebt die fertigen Teile vom Band in die Kiste.|Le vérin pneumatique pousse les pièces finies de la bande dans le bac.
+n|das Regelventil|vanne de régulation|B2|p|Das Regelventil hält den Dampfdruck konstant, auch wenn die Abnahme schwankt.|La vanne de régulation maintient la pression de vapeur constante même si la consommation varie.
+n|das Stellglied|organe de réglage; actionneur|C1|a|Im Heizkreis ist das Mischventil das Stellglied des Regelkreises.|Dans le circuit de chauffage, la vanne mélangeuse est l'organe de réglage de la boucle.
+n|das Schütz|contacteur|B1|b|Das Schütz schaltet den Pumpenmotor über die Steuerung ein.|Le contacteur met en marche le moteur de la pompe via l'automate.
+n|das Relais|relais|B1|b|Ein kleines Relais trennt den Steuerstromkreis vom Laststromkreis.|Un petit relais sépare le circuit de commande du circuit de puissance.
+n|der Regelkreis|boucle de régulation|B1|b|Im Regelkreis wird der Istwert ständig mit dem Sollwert verglichen.|Dans la boucle de régulation, la valeur réelle est comparée en permanence à la consigne.
+n|der Regler|régulateur|B1|b|Der Regler reagiert zu träge, wenn die Verstärkung zu klein eingestellt ist.|Le régulateur réagit trop lentement si le gain est réglé trop bas.
+n|der Sollwert|consigne; valeur de consigne|B1|b|Der Sollwert für die Ofentemperatur liegt bei zweihundertachtzig Grad.|La consigne de température du four est de deux cent quatre-vingts degrés.
+n|der Istwert|valeur réelle; valeur mesurée|B1|b|Auf dem Display werden Istwert und Sollwert nebeneinander angezeigt.|À l'écran, la valeur réelle et la consigne sont affichées côte à côte.
+n|die Regelgröße|grandeur réglée|B2|p|In diesem Kreis ist die Raumtemperatur die Regelgröße.|Dans cette boucle, la température ambiante est la grandeur réglée.
+n|die Stellgröße|grandeur de réglage; grandeur de commande|B2|p|Die Stellgröße des Reglers ist hier die Öffnung des Heizventils in Prozent.|La grandeur de réglage du régulateur est ici l'ouverture de la vanne de chauffage en pourcentage.
+n|die Führungsgröße|grandeur de référence; consigne|C1|a|Die Führungsgröße wird vom Bediener am Bildschirm vorgegeben.|La grandeur de référence est imposée par l'opérateur à l'écran.
+n|die Störgröße|grandeur perturbatrice; perturbation|B2|p|Eine offene Hallentür wirkt als Störgröße auf die Temperaturregelung.|Une porte de hall ouverte agit comme perturbation sur la régulation de température.
+n|die Regelabweichung|écart de réglage; erreur|B2|p|Ein reiner P-Regler lässt immer eine kleine bleibende Regelabweichung zurück.|Un régulateur purement proportionnel laisse toujours un petit écart de réglage permanent.
+n|die Regelstrecke|système réglé; procédé|C1|a|Vor der Reglereinstellung muss man das Verhalten der Regelstrecke kennen.|Avant de régler le correcteur, il faut connaître le comportement du système réglé.
+n|der PID-Regler|régulateur PID|B2|p|Der PID-Regler hält die Drehzahl auch bei wechselnder Last stabil.|Le régulateur PID maintient la vitesse stable même sous charge variable.
+n|der Proportionalanteil|action proportionnelle|C1|a|Ein großer Proportionalanteil macht den Regelkreis schnell, aber auch unruhig.|Une forte action proportionnelle rend la boucle rapide, mais aussi instable.
+n|der Integralanteil|action intégrale|C1|a|Der Integralanteil beseitigt die bleibende Abweichung nach einiger Zeit.|L'action intégrale élimine l'écart permanent au bout d'un certain temps.
+n|der Differentialanteil|action dérivée|C2|a|Bei verrauschtem Messsignal sollte der Differentialanteil klein bleiben.|Avec un signal de mesure bruité, l'action dérivée devrait rester faible.
+n|die Nachstellzeit|temps d'intégrale; temps d'action intégrale|C2|a|Eine zu kurze Nachstellzeit führt zu starkem Überschwingen.|Un temps d'intégrale trop court provoque un fort dépassement.
+n|das Überschwingen|dépassement; overshoot|B2|p|Beim Anfahren tritt ein Überschwingen von fast zehn Grad auf.|Au démarrage, on observe un dépassement de presque dix degrés.
+n|die Sprungantwort|réponse indicielle|C1|a|Aus der Sprungantwort lassen sich Verzugszeit und Ausgleichszeit ablesen.|On peut lire le temps de retard et le temps de montée sur la réponse indicielle.
+n|die Totzeit|temps mort|B2|a|Lange Rohrleitungen verursachen eine Totzeit, die die Regelung erschwert.|Les longues conduites provoquent un temps mort qui complique la régulation.
+n|die Rückführung|rétroaction; retour|B2|p|Ohne Rückführung des Messwerts handelt es sich nur um eine Steuerung.|Sans retour de la valeur mesurée, il ne s'agit que d'une commande en boucle ouverte.
+n|der Zweipunktregler|régulateur tout ou rien|B2|p|Ein Bügeleisen arbeitet mit einem einfachen Zweipunktregler.|Un fer à repasser fonctionne avec un simple régulateur tout ou rien.
+n|die Hysterese|hystérésis|B2|p|Die Hysterese verhindert, dass die Heizung ständig ein- und ausschaltet.|L'hystérésis empêche le chauffage de s'allumer et de s'éteindre en permanence.
+n|die Kaskadenregelung|régulation en cascade|C1|a|Bei der Kaskadenregelung liefert der äußere Regler den Sollwert für den inneren.|Dans une régulation en cascade, le régulateur externe fournit la consigne du régulateur interne.
+n|die Temperaturregelung|régulation de température|B1|b|Die Temperaturregelung des Härteofens arbeitet auf ein Grad genau.|La régulation de température du four de trempe est précise au degré près.
+n|die Drehzahlregelung|régulation de vitesse|B2|p|Die Drehzahlregelung gleicht Laststöße am Rührwerk sofort aus.|La régulation de vitesse compense immédiatement les à-coups de charge sur l'agitateur.
+n|die Druckregelung|régulation de pression|B1|p|Dank der Druckregelung läuft der Kompressor nur, wenn Luft gebraucht wird.|Grâce à la régulation de pression, le compresseur ne fonctionne que quand on a besoin d'air.
+n|die Füllstandsregelung|régulation de niveau|B2|p|Die Füllstandsregelung hält den Wasserspiegel im Kessel konstant.|La régulation de niveau maintient constant le niveau d'eau dans la chaudière.
+n|die Steuerkette|chaîne de commande; commande en boucle ouverte|C2|a|Bei einer Steuerkette wird die Wirkung des Stellsignals nicht zurückgemeldet.|Dans une commande en boucle ouverte, l'effet du signal de commande n'est pas renvoyé.
+n|das Stabilitätsverhalten|comportement en stabilité|C2|a|Das Stabilitätsverhalten des Regelkreises wurde mit einer Simulation untersucht.|Le comportement en stabilité de la boucle de régulation a été étudié par simulation.
+n|die Ausregelzeit|temps de réponse; temps d'établissement|C2|a|Nach der Optimierung verkürzte sich die Ausregelzeit auf drei Sekunden.|Après l'optimisation, le temps d'établissement a été réduit à trois secondes.
+n|der Messumformer|transmetteur; convertisseur de mesure|B2|p|Der Messumformer wandelt den Widerstand des Fühlers in ein Stromsignal um.|Le transmetteur convertit la résistance de la sonde en signal courant.
+n|der Fühler|sonde|B1|b|Der Fühler steckt in einer Tauchhülse im Rohr.|La sonde est insérée dans un doigt de gant dans le tuyau.
+n|das Thermoelement|thermocouple|B2|p|Im Glühofen misst ein Thermoelement Temperaturen bis über tausend Grad.|Dans le four de recuit, un thermocouple mesure des températures jusqu'à plus de mille degrés.
+n|das Widerstandsthermometer|thermomètre à résistance; sonde à résistance|B2|p|Ein Widerstandsthermometer vom Typ Pt100 ist für dieses Becken genau genug.|Une sonde à résistance de type Pt100 est assez précise pour ce bassin.
+n|der Durchflussmesser|débitmètre|B1|p|Der Durchflussmesser zeigt an, wie viel Kühlwasser pro Minute fließt.|Le débitmètre indique combien d'eau de refroidissement circule par minute.
+n|der Druckmessumformer|transmetteur de pression|B2|p|Der Druckmessumformer liefert ein Signal von vier bis zwanzig Milliampere.|Le transmetteur de pression fournit un signal de quatre à vingt milliampères.
+n|das Manometer|manomètre|B1|b|Kontrolliere vor dem Start den Druck am Manometer der Wartungseinheit.|Contrôle avant le démarrage la pression au manomètre de l'unité de conditionnement.
+n|die Messgenauigkeit|précision de mesure|B2|p|Die Messgenauigkeit des Sensors reicht für die Qualitätskontrolle nicht aus.|La précision de mesure du capteur ne suffit pas pour le contrôle qualité.
+n|das Messsignal|signal de mesure|B1|p|Das Messsignal wird abgeschirmt verlegt, damit keine Störungen einkoppeln.|Le signal de mesure est câblé blindé pour éviter que des perturbations ne s'y couplent.
+n|das Normsignal|signal normalisé|C1|a|Vier bis zwanzig Milliampere ist das gängigste Normsignal in der Prozesstechnik.|Quatre à vingt milliampères est le signal normalisé le plus courant en génie des procédés.
+n|die Messstelle|point de mesure|B1|p|Jede Messstelle in der Anlage hat eine eindeutige Kennzeichnung.|Chaque point de mesure de l'installation porte un repère unique.
+n|das Fließbild|schéma de procédé; schéma TI|C1|a|Im Fließbild sind alle Pumpen, Ventile und Messstellen eingezeichnet.|Sur le schéma de procédé, toutes les pompes, vannes et points de mesure sont dessinés.
+n|der Schwellwert|valeur seuil; seuil|B1|p|Überschreitet die Vibration den Schwellwert, wird eine Warnung ausgegeben.|Si la vibration dépasse la valeur seuil, un avertissement est émis.
+n|die Abtastrate|fréquence d'échantillonnage|C1|a|Für schnelle Druckstöße braucht man eine höhere Abtastrate.|Pour les coups de bélier rapides, il faut une fréquence d'échantillonnage plus élevée.
+n|der Analog-Digital-Wandler|convertisseur analogique-numérique|C1|p|Der Analog-Digital-Wandler der Baugruppe hat eine Auflösung von sechzehn Bit.|Le convertisseur analogique-numérique du module a une résolution de seize bits.
+n|die Auflösung|résolution|B2|p|Mit höherer Auflösung erkennt der Geber auch kleinste Bewegungen.|Avec une résolution plus élevée, le codeur détecte même les plus petits mouvements.
+n|die Steuerspannung|tension de commande|B1|p|Die Steuerspannung im Schaltschrank beträgt vierundzwanzig Volt Gleichspannung.|La tension de commande dans l'armoire électrique est de vingt-quatre volts continus.
+n|der Steuerstromkreis|circuit de commande|B2|p|Der Steuerstromkreis ist mit einer eigenen Sicherung abgesichert.|Le circuit de commande est protégé par son propre fusible.
+n|der Klemmenblock|bornier|B1|p|Alle Sensorleitungen werden zuerst auf den Klemmenblock geführt.|Tous les câbles des capteurs sont d'abord ramenés sur le bornier.
+n|die Hutschiene|rail DIN; rail profilé|B1|b|Die Baugruppen werden einfach auf die Hutschiene geschnappt.|Les modules sont simplement clipsés sur le rail DIN.
+n|die Verdrahtung|câblage|B1|b|Bei der Inbetriebnahme fiel auf, dass die Verdrahtung zweier Sensoren vertauscht war.|Lors de la mise en service, on a constaté que le câblage de deux capteurs était inversé.
+n|die Ansteuerung|commande; pilotage|B2|p|Die Ansteuerung der Ventile erfolgt über eine dezentrale Ventilinsel.|Le pilotage des vannes s'effectue via un îlot de distributeurs décentralisé.
+n|die Ventilinsel|îlot de distributeurs|B2|a|Die Ventilinsel ist über den Feldbus mit der Steuerung verbunden.|L'îlot de distributeurs est relié à l'automate par le bus de terrain.
+n|die Wartungseinheit|unité de conditionnement d'air; FRL|B2|p|Die Wartungseinheit filtert die Druckluft und regelt ihren Druck.|L'unité de conditionnement filtre l'air comprimé et régule sa pression.
+n|die Hydraulik|hydraulique|A2|b|Für die großen Presskräfte reicht Pneumatik nicht, dafür braucht man Hydraulik.|Pour les grandes forces de pressage, la pneumatique ne suffit pas, il faut de l'hydraulique.
+n|die Elektropneumatik|électropneumatique|B2|p|Im Kurs Elektropneumatik bauen die Azubis Schaltungen mit Ventilen und Relais auf.|Dans le cours d'électropneumatique, les apprentis montent des circuits avec vannes et relais.
+v|einlesen|lire; acquérir|B2|p|Die Eingänge werden zu Beginn jedes Zyklus neu eingelesen.|Les entrées sont relues au début de chaque cycle.
+v|verdrahten|câbler|B1|p|Der Azubi hat den Schaltschrank nach Plan sauber verdrahtet.|L'apprenti a câblé proprement l'armoire selon le schéma.
+v|verriegeln|verrouiller|B2|p|Die beiden Schütze müssen gegeneinander verriegelt werden.|Les deux contacteurs doivent être verrouillés l'un par rapport à l'autre.
+v|ausregeln|compenser; corriger (par régulation)|B2|a|Der Regler kann kleine Druckschwankungen innerhalb einer Sekunde ausregeln.|Le régulateur peut corriger de petites variations de pression en une seconde.
+v|nachregeln|réajuster; corriger|B2|p|Bei steigender Last muss die Heizleistung automatisch nachgeregelt werden.|Quand la charge augmente, la puissance de chauffe doit être réajustée automatiquement.
+v|schwingen|osciller|B2|p|Bei zu hoher Verstärkung beginnt der Regelkreis zu schwingen.|Avec un gain trop élevé, la boucle de régulation commence à osciller.
+v|kalibrieren|étalonner|B2|p|Der Füllstandssensor wird bei leerem und vollem Behälter kalibriert.|Le capteur de niveau est étalonné avec le réservoir vide et plein.
+v|justieren|ajuster; régler|B1|p|Die Lichtschranke musste nach dem Umbau neu justiert werden.|La barrière lumineuse a dû être réajustée après la transformation.
+v|abfragen|interroger; lire|B2|p|Das Programm soll den Zustand des Türschalters in jedem Zyklus abfragen.|Le programme doit interroger l'état de l'interrupteur de porte à chaque cycle.
+v|rücksetzen|remettre à zéro; réinitialiser|B2|p|Nach jeder vollen Palette muss das Programm den Zähler rücksetzen.|Après chaque palette complète, le programme doit remettre le compteur à zéro.
+v|zurücksetzen|réinitialiser; acquitter|B2|b|Nach einem Not-Halt muss man die Sicherheitsschaltung manuell zurücksetzen.|Après un arrêt d'urgence, il faut réinitialiser manuellement le circuit de sécurité.
+v|verzögern|retarder; temporiser|B1|p|Das Einschalten des zweiten Motors wird um zwei Sekunden verzögert.|La mise en marche du deuxième moteur est temporisée de deux secondes.
+v|wandeln|convertir|B2|p|Der Messumformer soll das Spannungssignal in ein Stromsignal wandeln.|Le transmetteur doit convertir le signal tension en signal courant.
+v|betätigen|actionner|B1|b|Der Endschalter wird von einem Nocken am Schlitten betätigt.|L'interrupteur de fin de course est actionné par une came sur le chariot.
+v|ausfahren|sortir (vérin)|B1|p|Erst wenn das Teil gespannt ist, darf der Bohrzylinder ausfahren.|Le vérin de perçage ne doit sortir que lorsque la pièce est serrée.
+v|einfahren|rentrer (vérin)|B1|p|Nach dem Stanzen soll der Zylinder sofort wieder einfahren.|Après le poinçonnage, le vérin doit rentrer immédiatement.
+a|berührungslos|sans contact|B1|p|Induktive Sensoren arbeiten berührungslos und verschleißen daher kaum.|Les capteurs inductifs fonctionnent sans contact et s'usent donc à peine.
+a|speicherprogrammierbar|programmable (automate)|B2|p|Moderne Anlagen werden fast ausschließlich speicherprogrammierbar gesteuert.|Les installations modernes sont presque exclusivement commandées par automates programmables.
+a|verbindungsprogrammiert|câblé (logique câblée)|C2|a|Die alte Presse hatte noch eine verbindungsprogrammierte Steuerung mit Relais.|L'ancienne presse avait encore une commande en logique câblée avec relais.
+a|träge|lent; inerte|B2|p|Große Wasserbehälter sind träge Regelstrecken.|Les grands réservoirs d'eau sont des systèmes réglés lents.
+a|doppeltwirkend|à double effet|B2|p|Ein doppeltwirkender Zylinder wird in beide Richtungen mit Druckluft bewegt.|Un vérin à double effet est déplacé dans les deux sens par l'air comprimé.
+a|einfachwirkend|à simple effet|B2|p|Beim einfachwirkenden Zylinder drückt eine Feder den Kolben zurück.|Dans le vérin à simple effet, un ressort repousse le piston.
+a|hydraulisch|hydraulique|B1|b|Die Spannvorrichtung arbeitet hydraulisch mit hundert bar.|Le dispositif de serrage fonctionne hydrauliquement à cent bars.

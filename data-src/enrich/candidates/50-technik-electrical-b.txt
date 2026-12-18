@@ -1,0 +1,101 @@
+# Lot 3 — Technik · electrical
+@src lot3-technik-2026-12
+@dom technik
+@sub electrical
+n|das Atomkraftwerk|centrale nucléaire|B1|b|Das letzte deutsche Atomkraftwerk wurde im Jahr 2023 abgeschaltet.|La dernière centrale nucléaire allemande a été arrêtée en 2023.
+n|das Gaskraftwerk|centrale à gaz|B1|b|Gaskraftwerke können schnell hochgefahren werden, wenn wenig Wind weht.|Les centrales à gaz peuvent être démarrées rapidement quand il y a peu de vent.
+n|das Braunkohlekraftwerk|centrale au lignite|B2|b|Das Braunkohlekraftwerk liegt direkt neben dem Tagebau.|La centrale au lignite se trouve juste à côté de la mine à ciel ouvert.
+n|das Solarkraftwerk|centrale solaire|B1|b|In Südspanien steht ein großes Solarkraftwerk mit Tausenden von Spiegeln.|Dans le sud de l'Espagne se trouve une grande centrale solaire avec des milliers de miroirs.
+n|die Solaranlage|installation solaire|A2|b|Auf dem Dach der Schule wurde eine Solaranlage gebaut.|Une installation solaire a été construite sur le toit de l'école.
+n|der Dynamo|dynamo|A2|b|Der Dynamo am Fahrrad erzeugt Strom für das Licht.|La dynamo du vélo produit le courant pour l'éclairage.
+n|die Autobatterie|batterie de voiture|A2|b|Im Winter ist die Autobatterie morgens oft zu schwach.|En hiver, la batterie de voiture est souvent trop faible le matin.
+n|der Strompreis|prix de l'électricité|A2|b|Der Strompreis ist in diesem Jahr wieder gestiegen.|Le prix de l'électricité a encore augmenté cette année.
+n|der Boiler|chauffe-eau|A2|b|Der Boiler in der Küche heizt das Wasser nachts auf.|Le chauffe-eau de la cuisine chauffe l'eau la nuit.
+n|der Durchlauferhitzer|chauffe-eau instantané|B1|b|Der Durchlauferhitzer im Bad braucht einen Drehstromanschluss.|Le chauffe-eau instantané de la salle de bain nécessite un raccordement triphasé.
+n|der Turbogenerator|turbo-alternateur|C1|a|Der Turbogenerator ist direkt mit der Dampfturbine gekuppelt.|Le turbo-alternateur est directement accouplé à la turbine à vapeur.
+n|der Elektrolyseur|électrolyseur|C1|a|Der Elektrolyseur spaltet Wasser mit Strom in Wasserstoff und Sauerstoff.|L'électrolyseur décompose l'eau en hydrogène et en oxygène grâce à l'électricité.
+n|die Regelenergie|énergie de réglage|C1|a|Wenn die Netzfrequenz sinkt, wird sofort Regelenergie abgerufen.|Quand la fréquence du réseau baisse, de l'énergie de réglage est appelée immédiatement.
+n|der Kohleausstieg|sortie du charbon|B2|b|Der Kohleausstieg soll in Deutschland bis spätestens 2038 abgeschlossen sein.|La sortie du charbon doit être achevée en Allemagne au plus tard en 2038.
+n|der Atomausstieg|sortie du nucléaire|B2|b|Nach dem Atomausstieg stammt mehr Strom aus erneuerbaren Quellen.|Après la sortie du nucléaire, davantage d'électricité provient de sources renouvelables.
+n|der Strommix|mix électrique|B2|b|Im Strommix des letzten Jahres lag der Anteil der Windenergie bei über dreißig Prozent.|Dans le mix électrique de l'année dernière, la part de l'éolien dépassait trente pour cent.
+n|der Atomstrom|électricité nucléaire|B1|b|Frankreich exportiert viel Atomstrom in die Nachbarländer.|La France exporte beaucoup d'électricité nucléaire vers les pays voisins.
+n|die Talsperre|barrage|B2|b|Die Talsperre staut den Fluss und erzeugt nebenbei Strom.|Le barrage retient la rivière et produit en plus de l'électricité.
+n|der Stausee|lac de retenue|B1|b|Das Wasser aus dem Stausee treibt die Turbinen an.|L'eau du lac de retenue entraîne les turbines.
+n|das Gezeitenkraftwerk|usine marémotrice|C1|p|Das Gezeitenkraftwerk nutzt Ebbe und Flut zur Stromerzeugung.|L'usine marémotrice utilise la marée pour produire de l'électricité.
+n|das Windrad|éolienne|A2|b|Auf dem Hügel drehen sich fünf große Windräder.|Cinq grandes éoliennes tournent sur la colline.
+n|die Biogasanlage|unité de méthanisation; installation de biogaz|B2|b|Die Biogasanlage des Bauernhofs erzeugt Strom aus Gülle und Mais.|L'unité de méthanisation de la ferme produit de l'électricité à partir de lisier et de maïs.
+n|die Sonnenenergie|énergie solaire|A2|b|Die Sonnenenergie wird mit Solarmodulen in Strom umgewandelt.|L'énergie solaire est convertie en électricité par des modules solaires.
+n|der Kernreaktor|réacteur nucléaire|B2|b|Der Kernreaktor wird ständig mit Wasser gekühlt.|Le réacteur nucléaire est refroidi en permanence à l'eau.
+n|die Braunkohle|lignite|B1|b|Braunkohle wird im Tagebau abgebaut und direkt im Kraftwerk verbrannt.|Le lignite est extrait à ciel ouvert et brûlé directement dans la centrale.
+n|der Tagebau|mine à ciel ouvert|B2|b|Für den Tagebau mussten ganze Dörfer umgesiedelt werden.|Pour la mine à ciel ouvert, des villages entiers ont dû être déplacés.
+n|das E-Bike|vélo électrique|A2|b|Das E-Bike wird nachts in der Garage geladen.|Le vélo électrique est rechargé la nuit au garage.
+n|der E-Scooter|trottinette électrique|A2|b|Den E-Scooter kann man ganz einfach mit dem Handy ausleihen.|On peut louer très facilement la trottinette électrique avec son téléphone.
+n|das Pedelec|vélo à assistance électrique|B2|b|Beim Pedelec unterstützt der Motor nur, solange man in die Pedale tritt.|Sur le vélo à assistance électrique, le moteur n'aide que tant qu'on pédale.
+n|der Elektrobus|bus électrique|A2|b|Die Stadt hat zwanzig neue Elektrobusse gekauft.|La ville a acheté vingt nouveaux bus électriques.
+n|die Oberleitung|caténaire|B2|p|Die Straßenbahn bekommt ihren Strom über die Oberleitung.|Le tramway reçoit son courant par la caténaire.
+n|der Stromabnehmer|pantographe|B2|p|Der Stromabnehmer auf dem Dach des Zuges berührt die Oberleitung.|Le pantographe sur le toit du train touche la caténaire.
+n|die Ladekarte|carte de recharge|B1|b|An der Ladesäule wird der Ladevorgang mit der Ladekarte gestartet.|À la borne, la recharge est lancée avec la carte de recharge.
+n|die Ladesäule|borne de recharge publique|B1|b|An der Autobahn stehen immer mehr Ladesäulen für Elektroautos.|Il y a de plus en plus de bornes de recharge pour voitures électriques le long de l'autoroute.
+n|der Schnelllader|chargeur rapide|B2|b|Am Schnelllader ist der Akku in zwanzig Minuten zu achtzig Prozent voll.|Sur le chargeur rapide, la batterie est chargée à quatre-vingts pour cent en vingt minutes.
+n|das Schnellladen|recharge rapide|B2|b|Häufiges Schnellladen kann die Lebensdauer der Batterie verkürzen.|La recharge rapide fréquente peut réduire la durée de vie de la batterie.
+n|die Ladebuchse|prise de recharge (du véhicule)|B2|p|Die Ladebuchse des Autos befindet sich hinter einer Klappe vorne links.|La prise de recharge de la voiture se trouve derrière une trappe à l'avant gauche.
+n|die Ladeinfrastruktur|infrastructure de recharge|B2|p|Der Ausbau der Ladeinfrastruktur hinkt der Zahl der Elektroautos hinterher.|Le développement de l'infrastructure de recharge est en retard sur le nombre de voitures électriques.
+n|die Ladeleistung|puissance de charge|B2|p|Die Wallbox hat eine maximale Ladeleistung von elf Kilowatt.|La borne murale a une puissance de charge maximale de onze kilowatts.
+n|das Bordnetz|réseau de bord|C1|p|Das Bordnetz des Autos arbeitet mit einer Spannung von zwölf Volt.|Le réseau de bord de la voiture fonctionne sous une tension de douze volts.
+n|die Hochvoltbatterie|batterie haute tension|C1|p|Arbeiten an der Hochvoltbatterie dürfen nur geschulte Fachkräfte durchführen.|Seuls des professionnels formés peuvent intervenir sur la batterie haute tension.
+n|die Reichweitenangst|peur de manquer d'autonomie|B2|b|Viele Käufer haben Reichweitenangst, obwohl sie täglich nur kurze Strecken fahren.|Beaucoup d'acheteurs ont peur de manquer d'autonomie, alors qu'ils ne font que de courts trajets chaque jour.
+n|der Verbrenner|voiture thermique|B1|b|Im Vergleich zum Verbrenner hat das Elektroauto weniger Verschleißteile.|Par rapport à une voiture thermique, la voiture électrique a moins de pièces d'usure.
+n|das Elektrofahrzeug|véhicule électrique|B1|b|Elektrofahrzeuge fahren im Stadtverkehr fast ohne Geräusch.|Les véhicules électriques roulent presque sans bruit en ville.
+n|der Elektroantrieb|motorisation électrique|B2|p|Der Elektroantrieb liefert schon beim Anfahren das volle Drehmoment.|La motorisation électrique fournit le couple maximal dès le démarrage.
+n|die Rekuperation|récupération d'énergie au freinage|C1|p|Durch Rekuperation wird beim Bremsen Energie in die Batterie zurückgespeist.|Grâce à la récupération, de l'énergie est réinjectée dans la batterie au freinage.
+n|die Antriebsbatterie|batterie de traction|C1|p|Die Antriebsbatterie liegt flach im Unterboden des Fahrzeugs.|La batterie de traction est logée à plat dans le soubassement du véhicule.
+n|der Akkumulator|accumulateur|B2|p|Ein Akkumulator kann im Gegensatz zur Batterie wieder aufgeladen werden.|Contrairement à une pile, un accumulateur peut être rechargé.
+n|die Batteriezelle|cellule de batterie|B2|p|Eine defekte Batteriezelle kann das ganze Modul unbrauchbar machen.|Une cellule de batterie défectueuse peut rendre tout le module inutilisable.
+n|das Batteriemanagementsystem|système de gestion de batterie|C1|a|Das Batteriemanagementsystem überwacht die Spannung jeder einzelnen Zelle.|Le système de gestion de batterie surveille la tension de chaque cellule.
+n|die Selbstentladung|autodécharge|B2|p|Durch Selbstentladung verliert der Akku auch im Schrank langsam an Ladung.|Par autodécharge, la batterie perd lentement sa charge même rangée dans un placard.
+n|der Ladezyklus|cycle de charge|B2|p|Der Hersteller garantiert für den Akku mindestens tausend Ladezyklen.|Le fabricant garantit au moins mille cycles de charge pour la batterie.
+n|die Zyklenfestigkeit|durée de vie en cycles|C2|a|Lithium-Eisenphosphat-Akkus haben eine besonders hohe Zyklenfestigkeit.|Les batteries lithium-fer-phosphate ont une durée de vie en cycles particulièrement élevée.
+n|die Tiefentladung|décharge profonde|C1|p|Eine Tiefentladung kann den Bleiakku dauerhaft schädigen.|Une décharge profonde peut endommager durablement la batterie au plomb.
+n|der Bleiakku|batterie au plomb|B2|b|Der Bleiakku der Notbeleuchtung wird alle vier Jahre gewechselt.|La batterie au plomb de l'éclairage de secours est changée tous les quatre ans.
+n|das Batterieladegerät|chargeur de batterie|B1|b|Das Batterieladegerät schaltet bei voller Ladung automatisch auf Erhaltungsladung.|Le chargeur de batterie passe automatiquement en charge d'entretien une fois la batterie pleine.
+n|das Batterierecycling|recyclage des batteries|B2|b|Beim Batterierecycling werden Lithium, Kobalt und Nickel zurückgewonnen.|Le recyclage des batteries permet de récupérer le lithium, le cobalt et le nickel.
+n|das Lithium|lithium|B2|b|Für die Akkus von Elektroautos wird sehr viel Lithium benötigt.|Il faut énormément de lithium pour les batteries des voitures électriques.
+n|die Ladeschlussspannung|tension de fin de charge|C2|a|Beim Erreichen der Ladeschlussspannung beendet das Ladegerät den Ladevorgang.|Lorsque la tension de fin de charge est atteinte, le chargeur termine la recharge.
+n|der Laderegler|régulateur de charge|B2|p|Der Laderegler schützt die Solarbatterie vor einer Überladung.|Le régulateur de charge protège la batterie solaire contre une surcharge.
+n|der Memory-Effekt|effet mémoire|B2|p|Moderne Lithium-Akkus haben praktisch keinen Memory-Effekt mehr.|Les batteries lithium modernes n'ont pratiquement plus d'effet mémoire.
+n|die Volllast|pleine charge|B2|p|Unter Volllast nimmt der Motor seinen vollen Nennstrom auf.|À pleine charge, le moteur absorbe la totalité de son courant nominal.
+n|die Motorbremse|frein moteur|B2|p|Die Motorbremse hält die Last fest, sobald der Strom abgeschaltet wird.|Le frein moteur maintient la charge dès que le courant est coupé.
+n|der Getriebemotor|motoréducteur|B2|p|Ein Getriebemotor treibt das Rolltor langsam, aber kräftig an.|Un motoréducteur entraîne la porte roulante lentement mais avec force.
+n|der Spaltpolmotor|moteur à bague de déphasage|C2|a|Kleine Lüfter und Pumpen werden oft von einem Spaltpolmotor angetrieben.|Les petits ventilateurs et pompes sont souvent entraînés par un moteur à bague de déphasage.
+n|der Reihenschlussmotor|moteur série|C2|a|Der Reihenschlussmotor hat ein sehr hohes Anlaufmoment.|Le moteur série a un couple de démarrage très élevé.
+n|der Anlaufkondensator|condensateur de démarrage|C1|p|Ohne Anlaufkondensator läuft der Wechselstrommotor nicht von selbst an.|Sans condensateur de démarrage, le moteur monophasé ne démarre pas tout seul.
+n|die Polpaarzahl|nombre de paires de pôles|C2|a|Die Drehzahl des Motors hängt von der Polpaarzahl und der Netzfrequenz ab.|La vitesse du moteur dépend du nombre de paires de pôles et de la fréquence du réseau.
+n|der Windungsschluss|court-circuit entre spires|C2|a|Ein Windungsschluss in der Wicklung führt zu starker Erwärmung des Motors.|Un court-circuit entre spires dans le bobinage provoque un fort échauffement du moteur.
+n|die Erregerwicklung|enroulement d'excitation|C1|a|Die Erregerwicklung erzeugt das Magnetfeld im Ständer der Maschine.|L'enroulement d'excitation produit le champ magnétique dans le stator de la machine.
+v|sich drehen|tourner|A2|b|Nach dem Einschalten dreht sich der Lüfter sofort.|Après la mise en marche, le ventilateur tourne immédiatement.
+v|reversieren|inverser le sens de marche|C2|a|Für das Zurückfahren der Säge muss der Antrieb reversiert werden.|Pour faire revenir la scie, il faut inverser le sens de marche de l'entraînement.
+v|sich erwärmen|s'échauffer|B2|p|Bei Überlast kann sich die Wicklung sehr schnell erwärmen.|En cas de surcharge, le bobinage peut s'échauffer très vite.
+v|nachlassen|baisser; faiblir|B1|b|Bei der Kälte hat die Leistung des Akkus deutlich nachgelassen.|Avec le froid, la puissance de la batterie a nettement baissé.
+v|abnutzen|user|B2|b|Die Kohlebürsten sind nach tausend Betriebsstunden stark abgenutzt.|Les balais de charbon sont fortement usés après mille heures de fonctionnement.
+v|vergießen|noyer dans la résine; surmouler|C1|a|Der Hersteller lässt die Elektronik des Ladegeräts mit Harz vergießen.|Le fabricant fait noyer l'électronique du chargeur dans de la résine.
+v|verstromen|transformer en électricité|C1|p|Im Heizkraftwerk wird Erdgas verstromt und die Abwärme genutzt.|Dans la centrale de cogénération, le gaz naturel est transformé en électricité et la chaleur perdue est valorisée.
+v|aufstauen|retenir (l'eau)|B2|p|Für das Wasserkraftwerk wird der Fluss mit einem Wehr aufgestaut.|Pour la centrale hydraulique, la rivière est retenue par un barrage.
+v|verfeuern|brûler (un combustible)|B2|p|Im Kraftwerk werden jeden Tag Tausende Tonnen Kohle verfeuert.|Dans la centrale, des milliers de tonnes de charbon sont brûlées chaque jour.
+a|aufgeladen|chargé|A2|b|Ist der Akku vollständig aufgeladen, leuchtet die Anzeige grün.|Quand la batterie est complètement chargée, le voyant s'allume en vert.
+a|klimafreundlich|respectueux du climat|B1|b|Strom aus Wasserkraft gilt als besonders klimafreundlich.|L'électricité hydraulique est considérée comme particulièrement respectueuse du climat.
+a|energieintensiv|énergivore|C1|p|Die Herstellung von Aluminium ist extrem energieintensiv.|La production d'aluminium est extrêmement énergivore.
+a|überhitzt|en surchauffe|B2|b|Der überhitzte Motor hat sich durch den Thermoschutz selbst abgeschaltet.|Le moteur en surchauffe s'est coupé tout seul grâce à la protection thermique.
+a|ineffizient|peu efficace|B2|b|Alte Umwälzpumpen sind sehr ineffizient und verbrauchen viel Strom.|Les vieux circulateurs sont très peu efficaces et consomment beaucoup d'électricité.
+a|schwankend|fluctuant|B2|b|Die schwankende Einspeisung aus Wind und Sonne erschwert die Netzsteuerung.|L'injection fluctuante de l'éolien et du solaire complique la conduite du réseau.
+v|verschalten|interconnecter|C1|p|Die Solarmodule werden in zwei Strängen miteinander verschaltet.|Les modules solaires sont interconnectés en deux chaînes.
+v|rückbauen|démonter; déposer|C1|p|Der Netzbetreiber will die alte Freileitung im nächsten Jahr rückbauen.|Le gestionnaire de réseau veut démonter l'ancienne ligne aérienne l'année prochaine.
+v|instandhalten|entretenir; maintenir en état|B2|p|Das Team muss die Anlagen des Umspannwerks laufend instandhalten.|L'équipe doit entretenir en permanence les installations du poste de transformation.
+v|vorheizen|préchauffer|B1|b|Im Winter kann man das Elektroauto per App vorheizen.|En hiver, on peut préchauffer la voiture électrique par application.
+v|pulsieren|pulser|C1|a|Bei der Pulsweitenmodulation pulsiert der Strom mit hoher Frequenz.|Avec la modulation de largeur d'impulsion, le courant pulse à haute fréquence.
+v|dämmen|isoler (thermiquement)|B2|b|Wenn das Haus gut gedämmt ist, reicht schon eine kleine Wärmepumpe.|Si la maison est bien isolée, une petite pompe à chaleur suffit.
+a|nachrüstbar|installable ultérieurement|B2|p|Ein Batteriespeicher ist bei den meisten Solaranlagen problemlos nachrüstbar.|Une batterie de stockage peut être ajoutée sans problème à la plupart des installations solaires.
+a|kontaktlos|sans contact|B1|b|An vielen Ladesäulen kann man kontaktlos mit der Karte bezahlen.|À de nombreuses bornes, on peut payer sans contact avec sa carte.
+a|hitzeempfindlich|sensible à la chaleur|B2|b|Der Akku ist hitzeempfindlich und darf nicht in der prallen Sonne liegen.|La batterie est sensible à la chaleur et ne doit pas rester en plein soleil.
+a|mehrphasig|polyphasé|C2|a|Mehrphasige Systeme übertragen die Leistung gleichmäßiger als einphasige.|Les systèmes polyphasés transmettent la puissance plus régulièrement que les systèmes monophasés.
+a|aufgeheizt|échauffé|B2|b|Der aufgeheizte Schaltschrank braucht dringend eine bessere Kühlung.|L'armoire échauffée a besoin d'urgence d'un meilleur refroidissement.
+a|verkalkt|entartré|B1|b|Der Heizstab im Boiler ist stark verkalkt und heizt kaum noch.|La résistance du chauffe-eau est très entartrée et ne chauffe presque plus.

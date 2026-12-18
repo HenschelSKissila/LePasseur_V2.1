@@ -1,0 +1,143 @@
+# Lot 2 — Technik · Elektrotechnik
+@src lot2-technik-2026-12
+@dom technik
+@sub electrical
+n|die Netzspannung|tension secteur; tension du réseau|B2|b|In Deutschland beträgt die Netzspannung im Haushalt 230 Volt.|En Allemagne, la tension secteur domestique est de 230 volts.
+n|der Gleichstrom|courant continu|B1|b|Batterien und Akkus liefern ausschließlich Gleichstrom.|Les piles et les accumulateurs fournissent exclusivement du courant continu.
+n|das Volt|volt|A2|b|Eine normale Autobatterie hat eine Spannung von zwölf Volt.|Une batterie de voiture normale a une tension de douze volts.
+n|das Ampere|ampère|B1|b|Der Stromkreis in der Küche ist mit 16 Ampere abgesichert.|Le circuit de la cuisine est protégé par un fusible de 16 ampères.
+n|das Ohm|ohm|B1|b|Der Widerstand misst laut Farbcode genau 470 Ohm.|D'après le code couleur, la résistance mesure exactement 470 ohms.
+n|das ohmsche Gesetz|loi d'Ohm|B2|b|Mit dem ohmschen Gesetz berechnen wir den Strom durch die Heizwendel.|Avec la loi d'Ohm, nous calculons le courant qui traverse le filament chauffant.
+n|die Reihenschaltung|montage en série|B2|b|Bei einer Reihenschaltung fließt durch alle Widerstände derselbe Strom.|Dans un montage en série, le même courant traverse toutes les résistances.
+n|die Parallelschaltung|montage en parallèle|B2|b|In der Parallelschaltung liegt an jedem Verbraucher die gleiche Spannung an.|Dans un montage en parallèle, chaque récepteur est soumis à la même tension.
+n|der Außenleiter|conducteur de phase; phase|B2|p|Der Außenleiter führt gegenüber Erde eine Spannung von 230 Volt.|Le conducteur de phase présente une tension de 230 volts par rapport à la terre.
+n|der Neutralleiter|conducteur neutre; neutre|B2|p|Der Neutralleiter darf niemals mit dem Schutzleiter vertauscht werden.|Le neutre ne doit jamais être interverti avec le conducteur de protection.
+n|der Schutzleiter|conducteur de protection|B2|p|Der grün-gelbe Schutzleiter wird an der Erdungsklemme angeschlossen.|Le conducteur de protection vert-jaune est raccordé à la borne de terre.
+n|der Isolator|isolant; isolateur|B1|b|Gummi ist ein guter Isolator und schützt vor Stromschlägen.|Le caoutchouc est un bon isolant et protège des électrocutions.
+n|die Stromdichte|densité de courant|C1|a|Eine zu hohe Stromdichte führt zur Erwärmung des Leiters.|Une densité de courant trop élevée entraîne l'échauffement du conducteur.
+n|die Ladung|charge|B1|b|Ein Kondensator speichert elektrische Ladung zwischen seinen Platten.|Un condensateur stocke une charge électrique entre ses armatures.
+n|die Induktivität|inductance|C1|a|Die Induktivität der Drossel begrenzt den Anstieg des Stroms.|L'inductance de la self limite la montée du courant.
+n|das Hertz|hertz|B1|b|Der Generator muss genau mit 50 Hertz ins Netz einspeisen.|Le générateur doit injecter sur le réseau à exactement 50 hertz.
+n|der Drehstrom|courant triphasé|B2|b|Große Maschinen in der Werkstatt werden mit Drehstrom betrieben.|Les grosses machines de l'atelier fonctionnent en courant triphasé.
+n|die Phasenverschiebung|déphasage|C1|a|Durch die Spule entsteht eine Phasenverschiebung zwischen Strom und Spannung.|La bobine provoque un déphasage entre le courant et la tension.
+n|der Effektivwert|valeur efficace|C1|a|Das Multimeter zeigt den Effektivwert der Wechselspannung an.|Le multimètre affiche la valeur efficace de la tension alternative.
+n|der Scheitelwert|valeur de crête|C1|a|Bei 230 Volt Effektivwert liegt der Scheitelwert bei etwa 325 Volt.|Pour une valeur efficace de 230 volts, la valeur de crête est d'environ 325 volts.
+n|die Wirkleistung|puissance active|C1|p|Der Zähler erfasst die Wirkleistung, die der Betrieb tatsächlich nutzt.|Le compteur enregistre la puissance active réellement utilisée par l'entreprise.
+n|die Blindleistung|puissance réactive|C1|p|Viele Motoren verursachen eine hohe Blindleistung im Werksnetz.|De nombreux moteurs provoquent une forte puissance réactive dans le réseau de l'usine.
+n|die Scheinleistung|puissance apparente|C1|p|Transformatoren werden nach ihrer Scheinleistung in Kilovoltampere bemessen.|Les transformateurs sont dimensionnés selon leur puissance apparente en kilovoltampères.
+n|der Leistungsfaktor|facteur de puissance|C1|p|Ein Leistungsfaktor unter 0,9 wird vom Netzbetreiber berechnet.|Un facteur de puissance inférieur à 0,9 est facturé par le gestionnaire de réseau.
+n|die Überlast|surcharge|B2|b|Bei Überlast schaltet der Motorschutz den Antrieb ab.|En cas de surcharge, la protection moteur coupe l'entraînement.
+n|der Spannungsabfall|chute de tension|B2|p|Bei langen Leitungen muss der Spannungsabfall berechnet werden.|Pour les longues lignes, il faut calculer la chute de tension.
+n|der Stromlaufplan|schéma électrique; schéma développé|B2|p|Laut Stromlaufplan sitzt das Schütz im zweiten Schaltschrank.|D'après le schéma électrique, le contacteur se trouve dans la deuxième armoire.
+n|der Knotenpunkt|nœud|B2|p|Nach der Knotenregel ist die Summe der Ströme in jedem Knotenpunkt null.|Selon la loi des nœuds, la somme des courants en chaque nœud est nulle.
+n|der Spannungsteiler|diviseur de tension|B2|p|Mit zwei Widerständen baut man einen einfachen Spannungsteiler auf.|Avec deux résistances, on réalise un diviseur de tension simple.
+n|der Gleichrichter|redresseur|B2|p|Der Gleichrichter wandelt die Wechselspannung in Gleichspannung um.|Le redresseur convertit la tension alternative en tension continue.
+n|die Leistungselektronik|électronique de puissance|C1|p|Moderne Antriebe sind ohne Leistungselektronik nicht mehr denkbar.|Les entraînements modernes sont inconcevables sans électronique de puissance.
+n|der Wechselrichter|onduleur|B2|p|Der Wechselrichter wandelt den Solarstrom in netzkonformen Wechselstrom um.|L'onduleur convertit le courant solaire en courant alternatif conforme au réseau.
+n|das Netzteil|bloc d'alimentation|B1|b|Das Netzteil liefert 24 Volt Gleichspannung für die Steuerung.|Le bloc d'alimentation fournit 24 volts continus pour la commande.
+n|der Netzbetreiber|gestionnaire de réseau|B2|p|Der Netzbetreiber muss jede neue Einspeiseanlage genehmigen.|Le gestionnaire de réseau doit autoriser chaque nouvelle installation d'injection.
+n|die Hochspannung|haute tension|B2|b|Arbeiten an Hochspannung sind nur speziell ausgebildeten Fachkräften erlaubt.|Les travaux sous haute tension ne sont permis qu'à des spécialistes formés.
+n|die Mittelspannung|moyenne tension|B2|p|Das Werk wird direkt aus der Mittelspannung mit 20 Kilovolt versorgt.|L'usine est alimentée directement en moyenne tension à 20 kilovolts.
+n|die Niederspannung|basse tension|B2|p|Die Hausinstallation gehört zum Bereich der Niederspannung.|L'installation domestique relève du domaine de la basse tension.
+n|die Freileitung|ligne aérienne|B2|p|Nach dem Sturm war die Freileitung an mehreren Stellen gerissen.|Après la tempête, la ligne aérienne était rompue à plusieurs endroits.
+n|das Erdkabel|câble souterrain|B2|p|Neue Trassen werden zunehmend als Erdkabel verlegt.|Les nouveaux tracés sont de plus en plus posés en câble souterrain.
+n|der Strommast|pylône électrique|B1|b|Auf dem Strommast hat ein Storch sein Nest gebaut.|Une cigogne a construit son nid sur le pylône électrique.
+n|das Umspannwerk|poste de transformation|C1|p|Im Umspannwerk wird die Spannung von 110 auf 20 Kilovolt herabgesetzt.|Au poste de transformation, la tension est abaissée de 110 à 20 kilovolts.
+n|die Ortsnetzstation|poste de distribution publique|C1|a|Die Ortsnetzstation versorgt das ganze Wohnviertel mit Niederspannung.|Le poste de distribution publique alimente tout le quartier en basse tension.
+n|das Verteilnetz|réseau de distribution|C1|p|Viele Solaranlagen speisen direkt ins Verteilnetz ein.|De nombreuses installations solaires injectent directement dans le réseau de distribution.
+n|das Übertragungsnetz|réseau de transport|C1|a|Das Übertragungsnetz transportiert den Windstrom von Norden nach Süden.|Le réseau de transport achemine l'électricité éolienne du nord vers le sud.
+n|der Stromausfall|panne de courant; coupure de courant|B1|b|Nach dem Stromausfall mussten alle Anlagen neu gestartet werden.|Après la panne de courant, toutes les installations ont dû être redémarrées.
+n|der Blackout|black-out; panne généralisée|B2|p|Ein großflächiger Blackout kann die Versorgung tagelang unterbrechen.|Un black-out à grande échelle peut interrompre l'approvisionnement pendant des jours.
+n|die Lastspitze|pointe de consommation; pic de charge|C1|p|Ein Batteriespeicher kann die Lastspitze am Mittag abfangen.|Une batterie de stockage peut absorber la pointe de consommation de midi.
+n|die Einspeisung|injection|B2|p|Die Einspeisung ins Netz wird über einen eigenen Zähler gemessen.|L'injection sur le réseau est mesurée par un compteur dédié.
+n|der Stromzähler|compteur électrique|B1|b|Der Stromzähler hängt im Keller neben dem Hausanschlusskasten.|Le compteur électrique est accroché à la cave à côté du coffret de branchement.
+n|der Hausanschluss|branchement; raccordement au réseau|B2|p|Der Hausanschluss wurde vom Netzbetreiber auf 63 Ampere erweitert.|Le branchement a été porté à 63 ampères par le gestionnaire de réseau.
+n|das intelligente Messsystem|compteur intelligent|C1|p|Das intelligente Messsystem überträgt die Verbrauchsdaten automatisch.|Le compteur intelligent transmet automatiquement les données de consommation.
+n|die Netzfrequenz|fréquence du réseau|C1|p|Sinkt die Netzfrequenz deutlich, werden Lasten automatisch abgeworfen.|Si la fréquence du réseau baisse nettement, des charges sont délestées automatiquement.
+n|der Transformator|transformateur|B2|b|Der Transformator setzt die Spannung von 400 auf 24 Volt herab.|Le transformateur abaisse la tension de 400 à 24 volts.
+n|die Primärwicklung|enroulement primaire|B2|p|Die Primärwicklung wird an das Netz angeschlossen.|L'enroulement primaire est raccordé au réseau.
+n|die Sekundärwicklung|enroulement secondaire|B2|p|An der Sekundärwicklung messen wir eine Spannung von 24 Volt.|Sur l'enroulement secondaire, nous mesurons une tension de 24 volts.
+n|das Übersetzungsverhältnis|rapport de transformation|C1|a|Das Übersetzungsverhältnis ergibt sich aus den Windungszahlen.|Le rapport de transformation se déduit des nombres de spires.
+n|die Windung|spire|B2|p|Die Spule besteht aus 500 Windungen aus Kupferlackdraht.|La bobine se compose de 500 spires de fil de cuivre émaillé.
+n|der Eisenkern|noyau de fer|B2|p|Der Eisenkern ist aus dünnen Blechen geschichtet, um Wirbelströme zu verringern.|Le noyau de fer est feuilleté en tôles minces pour réduire les courants de Foucault.
+n|der Wirbelstrom|courant de Foucault|C1|a|Im massiven Kern würden starke Wirbelströme entstehen.|Dans un noyau massif, de forts courants de Foucault apparaîtraient.
+n|der Trenntransformator|transformateur d'isolement|C1|p|Am Prüfplatz arbeiten wir nur über einen Trenntransformator.|Au poste d'essai, nous travaillons uniquement via un transformateur d'isolement.
+n|der Spartransformator|autotransformateur|C2|a|Ein Spartransformator hat keine galvanische Trennung zwischen den Wicklungen.|Un autotransformateur n'a pas de séparation galvanique entre les enroulements.
+n|der Stromwandler|transformateur de courant|C1|a|Der Stromwandler setzt den Primärstrom auf fünf Ampere herab.|Le transformateur de courant réduit le courant primaire à cinq ampères.
+n|die Kurzschlussspannung|tension de court-circuit|C1|a|Die Kurzschlussspannung steht auf dem Typenschild des Transformators.|La tension de court-circuit figure sur la plaque signalétique du transformateur.
+n|die galvanische Trennung|isolation galvanique; séparation galvanique|C1|a|Der Optokoppler sorgt für eine galvanische Trennung der Signale.|L'optocoupleur assure une isolation galvanique des signaux.
+n|das Magnetfeld|champ magnétique|B1|b|Um jeden stromdurchflossenen Leiter bildet sich ein Magnetfeld.|Un champ magnétique se forme autour de tout conducteur parcouru par un courant.
+n|die Induktion|induction|B2|p|Durch Induktion entsteht in der Spule eine Spannung.|Par induction, une tension apparaît dans la bobine.
+n|die Gegeninduktion|induction mutuelle|C2|a|Der Transformator beruht auf dem Prinzip der Gegeninduktion.|Le transformateur repose sur le principe de l'induction mutuelle.
+n|die Kennlinie|courbe caractéristique|B2|p|Aus der Kennlinie der Diode liest man die Schleusenspannung ab.|On lit la tension de seuil sur la courbe caractéristique de la diode.
+n|der Nennstrom|courant nominal|B2|p|Der Nennstrom des Motors steht auf dem Typenschild.|Le courant nominal du moteur figure sur la plaque signalétique.
+n|die Nennspannung|tension nominale|B2|p|Das Gerät darf nur an seiner Nennspannung betrieben werden.|L'appareil ne doit être utilisé qu'à sa tension nominale.
+n|das Typenschild|plaque signalétique|B2|b|Lesen Sie die Leistung des Antriebs vom Typenschild ab.|Relevez la puissance de l'entraînement sur la plaque signalétique.
+n|die Schutzkleinspannung|très basse tension de sécurité|C2|a|Spielzeug wird aus Sicherheitsgründen mit Schutzkleinspannung betrieben.|Pour des raisons de sécurité, les jouets fonctionnent en très basse tension de sécurité.
+n|der Wechselstromkreis|circuit en courant alternatif|C1|p|Im Wechselstromkreis wirkt die Spule wie ein frequenzabhängiger Widerstand.|Dans un circuit en courant alternatif, la bobine agit comme une résistance dépendant de la fréquence.
+n|die Impedanz|impédance|C1|a|Die Impedanz der Schleife bestimmt den Kurzschlussstrom.|L'impédance de la boucle détermine le courant de court-circuit.
+n|die Elektrizität|électricité|B1|b|Schon im 19. Jahrhundert wurde Elektrizität für die Beleuchtung genutzt.|Dès le XIXe siècle, l'électricité était utilisée pour l'éclairage.
+n|der Elektriker|électricien|A2|b|Der Elektriker hat die neue Steckdose im Flur gesetzt.|L'électricien a posé la nouvelle prise dans le couloir.
+n|die Elektrofachkraft|électricien qualifié|B2|p|Nur eine Elektrofachkraft darf die Anlage in Betrieb nehmen.|Seul un électricien qualifié peut mettre l'installation en service.
+n|der Elektroniker|électronicien|B2|b|Als Elektroniker für Energie- und Gebäudetechnik plant er Hausinstallationen.|En tant qu'électronicien en énergie et technique du bâtiment, il conçoit des installations domestiques.
+v|einspeisen|injecter|C1|p|Die Photovoltaikanlage soll den Überschuss ins Netz einspeisen.|L'installation photovoltaïque doit injecter le surplus sur le réseau.
+v|umspannen|transformer (la tension)|C1|a|Der Strom wird im Umspannwerk auf Mittelspannung umgespannt.|Le courant est transformé en moyenne tension au poste de transformation.
+v|gleichrichten|redresser|C1|p|Die Diodenbrücke soll die Wechselspannung für den Gleichstrommotor gleichrichten.|Le pont de diodes doit redresser la tension alternative pour le moteur à courant continu.
+v|glätten|lisser|B2|p|Ein großer Elko soll die pulsierende Spannung glätten.|Un gros condensateur électrolytique doit lisser la tension pulsée.
+v|herabsetzen|abaisser|B2|p|Der Transformator muss die Spannung auf 12 Volt herabsetzen.|Le transformateur doit abaisser la tension à 12 volts.
+v|entladen|décharger|B2|p|Vor dem Öffnen muss der Zwischenkreis vollständig entladen sein.|Avant l'ouverture, le circuit intermédiaire doit être entièrement déchargé.
+v|überbrücken|ponter; shunter|B2|p|Der defekte Kontakt wurde provisorisch mit einem Draht überbrückt.|Le contact défectueux a été ponté provisoirement avec un fil.
+v|induzieren|induire|C1|a|Das wechselnde Magnetfeld induziert in der Sekundärspule eine Spannung.|Le champ magnétique variable induit une tension dans la bobine secondaire.
+v|kompensieren|compenser|C1|p|Die Blindleistung der Motoren wird mit Kondensatoren kompensiert.|La puissance réactive des moteurs est compensée par des condensateurs.
+a|stromlos|hors tension|B2|b|Arbeiten Sie nur an stromlosen Teilen der Anlage.|Ne travaillez que sur des parties de l'installation hors tension.
+a|spannungsführend|sous tension|C1|p|Spannungsführende Teile müssen gegen Berühren abgedeckt sein.|Les parties sous tension doivent être protégées contre le contact.
+a|einphasig|monophasé|B2|p|Die Waschmaschine wird einphasig an 230 Volt angeschlossen.|Le lave-linge est raccordé en monophasé sur 230 volts.
+a|dreiphasig|triphasé|B2|p|Der Kompressor benötigt einen dreiphasigen Anschluss.|Le compresseur nécessite un raccordement triphasé.
+a|induktiv|inductif|C1|a|Motoren und Drosseln sind typische induktive Lasten.|Les moteurs et les selfs sont des charges inductives typiques.
+a|kapazitiv|capacitif|C1|a|Lange Kabel verhalten sich im Leerlauf kapazitiv.|Les câbles longs ont un comportement capacitif à vide.
+a|ohmsch|ohmique; résistif|C1|a|Ein Heizstab ist eine rein ohmsche Last.|Une résistance chauffante est une charge purement ohmique.
+a|verlustarm|à faibles pertes|C1|p|Moderne Transformatoren sind deutlich verlustärmer als ältere Modelle.|Les transformateurs modernes ont nettement moins de pertes que les anciens modèles.
+n|der Stromverbrauch|consommation d'électricité|B1|b|Der Stromverbrauch der Halle ist nach der Umrüstung deutlich gesunken.|La consommation d'électricité du hall a nettement baissé après la modernisation.
+n|die Stromrechnung|facture d'électricité|B1|b|Wegen der alten Kompressoren ist die Stromrechnung des Betriebs sehr hoch.|À cause des vieux compresseurs, la facture d'électricité de l'entreprise est très élevée.
+n|die Stromversorgung|alimentation électrique|B1|b|Die Stromversorgung der Baustelle erfolgt über einen Baustromverteiler.|L'alimentation électrique du chantier est assurée par un coffret de chantier.
+n|der Baustromverteiler|coffret de chantier|B2|p|Am Baustromverteiler sind alle Steckdosen über einen FI-Schalter geschützt.|Sur le coffret de chantier, toutes les prises sont protégées par un différentiel.
+n|die Leistungsaufnahme|puissance absorbée|B2|p|Die Leistungsaufnahme des Geräts steht auf dem Typenschild.|La puissance absorbée de l'appareil figure sur la plaque signalétique.
+n|die Abwärme|chaleur perdue; chaleur résiduelle|B2|b|Die Abwärme der Transformatoren wird zum Heizen genutzt.|La chaleur perdue des transformateurs est utilisée pour le chauffage.
+n|die Stromquelle|source de courant|B2|b|Trennen Sie das Gerät von der Stromquelle, bevor Sie es öffnen.|Débranchez l'appareil de la source de courant avant de l'ouvrir.
+n|der Pluspol|pôle positif; borne positive|B1|b|Das rote Kabel wird immer am Pluspol der Batterie angeklemmt.|Le câble rouge est toujours branché sur la borne positive de la batterie.
+n|der Minuspol|pôle négatif; borne négative|B1|b|Beim Ausbau der Batterie löst man zuerst den Minuspol.|Lors de la dépose de la batterie, on débranche d'abord la borne négative.
+n|die Polarität|polarité|B2|p|Bei Elektrolytkondensatoren muss die Polarität unbedingt beachtet werden.|Avec les condensateurs électrolytiques, il faut absolument respecter la polarité.
+n|die Hochspannungsleitung|ligne haute tension|B1|b|Unter der Hochspannungsleitung darf kein Kran aufgestellt werden.|Aucune grue ne doit être installée sous la ligne haute tension.
+n|das Stromkabel|câble électrique|B1|b|Das Stromkabel des Staubsaugers ist an einer Stelle gequetscht.|Le câble électrique de l'aspirateur est écrasé à un endroit.
+n|der Netzstecker|fiche secteur|B1|b|Ziehen Sie vor der Reinigung immer den Netzstecker.|Débranchez toujours la fiche secteur avant le nettoyage.
+n|der Schutzkontaktstecker|fiche à contact de terre|C1|p|Geräte der Schutzklasse I haben einen Schutzkontaktstecker.|Les appareils de classe de protection I possèdent une fiche à contact de terre.
+n|der Kurzschlussstrom|courant de court-circuit|C1|a|Der Kurzschlussstrom kann an der Hauptverteilung mehrere Kiloampere erreichen.|Le courant de court-circuit peut atteindre plusieurs kiloampères au tableau général.
+n|die Leerlaufspannung|tension à vide|B2|p|Die Leerlaufspannung des Solarmoduls beträgt etwa 40 Volt.|La tension à vide du module solaire est d'environ 40 volts.
+n|die Klemmenspannung|tension aux bornes|C1|p|Unter Last sinkt die Klemmenspannung der Batterie merklich.|Sous charge, la tension aux bornes de la batterie baisse sensiblement.
+n|der Innenwiderstand|résistance interne|C1|a|Ein alter Akku hat einen deutlich höheren Innenwiderstand.|Un vieil accumulateur a une résistance interne nettement plus élevée.
+n|der Elektrounfall|accident électrique|B2|b|Nach jedem Elektrounfall muss der Verletzte ärztlich untersucht werden.|Après tout accident électrique, la victime doit être examinée par un médecin.
+n|die Halbwelle|demi-onde; alternance|C1|a|Die Diode lässt nur die positive Halbwelle durch.|La diode ne laisse passer que l'alternance positive.
+n|das Kilowatt|kilowatt|B1|b|Der Durchlauferhitzer hat eine Leistung von 21 Kilowatt.|Le chauffe-eau instantané a une puissance de 21 kilowatts.
+n|das Kilovolt|kilovolt|B2|p|Die Überlandleitung führt eine Spannung von 380 Kilovolt.|La ligne interurbaine transporte une tension de 380 kilovolts.
+n|der Energieversorger|fournisseur d'énergie|B2|b|Der Energieversorger hat den Strompreis zum Jahresbeginn erhöht.|Le fournisseur d'énergie a augmenté le prix de l'électricité en début d'année.
+n|der Starkstrom|courant fort; courant triphasé|B1|b|Für den Holzspalter braucht man einen Anschluss für Starkstrom.|Pour le fendeur de bûches, il faut un branchement en courant fort.
+n|der Schwachstrom|courant faible|B2|p|Klingelanlagen und Telefonleitungen gehören zum Schwachstrom.|Les sonneries et les lignes téléphoniques relèvent du courant faible.
+n|der Heizstab|résistance chauffante; thermoplongeur|B2|b|Der Heizstab im Warmwasserspeicher ist verkalkt.|La résistance chauffante du ballon d'eau chaude est entartrée.
+n|der Stromfluss|passage du courant|B1|b|Ein offener Schalter unterbricht den Stromfluss.|Un interrupteur ouvert interrompt le passage du courant.
+n|die Stromrichtung|sens du courant|B1|b|In der Zeichnung zeigt der Pfeil die Stromrichtung an.|Sur le dessin, la flèche indique le sens du courant.
+n|die Stromerzeugung|production d'électricité|B1|b|Bei der Stromerzeugung entstehen in Kohlekraftwerken große Mengen CO2.|La production d'électricité dans les centrales à charbon génère de grandes quantités de CO2.
+n|die Spannungsebene|niveau de tension|C1|a|Zwischen zwei Spannungsebenen sitzt immer ein Transformator.|Entre deux niveaux de tension se trouve toujours un transformateur.
+n|die Netzstabilität|stabilité du réseau|C1|a|Große Batteriespeicher verbessern die Netzstabilität.|Les grandes batteries de stockage améliorent la stabilité du réseau.
+n|der Netzanschluss|raccordement au réseau|B2|p|Für den Netzanschluss der Windkraftanlage war ein neues Kabel nötig.|Le raccordement au réseau de l'éolienne a nécessité un nouveau câble.
+v|umschalten|commuter; basculer|B1|b|Bei Stromausfall wird automatisch auf das Notstromaggregat umgeschaltet.|En cas de panne de courant, on bascule automatiquement sur le groupe électrogène.
+v|zuschalten|mettre en circuit; enclencher|B2|p|Bei hoher Last werden weitere Kondensatorstufen zugeschaltet.|En cas de forte charge, d'autres gradins de condensateurs sont enclenchés.
+v|verdrillen|torsader|B2|p|Die beiden Signalleitungen werden miteinander verdrillt.|Les deux lignes de signal sont torsadées ensemble.
+v|brummen|ronfler; bourdonner|B1|b|Der Transformator brummt bei Überlast deutlich lauter.|Le transformateur ronfle nettement plus fort en cas de surcharge.
+v|funken|faire des étincelles|B2|b|Die Steckdose hat beim Einstecken des Steckers gefunkt.|La prise a fait des étincelles au moment où l'on a branché la fiche.
+v|überlasten|surcharger|B2|b|Mit drei Heizlüftern wurde der Stromkreis überlastet.|Avec trois radiateurs soufflants, le circuit a été surchargé.
+v|auftrennen|ouvrir (un circuit); sectionner|C1|p|Zur Strommessung muss man den Stromkreis normalerweise auftrennen.|Pour mesurer le courant, il faut normalement ouvrir le circuit.
+v|umrüsten|convertir; moderniser|B2|p|Die Firma will ihre gesamte Beleuchtung auf LED umrüsten.|L'entreprise veut convertir tout son éclairage aux LED.
+a|stromführend|parcouru par le courant; sous tension|B2|b|Fassen Sie niemals stromführende Leitungen mit bloßen Händen an.|Ne touchez jamais des câbles sous tension à mains nues.
+a|überlastet|surchargé|B2|b|Das überlastete Verlängerungskabel war schon ganz heiß.|La rallonge surchargée était déjà brûlante.
+a|explosionsgeschützt|antidéflagrant|C1|a|In der Lackiererei sind nur explosionsgeschützte Leuchten erlaubt.|Dans l'atelier de peinture, seuls les luminaires antidéflagrants sont autorisés.
+a|netzseitig|côté réseau|C1|a|Netzseitig ist der Umrichter mit einer Drossel ausgestattet.|Côté réseau, le variateur est équipé d'une self.

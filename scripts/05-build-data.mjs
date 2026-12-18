@@ -37,6 +37,19 @@ for (const e of expressions) {
   const fx = exprFix.get(e.id);
   if (fx) { if (fx.fr) e.fr = fx.fr; if (fx.exFr && e.ex[0]) e.ex[0].fr = fx.exFr; }
 }
+// Corrections V4 de mots V3 (traductions tronquées, orthographe, article) et retrait des noms de marque
+const fixes = fs.existsSync('data-src/enrich/fixes-v3.json') ? JSON.parse(fs.readFileSync('data-src/enrich/fixes-v3.json', 'utf8')) : { exclude: [], fix: {} };
+const excluded = new Set(fixes.exclude);
+for (let i = words.length - 1; i >= 0; i--) if (excluded.has(words[i].id)) words.splice(i, 1);
+for (const w of words) Object.assign(w, fixes.fix[w.id] ?? {});
+// Classement V4 des mots existants (cahier § 2.3) : sous-domaine Technik, thème Pflege, specialty_level
+const overlay = fs.existsSync('data-src/enrich/overlay-subdomains.json') ? JSON.parse(fs.readFileSync('data-src/enrich/overlay-subdomains.json', 'utf8')) : {};
+let nOverlay = 0;
+for (const w of words) {
+  const o = overlay[w.id];
+  if (!o || w.subdomain) continue;
+  w.subdomain = o.subdomain; w.specialty_level = o.specialty_level; nOverlay++;
+}
 // les mots ne sont jamais dans un format « der, die, das » ambigu pour l'exercice article
 for (const w of words) if (!['der', 'die', 'das', ''].includes(w.art)) w.artNote = w.art;
 
@@ -57,4 +70,4 @@ for (const dom of DOMAIN_FILES) {
 }
 fs.writeFileSync('public/data/expressions.json', JSON.stringify({ cats: exprCats, items: expressions }));
 fs.writeFileSync('public/data/version.json', JSON.stringify({ version: new Date().toISOString(), words: words.length, expressions: expressions.length, byDomain: Object.fromEntries(DOMAIN_FILES.map((d) => [d, words.filter((w) => w.dom === d).length])) }));
-console.log({ mots: words.length, enrichissement: enrich.length, phrasesRevisees: nSent, images: nImg, expressions: expressions.length });
+console.log({ mots: words.length, enrichissement: enrich.length, classes: nOverlay, phrasesRevisees: nSent, images: nImg, expressions: expressions.length });

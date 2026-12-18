@@ -1,0 +1,942 @@
+{
+ "technik|die Eichung": {
+  "decision": "ok"
+ },
+ "technik|das Bezugspotenzial": {
+  "decision": "ok"
+ },
+ "technik|die Integrationsdichte": {
+  "decision": "ok"
+ },
+ "technik|andrücken": {
+  "decision": "ok"
+ },
+ "technik|entstauben": {
+  "decision": "ok"
+ },
+ "technik|verschmoren": {
+  "decision": "ok"
+ },
+ "technik|nachschalten": {
+  "decision": "ok"
+ },
+ "technik|zwischenschalten": {
+  "decision": "ok"
+ },
+ "technik|einkapseln": {
+  "decision": "ok"
+ },
+ "technik|galvanisieren": {
+  "decision": "ok"
+ },
+ "technik|strukturieren": {
+  "decision": "ok"
+ },
+ "technik|miniaturisieren": {
+  "decision": "ok"
+ },
+ "technik|entflechten": {
+  "decision": "ok"
+ },
+ "technik|gealtert": {
+  "decision": "ok"
+ },
+ "technik|oxidiert": {
+  "decision": "ok"
+ },
+ "technik|verunreinigt": {
+  "decision": "ok"
+ },
+ "technik|druckempfindlich": {
+  "decision": "ok"
+ },
+ "technik|berührungsempfindlich": {
+  "decision": "ok"
+ },
+ "technik|inkompatibel": {
+  "decision": "ok"
+ },
+ "technik|geregelt": {
+  "decision": "ok"
+ },
+ "technik|stabilisiert": {
+  "decision": "ok"
+ },
+ "technik|spannungslos": {
+  "decision": "ok"
+ },
+ "technik|kalibriert": {
+  "decision": "ok"
+ },
+ "technik|integriert": {
+  "decision": "ok"
+ },
+ "technik|bestückt": {
+  "decision": "ok"
+ },
+ "technik|beschichtet": {
+  "decision": "ok"
+ },
+ "technik|mikroskopisch": {
+  "decision": "ok"
+ },
+ "technik|gepulst": {
+  "decision": "ok"
+ },
+ "technik|hochrein": {
+  "decision": "ok"
+ },
+ "technik|herausnehmen": {
+  "decision": "ok"
+ },
+ "technik|aufdrehen": {
+  "decision": "ok"
+ },
+ "technik|zudrehen": {
+  "decision": "fix",
+  "fr": "fermer (en tournant) ; baisser à fond (le volume)",
+  "note": "sens premier : fermer (robinet, bouton) ; « baisser à zéro » seulement pour le volume"
+ },
+ "technik|zuklappen": {
+  "decision": "fix",
+  "fr": "refermer ; rabattre",
+  "note": "« refermer (un clapet) » trop étroit : zuklappen vaut pour couvercle, écran, livre"
+ },
+ "technik|zurückspulen": {
+  "decision": "ok"
+ },
+ "technik|vorspulen": {
+  "decision": "ok"
+ },
+ "technik|einstöpseln": {
+  "decision": "ok"
+ },
+ "technik|knipsen": {
+  "decision": "ok"
+ },
+ "technik|hängenbleiben": {
+  "decision": "ok"
+ },
+ "technik|festkleben": {
+  "decision": "ok"
+ },
+ "technik|umwickeln": {
+  "decision": "ok"
+ },
+ "technik|aufwärmen": {
+  "decision": "ok"
+ },
+ "technik|klacken": {
+  "decision": "ok"
+ },
+ "technik|abhören": {
+  "decision": "ok"
+ },
+ "technik|ausleiern": {
+  "decision": "ok"
+ },
+ "technik|spulen": {
+  "decision": "ok"
+ },
+ "technik|freilegen": {
+  "decision": "ok"
+ },
+ "technik|anlegen": {
+  "decision": "ok"
+ },
+ "technik|einbrechen": {
+  "decision": "ok"
+ },
+ "technik|abwinkeln": {
+  "decision": "ok"
+ },
+ "technik|abkneifen": {
+  "decision": "ok"
+ },
+ "technik|anordnen": {
+  "decision": "ok"
+ },
+ "technik|morsen": {
+  "decision": "ok"
+ },
+ "technik|mithören": {
+  "decision": "ok"
+ },
+ "technik|verstimmen": {
+  "decision": "ok"
+ },
+ "technik|durchschmoren": {
+  "decision": "ok"
+ },
+ "technik|durchschmelzen": {
+  "decision": "ok"
+ },
+ "technik|gegenprüfen": {
+  "decision": "ok"
+ },
+ "technik|einpendeln": {
+  "decision": "ok"
+ },
+ "technik|umspritzen": {
+  "decision": "ok"
+ },
+ "technik|tempern": {
+  "decision": "ok"
+ },
+ "technik|knicken": {
+  "decision": "reject",
+  "note": "traduction de la phrase fausse : « scharf knicken » = plier à angle vif, pas « plier brusquement »"
+ },
+ "technik|losschrauben": {
+  "decision": "ok"
+ },
+ "technik|abknicken": {
+  "decision": "ok"
+ },
+ "technik|verstauben": {
+  "decision": "ok"
+ },
+ "technik|zerkratzen": {
+  "decision": "ok"
+ },
+ "technik|aufblinken": {
+  "decision": "ok"
+ },
+ "technik|aufflackern": {
+  "decision": "ok"
+ },
+ "technik|verschmieren": {
+  "decision": "ok"
+ },
+ "technik|nachhallen": {
+  "decision": "ok"
+ },
+ "technik|zusammenschneiden": {
+  "decision": "ok"
+ },
+ "technik|nachschwingen": {
+  "decision": "ok"
+ },
+ "technik|verhallen": {
+  "decision": "ok"
+ },
+ "technik|vertonen": {
+  "decision": "ok"
+ },
+ "technik|ausgelaufen": {
+  "decision": "ok"
+ },
+ "technik|solarbetrieben": {
+  "decision": "ok"
+ },
+ "technik|biegsam": {
+  "decision": "ok"
+ },
+ "technik|verpixelt": {
+  "decision": "ok"
+ },
+ "technik|akkubetrieben": {
+  "decision": "ok"
+ },
+ "technik|verfärbt": {
+  "decision": "ok"
+ },
+ "technik|ausziehbar": {
+  "decision": "ok"
+ },
+ "technik|abnehmbar": {
+  "decision": "ok"
+ },
+ "technik|gefälscht": {
+  "decision": "ok"
+ },
+ "technik|faltbar": {
+  "decision": "ok"
+ },
+ "technik|geknickt": {
+  "decision": "ok"
+ },
+ "technik|kontrastreich": {
+  "decision": "ok"
+ },
+ "technik|vergilbt": {
+  "decision": "ok"
+ },
+ "technik|verrauscht": {
+  "decision": "ok"
+ },
+ "technik|fabrikneu": {
+  "decision": "ok"
+ },
+ "technik|generalüberholt": {
+  "decision": "ok"
+ },
+ "technik|die Bremsscheibe": {
+  "decision": "ok"
+ },
+ "technik|der Bremssattel": {
+  "decision": "ok"
+ },
+ "technik|die Radaufhängung": {
+  "decision": "ok"
+ },
+ "technik|die Federung": {
+  "decision": "ok"
+ },
+ "technik|der Querlenker": {
+  "decision": "ok"
+ },
+ "technik|der Ottomotor": {
+  "decision": "ok"
+ },
+ "technik|die Ölwanne": {
+  "decision": "ok"
+ },
+ "technik|das Schaltgetriebe": {
+  "decision": "ok"
+ },
+ "technik|der Hybridantrieb": {
+  "decision": "ok"
+ },
+ "technik|die Bremsleitung": {
+  "decision": "ok"
+ },
+ "technik|die Abgasnorm": {
+  "decision": "ok"
+ },
+ "technik|der Tragflügel": {
+  "decision": "ok"
+ },
+ "technik|das Strahltriebwerk": {
+  "decision": "ok"
+ },
+ "technik|das Seitenruder": {
+  "decision": "ok"
+ },
+ "technik|einspritzen": {
+  "decision": "ok"
+ },
+ "technik|blockieren": {
+  "decision": "ok"
+ },
+ "technik|ruckeln": {
+  "decision": "ok"
+ },
+ "technik|abgefahren": {
+  "decision": "ok"
+ },
+ "technik|fahrtüchtig": {
+  "decision": "ok"
+ },
+ "technik|verkehrssicher": {
+  "decision": "ok"
+ },
+ "technik|wartungsarm": {
+  "decision": "ok"
+ },
+ "technik|stufenlos": {
+  "decision": "ok"
+ },
+ "technik|hochschalten": {
+  "decision": "ok"
+ },
+ "technik|herunterschalten": {
+  "decision": "ok"
+ },
+ "technik|durchtreten": {
+  "decision": "ok"
+ },
+ "technik|vorglühen": {
+  "decision": "ok"
+ },
+ "technik|schleudern": {
+  "decision": "ok"
+ },
+ "technik|ausgeleiert": {
+  "decision": "ok"
+ },
+ "technik|der Kranhaken": {
+  "decision": "ok"
+ },
+ "technik|das Hebezeug": {
+  "decision": "ok"
+ },
+ "technik|die Seilwinde": {
+  "decision": "ok"
+ },
+ "technik|die Förderanlage": {
+  "decision": "ok"
+ },
+ "technik|die Förderschnecke": {
+  "decision": "fix",
+  "fr": "vis de convoyage ; vis sans fin ; transporteur à vis",
+  "note": "« vis d'Archimède » désigne surtout la vis élévatrice ; terme technique usuel : vis de convoyage / vis sans fin"
+ },
+ "technik|das Becherwerk": {
+  "decision": "ok"
+ },
+ "technik|die Fördertechnik": {
+  "decision": "ok"
+ },
+ "technik|die Umwälzpumpe": {
+  "decision": "ok"
+ },
+ "technik|die Kältetechnik": {
+  "decision": "ok"
+ },
+ "technik|die Lüftungsanlage": {
+  "decision": "ok"
+ },
+ "technik|die Raumtemperatur": {
+  "decision": "ok"
+ },
+ "technik|die Jahresarbeitszahl": {
+  "decision": "ok"
+ },
+ "technik|die Tauchpumpe": {
+  "decision": "ok"
+ },
+ "technik|die Pumpenkennlinie": {
+  "decision": "ok"
+ },
+ "technik|die Fördermenge": {
+  "decision": "ok"
+ },
+ "technik|der Kipper": {
+  "decision": "ok"
+ },
+ "technik|die Zapfwelle": {
+  "decision": "ok"
+ },
+ "technik|anheben": {
+  "decision": "ok"
+ },
+ "technik|absenken": {
+  "decision": "ok"
+ },
+ "technik|umkippen": {
+  "decision": "ok"
+ },
+ "technik|aufrollen": {
+  "decision": "ok"
+ },
+ "technik|rangieren": {
+  "decision": "ok"
+ },
+ "technik|abtauen": {
+  "decision": "ok"
+ },
+ "technik|einfrieren": {
+  "decision": "ok"
+ },
+ "technik|entfeuchten": {
+  "decision": "ok"
+ },
+ "technik|abpumpen": {
+  "decision": "ok"
+ },
+ "technik|umwälzen": {
+  "decision": "ok"
+ },
+ "technik|aufschütten": {
+  "decision": "ok"
+ },
+ "technik|ausheben": {
+  "decision": "ok"
+ },
+ "technik|abkippen": {
+  "decision": "ok"
+ },
+ "technik|einebnen": {
+  "decision": "ok"
+ },
+ "technik|schwenkbar": {
+  "decision": "ok"
+ },
+ "technik|kippsicher": {
+  "decision": "ok"
+ },
+ "technik|standsicher": {
+  "decision": "ok"
+ },
+ "technik|höhenverstellbar": {
+  "decision": "ok"
+ },
+ "technik|tragfähig": {
+  "decision": "ok"
+ },
+ "technik|belastbar": {
+  "decision": "ok"
+ },
+ "technik|frostsicher": {
+  "decision": "ok"
+ },
+ "technik|gasdicht": {
+  "decision": "ok"
+ },
+ "technik|wartungsintensiv": {
+  "decision": "ok"
+ },
+ "technik|lecken": {
+  "decision": "ok"
+ },
+ "technik|absaugen": {
+  "decision": "ok"
+ },
+ "technik|schütten": {
+  "decision": "ok"
+ },
+ "technik|auffüllen": {
+  "decision": "ok"
+ },
+ "technik|die technische Mechanik": {
+  "decision": "ok"
+ },
+ "technik|das Kräftegleichgewicht": {
+  "decision": "ok"
+ },
+ "technik|die Querkraft": {
+  "decision": "ok"
+ },
+ "technik|der Hebelarm": {
+  "decision": "ok"
+ },
+ "technik|die Auflagerkraft": {
+  "decision": "ok"
+ },
+ "technik|das Freikörperbild": {
+  "decision": "ok"
+ },
+ "technik|der Fachwerkträger": {
+  "decision": "ok"
+ },
+ "technik|die Produktentwicklung": {
+  "decision": "ok"
+ },
+ "technik|die Konstruktionsmethodik": {
+  "decision": "ok"
+ },
+ "technik|das Lösungsprinzip": {
+  "decision": "ok"
+ },
+ "technik|der morphologische Kasten": {
+  "decision": "ok"
+ },
+ "technik|die Nutzwertanalyse": {
+  "decision": "ok"
+ },
+ "technik|die Fertigungszeichnung": {
+  "decision": "ok"
+ },
+ "technik|aufschrauben": {
+  "decision": "ok"
+ },
+ "technik|zuschrauben": {
+  "decision": "ok"
+ },
+ "technik|abbrechen": {
+  "decision": "ok"
+ },
+ "technik|hochheben": {
+  "decision": "ok"
+ },
+ "technik|verbiegen": {
+  "decision": "ok"
+ },
+ "technik|aufpumpen": {
+  "decision": "ok"
+ },
+ "technik|einschrauben": {
+  "decision": "ok"
+ },
+ "technik|vorbohren": {
+  "decision": "fix",
+  "fr": "pré-percer ; percer un avant-trou",
+  "note": "« avant-trou » est un nom, pas une traduction du verbe"
+ },
+ "technik|abschleifen": {
+  "decision": "ok"
+ },
+ "technik|grundieren": {
+  "decision": "ok"
+ },
+ "technik|entrosten": {
+  "decision": "ok"
+ },
+ "technik|anzeichnen": {
+  "decision": "ok"
+ },
+ "technik|ablängen": {
+  "decision": "ok"
+ },
+ "technik|verkeilen": {
+  "decision": "ok"
+ },
+ "technik|ausbeulen": {
+  "decision": "ok"
+ },
+ "technik|modellieren": {
+  "decision": "ok"
+ },
+ "technik|bemessen": {
+  "decision": "ok"
+ },
+ "technik|erproben": {
+  "decision": "ok"
+ },
+ "technik|versteifen": {
+  "decision": "ok"
+ },
+ "technik|freischneiden": {
+  "decision": "ok"
+ },
+ "technik|angreifen": {
+  "decision": "ok"
+ },
+ "technik|einknicken": {
+  "decision": "ok"
+ },
+ "technik|stauchen": {
+  "decision": "ok"
+ },
+ "technik|extrudieren": {
+  "decision": "ok"
+ },
+ "technik|aufschäumen": {
+  "decision": "ok"
+ },
+ "technik|einfärben": {
+  "decision": "ok"
+ },
+ "technik|verkratzen": {
+  "decision": "ok"
+ },
+ "technik|kinematisch": {
+  "decision": "ok"
+ },
+ "technik|drehbar": {
+  "decision": "fix",
+  "fr": "pivotant ; rotatif ; tournant",
+  "note": "la phrase (chaise de bureau) appelle « pivotant »"
+ },
+ "technik|klappbar": {
+  "decision": "ok"
+ },
+ "technik|hitzebeständig": {
+  "decision": "ok"
+ },
+ "technik|kältebeständig": {
+  "decision": "ok"
+ },
+ "technik|selbsttragend": {
+  "decision": "ok"
+ },
+ "technik|thermoplastisch": {
+  "decision": "ok"
+ },
+ "technik|duroplastisch": {
+  "decision": "ok"
+ },
+ "technik|schlagzäh": {
+  "decision": "ok"
+ },
+ "technik|gebrochen": {
+  "decision": "ok"
+ },
+ "technik|porös": {
+  "decision": "ok"
+ },
+ "technik|konzentrisch": {
+  "decision": "ok"
+ },
+ "technik|serienreif": {
+  "decision": "ok"
+ },
+ "technik|passgenau": {
+  "decision": "ok"
+ },
+ "technik|losdrehen": {
+  "decision": "ok"
+ },
+ "technik|festdrehen": {
+  "decision": "ok"
+ },
+ "technik|anbohren": {
+  "decision": "ok"
+ },
+ "technik|mahlen": {
+  "decision": "ok"
+ },
+ "technik|rechtwinklig": {
+  "decision": "ok"
+ },
+ "technik|ungleichmäßig": {
+  "decision": "ok"
+ },
+ "technik|koaxial": {
+  "decision": "ok"
+ },
+ "technik|die Maustaste": {
+  "decision": "ok"
+ },
+ "technik|ausschneiden": {
+  "decision": "ok"
+ },
+ "technik|minimieren": {
+  "decision": "ok"
+ },
+ "technik|maximieren": {
+  "decision": "ok"
+ },
+ "technik|die Druckvorschau": {
+  "decision": "ok"
+ },
+ "technik|der Speicherort": {
+  "decision": "ok"
+ },
+ "technik|das Headset": {
+  "decision": "ok"
+ },
+ "technik|der Netzwerkdrucker": {
+  "decision": "ok"
+ },
+ "technik|zoomen": {
+  "decision": "ok"
+ },
+ "technik|navigieren": {
+  "decision": "ok"
+ },
+ "technik|das Lesezeichen": {
+  "decision": "ok"
+ },
+ "technik|sperren": {
+  "decision": "ok"
+ },
+ "technik|eingeloggt": {
+  "decision": "ok"
+ },
+ "technik|werbefrei": {
+  "decision": "ok"
+ },
+ "technik|virenfrei": {
+  "decision": "ok"
+ },
+ "technik|internetfähig": {
+  "decision": "ok"
+ },
+ "technik|herunterladbar": {
+  "decision": "ok"
+ },
+ "technik|anklickbar": {
+  "decision": "ok"
+ },
+ "technik|der Dateianhang": {
+  "decision": "ok"
+ },
+ "technik|die Bildschirmfreigabe": {
+  "decision": "ok"
+ },
+ "technik|der Papierstau": {
+  "decision": "ok"
+ },
+ "technik|der Ruhezustand": {
+  "decision": "ok"
+ },
+ "technik|durchsuchen": {
+  "decision": "fix",
+  "fr": "rechercher (dans) ; parcourir ; fouiller",
+  "note": "« parcourir (en recherchant) » peu naturel comme traduction principale"
+ },
+ "technik|abtippen": {
+  "decision": "ok"
+ },
+ "technik|streamen": {
+  "decision": "ok"
+ },
+ "technik|standardmäßig": {
+  "decision": "ok"
+ },
+ "technik|das Ticketsystem": {
+  "decision": "ok"
+ },
+ "technik|die Fehlerbehebung": {
+  "decision": "ok"
+ },
+ "technik|eskalieren": {
+  "decision": "ok"
+ },
+ "technik|die Rechtevergabe": {
+  "decision": "ok"
+ },
+ "technik|die Neuinstallation": {
+  "decision": "ok"
+ },
+ "technik|die Inventarisierung": {
+  "decision": "ok"
+ },
+ "technik|die Softwareverteilung": {
+  "decision": "ok"
+ },
+ "technik|der Lizenzschlüssel": {
+  "decision": "ok"
+ },
+ "technik|das Monitoring": {
+  "decision": "ok"
+ },
+ "technik|aufrüsten": {
+  "decision": "ok"
+ },
+ "technik|patchen": {
+  "decision": "ok"
+ },
+ "technik|der Domänencontroller": {
+  "decision": "ok"
+ },
+ "technik|die Benutzergruppe": {
+  "decision": "ok"
+ },
+ "technik|administrieren": {
+  "decision": "ok"
+ },
+ "technik|der Druckauftrag": {
+  "decision": "ok"
+ },
+ "technik|die Tonerkartusche": {
+  "decision": "ok"
+ },
+ "technik|die Freigabe": {
+  "decision": "ok"
+ },
+ "technik|netzwerkfähig": {
+  "decision": "ok"
+ },
+ "technik|lizenzfrei": {
+  "decision": "ok"
+ },
+ "technik|editierbar": {
+  "decision": "ok"
+ },
+ "technik|durchsuchbar": {
+  "decision": "fix",
+  "fr": "permettant la recherche ; interrogeable",
+  "note": "« consultable par recherche » peu idiomatique"
+ },
+ "technik|benutzerdefiniert": {
+  "decision": "ok"
+ },
+ "technik|konvertieren": {
+  "decision": "ok"
+ },
+ "technik|hinterlegen": {
+  "decision": "ok"
+ },
+ "technik|aufspielen": {
+  "decision": "ok"
+ },
+ "technik|nachverfolgen": {
+  "decision": "ok"
+ },
+ "technik|die Störungsmeldung": {
+  "decision": "ok"
+ },
+ "technik|der Anmeldename": {
+  "decision": "ok"
+ },
+ "technik|das Betriebssystemupdate": {
+  "decision": "ok"
+ },
+ "technik|antippen": {
+  "decision": "ok"
+ },
+ "technik|der Onlineshop": {
+  "decision": "ok"
+ },
+ "technik|der Sprachassistent": {
+  "decision": "ok"
+ },
+ "technik|das Kontaktformular": {
+  "decision": "ok"
+ },
+ "technik|die Bildschirmsperre": {
+  "decision": "ok"
+ },
+ "technik|der Fingerabdrucksensor": {
+  "decision": "ok"
+ },
+ "technik|die Beta-Version": {
+  "decision": "ok"
+ },
+ "technik|die Webentwicklung": {
+  "decision": "ok"
+ },
+ "technik|hosten": {
+  "decision": "ok"
+ },
+ "technik|abrufen": {
+  "decision": "ok"
+ },
+ "technik|die Wischgeste": {
+  "decision": "ok"
+ },
+ "technik|nativ": {
+  "decision": "ok"
+ },
+ "technik|geräteübergreifend": {
+  "decision": "ok"
+ },
+ "technik|der Statuscode": {
+  "decision": "ok"
+ },
+ "technik|rendern": {
+  "decision": "ok"
+ },
+ "technik|die Eingabevalidierung": {
+  "decision": "ok"
+ },
+ "technik|serverseitig": {
+  "decision": "ok"
+ },
+ "technik|clientseitig": {
+  "decision": "ok"
+ },
+ "technik|die Responsivität": {
+  "decision": "reject",
+  "note": "terme peu usuel en allemand dans ce sens (on dit « Responsive Design ») ; traduction « adaptabilité (responsive) » approximative"
+ },
+ "technik|die Bilderkennung": {
+  "decision": "ok"
+ },
+ "technik|klassifizieren": {
+  "decision": "ok"
+ },
+ "technik|KI-gestützt": {
+  "decision": "ok"
+ },
+ "technik|lernfähig": {
+  "decision": "ok"
+ },
+ "technik|der Trainingsdatensatz": {
+  "decision": "ok"
+ },
+ "technik|das überwachte Lernen": {
+  "decision": "ok"
+ },
+ "technik|das unüberwachte Lernen": {
+  "decision": "ok"
+ },
+ "technik|das bestärkende Lernen": {
+  "decision": "ok"
+ },
+ "technik|die Verlustfunktion": {
+  "decision": "ok"
+ },
+ "technik|das Gradientenverfahren": {
+  "decision": "ok"
+ },
+ "technik|generativ": {
+  "decision": "ok"
+ },
+ "technik|voreingenommen": {
+  "decision": "ok"
+ }
+}

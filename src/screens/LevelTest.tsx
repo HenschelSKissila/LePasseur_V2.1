@@ -32,7 +32,7 @@ export function LevelTest({ setImmersive, go }: { setImmersive: (b: boolean) => 
   const refresh = async () => setHistory((await db.tests.orderBy('startedAt').reverse().toArray()).map((h) => ((h.dom as string) === 'pflege' ? { ...h, dom: 'medizin', sub: 'pflege' } : h)));
   useEffect(() => { void refresh(); return () => setImmersive(false); }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const sb = dom === 'medizin' ? sub : 'all';
+  const sb = dom !== 'general' ? sub : 'all';
   const levels = LEVELS.filter((l) => lib.wordsFor(dom, l, sb).length >= 20);
   const lvl = levels.includes(level) ? level : levels[0];
   const unfinished = history.find((h) => !h.finishedAt && h.dom === dom && (h.sub ?? 'all') === sb && h.level === lvl && h.kind === kind);

@@ -18,13 +18,15 @@ const save = (f, o) => fs.writeFileSync(`${CACHE}/${f}`, JSON.stringify(o, null,
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function get(url, body) {
-  for (let i = 0; i < 6; i++) {
-    const r = await fetch(url, body
+  for (let i = 0; i < 12; i++) {
+    let r;
+    try { r = await fetch(url, body
       ? { method: 'POST', body: new URLSearchParams(body), headers: { 'User-Agent': UA, Accept: 'application/json' } }
-      : { headers: { 'User-Agent': UA, Accept: 'application/sparql-results+json' } });
+      : { headers: { 'User-Agent': UA, Accept: 'application/sparql-results+json' } }); }
+    catch (e) { console.warn(`\nRéseau (${e.cause?.code ?? e.message}), nouvel essai…`); await sleep(5000 * (i + 1)); continue; }
     if (r.ok) return r.json();
     console.warn(`\nHTTP ${r.status}, nouvel essai…`);
-    if (r.status === 429 || r.status >= 500) { await sleep(3000 * (i + 1)); continue; }
+    if (r.status === 429 || r.status >= 500) { const ra = Number(r.headers.get('retry-after')); await sleep(Math.max(ra > 0 ? ra * 1000 : 0, 10000 * (i + 1))); continue; }
     throw new Error(`${r.status} ${url.slice(0, 120)}`);
   }
   throw new Error('trop de tentatives ' + url.slice(0, 120));
@@ -67,7 +69,7 @@ async function wiktionary(titles) {
     for (const t of batch) if (!(t in cache)) cache[t] = { missing: true };
     save('wiktionary.json', cache);
     process.stdout.write(`\rWiktionary ${Math.min(i + 25, todo.length)}/${todo.length}`);
-    await sleep(500);
+    await sleep(2000);
   }
   if (todo.length) console.log();
   return cache;

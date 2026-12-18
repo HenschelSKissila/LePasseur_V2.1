@@ -1,0 +1,147 @@
+# Lot 2 — Technik · Maschinenbau / Mechanik (Maschinenelemente, Antriebstechnik)
+@src lot2-technik-2026-12
+@dom technik
+@sub mechanical
+n|die Kupplung|accouplement; embrayage|B1|b|Zwischen Motor und Pumpe sitzt eine elastische Kupplung.|Un accouplement élastique est placé entre le moteur et la pompe.
+n|das Zahnrad|roue dentée; engrenage|B1|b|Ein Zahnrad im Getriebe hat mehrere ausgebrochene Zähne.|Une roue dentée du réducteur a plusieurs dents cassées.
+n|das Wälzlager|roulement|B2|p|Wälzlager haben deutlich geringere Reibungsverluste als Gleitlager.|Les roulements ont des pertes par frottement nettement plus faibles que les paliers lisses.
+n|das Gleitlager|palier lisse|B2|p|Das Gleitlager braucht einen stabilen Schmierfilm, sonst frisst es fest.|Le palier lisse a besoin d'un film de lubrifiant stable, sinon il grippe.
+n|das Kugellager|roulement à billes|B1|b|Das Kugellager am Lüftermotor macht seit gestern laute Geräusche.|Le roulement à billes du moteur de ventilateur fait du bruit depuis hier.
+n|das Rollenlager|roulement à rouleaux|B2|p|Für hohe radiale Lasten wählt man meist ein Rollenlager.|Pour des charges radiales élevées, on choisit généralement un roulement à rouleaux.
+n|das Kegelrollenlager|roulement à rouleaux coniques|C1|a|Kegelrollenlager nehmen gleichzeitig radiale und axiale Kräfte auf.|Les roulements à rouleaux coniques reprennent simultanément des efforts radiaux et axiaux.
+n|das Nadellager|roulement à aiguilles|B2|p|Wegen des geringen Bauraums wurde ein Nadellager eingesetzt.|En raison du faible encombrement disponible, on a monté un roulement à aiguilles.
+n|der Lagersitz|portée de roulement|C1|a|Der Lagersitz auf der Welle ist eingelaufen und muss nachgearbeitet werden.|La portée de roulement sur l'arbre est marquée et doit être reprise.
+n|der Innenring|bague intérieure|B2|p|Der Innenring des Lagers wird auf die Welle aufgepresst.|La bague intérieure du roulement est emmanchée à la presse sur l'arbre.
+n|der Außenring|bague extérieure|B2|p|Am Außenring erkennt man deutliche Laufspuren und Rost.|On voit sur la bague extérieure des traces de roulement nettes et de la rouille.
+n|der Wälzkörper|élément roulant|C1|a|Beschädigte Wälzkörper führen schnell zum Ausfall des ganzen Lagers.|Des éléments roulants endommagés entraînent rapidement la défaillance de tout le roulement.
+n|das Stirnradgetriebe|réducteur à engrenages cylindriques|C1|a|Das Stirnradgetriebe arbeitet mit einem Wirkungsgrad von über 95 Prozent.|Le réducteur à engrenages cylindriques fonctionne avec un rendement de plus de 95 pour cent.
+n|das Schneckengetriebe|réducteur à roue et vis sans fin|C1|p|Ein Schneckengetriebe erreicht große Übersetzungen auf kleinem Raum.|Un réducteur à roue et vis sans fin atteint de grands rapports de réduction dans un faible encombrement.
+n|das Planetengetriebe|réducteur planétaire; train épicycloïdal|C1|p|Im Windradantrieb steckt ein mehrstufiges Planetengetriebe.|Un réducteur planétaire à plusieurs étages se trouve dans l'entraînement de l'éolienne.
+n|das Kegelradgetriebe|réducteur à engrenages coniques; renvoi d'angle|C1|p|Das Kegelradgetriebe lenkt die Drehbewegung um 90 Grad um.|Le renvoi d'angle à engrenages coniques dévie le mouvement de rotation de 90 degrés.
+n|die Verzahnung|denture|C1|p|Die Verzahnung zeigt nach drei Jahren kaum Verschleiß.|La denture ne montre presque pas d'usure après trois ans.
+n|das Ritzel|pignon|B2|p|Das kleine Ritzel treibt das große Zahnrad der Trommel an.|Le petit pignon entraîne la grande roue dentée du tambour.
+n|die Zahnstange|crémaillère|B2|p|Über eine Zahnstange wird die Drehbewegung in eine Linearbewegung umgewandelt.|Une crémaillère transforme le mouvement de rotation en mouvement linéaire.
+n|der Zahnriemen|courroie crantée|B1|b|Der Zahnriemen sollte nach Herstellerangabe alle 60000 Kilometer gewechselt werden.|Selon le constructeur, la courroie crantée doit être changée tous les 60 000 kilomètres.
+n|der Keilriemen|courroie trapézoïdale|B1|b|Der Keilriemen quietscht, weil er zu wenig gespannt ist.|La courroie trapézoïdale grince parce qu'elle n'est pas assez tendue.
+n|die Riemenscheibe|poulie|B1|b|Die Riemenscheibe sitzt mit einer Passfeder fest auf der Motorwelle.|La poulie est fixée sur l'arbre moteur au moyen d'une clavette.
+n|der Riementrieb|transmission par courroie|B2|p|Ein Riementrieb dämpft Stöße und läuft angenehm leise.|Une transmission par courroie amortit les chocs et fonctionne silencieusement.
+n|der Kettentrieb|transmission par chaîne|B2|p|Der Kettentrieb des Förderbands muss regelmäßig geschmiert werden.|La transmission par chaîne du convoyeur doit être lubrifiée régulièrement.
+n|das Kettenrad|pignon de chaîne|B2|p|Bei gelängter Kette nutzt sich auch das Kettenrad schneller ab.|Avec une chaîne allongée, le pignon de chaîne s'use aussi plus vite.
+n|die Rollenkette|chaîne à rouleaux|B2|p|Die Rollenkette wurde gekürzt und mit einem neuen Kettenschloss verbunden.|La chaîne à rouleaux a été raccourcie et refermée avec un nouveau maillon d'attache.
+n|die Unterlegscheibe|rondelle|B1|b|Unter jede Mutter gehört hier eine Unterlegscheibe aus Stahl.|Ici, il faut une rondelle en acier sous chaque écrou.
+n|der Federring|rondelle élastique; rondelle Grower|B2|p|Der Federring soll verhindern, dass sich die Mutter durch Vibrationen löst.|La rondelle élastique doit empêcher que l'écrou se desserre sous l'effet des vibrations.
+n|die Sechskantschraube|vis à tête hexagonale|B1|b|Der Deckel wird mit acht Sechskantschrauben M10 befestigt.|Le couvercle est fixé avec huit vis à tête hexagonale M10.
+n|die Zylinderschraube|vis à tête cylindrique|B2|p|Für den versenkten Einbau nehmen wir eine Zylinderschraube mit Innensechskant.|Pour le montage noyé, nous prenons une vis à tête cylindrique à six pans creux.
+n|die Senkschraube|vis à tête fraisée|B2|p|Die Senkschraube schließt bündig mit der Oberfläche der Platte ab.|La vis à tête fraisée affleure la surface de la plaque.
+n|der Gewindestift|vis sans tête; vis pointeau|B2|p|Ein Gewindestift fixiert den Stellring axial auf der Welle.|Une vis sans tête bloque axialement la bague d'arrêt sur l'arbre.
+n|das Gewinde|filetage|B1|b|Das Gewinde der Schraube ist beschädigt und lässt sich kaum noch drehen.|Le filetage de la vis est abîmé et elle ne tourne presque plus.
+n|das Innengewinde|taraudage; filetage intérieur|B2|p|Das Innengewinde im Aluminiumgehäuse wurde mit einem Gewindeeinsatz repariert.|Le taraudage du carter en aluminium a été réparé avec un insert fileté.
+n|das Außengewinde|filetage extérieur|B2|p|Prüfen Sie das Außengewinde der Welle vor der Montage auf Grate.|Vérifiez l'absence de bavures sur le filetage extérieur de l'arbre avant le montage.
+n|die Gewindesteigung|pas de vis|B2|p|Die Gewindesteigung einer Schraube M8 beträgt im Regelgewinde 1,25 Millimeter.|Le pas de vis d'une vis M8 est de 1,25 millimètre en filetage normal.
+n|die Schraubensicherung|freinage de vis; frein-filet|C1|p|Ohne Schraubensicherung lockern sich die Befestigungsschrauben am Rüttler sehr schnell.|Sans freinage de vis, les vis de fixation du vibreur se desserrent très vite.
+n|die Kontermutter|contre-écrou|B2|p|Die Stellschraube wird nach dem Einstellen mit einer Kontermutter gesichert.|La vis de réglage est bloquée par un contre-écrou après le réglage.
+n|die Sicherungsmutter|écrou de sécurité; écrou autofreiné|B2|p|Eine selbstsichernde Sicherungsmutter darf nur einmal verwendet werden.|Un écrou autofreiné ne doit être utilisé qu'une seule fois.
+n|die Flügelmutter|écrou papillon|B1|b|Mit der Flügelmutter lässt sich die Schutzhaube ohne Werkzeug abnehmen.|L'écrou papillon permet de retirer le capot de protection sans outil.
+n|der Niet|rivet|B2|b|Jeder Niet der Lasche muss vor dem Lackieren kontrolliert werden.|Chaque rivet de l'éclisse doit être contrôlé avant la mise en peinture.
+n|die Nietverbindung|assemblage riveté|C1|p|Nietverbindungen sind nicht lösbar, aber sehr widerstandsfähig gegen Schwingungen.|Les assemblages rivetés ne sont pas démontables, mais très résistants aux vibrations.
+n|der Blindniet|rivet aveugle; rivet pop|B2|p|Blindniete setzt man ein, wenn das Bauteil nur von einer Seite zugänglich ist.|On utilise des rivets aveugles quand la pièce n'est accessible que d'un côté.
+n|die Passfeder|clavette parallèle|B2|p|Die Passfeder überträgt das Drehmoment von der Welle auf die Nabe.|La clavette parallèle transmet le couple de l'arbre au moyeu.
+n|die Keilwelle|arbre cannelé|B2|p|Auf der Keilwelle kann das Schieberad axial verschoben werden.|Sur l'arbre cannelé, le baladeur peut être déplacé axialement.
+n|die Nut|rainure|B2|b|Die Nut für die Passfeder ist zu schmal geraten.|La rainure de la clavette a été réalisée trop étroite.
+n|der Sicherungsring|circlip; anneau d'arrêt|B2|p|Der Sicherungsring hält das Lager in seiner axialen Position.|Le circlip maintient le roulement dans sa position axiale.
+n|der Spannstift|goupille élastique|B2|p|Der Spannstift wird mit einem Hammer in die Bohrung getrieben.|La goupille élastique est enfoncée dans le perçage au marteau.
+n|der Splint|goupille fendue|B2|p|Vergiss nicht, den Splint an der Kronenmutter umzubiegen.|N'oublie pas de rabattre la goupille fendue sur l'écrou crénelé.
+n|der Bolzen|axe; boulon|B1|b|Der Bolzen im Gelenk des Baggerarms ist stark ausgeschlagen.|L'axe dans l'articulation du bras de la pelleteuse est fortement ovalisé.
+n|die Feder|ressort|A2|b|Die Feder drückt das Ventil nach dem Abschalten wieder zu.|Le ressort referme la vanne après l'arrêt.
+n|die Druckfeder|ressort de compression|B2|p|Die Druckfeder im Werkzeug ist gebrochen und muss ersetzt werden.|Le ressort de compression de l'outil est cassé et doit être remplacé.
+n|die Zugfeder|ressort de traction|B2|p|Eine Zugfeder zieht den Hebel in die Ausgangsstellung zurück.|Un ressort de traction ramène le levier dans sa position initiale.
+n|die Tellerfeder|rondelle Belleville; ressort à disque|C1|a|Mehrere geschichtete Tellerfedern erzeugen eine hohe Kraft auf kurzem Weg.|Plusieurs rondelles Belleville empilées produisent une force élevée sur une faible course.
+n|die Dichtung|joint; garniture d'étanchéité|B1|b|Die Dichtung am Getriebedeckel ist porös, deshalb tritt Öl aus.|Le joint du couvercle de réducteur est poreux, c'est pourquoi l'huile fuit.
+n|der O-Ring|joint torique|B1|b|Vor dem Einbau wird der O-Ring leicht mit Fett bestrichen.|Avant le montage, on enduit légèrement le joint torique de graisse.
+n|der Radialwellendichtring|bague d'étanchéité radiale; joint spi|C1|p|Der Radialwellendichtring verhindert, dass Öl an der Welle austritt.|La bague d'étanchéité radiale empêche l'huile de fuir le long de l'arbre.
+n|die Flachdichtung|joint plat|B2|p|Zwischen den beiden Flanschen liegt eine Flachdichtung aus Faserstoff.|Un joint plat en matière fibreuse est placé entre les deux brides.
+n|die Stopfbuchse|presse-étoupe|C1|a|Die Stopfbuchse der alten Pumpe tropft und muss nachgezogen werden.|Le presse-étoupe de la vieille pompe goutte et doit être resserré.
+n|die Gleitringdichtung|garniture mécanique|C1|a|Moderne Kreiselpumpen werden meist mit einer Gleitringdichtung abgedichtet.|Les pompes centrifuges modernes sont généralement étanchées par une garniture mécanique.
+n|die Klauenkupplung|accouplement à crabots|C1|p|Die Klauenkupplung gleicht kleine Fluchtungsfehler durch einen Elastomerstern aus.|L'accouplement à crabots compense de petits défauts d'alignement grâce à une étoile en élastomère.
+n|die Lamellenkupplung|embrayage multidisque|C1|p|Die Lamellenkupplung wird hydraulisch geschaltet und überträgt hohe Momente.|L'embrayage multidisque est commandé hydrauliquement et transmet des couples élevés.
+n|die Rutschkupplung|limiteur de couple à friction|C1|p|Bei Überlast rutscht die Rutschkupplung durch und schützt so das Getriebe.|En cas de surcharge, le limiteur de couple à friction patine et protège ainsi le réducteur.
+n|die Nenndrehzahl|vitesse nominale|B2|p|Laut Typenschild liegt die Nenndrehzahl des Motors bei 1450 Umdrehungen pro Minute.|D'après la plaque signalétique, la vitesse nominale du moteur est de 1450 tours par minute.
+n|die Antriebsleistung|puissance d'entraînement|B2|p|Für das neue Rührwerk braucht man eine Antriebsleistung von etwa 15 Kilowatt.|Pour le nouvel agitateur, il faut une puissance d'entraînement d'environ 15 kilowatts.
+n|die Antriebswelle|arbre d'entraînement; arbre moteur|B2|p|Die Antriebswelle wird über zwei Rillenkugellager gelagert.|L'arbre d'entraînement est guidé par deux roulements rigides à billes.
+n|die Abtriebswelle|arbre de sortie|C1|p|An der Abtriebswelle des Getriebes messen wir das tatsächliche Drehmoment.|Nous mesurons le couple réel sur l'arbre de sortie du réducteur.
+n|die Gelenkwelle|arbre à cardan|B2|p|Die Gelenkwelle verbindet den Traktor mit dem Anbaugerät.|L'arbre à cardan relie le tracteur à l'outil attelé.
+n|das Kreuzgelenk|joint de cardan|C1|p|Ein ausgeschlagenes Kreuzgelenk verursacht Vibrationen im ganzen Antriebsstrang.|Un joint de cardan usé provoque des vibrations dans toute la chaîne cinématique.
+n|das Schwungrad|volant d'inertie|B2|p|Das Schwungrad speichert Energie und gleicht Drehzahlschwankungen aus.|Le volant d'inertie stocke de l'énergie et compense les variations de vitesse.
+n|die Kurbelwelle|vilebrequin|B2|p|Die Kurbelwelle wandelt die Hubbewegung der Kolben in eine Drehung um.|Le vilebrequin transforme le mouvement alternatif des pistons en rotation.
+n|die Nockenwelle|arbre à cames|B2|p|Die Nockenwelle steuert das Öffnen und Schließen der Ventile.|L'arbre à cames commande l'ouverture et la fermeture des soupapes.
+n|der Nocken|came|B2|p|Der Nocken hebt den Stößel bei jeder Umdrehung einmal an.|La came soulève le poussoir une fois à chaque tour.
+n|das Pleuel|bielle|B2|p|Das Pleuel verbindet den Kolben mit der Kurbelwelle.|La bielle relie le piston au vilebrequin.
+n|die Linearführung|guidage linéaire|B2|p|Der Schlitten läuft auf zwei Linearführungen nahezu spielfrei.|Le chariot se déplace presque sans jeu sur deux guidages linéaires.
+n|die Kugelumlaufspindel|vis à billes|C1|a|Die Kugelumlaufspindel setzt die Drehung des Servomotors präzise in Vorschub um.|La vis à billes convertit avec précision la rotation du servomoteur en avance.
+n|die Fluchtung|alignement|C1|a|Nach dem Tausch des Motors wurde die Fluchtung mit einem Laser überprüft.|Après le remplacement du moteur, l'alignement a été vérifié au laser.
+n|der Fluchtungsfehler|défaut d'alignement|C1|a|Ein Fluchtungsfehler zwischen Motor und Pumpe zerstört die Lager innerhalb weniger Wochen.|Un défaut d'alignement entre moteur et pompe détruit les roulements en quelques semaines.
+n|der Rundlauf|battement radial; concentricité de rotation|C1|a|Der Rundlauf der Welle wird mit einer Messuhr zwischen Spitzen geprüft.|Le battement radial de l'arbre est contrôlé au comparateur entre pointes.
+n|der Rundlauffehler|faux-rond|C1|a|Ein Rundlauffehler von 0,1 Millimetern ist für diese Spindel nicht zulässig.|Un faux-rond de 0,1 millimètre n'est pas admissible pour cette broche.
+n|die Unwucht|balourd|B2|p|Eine Unwucht im Lüfterrad führt zu starken Schwingungen am Gehäuse.|Un balourd dans la roue du ventilateur provoque de fortes vibrations du carter.
+n|das Lagerspiel|jeu de roulement|C1|a|Zu kleines Lagerspiel lässt das Lager im Betrieb heiß laufen.|Un jeu de roulement trop faible fait chauffer le roulement en service.
+n|die Schmierung|lubrification|B2|b|Eine falsche Schmierung ist die häufigste Ursache für Lagerschäden.|Une mauvaise lubrification est la cause la plus fréquente des dommages de roulements.
+n|das Schmierfett|graisse lubrifiante|B1|b|Für die Lager verwenden wir ein temperaturbeständiges Schmierfett.|Pour les roulements, nous utilisons une graisse lubrifiante résistante à la température.
+n|der Schmiernippel|graisseur|B2|p|Über den Schmiernippel wird alle 500 Betriebsstunden Fett nachgedrückt.|On réinjecte de la graisse par le graisseur toutes les 500 heures de service.
+n|die Fettpresse|pompe à graisse|B2|b|Setz die Fettpresse gerade auf den Nippel, sonst tritt das Fett seitlich aus.|Place la pompe à graisse bien droite sur le graisseur, sinon la graisse sort sur le côté.
+n|das Verschleißteil|pièce d'usure|B2|b|Keilriemen und Dichtungen gelten als typische Verschleißteile.|Les courroies trapézoïdales et les joints sont des pièces d'usure typiques.
+n|die Welle-Nabe-Verbindung|liaison arbre-moyeu|C1|a|Eine Welle-Nabe-Verbindung kann form- oder kraftschlüssig ausgeführt werden.|Une liaison arbre-moyeu peut être réalisée par obstacle ou par adhérence.
+n|die Nabe|moyeu|B2|p|Die Nabe des Zahnrads wird auf die Welle aufgeschrumpft.|Le moyeu de la roue dentée est fretté sur l'arbre.
+n|der Flansch|bride|B2|b|Der Motor wird direkt am Flansch des Getriebes angeschraubt.|Le moteur est vissé directement sur la bride du réducteur.
+n|die Flanschverbindung|assemblage à brides|C1|p|Die Flanschverbindung der Rohrleitung muss kreuzweise angezogen werden.|L'assemblage à brides de la conduite doit être serré en croix.
+n|die Schraubenverbindung|assemblage vissé|B2|p|Eine Schraubenverbindung lässt sich bei der Wartung problemlos lösen.|Un assemblage vissé peut être démonté sans problème lors de la maintenance.
+n|die Vorspannkraft|force de précontrainte|C1|a|Die Vorspannkraft der Schraube hängt stark von der Reibung im Gewinde ab.|La force de précontrainte de la vis dépend fortement du frottement dans le filetage.
+n|das Anziehdrehmoment|couple de serrage|B2|p|Das Anziehdrehmoment für die Radmuttern steht in der Betriebsanleitung.|Le couple de serrage des écrous de roue figure dans la notice d'utilisation.
+n|die Festigkeitsklasse|classe de résistance|C1|p|Auf dem Schraubenkopf ist die Festigkeitsklasse 8.8 eingeprägt.|La classe de résistance 8.8 est frappée sur la tête de la vis.
+n|das Maschinenelement|élément de machine|B2|b|Schrauben, Lager und Zahnräder gehören zu den wichtigsten Maschinenelementen.|Les vis, les roulements et les roues dentées font partie des principaux éléments de machine.
+n|das Bauteil|composant; pièce|B1|b|Jedes Bauteil erhält eine eigene Zeichnungsnummer.|Chaque pièce reçoit son propre numéro de plan.
+n|das Gehäuse|carter; boîtier|B1|b|Im Gehäuse des Getriebes hat sich ein Haarriss gebildet.|Une fissure capillaire s'est formée dans le carter du réducteur.
+n|das Festlager|palier fixe|C1|a|Das Festlager nimmt die Axialkräfte in beiden Richtungen auf.|Le palier fixe reprend les efforts axiaux dans les deux sens.
+n|das Loslager|palier libre|C1|a|Das Loslager erlaubt die Wärmeausdehnung der Welle ohne Verspannung.|Le palier libre permet la dilatation thermique de l'arbre sans contrainte.
+n|der Freilauf|roue libre|C1|p|Dank Freilauf dreht das Hinterrad weiter, ohne die Pedale mitzunehmen.|Grâce à la roue libre, la roue arrière continue de tourner sans entraîner les pédales.
+n|das Differenzial|différentiel|B2|p|Das Differenzial lässt die Räder in Kurven unterschiedlich schnell drehen.|Le différentiel permet aux roues de tourner à des vitesses différentes dans les virages.
+v|schmieren|lubrifier; graisser|B1|b|Die Führungen der Presse werden einmal pro Schicht geschmiert.|Les glissières de la presse sont lubrifiées une fois par poste.
+v|abdichten|étancher; rendre étanche|B2|b|Das Gehäuse muss gegen Staub und Spritzwasser abgedichtet werden.|Le carter doit être rendu étanche à la poussière et aux projections d'eau.
+v|auswuchten|équilibrer|C1|p|Nach der Reparatur muss das Lüfterrad dynamisch ausgewuchtet werden.|Après la réparation, la roue du ventilateur doit être équilibrée dynamiquement.
+v|kuppeln|accoupler; embrayer|B2|p|Der Generator wird direkt mit der Turbine gekuppelt.|Le générateur est accouplé directement à la turbine.
+v|kontern|bloquer avec un contre-écrou|C1|p|Nach dem Einstellen des Spiels wird die Mutter gekontert.|Après le réglage du jeu, l'écrou est bloqué par un contre-écrou.
+v|antreiben|entraîner|B1|b|Ein Elektromotor treibt die Pumpe über eine Kupplung an.|Un moteur électrique entraîne la pompe par l'intermédiaire d'un accouplement.
+v|einrasten|s'enclencher|B2|p|Der Hebel muss hörbar einrasten, bevor die Maschine startet.|Le levier doit s'enclencher de façon audible avant que la machine démarre.
+v|verschleißen|s'user|B2|b|Ohne Schmierung verschleißen die Zahnflanken in kurzer Zeit.|Sans lubrification, les flancs des dents s'usent en peu de temps.
+v|nachschmieren|regraisser|C1|p|Die Lager des Lüfters sollten alle drei Monate nachgeschmiert werden.|Les roulements du ventilateur doivent être regraissés tous les trois mois.
+v|nachziehen|resserrer|B2|p|Nach 50 Betriebsstunden sollte man alle Flanschschrauben nachziehen.|Après 50 heures de service, il faut resserrer toutes les vis de bride.
+v|vorspannen|précontraindre|C1|a|Die Lager werden leicht vorgespannt, um das Spiel zu beseitigen.|Les roulements sont légèrement précontraints pour supprimer le jeu.
+v|untersetzen|démultiplier|C1|a|Das Getriebe untersetzt die Motordrehzahl im Verhältnis 20 zu 1.|Le réducteur démultiplie la vitesse du moteur dans un rapport de 20 à 1.
+v|aufschrumpfen|fretter|C1|a|Der Zahnkranz wird erwärmt und anschließend auf die Nabe aufgeschrumpft.|La couronne dentée est chauffée puis frettée sur le moyeu.
+v|einlaufen|se roder|C1|p|Neue Zahnräder sollten zunächst unter geringer Last einlaufen.|Les engrenages neufs doivent d'abord se roder sous faible charge.
+v|festfressen|gripper|C1|p|Ohne Öl kann sich der Kolben im Zylinder festfressen.|Sans huile, le piston peut gripper dans le cylindre.
+a|spielfrei|sans jeu|C1|p|Für die Positionierachse brauchen wir ein spielfreies Getriebe.|Pour l'axe de positionnement, nous avons besoin d'un réducteur sans jeu.
+a|selbsthemmend|autobloquant; irréversible|C2|a|Das Schneckengetriebe ist selbsthemmend, deshalb hält es die Last ohne Bremse.|Le réducteur à vis sans fin est irréversible, il maintient donc la charge sans frein.
+a|formschlüssig|par obstacle|C1|a|Die Passfeder stellt eine formschlüssige Verbindung zwischen Welle und Nabe her.|La clavette réalise une liaison par obstacle entre l'arbre et le moyeu.
+a|kraftschlüssig|par adhérence; par frottement|C1|a|Ein Pressverband überträgt das Moment rein kraftschlüssig.|Un assemblage fretté transmet le couple uniquement par adhérence.
+a|stoffschlüssig|par continuité de matière|C2|a|Schweißen und Kleben erzeugen stoffschlüssige Verbindungen.|Le soudage et le collage créent des liaisons par continuité de matière.
+a|axial|axial|B2|p|Die Welle darf sich axial um höchstens 0,2 Millimeter verschieben.|L'arbre ne doit pas se déplacer axialement de plus de 0,2 millimètre.
+a|radial|radial|B2|p|Das Rillenkugellager nimmt vor allem radiale Kräfte auf.|Le roulement rigide à billes reprend surtout des efforts radiaux.
+a|drehfest|solidaire en rotation|C1|a|Das Zahnrad ist über eine Passfeder drehfest mit der Welle verbunden.|La roue dentée est solidaire en rotation de l'arbre grâce à une clavette.
+a|leichtgängig|qui tourne librement; souple|B2|p|Nach dem Schmieren ist die Spindel wieder leichtgängig.|Après le graissage, la vis tourne de nouveau librement.
+a|schwergängig|dur à manœuvrer; qui force|B2|p|Das Handrad ist schwergängig, vermutlich ist die Führung verschmutzt.|Le volant de manœuvre est dur à tourner, le guidage est probablement encrassé.
+a|linksgängig|à pas à gauche|C1|p|Die Mutter am linken Pedal ist linksgängig.|L'écrou de la pédale gauche est à pas à gauche.
+v|quietschen|grincer|B1|b|Wenn die Lager trocken laufen, quietscht das ganze Förderband.|Quand les roulements tournent à sec, tout le convoyeur grince.
+v|klappern|cliqueter|B1|b|Die Schutzhaube klappert, weil eine Schraube fehlt.|Le capot de protection cliquette parce qu'il manque une vis.
+v|vibrieren|vibrer|B1|b|Bei hoher Drehzahl vibriert das ganze Maschinengestell.|À vitesse élevée, tout le bâti de la machine vibre.
+v|einfetten|graisser; enduire de graisse|B1|b|Die Führungsbolzen werden vor dem Einbau dünn eingefettet.|Les axes de guidage sont légèrement graissés avant le montage.
+v|heißlaufen|chauffer anormalement|B2|p|Ohne ausreichendes Lagerspiel kann das Lager heißlaufen.|Sans jeu suffisant, le roulement peut chauffer anormalement.
+v|umlenken|renvoyer; dévier|B2|p|Eine Umlenkrolle lenkt den Riemen um 90 Grad um.|Une poulie de renvoi dévie la courroie de 90 degrés.
+v|durchrutschen|patiner|B2|p|Bei zu geringer Riemenspannung rutscht der Riemen auf der Scheibe durch.|Si la tension est trop faible, la courroie patine sur la poulie.
+v|abfedern|amortir|B2|b|Gummipuffer federn die Stöße beim Anfahren an den Anschlag ab.|Des butées en caoutchouc amortissent les chocs lors de l'arrivée en fin de course.
+v|zusammenstecken|emboîter; assembler|B1|b|Die beiden Rohrstücke lassen sich ohne Werkzeug zusammenstecken.|Les deux morceaux de tube s'emboîtent sans outil.
+v|aufstecken|emmancher; enfiler|B1|b|Das Zahnrad wird auf die Welle aufgesteckt und mit einem Sicherungsring gesichert.|La roue dentée est enfilée sur l'arbre et bloquée par un circlip.
+v|verkanten|se mettre en biais; coincer de travers|C1|p|Beim Einpressen darf das Lager nicht verkanten.|Lors de l'emmanchement, le roulement ne doit pas se mettre en biais.
+a|kugelgelagert|monté sur roulements à billes|B2|p|Die Laufrollen sind kugelgelagert und drehen sich sehr leicht.|Les galets sont montés sur roulements à billes et tournent très facilement.
+a|selbstschmierend|autolubrifiant|C1|p|Selbstschmierende Buchsen kommen ohne zusätzliches Fett aus.|Les bagues autolubrifiantes se passent de graisse supplémentaire.
+a|geräuscharm|silencieux; peu bruyant|B2|b|Schrägverzahnte Zahnräder laufen deutlich geräuscharmer als geradverzahnte.|Les engrenages hélicoïdaux sont nettement moins bruyants que les engrenages droits.
+a|starr|rigide; fixe|B2|b|Eine starre Kupplung kann keine Fluchtungsfehler ausgleichen.|Un accouplement rigide ne peut pas compenser les défauts d'alignement.

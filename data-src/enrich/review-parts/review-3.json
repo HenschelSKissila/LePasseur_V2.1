@@ -1,0 +1,857 @@
+{
+  "technik|aussteifen": {
+    "decision": "ok"
+  },
+  "technik|hochfest": {
+    "decision": "ok"
+  },
+  "technik|warmfest": {
+    "decision": "ok"
+  },
+  "technik|temperaturbeständig": {
+    "decision": "ok"
+  },
+  "technik|gehärtet": {
+    "decision": "ok"
+  },
+  "technik|legiert": {
+    "decision": "ok"
+  },
+  "technik|glasfaserverstärkt": {
+    "decision": "ok"
+  },
+  "technik|schwingungsarm": {
+    "decision": "ok"
+  },
+  "technik|biegesteif": {
+    "decision": "ok"
+  },
+  "technik|verwindungssteif": {
+    "decision": "ok"
+  },
+  "technik|bruchfest": {
+    "decision": "ok"
+  },
+  "technik|schlagfest": {
+    "decision": "ok"
+  },
+  "technik|abriebfest": {
+    "decision": "ok"
+  },
+  "technik|planparallel": {
+    "decision": "ok"
+  },
+  "technik|die Kolbenstange": {
+    "decision": "ok"
+  },
+  "technik|das Druckbegrenzungsventil": {
+    "decision": "ok"
+  },
+  "technik|das Drosselventil": {
+    "decision": "ok"
+  },
+  "technik|das Proportionalventil": {
+    "decision": "ok"
+  },
+  "technik|die Kolbenpumpe": {
+    "decision": "ok"
+  },
+  "technik|das Hydraulikaggregat": {
+    "decision": "ok"
+  },
+  "technik|das Druckluftnetz": {
+    "decision": "ok"
+  },
+  "technik|der Hydraulikschlauch": {
+    "decision": "ok"
+  },
+  "technik|der Druckspeicher": {
+    "decision": "ok"
+  },
+  "technik|der Systemdruck": {
+    "decision": "ok"
+  },
+  "technik|die Schnellkupplung": {
+    "decision": "ok"
+  },
+  "technik|die Verschraubung": {
+    "decision": "ok"
+  },
+  "technik|die Saugleitung": {
+    "decision": "ok"
+  },
+  "technik|die Druckleitung": {
+    "decision": "ok"
+  },
+  "technik|das Schauglas": {
+    "decision": "ok"
+  },
+  "technik|die Dichtheitsprüfung": {
+    "decision": "ok"
+  },
+  "technik|die Undichtigkeit": {
+    "decision": "ok"
+  },
+  "technik|der Ölkühler": {
+    "decision": "ok"
+  },
+  "technik|der Kühlkreislauf": {
+    "decision": "ok"
+  },
+  "technik|die Betriebstemperatur": {
+    "decision": "ok"
+  },
+  "technik|der Kolbenring": {
+    "decision": "ok"
+  },
+  "technik|das Laufrad": {
+    "decision": "ok"
+  },
+  "technik|das Lüfterrad": {
+    "decision": "ok"
+  },
+  "technik|der Ringschlüssel": {
+    "decision": "ok"
+  },
+  "technik|der Steckschlüssel": {
+    "decision": "ok"
+  },
+  "technik|der Schlagschrauber": {
+    "decision": "ok"
+  },
+  "technik|die Spitzzange": {
+    "decision": "ok"
+  },
+  "technik|die Rohrzange": {
+    "decision": "ok"
+  },
+  "technik|die Sicherungsringzange": {
+    "decision": "ok"
+  },
+  "technik|der Meißel": {
+    "decision": "ok"
+  },
+  "technik|der Splinttreiber": {
+    "decision": "ok"
+  },
+  "technik|die Blechschere": {
+    "decision": "ok"
+  },
+  "technik|der Anschlagwinkel": {
+    "decision": "ok"
+  },
+  "technik|der Abzieher": {
+    "decision": "ok"
+  },
+  "technik|die Reißnadel": {
+    "decision": "ok"
+  },
+  "technik|der Werkstattwagen": {
+    "decision": "ok"
+  },
+  "technik|die Ölkanne": {
+    "decision": "ok"
+  },
+  "technik|absperren": {
+    "decision": "ok"
+  },
+  "technik|ankörnen": {
+    "decision": "ok"
+  },
+  "technik|anreißen": {
+    "decision": "ok"
+  },
+  "technik|meißeln": {
+    "decision": "reject",
+    "note": "phrase fautive pour l'entrée : elle emploie « wegmeißeln » (weggemeißelt), pas « meißeln » ; « le mortier doit être buriné » peu naturel (enlevé au burin)"
+  },
+  "technik|lockern": {
+    "decision": "ok"
+  },
+  "technik|instand setzen": {
+    "decision": "ok"
+  },
+  "technik|festklemmen": {
+    "decision": "ok"
+  },
+  "technik|abschrauben": {
+    "decision": "ok"
+  },
+  "technik|aufbocken": {
+    "decision": "reject",
+    "note": "traduction inexacte : aufbocken = surélever sur chandelles/tréteaux ; « caler » = immobiliser avec une cale, et la phrase FR (« la remorque doit être calée ») reprend ce contresens"
+  },
+  "technik|aufhebeln": {
+    "decision": "ok"
+  },
+  "technik|druckfest": {
+    "decision": "ok"
+  },
+  "technik|wassergekühlt": {
+    "decision": "ok"
+  },
+  "technik|luftgekühlt": {
+    "decision": "ok"
+  },
+  "technik|verstellbar": {
+    "decision": "ok"
+  },
+  "technik|ausgeschlagen": {
+    "decision": "ok"
+  },
+  "technik|zweistufig": {
+    "decision": "ok"
+  },
+  "technik|handfest": {
+    "decision": "ok"
+  },
+  "technik|abgedichtet": {
+    "decision": "ok"
+  },
+  "technik|auseinanderbauen": {
+    "decision": "ok"
+  },
+  "technik|die Fehlerbehandlung": {
+    "decision": "ok"
+  },
+  "technik|der Rückgabewert": {
+    "decision": "ok"
+  },
+  "technik|der Funktionsaufruf": {
+    "decision": "ok"
+  },
+  "technik|die Oberklasse": {
+    "decision": "ok"
+  },
+  "technik|der Laufzeitfehler": {
+    "decision": "ok"
+  },
+  "technik|debuggen": {
+    "decision": "ok"
+  },
+  "technik|die Einrückung": {
+    "decision": "ok"
+  },
+  "technik|die Zeitkomplexität": {
+    "decision": "ok"
+  },
+  "technik|die Ausnahmebehandlung": {
+    "decision": "ok"
+  },
+  "technik|initialisieren": {
+    "decision": "ok"
+  },
+  "technik|ausführbar": {
+    "decision": "ok"
+  },
+  "technik|der Maschinencode": {
+    "decision": "ok"
+  },
+  "technik|die Hochsprache": {
+    "decision": "ok"
+  },
+  "technik|der Überlauf": {
+    "decision": "ok"
+  },
+  "technik|der Hintergrundprozess": {
+    "decision": "ok"
+  },
+  "technik|der Betriebssystemkern": {
+    "decision": "ok"
+  },
+  "technik|der Hauptspeicher": {
+    "decision": "ok"
+  },
+  "technik|der Speicherplatz": {
+    "decision": "ok"
+  },
+  "technik|deinstallieren": {
+    "decision": "ok"
+  },
+  "technik|die Speicherverwaltung": {
+    "decision": "ok"
+  },
+  "technik|der virtuelle Speicher": {
+    "decision": "ok"
+  },
+  "technik|die virtuelle Maschine": {
+    "decision": "ok"
+  },
+  "technik|komprimieren": {
+    "decision": "ok"
+  },
+  "technik|einrücken": {
+    "decision": "ok"
+  },
+  "technik|die Rechenzeit": {
+    "decision": "ok"
+  },
+  "technik|verschachteln": {
+    "decision": "ok"
+  },
+  "technik|zurückgeben": {
+    "decision": "ok"
+  },
+  "technik|der Arbeitsplatzrechner": {
+    "decision": "ok"
+  },
+  "technik|der Steckplatz": {
+    "decision": "ok"
+  },
+  "technik|die Übertragungsrate": {
+    "decision": "ok"
+  },
+  "technik|das Netzwerkkabel": {
+    "decision": "ok"
+  },
+  "technik|der Verbindungsaufbau": {
+    "decision": "ok"
+  },
+  "technik|der Verbindungsabbruch": {
+    "decision": "ok"
+  },
+  "technik|der Glasfaseranschluss": {
+    "decision": "ok"
+  },
+  "technik|die Suchanfrage": {
+    "decision": "ok"
+  },
+  "technik|der öffentliche Schlüssel": {
+    "decision": "ok"
+  },
+  "technik|der private Schlüssel": {
+    "decision": "ok"
+  },
+  "technik|authentifizieren": {
+    "decision": "ok"
+  },
+  "technik|das Sicherheitsupdate": {
+    "decision": "ok"
+  },
+  "technik|sich einloggen": {
+    "decision": "ok"
+  },
+  "technik|die Anforderungsanalyse": {
+    "decision": "ok"
+  },
+  "technik|der Testfall": {
+    "decision": "ok"
+  },
+  "technik|die Testabdeckung": {
+    "decision": "ok"
+  },
+  "technik|der Fehlerbericht": {
+    "decision": "ok"
+  },
+  "technik|die Testumgebung": {
+    "decision": "ok"
+  },
+  "technik|die Produktivumgebung": {
+    "decision": "ok"
+  },
+  "technik|der Branch": {
+    "decision": "ok"
+  },
+  "technik|zusammenführen": {
+    "decision": "ok"
+  },
+  "technik|die Versionsnummer": {
+    "decision": "ok"
+  },
+  "technik|der Cloud-Speicher": {
+    "decision": "ok"
+  },
+  "technik|der Serverraum": {
+    "decision": "ok"
+  },
+  "technik|die Ausfallsicherheit": {
+    "decision": "ok"
+  },
+  "technik|der Fernzugriff": {
+    "decision": "ok"
+  },
+  "technik|flashen": {
+    "decision": "ok"
+  },
+  "technik|die Bildschirmauflösung": {
+    "decision": "ok"
+  },
+  "technik|der Mauszeiger": {
+    "decision": "ok"
+  },
+  "technik|das Bedienelement": {
+    "decision": "ok"
+  },
+  "technik|scrollen": {
+    "decision": "ok"
+  },
+  "technik|die Zwischenablage": {
+    "decision": "ok"
+  },
+  "technik|die Datenmenge": {
+    "decision": "ok"
+  },
+  "technik|das maschinelle Lernen": {
+    "decision": "ok"
+  },
+  "technik|das neuronale Netz": {
+    "decision": "ok"
+  },
+  "technik|die Datenbereinigung": {
+    "decision": "ok"
+  },
+  "technik|der Zeichensatz": {
+    "decision": "ok"
+  },
+  "technik|parsen": {
+    "decision": "ok"
+  },
+  "technik|die Protokolldatei": {
+    "decision": "ok"
+  },
+  "technik|die Statusmeldung": {
+    "decision": "ok"
+  },
+  "technik|der Speicherbedarf": {
+    "decision": "ok"
+  },
+  "technik|die Codezeile": {
+    "decision": "ok"
+  },
+  "technik|das Netzlaufwerk": {
+    "decision": "ok"
+  },
+  "technik|der Fachinformatiker": {
+    "decision": "ok"
+  },
+  "technik|die Anwendungsentwicklung": {
+    "decision": "ok"
+  },
+  "technik|die Systemintegration": {
+    "decision": "ok"
+  },
+  "technik|die IT-Abteilung": {
+    "decision": "ok"
+  },
+  "technik|decodieren": {
+    "decision": "ok"
+  },
+  "technik|der Posteingang": {
+    "decision": "ok"
+  },
+  "technik|das Suchergebnis": {
+    "decision": "ok"
+  },
+  "technik|der Breitbandanschluss": {
+    "decision": "ok"
+  },
+  "technik|überschreiben": {
+    "decision": "ok"
+  },
+  "technik|booten": {
+    "decision": "ok"
+  },
+  "technik|konfigurieren": {
+    "decision": "ok"
+  },
+  "technik|verlinken": {
+    "decision": "ok"
+  },
+  "technik|zwischenspeichern": {
+    "decision": "ok"
+  },
+  "technik|hacken": {
+    "decision": "ok"
+  },
+  "technik|virtualisieren": {
+    "decision": "ok"
+  },
+  "technik|instanziieren": {
+    "decision": "ok"
+  },
+  "technik|kapseln": {
+    "decision": "ok"
+  },
+  "technik|proprietär": {
+    "decision": "ok"
+  },
+  "technik|fehlertolerant": {
+    "decision": "ok"
+  },
+  "technik|das verteilte System": {
+    "decision": "ok"
+  },
+  "technik|objektorientiert": {
+    "decision": "ok"
+  },
+  "technik|nichtflüchtig": {
+    "decision": "ok"
+  },
+  "technik|cloudbasiert": {
+    "decision": "ok"
+  },
+  "technik|webbasiert": {
+    "decision": "ok"
+  },
+  "technik|speicherintensiv": {
+    "decision": "ok"
+  },
+  "technik|rechenintensiv": {
+    "decision": "ok"
+  },
+  "technik|zeitkritisch": {
+    "decision": "ok"
+  },
+  "technik|schreibgeschützt": {
+    "decision": "ok"
+  },
+  "technik|die Fallbeschleunigung": {
+    "decision": "ok"
+  },
+  "technik|der freie Fall": {
+    "decision": "ok"
+  },
+  "technik|die Gleitreibung": {
+    "decision": "ok"
+  },
+  "technik|der Luftwiderstand": {
+    "decision": "ok"
+  },
+  "technik|die Kreisbewegung": {
+    "decision": "ok"
+  },
+  "technik|die Kräftezerlegung": {
+    "decision": "ok"
+  },
+  "technik|das Kräfteparallelogramm": {
+    "decision": "ok"
+  },
+  "technik|die Gegenkraft": {
+    "decision": "ok"
+  },
+  "technik|die Schwingungsdauer": {
+    "decision": "ok"
+  },
+  "technik|das hookesche Gesetz": {
+    "decision": "ok"
+  },
+  "technik|der absolute Nullpunkt": {
+    "decision": "ok"
+  },
+  "technik|die Verdampfung": {
+    "decision": "ok"
+  },
+  "technik|die Verdampfungswärme": {
+    "decision": "ok"
+  },
+  "technik|das ideale Gas": {
+    "decision": "ok"
+  },
+  "technik|die Sammellinse": {
+    "decision": "ok"
+  },
+  "technik|die Zerstreuungslinse": {
+    "decision": "ok"
+  },
+  "technik|die optische Achse": {
+    "decision": "ok"
+  },
+  "technik|die optische Bank": {
+    "decision": "ok"
+  },
+  "technik|die Ausbreitungsgeschwindigkeit": {
+    "decision": "ok"
+  },
+  "technik|der Infraschall": {
+    "decision": "ok"
+  },
+  "technik|bündeln": {
+    "decision": "ok"
+  },
+  "technik|sich ausbreiten": {
+    "decision": "ok"
+  },
+  "technik|sich ausdehnen": {
+    "decision": "ok"
+  },
+  "technik|erstarren": {
+    "decision": "ok"
+  },
+  "technik|auslenken": {
+    "decision": "ok"
+  },
+  "technik|reibungsfrei": {
+    "decision": "ok"
+  },
+  "technik|monochromatisch": {
+    "decision": "ok"
+  },
+  "technik|das elektrische Feld": {
+    "decision": "ok"
+  },
+  "technik|die Feldstärke": {
+    "decision": "ok"
+  },
+  "technik|die Induktionsspannung": {
+    "decision": "ok"
+  },
+  "technik|das Coulombsche Gesetz": {
+    "decision": "ok"
+  },
+  "technik|die Elektronenhülle": {
+    "decision": "ok"
+  },
+  "technik|der systematische Fehler": {
+    "decision": "ok"
+  },
+  "technik|der zufällige Fehler": {
+    "decision": "ok"
+  },
+  "technik|die Ablesegenauigkeit": {
+    "decision": "ok"
+  },
+  "technik|der Ausreißer": {
+    "decision": "ok"
+  },
+  "technik|die Ausgleichsgerade": {
+    "decision": "ok"
+  },
+  "technik|der Versuchsaufbau": {
+    "decision": "ok"
+  },
+  "technik|die Versuchsdurchführung": {
+    "decision": "ok"
+  },
+  "technik|die Laborordnung": {
+    "decision": "ok"
+  },
+  "technik|streuen": {
+    "decision": "ok"
+  },
+  "technik|abschirmen": {
+    "decision": "ok"
+  },
+  "technik|zerfallen": {
+    "decision": "ok"
+  },
+  "technik|sich verformen": {
+    "decision": "ok"
+  },
+  "technik|umgekehrt proportional": {
+    "decision": "ok"
+  },
+  "technik|näherungsweise": {
+    "decision": "ok"
+  },
+  "technik|die Hangabtriebskraft": {
+    "decision": "ok"
+  },
+  "technik|der Hohlspiegel": {
+    "decision": "ok"
+  },
+  "technik|der Literaturwert": {
+    "decision": "ok"
+  },
+  "technik|die Einzelmessung": {
+    "decision": "ok"
+  },
+  "technik|der Nullpunktfehler": {
+    "decision": "ok"
+  },
+  "technik|verdunsten": {
+    "decision": "ok"
+  },
+  "technik|extrapolieren": {
+    "decision": "ok"
+  },
+  "technik|ferromagnetisch": {
+    "decision": "ok"
+  },
+  "technik|mitschwingen": {
+    "decision": "ok"
+  },
+  "technik|aussenden": {
+    "decision": "ok"
+  },
+  "technik|auftreffen": {
+    "decision": "ok"
+  },
+  "technik|polarisieren": {
+    "decision": "ok"
+  },
+  "technik|gedämpft": {
+    "decision": "ok"
+  },
+  "technik|dimensionslos": {
+    "decision": "ok"
+  },
+  "technik|die speicherprogrammierbare Steuerung": {
+    "decision": "ok"
+  },
+  "technik|die Steuerungstechnik": {
+    "decision": "ok"
+  },
+  "technik|das Steuerungsprogramm": {
+    "decision": "ok"
+  },
+  "technik|der Funktionsbaustein": {
+    "decision": "ok"
+  },
+  "technik|der Funktionsplan": {
+    "decision": "ok"
+  },
+  "technik|die Ablaufsteuerung": {
+    "decision": "ok"
+  },
+  "technik|die Verknüpfungssteuerung": {
+    "decision": "ok"
+  },
+  "technik|die Schrittkette": {
+    "decision": "ok"
+  },
+  "technik|der Merker": {
+    "decision": "ok"
+  },
+  "technik|die Zykluszeit": {
+    "decision": "ok"
+  },
+  "technik|die Eingangsbaugruppe": {
+    "decision": "ok"
+  },
+  "technik|die Ausgangsbaugruppe": {
+    "decision": "ok"
+  },
+  "technik|der Digitaleingang": {
+    "decision": "ok"
+  },
+  "technik|der Analogeingang": {
+    "decision": "ok"
+  },
+  "technik|der Analogausgang": {
+    "decision": "ok"
+  },
+  "technik|das Eingangssignal": {
+    "decision": "ok"
+  },
+  "technik|das Ausgangssignal": {
+    "decision": "ok"
+  },
+  "technik|die Programmiersoftware": {
+    "decision": "ok"
+  },
+  "technik|das Programmiergerät": {
+    "decision": "ok"
+  },
+  "technik|die Selbsthaltung": {
+    "decision": "ok"
+  },
+  "technik|die steigende Flanke": {
+    "decision": "ok"
+  },
+  "technik|der Öffner": {
+    "decision": "ok"
+  },
+  "technik|der Schließer": {
+    "decision": "ok"
+  },
+  "technik|der Wahlschalter": {
+    "decision": "ok"
+  },
+  "technik|der Handbetrieb": {
+    "decision": "ok"
+  },
+  "technik|der Tippbetrieb": {
+    "decision": "ok"
+  },
+  "technik|die Grundstellung": {
+    "decision": "ok"
+  },
+  "technik|die Endlage": {
+    "decision": "ok"
+  },
+  "technik|der Endschalter": {
+    "decision": "ok"
+  },
+  "technik|der Näherungsschalter": {
+    "decision": "ok"
+  },
+  "technik|der induktive Sensor": {
+    "decision": "ok"
+  },
+  "technik|der kapazitive Sensor": {
+    "decision": "ok"
+  },
+  "technik|der optische Sensor": {
+    "decision": "ok"
+  },
+  "technik|die Lichtschranke": {
+    "decision": "ok"
+  },
+  "technik|der Reflexionslichttaster": {
+    "decision": "ok"
+  },
+  "technik|der Reflektor": {
+    "decision": "ok"
+  },
+  "technik|der Ultraschallsensor": {
+    "decision": "ok"
+  },
+  "technik|der Temperatursensor": {
+    "decision": "ok"
+  },
+  "technik|der Inkrementalgeber": {
+    "decision": "ok"
+  },
+  "technik|der Absolutwertgeber": {
+    "decision": "ok"
+  },
+  "technik|der Magnetschalter": {
+    "decision": "ok"
+  },
+  "technik|die Schaltdistanz": {
+    "decision": "ok"
+  },
+  "technik|der Pneumatikzylinder": {
+    "decision": "ok"
+  },
+  "technik|das Regelventil": {
+    "decision": "ok"
+  },
+  "technik|das Stellglied": {
+    "decision": "ok"
+  },
+  "technik|der Regelkreis": {
+    "decision": "ok"
+  },
+  "technik|der Istwert": {
+    "decision": "ok"
+  },
+  "technik|die Regelgröße": {
+    "decision": "ok"
+  },
+  "technik|die Stellgröße": {
+    "decision": "ok"
+  },
+  "technik|die Führungsgröße": {
+    "decision": "ok"
+  },
+  "technik|die Störgröße": {
+    "decision": "ok"
+  },
+  "technik|die Regelabweichung": {
+    "decision": "ok"
+  },
+  "technik|die Regelstrecke": {
+    "decision": "ok"
+  },
+  "technik|der Proportionalanteil": {
+    "decision": "ok"
+  },
+  "technik|die Nachstellzeit": {
+    "decision": "reject",
+    "note": "terme FR « temps d'intégrale » non usuel (temps d'intégration / temps d'action intégrale), repris tel quel dans la phrase FR"
+  },
+  "technik|die Temperaturregelung": {
+    "decision": "ok"
+  }
+}

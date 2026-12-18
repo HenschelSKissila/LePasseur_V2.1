@@ -1,0 +1,133 @@
+# Lot 2 — Technik · Produktion und Instandhaltung (Fertigungsverfahren, Montage, Qualitätsprüfung)
+@src lot2-technik-2026-12
+@dom technik
+@sub production
+n|die Drehmaschine|tour|B1|b|Die alte Drehmaschine in Halle 2 wird nächste Woche durch eine CNC-Anlage ersetzt.|Le vieux tour du hall 2 sera remplacé la semaine prochaine par une installation CNC.
+n|der Drehmeißel|outil de tournage|C1|p|Der Drehmeißel ist stumpf geworden und hinterlässt Riefen auf der Oberfläche.|L'outil de tournage s'est émoussé et laisse des stries sur la surface.
+n|die Fräsmaschine|fraiseuse|B1|b|An der Fräsmaschine arbeitet heute ein Auszubildender im zweiten Lehrjahr.|Aujourd'hui, c'est un apprenti de deuxième année qui travaille sur la fraiseuse.
+n|der Fräser|fraise;fraiseur|B2|p|Für die Aluminiumteile verwenden wir einen dreischneidigen Fräser mit großem Spanraum.|Pour les pièces en aluminium, nous utilisons une fraise à trois dents avec une grande goujure.
+v|fräsen|fraiser|B2|p|Die Kontur muss in zwei Durchgängen gefräst werden, sonst vibriert das Teil.|Le contour doit être fraisé en deux passes, sinon la pièce vibre.
+n|die Bohrmaschine|perceuse|A2|b|Die Bohrmaschine liegt im Schrank neben der Werkbank.|La perceuse est dans l'armoire à côté de l'établi.
+n|der Bohrer|foret;mèche|A2|b|Für dieses Loch brauchst du einen Bohrer mit acht Millimetern Durchmesser.|Pour ce trou, il te faut un foret de huit millimètres de diamètre.
+v|bohren|percer|B1|b|Bevor du bohrst, solltest du die Mitte mit dem Körner markieren.|Avant de percer, tu devrais marquer le centre au pointeau.
+n|die Bohrung|perçage;alésage|B2|p|Die Bohrung liegt zwei Zehntel außerhalb der Toleranz und muss nachgearbeitet werden.|L'alésage est hors tolérance de deux dixièmes et doit être repris.
+n|die Reibahle|alésoir|C1|p|Mit der Reibahle wird die Bohrung auf das genaue Passmaß gebracht.|Avec l'alésoir, le trou est amené à la cote d'ajustement exacte.
+n|der Körner|pointeau|B2|p|Ein kräftiger Schlag auf den Körner verhindert, dass der Bohrer verläuft.|Un coup franc sur le pointeau empêche le foret de dévier.
+n|die Schleifmaschine|rectifieuse;meuleuse|B2|p|Die Schleifmaschine braucht nach jedem Scheibenwechsel einen kurzen Probelauf.|La rectifieuse nécessite un bref essai après chaque changement de meule.
+v|schleifen|meuler;rectifier;poncer|B1|b|Die scharfen Kanten muss man vor dem Lackieren glatt schleifen.|Il faut meuler les arêtes vives avant la peinture.
+n|die Schleifscheibe|meule|B2|p|Eine gerissene Schleifscheibe darf auf keinen Fall mehr montiert werden.|Une meule fissurée ne doit en aucun cas être remontée.
+n|der Winkelschleifer|meuleuse d'angle|B1|b|Ohne Schutzhaube darf der Winkelschleifer nicht benutzt werden.|La meuleuse d'angle ne doit pas être utilisée sans capot de protection.
+v|schweißen|souder|B1|b|Die beiden Rohre werden morgen auf der Baustelle zusammengeschweißt.|Les deux tubes seront soudés ensemble demain sur le chantier.
+n|der Schweißer|soudeur|B1|b|Unser Schweißer hat gerade seine Prüfung für Aluminium bestanden.|Notre soudeur vient de réussir son examen pour l'aluminium.
+n|die Schweißnaht|cordon de soudure;soudure|B2|p|Die Schweißnaht zeigt Poren und muss vollständig ausgeschliffen werden.|Le cordon de soudure présente des pores et doit être entièrement meulé.
+n|das Schweißgerät|poste à souder|B1|b|Das Schweißgerät steht auf einem fahrbaren Wagen mit Gasflasche.|Le poste à souder est sur un chariot mobile avec une bouteille de gaz.
+n|das Schutzgas|gaz de protection|C1|p|Das Schutzgas verhindert, dass Sauerstoff an die flüssige Schmelze gelangt.|Le gaz de protection empêche l'oxygène d'atteindre le bain de fusion.
+n|das Lichtbogenschweißen|soudage à l'arc|C1|p|Das Lichtbogenschweißen mit Stabelektrode eignet sich gut für Arbeiten im Freien.|Le soudage à l'arc à l'électrode enrobée convient bien aux travaux en extérieur.
+n|der Schweißhelm|masque de soudeur|B2|b|Der automatisch abdunkelnde Schweißhelm schützt die Augen vor dem grellen Licht.|Le masque de soudeur à obscurcissement automatique protège les yeux de la lumière aveuglante.
+v|löten|braser;souder à l'étain|B2|b|Die Kupferleitungen der Kühlanlage müssen hart gelötet werden.|Les conduites en cuivre de l'installation frigorifique doivent être brasées.
+n|der Lötkolben|fer à souder|B1|b|Leg den heißen Lötkolben bitte immer in die Ablage zurück.|Remets toujours le fer à souder chaud sur son support, s'il te plaît.
+n|die Gießerei|fonderie|B2|p|Die Gehäuse für unsere Pumpen kommen aus einer Gießerei in Thüringen.|Les carters de nos pompes viennent d'une fonderie en Thuringe.
+n|die Gussform|moule|B2|p|Nach zehntausend Abgüssen zeigt die Gussform deutliche Verschleißspuren.|Après dix mille coulées, le moule présente des traces d'usure nettes.
+n|das Gussteil|pièce moulée;pièce de fonderie|B2|p|Jedes Gussteil wird vor der Bearbeitung auf Lunker geröntgt.|Chaque pièce moulée est radiographiée avant usinage pour détecter les retassures.
+n|der Druckguss|moulage sous pression|C1|p|Im Druckguss lassen sich dünnwandige Gehäuse in großen Stückzahlen herstellen.|Le moulage sous pression permet de fabriquer des boîtiers à parois minces en grande série.
+n|der Sandguss|moulage en sable|C1|a|Für den Prototyp wählen wir Sandguss, weil die Form billig ist.|Pour le prototype, nous choisissons le moulage en sable parce que le moule est bon marché.
+n|der Lunker|retassure|C2|a|Ein großer Lunker im Inneren macht das ganze Gussteil unbrauchbar.|Une grosse retassure à l'intérieur rend toute la pièce moulée inutilisable.
+n|das Spritzgießen|moulage par injection|C1|p|Kunststoffkappen werden fast ausschließlich durch Spritzgießen gefertigt.|Les capuchons en plastique sont presque exclusivement fabriqués par moulage par injection.
+n|die Spritzgießmaschine|presse à injecter|C1|p|Die Spritzgießmaschine produziert alle zwölf Sekunden vier Teile.|La presse à injecter produit quatre pièces toutes les douze secondes.
+v|schmieden|forger|B2|b|Die Rohlinge werden bei etwa 1200 Grad im Gesenk geschmiedet.|Les ébauches sont forgées en matrice à environ 1200 degrés.
+n|die Schmiede|forge|B2|b|In der Schmiede ist es im Sommer kaum auszuhalten.|En été, il fait presque insupportablement chaud dans la forge.
+n|das Tiefziehen|emboutissage|C1|a|Spülbecken aus Edelstahl werden durch Tiefziehen aus einer flachen Platine geformt.|Les éviers en inox sont formés par emboutissage à partir d'un flan plat.
+n|die Abkantpresse|presse plieuse|B2|p|An der Abkantpresse werden die Bleche für die Schaltschränke gebogen.|Sur la presse plieuse, on plie les tôles des armoires électriques.
+v|abkanten|plier (une tôle)|C1|p|Die Seitenwand muss an beiden Enden um neunzig Grad abgekantet werden.|La paroi latérale doit être pliée à quatre-vingt-dix degrés aux deux extrémités.
+n|das Stanzen|poinçonnage;découpage|B2|p|Durch Stanzen entstehen pro Minute mehrere hundert Unterlegscheiben.|Le poinçonnage produit plusieurs centaines de rondelles par minute.
+n|das Walzen|laminage|C1|p|Beim Walzen wird der Stahlblock zu einem dünnen Band ausgewalzt.|Lors du laminage, le bloc d'acier est étiré en une bande mince.
+n|das Walzwerk|laminoir|C1|p|Das Walzwerk läuft rund um die Uhr im Dreischichtbetrieb.|Le laminoir fonctionne vingt-quatre heures sur vingt-quatre en trois équipes.
+n|das Blech|tôle|B1|b|Das Blech ist nur zwei Millimeter dick und verzieht sich leicht beim Schweißen.|La tôle ne fait que deux millimètres d'épaisseur et se déforme facilement au soudage.
+n|das Strangpressen|extrusion|C1|a|Aluminiumprofile für Fensterrahmen werden durch Strangpressen hergestellt.|Les profilés en aluminium pour cadres de fenêtres sont fabriqués par extrusion.
+n|die additive Fertigung|fabrication additive|C1|p|Die additive Fertigung lohnt sich vor allem für komplexe Einzelteile.|La fabrication additive est surtout rentable pour des pièces uniques complexes.
+n|der 3D-Drucker|imprimante 3D|B1|b|Der 3D-Drucker druckt über Nacht die Halterungen für die neue Vorrichtung.|L'imprimante 3D imprime pendant la nuit les supports du nouveau gabarit.
+n|das Lasersintern|frittage laser|C2|a|Beim Lasersintern verschmilzt ein Laser das Metallpulver Schicht für Schicht.|En frittage laser, un laser fusionne la poudre métallique couche par couche.
+n|die Stützstruktur|structure de support|C1|a|Nach dem Druck muss die Stützstruktur vorsichtig vom Bauteil entfernt werden.|Après l'impression, la structure de support doit être retirée avec précaution de la pièce.
+n|das Laserschneiden|découpe laser|B2|p|Beim Laserschneiden entsteht eine sehr schmale und saubere Schnittfuge.|La découpe laser produit une saignée très étroite et propre.
+n|das Wasserstrahlschneiden|découpe au jet d'eau|B2|p|Für Verbundwerkstoffe ist das Wasserstrahlschneiden besser geeignet als der Laser.|Pour les matériaux composites, la découpe au jet d'eau convient mieux que le laser.
+n|das Brennschneiden|oxycoupage|C1|a|Dicke Stahlplatten werden in der Werkstatt per Brennschneiden zugeschnitten.|À l'atelier, les plaques d'acier épaisses sont découpées par oxycoupage.
+n|die Säge|scie|A2|b|Die Säge hängt an der Wand über der Werkbank.|La scie est accrochée au mur au-dessus de l'établi.
+v|sägen|scier|B1|b|Die Rohre werden auf der Kreissäge genau auf Länge gesägt.|Les tubes sont sciés exactement à longueur sur la scie circulaire.
+n|die Bandsäge|scie à ruban|B2|b|Mit der Bandsäge lassen sich auch dicke Rundstäbe schnell trennen.|Avec la scie à ruban, on peut aussi couper rapidement des barres rondes épaisses.
+n|die Feile|lime|B1|b|Mit einer feinen Feile werden die Kanten des Passstücks bearbeitet.|Les arêtes de la pièce d'ajustage sont travaillées à la lime fine.
+v|feilen|limer|B1|b|Im ersten Lehrjahr müssen die Azubis wochenlang einen Würfel feilen.|En première année, les apprentis doivent limer un cube pendant des semaines.
+v|entgraten|ébavurer|C1|p|Alle Bohrungen müssen sorgfältig entgratet werden, bevor die Teile in die Montage gehen.|Tous les perçages doivent être soigneusement ébavurés avant que les pièces partent au montage.
+n|der Grat|bavure|B2|p|An der Schnittkante hat sich ein scharfer Grat gebildet.|Une bavure tranchante s'est formée sur l'arête de coupe.
+n|das Gewindeschneiden|filetage;taraudage|C1|p|Beim Gewindeschneiden von Hand braucht man Geduld und reichlich Schneidöl.|Pour le taraudage à la main, il faut de la patience et beaucoup d'huile de coupe.
+n|der Gewindebohrer|taraud|C1|p|Der Gewindebohrer ist im Sackloch abgebrochen und lässt sich kaum entfernen.|Le taraud s'est cassé dans le trou borgne et se retire difficilement.
+n|das Honen|honage;pierrage|C2|a|Durch Honen erhalten die Zylinderlaufbahnen ihr typisches Kreuzschliffmuster.|Par honage, les chemises de cylindre obtiennent leur motif croisé typique.
+n|das Läppen|rodage|C2|a|Dichtflächen von Ventilen werden durch Läppen besonders eben gemacht.|Les surfaces d'étanchéité des soupapes sont rendues particulièrement planes par rodage.
+n|der Span|copeau|B2|p|Lange Späne wickeln sich um das Werkzeug und können die Oberfläche beschädigen.|Les longs copeaux s'enroulent autour de l'outil et peuvent endommager la surface.
+n|die Zerspanung|usinage par enlèvement de copeaux|C1|p|In der Zerspanung arbeiten bei uns vierzig Fachkräfte an zwanzig Maschinen.|Chez nous, quarante professionnels travaillent sur vingt machines dans l'usinage.
+v|zerspanen|usiner (par enlèvement de copeaux)|C1|p|Titan lässt sich nur mit speziellen Werkzeugen wirtschaftlich zerspanen.|Le titane ne peut être usiné de façon rentable qu'avec des outils spéciaux.
+a|spanend|par enlèvement de copeaux|C1|a|Die spanende Bearbeitung macht etwa die Hälfte der Fertigungskosten aus.|L'usinage par enlèvement de copeaux représente environ la moitié des coûts de fabrication.
+n|die Schnittgeschwindigkeit|vitesse de coupe|B2|p|Bei zu hoher Schnittgeschwindigkeit verschleißt die Schneide sehr schnell.|Avec une vitesse de coupe trop élevée, l'arête de coupe s'use très vite.
+n|der Vorschub|avance|B2|p|Für die Schlichtbearbeitung wird der Vorschub deutlich reduziert.|Pour la finition, l'avance est nettement réduite.
+n|die Schnitttiefe|profondeur de coupe|B2|p|Beim Schruppen arbeiten wir mit einer Schnitttiefe von drei Millimetern.|En ébauche, nous travaillons avec une profondeur de coupe de trois millimètres.
+n|der Kühlschmierstoff|liquide de coupe;lubrifiant réfrigérant|B2|p|Der Kühlschmierstoff muss regelmäßig auf Konzentration und Keime geprüft werden.|Le liquide de coupe doit être contrôlé régulièrement pour sa concentration et ses germes.
+n|die Wendeschneidplatte|plaquette amovible|C1|a|Wenn die Ecke abgenutzt ist, wird die Wendeschneidplatte einfach gedreht.|Quand le coin est usé, on tourne simplement la plaquette amovible.
+n|das Werkstück|pièce à usiner;pièce|B1|b|Das Werkstück muss vor dem Messen auf Raumtemperatur abkühlen.|La pièce doit refroidir à température ambiante avant la mesure.
+n|der Rohling|ébauche;brut|B2|p|Die Rohlinge werden vom Lager direkt an die Säge geliefert.|Les bruts sont livrés directement du magasin à la scie.
+n|das Halbzeug|demi-produit|C1|p|Bleche, Rohre und Stangen bestellen wir als Halbzeug beim Stahlhändler.|Nous commandons les tôles, tubes et barres comme demi-produits chez le négociant en acier.
+n|die CNC-Maschine|machine CNC;machine à commande numérique|B1|b|Die neue CNC-Maschine fertigt das Teil in einer einzigen Aufspannung.|La nouvelle machine CNC fabrique la pièce en un seul serrage.
+n|das Bearbeitungszentrum|centre d'usinage|B2|p|Das Bearbeitungszentrum wechselt seine Werkzeuge automatisch aus einem Magazin.|Le centre d'usinage change ses outils automatiquement depuis un magasin.
+n|das Spannfutter|mandrin|B2|p|Der Schlüssel darf niemals im Spannfutter stecken bleiben.|La clé ne doit jamais rester dans le mandrin.
+v|einspannen|serrer;brider|B2|p|Dünnwandige Rohre dürfen nur vorsichtig eingespannt werden, sonst verformen sie sich.|Les tubes à paroi mince doivent être serrés avec précaution, sinon ils se déforment.
+n|die Vorrichtung|dispositif;gabarit;montage d'usinage|B2|p|Für die Serie hat die Werkzeugbauabteilung eine eigene Vorrichtung konstruiert.|Pour la série, l'outillage a conçu un montage d'usinage spécifique.
+n|der Zerspanungsmechaniker|mécanicien d'usinage;usineur|B2|p|Als Zerspanungsmechaniker programmiert sie auch die Fräsmaschinen selbst.|En tant que mécanicienne d'usinage, elle programme aussi elle-même les fraiseuses.
+n|der Industriemechaniker|mécanicien industriel|B2|b|Der Industriemechaniker baut das defekte Getriebe aus und prüft die Lager.|Le mécanicien industriel démonte la boîte de vitesses défectueuse et contrôle les roulements.
+v|härten|tremper;durcir|B2|p|Die Zahnräder werden nach dem Fräsen im Ofen gehärtet.|Les engrenages sont trempés au four après le fraisage.
+n|das Anlassen|revenu|C1|a|Durch Anlassen wird die Sprödigkeit des gehärteten Stahls verringert.|Le revenu réduit la fragilité de l'acier trempé.
+n|das Glühen|recuit|C1|a|Durch Glühen werden die Spannungen im geschweißten Rahmen abgebaut.|Le recuit élimine les contraintes dans le cadre soudé.
+n|die Wärmebehandlung|traitement thermique|B2|p|Die Wärmebehandlung vergeben wir an einen Lohnhärter in der Region.|Nous sous-traitons le traitement thermique à un trempeur de la région.
+v|lackieren|peindre;laquer|B1|b|Die Gehäuse werden nach dem Entfetten in der Kabine lackiert.|Les boîtiers sont peints en cabine après le dégraissage.
+v|beschichten|revêtir|B2|p|Die Bohrer sind mit Titannitrid beschichtet und halten dadurch länger.|Les forets sont revêtus de nitrure de titane et durent donc plus longtemps.
+v|verzinken|galvaniser;zinguer|C1|p|Alle Stahlteile für den Außenbereich werden feuerverzinkt, damit sie nicht rosten.|Toutes les pièces en acier pour l'extérieur sont galvanisées à chaud pour ne pas rouiller.
+n|das Sandstrahlen|sablage|B2|p|Vor dem Lackieren wird der Rost durch Sandstrahlen vollständig entfernt.|Avant la peinture, la rouille est entièrement éliminée par sablage.
+v|polieren|polir|B1|b|Die Formen für die Kunststoffteile werden von Hand auf Hochglanz poliert.|Les moules des pièces plastiques sont polis à la main jusqu'au poli miroir.
+v|zuschneiden|découper;couper à dimension|B2|b|Die Bleche muss man morgens zuschneiden, damit sie nachmittags gekantet werden können.|Il faut découper les tôles le matin pour qu'elles puissent être pliées l'après-midi.
+v|anfasen|chanfreiner|C1|p|Die Kanten der Welle sollen mit 45 Grad angefast werden.|Les arêtes de l'arbre doivent être chanfreinées à 45 degrés.
+a|schweißbar|soudable|B2|p|Nicht jeder Stahl ist gut schweißbar, das hängt vom Kohlenstoffgehalt ab.|Tous les aciers ne sont pas facilement soudables, cela dépend de la teneur en carbone.
+a|verzogen|déformé;voilé|B2|p|Nach dem Schweißen war der Rahmen leicht verzogen und musste gerichtet werden.|Après le soudage, le cadre était légèrement déformé et a dû être redressé.
+n|das Fließband|chaîne de montage|B1|b|Am Fließband hat jeder Arbeiter genau eine Minute für seinen Handgriff.|Sur la chaîne de montage, chaque ouvrier a exactement une minute pour son geste.
+n|die Baugruppe|sous-ensemble|B2|p|Die vormontierte Baugruppe wird in der Endmontage ins Gehäuse eingesetzt.|Le sous-ensemble prémonté est inséré dans le boîtier au montage final.
+n|das Einzelteil|pièce détachée;pièce individuelle|B1|b|Die Maschine besteht aus über dreitausend Einzelteilen.|La machine se compose de plus de trois mille pièces.
+v|zusammenbauen|assembler|A2|b|Nach der Reinigung wird die Pumpe wieder zusammengebaut.|Après le nettoyage, la pompe est réassemblée.
+v|demontieren|démonter|B2|b|Für die Reparatur muss das komplette Getriebe demontiert werden.|Pour la réparation, toute la boîte de vitesses doit être démontée.
+n|die Montageanleitung|notice de montage|B1|b|Laut Montageanleitung werden die Schrauben über Kreuz angezogen.|Selon la notice de montage, les vis sont serrées en croix.
+v|verschrauben|visser;assembler par vis|B2|p|Die Deckplatte wird mit acht Schrauben auf dem Rahmen verschraubt.|La plaque de recouvrement est vissée sur le cadre avec huit vis.
+v|nieten|riveter|B2|p|Im Flugzeugbau werden viele Bleche noch immer genietet statt geschweißt.|Dans la construction aéronautique, beaucoup de tôles sont encore rivetées plutôt que soudées.
+v|verkleben|coller|B2|p|Die Glasscheibe wird mit einem Zweikomponentenkleber im Rahmen verklebt.|La vitre est collée dans le cadre avec une colle bicomposant.
+n|der Drehmomentschlüssel|clé dynamométrique|B2|p|Die Radmuttern werden mit dem Drehmomentschlüssel auf 120 Newtonmeter angezogen.|Les écrous de roue sont serrés à 120 newtons-mètres avec la clé dynamométrique.
+n|der Schraubenschlüssel|clé de serrage;clé plate|A2|b|Gib mir mal bitte den Schraubenschlüssel in Größe dreizehn.|Passe-moi la clé de treize, s'il te plaît.
+n|der Schraubendreher|tournevis|A2|b|Für diese Schrauben brauchst du einen Schraubendreher mit Kreuzschlitz.|Pour ces vis, il te faut un tournevis cruciforme.
+n|der Akkuschrauber|visseuse sans fil|B1|b|Der Akku vom Akkuschrauber ist leer, kannst du ihn bitte aufladen?|La batterie de la visseuse sans fil est vide, tu peux la recharger s'il te plaît ?
+n|die Druckluft|air comprimé|B2|b|Die Schrauber in der Montage werden mit Druckluft betrieben.|Les visseuses du montage fonctionnent à l'air comprimé.
+n|die Werkbank|établi|B1|b|Nach Schichtende muss die Werkbank aufgeräumt und sauber sein.|À la fin du poste, l'établi doit être rangé et propre.
+v|festziehen|serrer|B1|b|Man sollte die Schrauben nicht zu stark festziehen, sonst reißt das Gewinde aus.|Les vis ne doivent pas être trop serrées, sinon le filetage s'arrache.
+v|ausrichten|aligner|B2|p|Motor und Pumpe müssen mit dem Laser genau zueinander ausgerichtet werden.|Le moteur et la pompe doivent être alignés précisément l'un par rapport à l'autre au laser.
+n|die Endmontage|montage final|B2|p|In der Endmontage werden Motor, Elektrik und Verkleidung zusammengeführt.|Au montage final, moteur, électricité et habillage sont réunis.
+n|die Vormontage|prémontage|C1|p|Die Vormontage der Türen findet an einem separaten Arbeitsplatz statt.|Le prémontage des portes a lieu sur un poste de travail séparé.
+n|das Fügen|assemblage|C1|a|Schweißen, Kleben und Schrauben gehören alle zum Fügen.|Le soudage, le collage et le vissage relèvent tous de l'assemblage.
+v|einpressen|emmancher à la presse|C1|p|Die Lagerbuchse wird mit einer hydraulischen Presse in das Gehäuse eingepresst.|La bague de palier est emmanchée dans le carter à l'aide d'une presse hydraulique.
+n|die Messschraube|micromètre|B2|p|Für Passungen reicht der Messschieber nicht, dafür nimmt man die Messschraube.|Pour les ajustements, le pied à coulisse ne suffit pas, on prend alors le micromètre.
+n|die Messuhr|comparateur|B2|p|Mit der Messuhr prüfen wir den Rundlauf der Welle nach der Montage.|Avec le comparateur, nous contrôlons le faux-rond de l'arbre après le montage.
+n|die Fühlerlehre|jauge d'épaisseur|B2|p|Das Ventilspiel wird mit einer Fühlerlehre eingestellt.|Le jeu aux soupapes est réglé avec une jauge d'épaisseur.
+n|die Gewindelehre|jauge de filetage|C1|p|Mit der Gewindelehre stellt der Kollege fest, dass es ein Feingewinde ist.|Avec la jauge de filetage, le collègue constate qu'il s'agit d'un filetage fin.
+n|der Grenzlehrdorn|tampon lisse entre/n'entre pas|C2|a|Die Gutseite des Grenzlehrdorns muss leicht in die Bohrung gleiten.|Le côté entre du tampon lisse doit glisser facilement dans l'alésage.
+n|die Rachenlehre|calibre à mâchoires|C2|a|Am Band prüft der Werker jeden Bolzen schnell mit der Rachenlehre.|Sur la ligne, l'opérateur contrôle rapidement chaque axe avec le calibre à mâchoires.
+v|vermessen|mesurer (avec précision)|B2|p|Der Prototyp wird im Messraum vollständig vermessen.|Le prototype est entièrement mesuré dans la salle de métrologie.
+n|der Messraum|salle de métrologie|B2|p|Im Messraum herrscht konstant eine Temperatur von zwanzig Grad.|Dans la salle de métrologie, la température est constamment de vingt degrés.
+n|die Koordinatenmessmaschine|machine à mesurer tridimensionnelle|C1|a|Die Koordinatenmessmaschine tastet das Gehäuse an über zweihundert Punkten ab.|La machine à mesurer tridimensionnelle palpe le boîtier en plus de deux cents points.
+n|das Prüfmittel|moyen de contrôle|B2|p|Jedes Prüfmittel trägt einen Aufkleber mit dem nächsten Kalibriertermin.|Chaque moyen de contrôle porte une étiquette avec la prochaine date d'étalonnage.
+n|die Prüfmittelüberwachung|gestion des moyens de contrôle|C2|a|Bei der Prüfmittelüberwachung fiel auf, dass zwei Lehren abgelaufen waren.|Lors de la gestion des moyens de contrôle, on a remarqué que deux calibres étaient périmés.
+n|der Prüfplan|plan de contrôle|B2|p|Der Prüfplan legt fest, welche Maße an jedem zehnten Teil gemessen werden.|Le plan de contrôle définit quelles cotes sont mesurées sur une pièce sur dix.
+n|die Stichprobe|échantillon|B2|p|Aus jeder Lieferung wird eine Stichprobe von zwanzig Teilen geprüft.|Dans chaque livraison, un échantillon de vingt pièces est contrôlé.
+n|die Erstmusterprüfung|contrôle du premier article|C1|a|Erst nach bestandener Erstmusterprüfung darf die Serie anlaufen.|La série ne peut démarrer qu'après un contrôle du premier article réussi.
+n|die Wareneingangsprüfung|contrôle de réception|C1|p|Bei der Wareneingangsprüfung wurden verbogene Bleche entdeckt.|Lors du contrôle de réception, on a découvert des tôles pliées.
+n|die Endprüfung|contrôle final|B2|p|Bei der Endprüfung läuft jede Pumpe zehn Minuten unter Last.|Lors du contrôle final, chaque pompe tourne dix minutes en charge.

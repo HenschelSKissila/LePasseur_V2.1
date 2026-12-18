@@ -1,0 +1,289 @@
+B2	das Silizium	silicium
+B2	der Kondensator	condensateur
+B2	der Transistor	transistor
+B2	die Diode	diode
+B2	der Halbleiter	semi-conducteur
+B2	das digitale Messgerät	appareil de mesure numérique
+B2	das Oszilloskop	oscilloscope
+B2	die Lissajous-Figur	figure de Lissajous
+B2	die Solarzelle	cellule solaire
+B2	die Dotierung	dopage
+B2	der Ladungsträger	porteur de charge
+B2	das Embedded System	système embarqué
+B2	der Taktgeber	horloge
+B2	digital	numérique
+B2	elektronisch	électronique
+B1	der Festwiderstand	résistance fixe
+B1	der Vorwiderstand	résistance série
+B1	das Potentiometer	potentiomètre
+B1	der Fotowiderstand	photorésistance
+B1	der Farbcode	code couleur
+B2	die Verlustleistung	puissance dissipée
+B1	der Elektrolytkondensator	condensateur électrolytique
+B1	der Keramikkondensator	condensateur céramique
+B2	der Folienkondensator	condensateur à film
+C1	der Entkopplungskondensator	condensateur de découplage
+B2	der Glättungskondensator	condensateur de lissage
+B2	die Drossel	self
+B2	der Ferritkern	noyau de ferrite
+B2	der Schwingkreis	circuit oscillant
+B2	die Resonanzfrequenz	fréquence de résonance
+C1	der Blindwiderstand	réactance
+B2	die Zeitkonstante	constante de temps
+B2	das RC-Glied	circuit RC
+B1	das Bauelement	composant (électronique)
+B1	das Datenblatt	fiche technique
+A2	die Leuchtdiode	diode électroluminescente
+B1	die Z-Diode	diode Zener
+B2	die Schottky-Diode	diode Schottky
+B1	die Fotodiode	photodiode
+B2	die Freilaufdiode	diode de roue libre
+B2	der Brückengleichrichter	pont redresseur
+B2	die Durchlassspannung	tension directe
+B2	die Sperrspannung	tension inverse
+B2	die Durchlassrichtung	sens passant
+C1	die Sperrschicht	zone de charge d'espace
+B2	der Bipolartransistor	transistor bipolaire
+B2	der Feldeffekttransistor	transistor à effet de champ
+B2	der MOSFET	MOSFET
+B2	der Kollektor	collecteur
+B2	der Emitter	émetteur
+C1	die Emitterschaltung	montage émetteur commun
+B2	der Thyristor	thyristor
+B2	der Triac	triac
+B2	die Stromverstärkung	gain en courant
+B2	der Arbeitspunkt	point de fonctionnement
+B1	der Kühlkörper	dissipateur thermique
+B1	die Wärmeleitpaste	pâte thermique
+C2	die Sperrschichttemperatur	température de jonction
+B2	der Leckstrom	courant de fuite
+C1	die Durchbruchspannung	tension de claquage
+B2	der Optokoppler	optocoupleur
+B2	die integrierte Schaltung	circuit intégré
+B1	der Spannungsregler	régulateur de tension
+B2	der Linearregler	régulateur linéaire
+B2	der Operationsverstärker	amplificateur opérationnel
+A2	der Verstärker	amplificateur
+B2	der Verstärkungsfaktor	facteur d'amplification
+B2	die Rückkopplung	rétroaction
+B2	die Gegenkopplung	contre-réaction
+C1	die Mitkopplung	réaction positive
+C1	der Impedanzwandler	adaptateur d'impédance
+B2	der Komparator	comparateur
+B2	der Eingangswiderstand	résistance d'entrée
+B2	der Ausgangswiderstand	résistance de sortie
+C1	die Offsetspannung	tension de décalage
+B2	der Differenzverstärker	amplificateur différentiel
+B2	die Übersteuerung	saturation
+B2	die Endstufe	étage de sortie
+B1	die Versorgungsspannung	tension d'alimentation
+B1	die Betriebsspannung	tension de service
+B2	das Schaltnetzteil	alimentation à découpage
+B2	der Gleichspannungswandler	convertisseur continu-continu
+C1	der Abwärtswandler	convertisseur abaisseur
+C1	der Aufwärtswandler	convertisseur élévateur
+B2	die Pulsweitenmodulation	modulation de largeur d'impulsion
+B2	das Tastverhältnis	rapport cyclique
+B2	die Schaltfrequenz	fréquence de découpage
+C1	die Restwelligkeit	ondulation résiduelle
+B1	die Strombegrenzung	limitation de courant
+B2	die Leiterplatte	circuit imprimé
+B1	die Platine	carte électronique
+B2	die Leiterbahn	piste (conductrice)
+B2	die Lötstelle	soudure
+B1	das Lötzinn	étain à souder
+B2	die Entlötlitze	tresse à dessouder
+B1	die Entlötpumpe	pompe à dessouder
+B2	das Flussmittel	flux (de brasage)
+B1	die Lötstation	station de soudage
+B2	die Lötpaste	pâte à braser
+B2	die Lötbrücke	pont de soudure
+B2	das Lötauge	pastille (de soudure)
+B2	die Durchkontaktierung	via
+B2	die Bestückung	implantation des composants
+C1	das Wellenlöten	brasage à la vague
+C2	der Lötstopplack	vernis épargne
+B2	die Massefläche	plan de masse
+B2	der Steckverbinder	connecteur
+B2	die Stiftleiste	barrette à broches
+B1	die Lochrasterplatine	plaque à trous
+B1	das Steckbrett	plaque d'essai
+B1	der Schrumpfschlauch	gaine thermorétractable
+B2	die Litze	fil multibrin
+B2	die elektrostatische Entladung	décharge électrostatique
+C1	der Bestückungsautomat	machine de placement de composants
+B1	einlöten	souder (en place)
+B1	auslöten	dessouder
+B2	verzinnen	étamer
+B2	bestücken	équiper
+B2	ätzen	graver (chimiquement)
+C1	dotieren	doper
+B2	übersteuern	saturer
+B2	invertieren	inverser
+B2	durchschalten	devenir passant
+B1	ansteuern	piloter
+B2	koppeln	coupler
+C1	entkoppeln	découpler
+C1	abgreifen	prélever (une tension)
+B2	dimensionieren	dimensionner
+B2	hochohmig	à haute impédance
+B2	niederohmig	à faible impédance
+B2	rauscharm	à faible bruit
+C1	invertierend	inverseur
+B1	bleifrei	sans plomb
+B1	antistatisch	antistatique
+C1	galvanisch	galvanique
+B1	temperaturabhängig	dépendant de la température
+B1	lichtempfindlich	photosensible
+B1	steckbar	enfichable
+C1	verlustbehaftet	avec pertes
+C1	nichtlinear	non linéaire
+B2	der Mikroprozessor	microprocesseur
+B2	das eingebettete System	système embarqué
+B2	der Digital-Analog-Wandler	convertisseur numérique-analogique
+B2	die serielle Schnittstelle	interface série
+B2	der Schwingquarz	quartz (oscillateur)
+B2	der Quarzoszillator	oscillateur à quartz
+B2	das Taktsignal	signal d'horloge
+B1	der Stromsparmodus	mode économie d'énergie
+B2	der Ruhestrom	courant de repos
+B1	die Echtzeituhr	horloge temps réel
+B2	der Logikpegel	niveau logique
+C1	der Pegelwandler	convertisseur de niveau
+B2	das Logikgatter	porte logique
+B2	die Wahrheitstabelle	table de vérité
+B2	das Flipflop	bascule
+B2	das Schieberegister	registre à décalage
+B2	der Multiplexer	multiplexeur
+B2	die Digitaltechnik	électronique numérique
+C1	die Schaltalgebra	algèbre de Boole
+C1	die Flanke	front (d'un signal)
+C1	der Halbaddierer	demi-additionneur
+C1	die Signallaufzeit	temps de propagation (du signal)
+B1	der Tiefpass	filtre passe-bas
+B1	der Hochpass	filtre passe-haut
+B2	der Bandpass	filtre passe-bande
+C1	die Bandsperre	filtre coupe-bande
+B2	die Grenzfrequenz	fréquence de coupure
+C1	der Frequenzgang	réponse en fréquence
+B2	die Abtastung	échantillonnage
+C2	das Abtasttheorem	théorème d'échantillonnage
+C2	der Alias-Effekt	repliement de spectre
+B2	das Signal-Rausch-Verhältnis	rapport signal sur bruit
+B1	das Störsignal	signal parasite
+B2	das Nutzsignal	signal utile
+B2	die Verzerrung	distorsion
+C1	die Fourier-Transformation	transformée de Fourier
+B2	die Periodendauer	période
+C1	die Quantisierung	quantification
+C2	der Quantisierungsfehler	erreur de quantification
+B2	die Modulation	modulation
+B1	das Rechtecksignal	signal carré
+B1	das Sinussignal	signal sinusoïdal
+B1	das Dreiecksignal	signal triangulaire
+B1	die Spannungsspitze	pic de tension
+C1	das Übersprechen	diaphonie
+B2	der Oszillator	oscillateur
+C1	die Kippstufe	multivibrateur
+C1	der Frequenzteiler	diviseur de fréquence
+C1	der Jitter	gigue
+C1	die Schwingbedingung	condition d'oscillation
+B2	der Tastkopf	sonde (d'oscilloscope)
+B2	die Zeitbasis	base de temps
+B2	der Beschleunigungssensor	accéléromètre
+B2	der Hall-Sensor	capteur à effet Hall
+C1	der Logikanalysator	analyseur logique
+C1	der Spektrumanalysator	analyseur de spectre
+B1	das Labornetzteil	alimentation de laboratoire
+B1	die Durchgangsprüfung	test de continuité
+C1	der Messwiderstand	résistance de mesure
+C1	die Störaussendung	émission de perturbations
+C1	die Störfestigkeit	immunité aux perturbations
+B2	die Masseschleife	boucle de masse
+C1	die Entstörung	antiparasitage
+B2	der Störimpuls	impulsion parasite
+B2	die Störquelle	source de perturbations
+C1	die Abstrahlung	rayonnement
+B2	die EMV-Prüfung	essai CEM
+C1	die Funkstörung	perturbation radioélectrique
+C1	die Kriechstrecke	ligne de fuite
+C1	die Luftstrecke	distance d'isolement dans l'air
+C1	prellen	rebondir (contact)
+C1	abgleichen	ajuster
+B2	triggern	déclencher
+B2	durchmessen	contrôler la continuité
+C1	entstören	antiparasiter
+C1	modulieren	moduler
+C1	demodulieren	démoduler
+B1	auslesen	lire (des données)
+B2	übertakten	surcadencer
+C1	puffern	tamponner
+B1	digitalisieren	numériser
+C1	einkoppeln	injecter (par couplage)
+B2	verzerren	déformer
+C1	anschwingen	entrer en oscillation
+C2	bistabil	bistable
+B2	sinusförmig	sinusoïdal
+B2	frequenzabhängig	dépendant de la fréquence
+B2	hochfrequent	à haute fréquence
+B2	niederfrequent	à basse fréquence
+C1	störfest	résistant aux perturbations
+B1	geschirmt	blindé
+B1	verdrillt	torsadé
+C1	messtechnisch	métrologique
+C2	hochintegriert	à haute intégration
+B2	elektromagnetisch	électromagnétique
+B2	synchron	synchrone
+B2	asynchron	asynchrone
+A2	das Ladekabel	câble de charge
+A2	das Mikrofon	microphone
+A2	der Ein-Aus-Schalter	interrupteur marche-arrêt
+A2	die Kontrollleuchte	voyant lumineux
+B1	die Knopfzelle	pile bouton
+B1	der Summer	buzzer
+B1	der Lötdraht	fil à souder
+B1	die Lötspitze	panne (de fer à souder)
+B1	die Heißluftstation	station à air chaud
+B1	der Prüfpunkt	point de test
+B2	der Schaltungsentwurf	conception de circuit
+B2	die Schaltungssimulation	simulation de circuit
+B1	die Siebensegmentanzeige	afficheur sept segments
+B2	der Schaltregler	régulateur à découpage
+B2	der Leistungstransistor	transistor de puissance
+B2	der Basisstrom	courant de base
+C1	der Motortreiber	circuit de commande de moteur
+C2	die Kapazitätsdiode	diode varicap
+C1	der Spannungsfolger	suiveur de tension
+C1	der Integrator	intégrateur
+C1	der Volladdierer	additionneur complet
+B1	der Vorverstärker	préamplificateur
+B1	der Leistungsverstärker	amplificateur de puissance
+C2	die Gegentaktendstufe	étage de sortie push-pull
+B2	die Spannungsverstärkung	gain en tension
+B2	der Binärzähler	compteur binaire
+B2	der Speicherbaustein	circuit mémoire
+B2	die Elektronenröhre	tube électronique
+B2	die Trägerfrequenz	fréquence porteuse
+B2	der Spitzenwert	valeur de crête
+C1	der Spitze-Spitze-Wert	valeur crête à crête
+B2	der Gleichanteil	composante continue
+C2	das Abtast-Halte-Glied	échantillonneur-bloqueur
+B2	der Abtastwert	échantillon
+C1	die Messbrücke	pont de mesure
+B2	der Messverstärker	amplificateur de mesure
+B1	der Feuchtesensor	capteur d'humidité
+B1	der Gassensor	capteur de gaz
+C1	das Piezoelement	élément piézoélectrique
+C1	die Brummspannung	tension de ronflement
+C1	die Störspannung	tension perturbatrice
+C1	die Ferritperle	perle de ferrite
+A2	blinken	clignoter
+B1	nachlöten	ressouder
+C1	zünden	amorcer
+C2	quantisieren	quantifier
+C1	differenziell	différentiel
+B1	doppelseitig	double face
+C1	spannungsfest	résistant à la tension
+C1	spannungsgesteuert	commandé en tension
+B2	breitbandig	à large bande
+B2	elektrostatisch	électrostatique

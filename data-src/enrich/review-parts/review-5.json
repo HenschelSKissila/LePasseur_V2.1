@@ -1,0 +1,931 @@
+{
+ "pflege|sturzgefährdet": {
+  "decision": "ok"
+ },
+ "technik|die Elektrosicherheit": {
+  "decision": "ok"
+ },
+ "technik|der LED-Treiber": {
+  "decision": "ok"
+ },
+ "technik|die Sperrrichtung": {
+  "decision": "ok"
+ },
+ "technik|der Programmieradapter": {
+  "decision": "ok"
+ },
+ "technik|der Helligkeitssensor": {
+  "decision": "ok"
+ },
+ "technik|die Gewindesteigung": {
+  "decision": "ok"
+ },
+ "technik|ausknicken": {
+  "decision": "ok"
+ },
+ "technik|die Hubkraft": {
+  "decision": "ok"
+ },
+ "technik|nachspannen": {
+  "decision": "ok"
+ },
+ "technik|die Subnetzmaske": {
+  "decision": "ok"
+ },
+ "technik|der Schleppfehler": {
+  "decision": "ok"
+ },
+ "technik|die Bremsrampe": {
+  "decision": "ok"
+ },
+ "technik|der Knickarmroboter": {
+  "decision": "ok"
+ },
+ "technik|der Telegrammverkehr": {
+  "decision": "ok"
+ },
+ "technik|der Diagnosepuffer": {
+  "decision": "ok"
+ },
+ "technik|die Quetschstelle": {
+  "decision": "ok"
+ },
+ "technik|der Hallenkran": {
+  "decision": "ok"
+ },
+ "technik|das Netzkabel": {
+  "decision": "ok"
+ },
+ "technik|das Telefonkabel": {
+  "decision": "ok"
+ },
+ "technik|die Lampenfassung": {
+  "decision": "ok"
+ },
+ "technik|die Elektrik": {
+  "decision": "ok"
+ },
+ "technik|das Starkstromkabel": {
+  "decision": "ok"
+ },
+ "technik|das Datenkabel": {
+  "decision": "ok"
+ },
+ "technik|der Kabelsalat": {
+  "decision": "ok"
+ },
+ "technik|der Kupferdraht": {
+  "decision": "ok"
+ },
+ "technik|die Schutzausrüstung": {
+  "decision": "ok"
+ },
+ "technik|der Verteilerkasten": {
+  "decision": "ok"
+ },
+ "technik|der Drehschalter": {
+  "decision": "ok"
+ },
+ "technik|der Kippschalter": {
+  "decision": "ok"
+ },
+ "technik|der Zeitschalter": {
+  "decision": "ok"
+ },
+ "technik|das Elektrohandwerk": {
+  "decision": "ok"
+ },
+ "technik|der Elektroplaner": {
+  "decision": "ok"
+ },
+ "technik|die Zuleitung": {
+  "decision": "ok"
+ },
+ "technik|die Anschlussleitung": {
+  "decision": "ok"
+ },
+ "technik|der Zwischenstecker": {
+  "decision": "fix",
+  "fr": "adaptateur de prise;prise intermédiaire",
+  "note": "« prise intermédiaire » peu usuel seul ; terme courant : adaptateur de prise"
+ },
+ "technik|die Klemmschraube": {
+  "decision": "ok"
+ },
+ "technik|der Herdanschluss": {
+  "decision": "ok"
+ },
+ "technik|das Installationsrohr": {
+  "decision": "ok"
+ },
+ "technik|die Kabelisolierung": {
+  "decision": "ok"
+ },
+ "technik|die Kreuzschaltung": {
+  "decision": "ok"
+ },
+ "technik|der Wechselschalter": {
+  "decision": "ok"
+ },
+ "technik|der Serienschalter": {
+  "decision": "ok"
+ },
+ "technik|die Meldeleuchte": {
+  "decision": "ok"
+ },
+ "technik|die Steigleitung": {
+  "decision": "ok"
+ },
+ "technik|der Übersichtsschaltplan": {
+  "decision": "ok"
+ },
+ "technik|der Verdrahtungsplan": {
+  "decision": "ok"
+ },
+ "technik|der Wechsler": {
+  "decision": "ok"
+ },
+ "technik|die Wendeschaltung": {
+  "decision": "ok"
+ },
+ "technik|der Lasttrennschalter": {
+  "decision": "ok"
+ },
+ "technik|das Motorschutzrelais": {
+  "decision": "ok"
+ },
+ "technik|die Phasenfolge": {
+  "decision": "ok"
+ },
+ "technik|das Rechtsdrehfeld": {
+  "decision": "ok"
+ },
+ "technik|stemmen": {
+  "decision": "ok"
+ },
+ "technik|schlitzen": {
+  "decision": "ok"
+ },
+ "technik|herausfliegen": {
+  "decision": "ok"
+ },
+ "technik|eindrehen": {
+  "decision": "ok"
+ },
+ "technik|herausdrehen": {
+  "decision": "ok"
+ },
+ "technik|verpressen": {
+  "decision": "ok"
+ },
+ "technik|durchtrennen": {
+  "decision": "ok"
+ },
+ "technik|ummanteln": {
+  "decision": "ok"
+ },
+ "technik|umstecken": {
+  "decision": "ok"
+ },
+ "technik|elektrisieren": {
+  "decision": "ok"
+ },
+ "technik|projektieren": {
+  "decision": "ok"
+ },
+ "technik|vorschalten": {
+  "decision": "ok"
+ },
+ "technik|parallelschalten": {
+  "decision": "ok"
+ },
+ "technik|kontaktieren": {
+  "decision": "ok"
+ },
+ "technik|rattern": {
+  "decision": "ok"
+ },
+ "technik|schmoren": {
+  "decision": "ok"
+ },
+ "technik|angeschlossen": {
+  "decision": "ok"
+ },
+ "technik|einpolig": {
+  "decision": "ok"
+ },
+ "technik|mehradrig": {
+  "decision": "ok"
+ },
+ "technik|unsachgemäß": {
+  "decision": "ok"
+ },
+ "technik|anschlussfertig": {
+  "decision": "ok"
+ },
+ "technik|verdeckt": {
+  "decision": "ok"
+ },
+ "technik|eingipsen": {
+  "decision": "ok"
+ },
+ "technik|vergipsen": {
+  "decision": "ok"
+ },
+ "technik|aufbohren": {
+  "decision": "ok"
+ },
+ "technik|durchbohren": {
+  "decision": "ok"
+ },
+ "technik|verdübeln": {
+  "decision": "ok"
+ },
+ "technik|beschildern": {
+  "decision": "ok"
+ },
+ "technik|abschaltbar": {
+  "decision": "ok"
+ },
+ "technik|austauschbar": {
+  "decision": "ok"
+ },
+ "technik|gefahrlos": {
+  "decision": "ok"
+ },
+ "technik|abschließbar": {
+  "decision": "ok"
+ },
+ "technik|plombiert": {
+  "decision": "ok"
+ },
+ "technik|die Solaranlage": {
+  "decision": "ok"
+ },
+ "technik|der Turbogenerator": {
+  "decision": "ok"
+ },
+ "technik|die Regelenergie": {
+  "decision": "ok"
+ },
+ "technik|der Kohleausstieg": {
+  "decision": "ok"
+ },
+ "technik|der Strommix": {
+  "decision": "ok"
+ },
+ "technik|der Atomstrom": {
+  "decision": "ok"
+ },
+ "technik|die Biogasanlage": {
+  "decision": "ok"
+ },
+ "technik|der Stromabnehmer": {
+  "decision": "ok"
+ },
+ "technik|die Ladekarte": {
+  "decision": "ok"
+ },
+ "technik|die Ladesäule": {
+  "decision": "fix",
+  "fr": "borne de recharge;borne de recharge publique",
+  "note": "« publique » trop restrictif comme traduction principale"
+ },
+ "technik|der Schnelllader": {
+  "decision": "ok"
+ },
+ "technik|das Schnellladen": {
+  "decision": "ok"
+ },
+ "technik|die Ladebuchse": {
+  "decision": "ok"
+ },
+ "technik|die Ladeinfrastruktur": {
+  "decision": "ok"
+ },
+ "technik|die Ladeleistung": {
+  "decision": "ok"
+ },
+ "technik|das Bordnetz": {
+  "decision": "ok"
+ },
+ "technik|die Hochvoltbatterie": {
+  "decision": "ok"
+ },
+ "technik|die Reichweitenangst": {
+  "decision": "ok"
+ },
+ "technik|der Verbrenner": {
+  "decision": "ok"
+ },
+ "technik|der Elektroantrieb": {
+  "decision": "ok"
+ },
+ "technik|die Antriebsbatterie": {
+  "decision": "ok"
+ },
+ "technik|die Batteriezelle": {
+  "decision": "ok"
+ },
+ "technik|das Batteriemanagementsystem": {
+  "decision": "ok"
+ },
+ "technik|die Selbstentladung": {
+  "decision": "ok"
+ },
+ "technik|der Ladezyklus": {
+  "decision": "ok"
+ },
+ "technik|die Tiefentladung": {
+  "decision": "ok"
+ },
+ "technik|die Ladeschlussspannung": {
+  "decision": "ok"
+ },
+ "technik|der Laderegler": {
+  "decision": "ok"
+ },
+ "technik|die Volllast": {
+  "decision": "ok"
+ },
+ "technik|der Spaltpolmotor": {
+  "decision": "ok"
+ },
+ "technik|der Anlaufkondensator": {
+  "decision": "ok"
+ },
+ "technik|die Polpaarzahl": {
+  "decision": "ok"
+ },
+ "technik|der Windungsschluss": {
+  "decision": "ok"
+ },
+ "technik|die Erregerwicklung": {
+  "decision": "ok"
+ },
+ "technik|reversieren": {
+  "decision": "ok"
+ },
+ "technik|sich erwärmen": {
+  "decision": "ok"
+ },
+ "technik|vergießen": {
+  "decision": "ok"
+ },
+ "technik|verstromen": {
+  "decision": "ok"
+ },
+ "technik|aufstauen": {
+  "decision": "ok"
+ },
+ "technik|verfeuern": {
+  "decision": "ok"
+ },
+ "technik|aufgeladen": {
+  "decision": "ok"
+ },
+ "technik|energieintensiv": {
+  "decision": "ok"
+ },
+ "technik|überhitzt": {
+  "decision": "ok"
+ },
+ "technik|ineffizient": {
+  "decision": "ok"
+ },
+ "technik|schwankend": {
+  "decision": "ok"
+ },
+ "technik|verschalten": {
+  "decision": "ok"
+ },
+ "technik|rückbauen": {
+  "decision": "ok"
+ },
+ "technik|instandhalten": {
+  "decision": "ok"
+ },
+ "technik|pulsieren": {
+  "decision": "ok"
+ },
+ "technik|nachrüstbar": {
+  "decision": "ok"
+ },
+ "technik|hitzeempfindlich": {
+  "decision": "ok"
+ },
+ "technik|mehrphasig": {
+  "decision": "ok"
+ },
+ "technik|aufgeheizt": {
+  "decision": "ok"
+ },
+ "technik|verkalkt": {
+  "decision": "ok"
+ },
+ "technik|die Leuchtstofflampe": {
+  "decision": "ok"
+ },
+ "technik|die Lichterkette": {
+  "decision": "ok"
+ },
+ "technik|die Neonröhre": {
+  "decision": "ok"
+ },
+ "technik|die Außenbeleuchtung": {
+  "decision": "ok"
+ },
+ "technik|der Abstrahlwinkel": {
+  "decision": "ok"
+ },
+ "technik|die Einbauleuchte": {
+  "decision": "ok"
+ },
+ "technik|die Lichtsteuerung": {
+  "decision": "ok"
+ },
+ "technik|das Prüfgerät": {
+  "decision": "ok"
+ },
+ "technik|die Prüfspannung": {
+  "decision": "ok"
+ },
+ "technik|der Berührungsstrom": {
+  "decision": "ok"
+ },
+ "technik|die Prüfplakette": {
+  "decision": "ok"
+ },
+ "technik|die Prüffrist": {
+  "decision": "ok"
+ },
+ "technik|die Auslösezeit": {
+  "decision": "ok"
+ },
+ "technik|die Netzimpedanz": {
+  "decision": "ok"
+ },
+ "technik|die Fehlerstelle": {
+  "decision": "ok"
+ },
+ "technik|der Totalausfall": {
+  "decision": "ok"
+ },
+ "technik|der Abbrand": {
+  "decision": "ok"
+ },
+ "technik|die Brandgefahr": {
+  "decision": "ok"
+ },
+ "technik|die Fehlauslösung": {
+  "decision": "ok"
+ },
+ "technik|der Brandgeruch": {
+  "decision": "ok"
+ },
+ "technik|der Kabelbruch": {
+  "decision": "ok"
+ },
+ "technik|der Isolationsfehler": {
+  "decision": "ok"
+ },
+ "technik|die Energieeffizienzklasse": {
+  "decision": "ok"
+ },
+ "technik|das Lastmanagement": {
+  "decision": "ok"
+ },
+ "technik|der Zweirichtungszähler": {
+  "decision": "ok"
+ },
+ "technik|das Netzentgelt": {
+  "decision": "ok"
+ },
+ "technik|die Jahresabrechnung": {
+  "decision": "ok"
+ },
+ "technik|die Nachtspeicherheizung": {
+  "decision": "ok"
+ },
+ "technik|der Stromfresser": {
+  "decision": "ok"
+ },
+ "technik|die Amortisationszeit": {
+  "decision": "ok"
+ },
+ "technik|das Smart Home": {
+  "decision": "ok"
+ },
+ "technik|die Funksteckdose": {
+  "decision": "ok"
+ },
+ "technik|das Bussystem": {
+  "decision": "ok"
+ },
+ "technik|der Fensterkontakt": {
+  "decision": "ok"
+ },
+ "technik|die Sprachsteuerung": {
+  "decision": "ok"
+ },
+ "technik|der Temperaturfühler": {
+  "decision": "ok"
+ },
+ "technik|abschmelzen": {
+  "decision": "ok"
+ },
+ "technik|durchschlagen": {
+  "decision": "ok"
+ },
+ "technik|überschlagen": {
+  "decision": "ok"
+ },
+ "technik|entflammen": {
+  "decision": "ok"
+ },
+ "technik|sanieren": {
+  "decision": "ok"
+ },
+ "technik|einsparen": {
+  "decision": "ok"
+ },
+ "technik|abrechnen": {
+  "decision": "ok"
+ },
+ "technik|steuern": {
+  "decision": "ok"
+ },
+ "technik|grell": {
+  "decision": "ok"
+ },
+ "technik|lichtstark": {
+  "decision": "ok"
+ },
+ "technik|flimmerfrei": {
+  "decision": "ok"
+ },
+ "technik|unterbrochen": {
+  "decision": "ok"
+ },
+ "technik|durchgebrannt": {
+  "decision": "ok"
+ },
+ "technik|verrußt": {
+  "decision": "ok"
+ },
+ "technik|rissig": {
+  "decision": "ok"
+ },
+ "technik|selektiv": {
+  "decision": "ok"
+ },
+ "technik|flink": {
+  "decision": "reject",
+  "note": "traduction de phrase : « fusible fin » est un calque de Feinsicherung, le français dit « fusible miniature »"
+ },
+ "technik|betriebssicher": {
+  "decision": "ok"
+ },
+ "technik|smart": {
+  "decision": "ok"
+ },
+ "technik|ausbrennen": {
+  "decision": "ok"
+ },
+ "technik|surren": {
+  "decision": "ok"
+ },
+ "technik|fiepen": {
+  "decision": "ok"
+ },
+ "technik|ausknipsen": {
+  "decision": "ok"
+ },
+ "technik|anknipsen": {
+  "decision": "ok"
+ },
+ "technik|nachleuchten": {
+  "decision": "ok"
+ },
+ "technik|erweiterbar": {
+  "decision": "ok"
+ },
+ "technik|wasserfest": {
+  "decision": "ok"
+ },
+ "technik|gefährdet": {
+  "decision": "ok"
+ },
+ "technik|glühend": {
+  "decision": "ok"
+ },
+ "technik|das Batteriefach": {
+  "decision": "ok"
+ },
+ "technik|die Bildqualität": {
+  "decision": "ok"
+ },
+ "technik|das Funkgerät": {
+  "decision": "ok"
+ },
+ "technik|das Navigationsgerät": {
+  "decision": "ok"
+ },
+ "technik|die Satellitenschüssel": {
+  "decision": "ok"
+ },
+ "technik|die Ladeanzeige": {
+  "decision": "ok"
+ },
+ "technik|das Antennenkabel": {
+  "decision": "ok"
+ },
+ "technik|der Sendemast": {
+  "decision": "ok"
+ },
+ "technik|das Testbild": {
+  "decision": "ok"
+ },
+ "technik|die Bildstörung": {
+  "decision": "ok"
+ },
+ "technik|der Blickwinkel": {
+  "decision": "ok"
+ },
+ "technik|der Lautsprecheranschluss": {
+  "decision": "ok"
+ },
+ "technik|der Klinkenstecker": {
+  "decision": "ok"
+ },
+ "technik|die Funkzelle": {
+  "decision": "ok"
+ },
+ "technik|die Sendeleistung": {
+  "decision": "ok"
+ },
+ "technik|die Mittelwelle": {
+  "decision": "ok"
+ },
+ "technik|die Ultrakurzwelle": {
+  "decision": "ok"
+ },
+ "technik|die Stabantenne": {
+  "decision": "ok"
+ },
+ "technik|die Richtantenne": {
+  "decision": "ok"
+ },
+ "technik|die Sendeantenne": {
+  "decision": "ok"
+ },
+ "technik|der Antennenverstärker": {
+  "decision": "ok"
+ },
+ "technik|der Sendersuchlauf": {
+  "decision": "ok"
+ },
+ "technik|der Funkverkehr": {
+  "decision": "ok"
+ },
+ "technik|die Bilddiagonale": {
+  "decision": "ok"
+ },
+ "technik|der Bildpunkt": {
+  "decision": "ok"
+ },
+ "technik|die Infrarotdiode": {
+  "decision": "ok"
+ },
+ "technik|die Glimmlampe": {
+  "decision": "ok"
+ },
+ "technik|die Tontechnik": {
+  "decision": "ok"
+ },
+ "technik|der Frequenzbereich": {
+  "decision": "ok"
+ },
+ "technik|der Tieftöner": {
+  "decision": "ok"
+ },
+ "technik|die Tonspur": {
+  "decision": "ok"
+ },
+ "technik|der Röhrenverstärker": {
+  "decision": "ok"
+ },
+ "technik|die Klinke": {
+  "decision": "ok"
+ },
+ "technik|der Tonkopf": {
+  "decision": "ok"
+ },
+ "technik|der Wellenwiderstand": {
+  "decision": "ok"
+ },
+ "technik|der Störsender": {
+  "decision": "ok"
+ },
+ "technik|der Modulator": {
+  "decision": "ok"
+ },
+ "technik|der Fototransistor": {
+  "decision": "ok"
+ },
+ "technik|die Frequenzweiche": {
+  "decision": "ok"
+ },
+ "technik|die Schwingspule": {
+  "decision": "ok"
+ },
+ "technik|der Hohlleiter": {
+  "decision": "ok"
+ },
+ "technik|die Lochmaske": {
+  "decision": "ok"
+ },
+ "technik|piepsen": {
+  "decision": "ok"
+ },
+ "technik|scharfstellen": {
+  "decision": "ok"
+ },
+ "technik|aussteuern": {
+  "decision": "ok"
+ },
+ "technik|einpegeln": {
+  "decision": "ok"
+ },
+ "technik|entzerren": {
+  "decision": "ok"
+ },
+ "technik|peilen": {
+  "decision": "ok"
+ },
+ "technik|entspiegeln": {
+  "decision": "ok"
+ },
+ "technik|rückkoppeln": {
+  "decision": "ok"
+ },
+ "technik|blinkend": {
+  "decision": "ok"
+ },
+ "technik|leuchtend": {
+  "decision": "ok"
+ },
+ "technik|schnurlos": {
+  "decision": "ok"
+ },
+ "technik|gedimmt": {
+  "decision": "ok"
+ },
+ "technik|reflektierend": {
+  "decision": "ok"
+ },
+ "technik|übersteuert": {
+  "decision": "ok"
+ },
+ "technik|funkgesteuert": {
+  "decision": "ok"
+ },
+ "technik|polarisiert": {
+  "decision": "ok"
+ },
+ "technik|verzerrungsfrei": {
+  "decision": "ok"
+ },
+ "technik|die Monozelle": {
+  "decision": "ok"
+ },
+ "technik|die Mignonzelle": {
+  "decision": "ok"
+ },
+ "technik|das Steckernetzteil": {
+  "decision": "ok"
+ },
+ "technik|das Netzgerät": {
+  "decision": "ok"
+ },
+ "technik|der Netzschalter": {
+  "decision": "ok"
+ },
+ "technik|die Betriebsanzeige": {
+  "decision": "ok"
+ },
+ "technik|der Lichtsensor": {
+  "decision": "ok"
+ },
+ "technik|das Flachbandkabel": {
+  "decision": "ok"
+ },
+ "technik|der Lötrauch": {
+  "decision": "ok"
+ },
+ "technik|der Anschlussdraht": {
+  "decision": "ok"
+ },
+ "technik|das Schaltsymbol": {
+  "decision": "ok"
+ },
+ "technik|der Abstandssensor": {
+  "decision": "ok"
+ },
+ "technik|der Messfühler": {
+  "decision": "ok"
+ },
+ "technik|die Spannungsversorgung": {
+  "decision": "ok"
+ },
+ "technik|die Unterspannung": {
+  "decision": "ok"
+ },
+ "technik|der Kurzschlussschutz": {
+  "decision": "ok"
+ },
+ "technik|der Ladestrom": {
+  "decision": "ok"
+ },
+ "technik|die Lötseite": {
+  "decision": "ok"
+ },
+ "technik|der Bestückungsplan": {
+  "decision": "ok"
+ },
+ "technik|der Kabelbaum": {
+  "decision": "ok"
+ },
+ "technik|die Lötöse": {
+  "decision": "ok"
+ },
+ "technik|die Bauform": {
+  "decision": "ok"
+ },
+ "technik|die Prüfspitze": {
+  "decision": "ok"
+ },
+ "technik|der Messaufbau": {
+  "decision": "ok"
+ },
+ "technik|der Halbleiterchip": {
+  "decision": "ok"
+ },
+ "technik|der Speicherchip": {
+  "decision": "ok"
+ },
+ "technik|die Isolierschicht": {
+  "decision": "ok"
+ },
+ "technik|der Kontaktfehler": {
+  "decision": "ok"
+ },
+ "technik|der Frequenzzähler": {
+  "decision": "ok"
+ },
+ "technik|der Übertrager": {
+  "decision": "ok"
+ },
+ "technik|der Ringkerntransformator": {
+  "decision": "ok"
+ },
+ "technik|die Konstantstromquelle": {
+  "decision": "ok"
+ },
+ "technik|die Oberflächenmontage": {
+  "decision": "ok"
+ },
+ "technik|der Prüfadapter": {
+  "decision": "ok"
+ },
+ "technik|die Vergussmasse": {
+  "decision": "ok"
+ },
+ "technik|der Schutzlack": {
+  "decision": "ok"
+ },
+ "technik|das Rastermaß": {
+  "decision": "ok"
+ },
+ "technik|die Ausschussquote": {
+  "decision": "ok"
+ },
+ "technik|das Ersatzschaltbild": {
+  "decision": "ok"
+ },
+ "technik|das Kennlinienfeld": {
+  "decision": "ok"
+ },
+ "technik|die Normreihe": {
+  "decision": "ok"
+ },
+ "technik|die Siliziumscheibe": {
+  "decision": "ok"
+ },
+ "technik|die Strukturbreite": {
+  "decision": "ok"
+ },
+ "technik|die Oxidschicht": {
+  "decision": "ok"
+ }
+}

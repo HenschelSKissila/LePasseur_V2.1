@@ -1,0 +1,389 @@
+B2	das Dualsystem	binaire
+B2	die Binärzahl	nombre binaire
+B1	das Bit	bit
+B1	das Byte	octet
+B2	die Informatik	informatique
+B2	die Information	information
+B2	die Daten	données
+B2	die Datei	fichier
+B2	das Dateisystem	système de fichiers
+B2	die Schnittstelle	interface
+B2	das Protokoll	protocole
+B2	der Bus	bus
+B2	die CPU	CPU
+B2	das Rechenwerk	ALU
+B2	das Steuerwerk	unité de commande
+B2	das Speicherwerk	mémoire
+B2	die Peripherie	périphérique
+B2	der Datenspeicher	support de données
+B2	das Schichtenmodell	modèle en couches
+B2	die theoretische Informatik	informatique théorique
+B2	die praktische Informatik	informatique pratique
+B2	die technische Informatik	informatique technique
+B2	die angewandte Informatik	informatique appliquée
+B2	die Rechnerarchitektur	architecture
+B2	die logische Ebene	niveau logique
+B2	die elektrische Ebene	niveau électrique
+B2	die physikalische Ebene	niveau physique
+B2	der Adressbus	bus d'adresses
+B2	der Datenbus	bus de données
+B2	das Betriebssystem	système d'exploitation
+B2	die Anwendung	application
+B2	die Programmiersprache	langage de programmation
+B2	der Algorithmus	algorithme
+B2	die Simulation	simulation
+B2	speichern	stocker
+B2	binär	binaire
+B2	logisch	logique
+B2	seriell	sériel
+B2	verknüpft	lié
+B2	virtuell	virtuel
+B2	wahr	vrai
+B2	zweiwertig	bivalent
+B2	der Quellcode	code source
+B2	die Fehlerbehandlung	gestion des erreurs
+B2	die Versionsverwaltung	gestion de versions
+B2	die Datenbankabfrage	requête de base de données
+B2	die Verzweigung	branchement (conditionnel)
+B2	die Anweisung	instruction
+B2	der Datentyp	type de données
+B2	die Ganzzahl	entier
+B2	die Gleitkommazahl	nombre à virgule flottante
+B2	die Zeichenkette	chaîne de caractères
+C1	der Wahrheitswert	valeur booléenne
+B2	der Parameter	paramètre
+B2	der Rückgabewert	valeur de retour
+B2	der Funktionsaufruf	appel de fonction
+C1	die Oberklasse	superclasse
+C1	die Unterklasse	sous-classe
+B2	die objektorientierte Programmierung	programmation orientée objet
+B2	die Vererbung	héritage
+C1	die Kapselung	encapsulation
+C1	der Konstruktor	constructeur
+B2	der Zeiger	pointeur
+B2	der Compiler	compilateur
+B2	kompilieren	compiler
+C1	der Interpreter	interpréteur
+B2	die Skriptsprache	langage de script
+B2	der Syntaxfehler	erreur de syntaxe
+B2	der Laufzeitfehler	erreur d'exécution
+B1	der Bug	bogue
+B2	der Debugger	débogueur
+B2	debuggen	déboguer
+C1	der Haltepunkt	point d'arrêt
+B2	die Programmbibliothek	bibliothèque logicielle
+B2	das Framework	framework
+B2	die Entwicklungsumgebung	environnement de développement
+C1	auskommentieren	commenter (mettre en commentaire)
+B2	die Einrückung	indentation
+B2	der Operator	opérateur
+B2	die Zuweisung	affectation
+B2	das Array	tableau
+C1	die verkettete Liste	liste chaînée
+C1	der Stapelspeicher	pile
+B2	die Warteschlange	file d'attente
+C1	der Binärbaum	arbre binaire
+C1	die Hashtabelle	table de hachage
+C1	der Hashwert	valeur de hachage
+C1	die Rekursion	récursivité
+C1	rekursiv	récursif
+B2	der Sortieralgorithmus	algorithme de tri
+C1	die binäre Suche	recherche dichotomique
+C2	die Zeitkomplexität	complexité temporelle
+B2	der Pseudocode	pseudo-code
+C1	das Struktogramm	structogramme
+C1	der Programmablaufplan	organigramme de programmation
+B2	die Datenstruktur	structure de données
+C1	die Ausnahmebehandlung	gestion des exceptions
+B2	abfangen	intercepter
+B2	aufrufen	appeler (une fonction)
+B2	deklarieren	déclarer
+B2	initialisieren	initialiser
+B2	implementieren	implémenter
+B2	ausführbar	exécutable
+B2	der Maschinencode	code machine
+C1	die Assemblersprache	langage assembleur
+C1	die Hochsprache	langage de haut niveau
+C1	der Überlauf	dépassement (de capacité)
+C1	das Speicherleck	fuite de mémoire
+C2	die Nebenläufigkeit	concurrence
+C1	der Thread	thread
+C2	die Verklemmung	interblocage
+B2	der Hintergrundprozess	processus d'arrière-plan
+C1	der Betriebssystemkern	noyau du système d'exploitation
+B2	der Treiber	pilote
+B1	der Arbeitsspeicher	mémoire vive
+B1	der Prozessor	processeur
+B2	der Prozessorkern	cœur de processeur
+B2	die Hauptplatine	carte mère
+B1	die Grafikkarte	carte graphique
+B2	die Taktfrequenz	fréquence d'horloge
+B2	der Cache	mémoire cache
+C1	der Befehlssatz	jeu d'instructions
+B2	der Hauptspeicher	mémoire principale
+C1	der Massenspeicher	mémoire de masse
+A2	der USB-Stick	clé USB
+B2	das Peripheriegerät	périphérique
+B2	die Benutzeroberfläche	interface utilisateur
+C1	hexadezimal	hexadécimal
+B1	der Speicherplatz	espace de stockage
+B2	die Speicherkapazität	capacité de stockage
+B1	hochfahren	démarrer (un ordinateur)
+B1	herunterfahren	éteindre (un ordinateur)
+B1	der Neustart	redémarrage
+A2	installieren	installer
+B1	deinstallieren	désinstaller
+B2	das Verzeichnis	répertoire
+B1	die Dateiendung	extension de fichier
+B2	die Berechtigung	droit d'accès
+B2	die Kommandozeile	ligne de commande
+C1	die Shell	shell
+C2	der Systemaufruf	appel système
+C1	die Speicherverwaltung	gestion de la mémoire
+C1	der virtuelle Speicher	mémoire virtuelle
+C1	die Auslagerungsdatei	fichier d'échange
+C1	der Interrupt	interruption
+B2	das Multitasking	multitâche
+C1	die Virtualisierung	virtualisation
+B2	die virtuelle Maschine	machine virtuelle
+B1	das Dateiformat	format de fichier
+B2	die Komprimierung	compression
+B2	komprimieren	compresser
+B2	entpacken	décompresser
+B2	kompatibel	compatible
+C1	abwärtskompatibel	rétrocompatible
+C1	plattformunabhängig	multiplateforme
+B1	der Texteditor	éditeur de texte
+C1	einrücken	indenter
+B1	das Leerzeichen	espace (caractère)
+C1	die Namenskonvention	convention de nommage
+B2	die Rechenzeit	temps de calcul
+C1	die Speicheradresse	adresse mémoire
+C1	boolesch	booléen
+C1	der Zufallszahlengenerator	générateur de nombres aléatoires
+C1	verschachteln	imbriquer
+B2	zurückgeben	renvoyer (une valeur)
+C1	die Typumwandlung	conversion de type
+B2	der Index	indice
+B2	die Endlosschleife	boucle infinie
+B1	der Absturz	plantage
+B1	abstürzen	planter (logiciel)
+B2	der Arbeitsplatzrechner	poste de travail
+C1	der Großrechner	ordinateur central
+B2	der Quantencomputer	ordinateur quantique
+B2	der Steckplatz	emplacement (slot)
+A2	der USB-Anschluss	port USB
+B2	das Netzwerkprotokoll	protocole réseau
+B1	die IP-Adresse	adresse IP
+B1	der Router	routeur
+B2	der Switch	commutateur
+B1	die Firewall	pare-feu
+B2	die Übertragungsrate	débit de transmission
+B2	das Datenpaket	paquet de données
+B1	das Netzwerkkabel	câble réseau
+A2	das WLAN	wifi
+C1	das Subnetz	sous-réseau
+C1	die Latenz	latence
+B2	der Verbindungsaufbau	établissement de la connexion
+B2	der Client	client
+B2	das Client-Server-Modell	modèle client-serveur
+B2	der Webserver	serveur web
+A2	der Browser	navigateur
+B1	die Adressleiste	barre d'adresse
+C1	die Lastverteilung	répartition de charge
+B1	die Netzwerkkarte	carte réseau
+B2	der Verbindungsabbruch	coupure de connexion
+B1	das Intranet	intranet
+B2	der Provider	fournisseur d'accès (à Internet)
+B2	der Glasfaseranschluss	raccordement à la fibre optique
+B1	das Modem	modem
+B2	der Domainname	nom de domaine
+B1	die Suchanfrage	requête de recherche
+B2	das Cookie	cookie
+B2	verschlüsseln	chiffrer
+B2	entschlüsseln	déchiffrer
+C1	der öffentliche Schlüssel	clé publique
+C1	der private Schlüssel	clé privée
+B2	die digitale Signatur	signature numérique
+C1	die Kryptografie	cryptographie
+B2	die Authentifizierung	authentification
+C1	authentifizieren	authentifier
+B2	die Zwei-Faktor-Authentifizierung	authentification à deux facteurs
+B2	die Schadsoftware	logiciel malveillant
+B2	die Sicherheitslücke	faille de sécurité
+B2	das Sicherheitsupdate	mise à jour de sécurité
+A2	das Update	mise à jour
+B1	aktualisieren	mettre à jour
+B2	das Phishing	hameçonnage
+B1	der Virenscanner	antivirus
+A2	der Benutzername	nom d'utilisateur
+B1	das Benutzerkonto	compte utilisateur
+B1	das Kennwort	mot de passe
+A2	sich einloggen	se connecter
+A2	sich ausloggen	se déconnecter
+C1	die Zugriffskontrolle	contrôle d'accès
+B1	das Backup	sauvegarde
+B1	die Sicherheitskopie	copie de sauvegarde
+B2	der Datenverlust	perte de données
+C1	der Penetrationstest	test d'intrusion
+C1	die Sicherheitsrichtlinie	politique de sécurité
+C1	die Prüfsumme	somme de contrôle
+C1	die Datenintegrität	intégrité des données
+B1	der Hacker	pirate informatique
+B2	die Cybersicherheit	cybersécurité
+B2	der Cyberangriff	cyberattaque
+B1	die Datenbank	base de données
+C1	das Datenbankmanagementsystem	système de gestion de base de données
+B2	der Datensatz	enregistrement
+C1	der Primärschlüssel	clé primaire
+C1	der Fremdschlüssel	clé étrangère
+C1	die relationale Datenbank	base de données relationnelle
+C1	die Abfragesprache	langage de requête
+C1	die Normalisierung	normalisation
+C1	der Datenbestand	données (ensemble)
+B2	das Datenmodell	modèle de données
+B1	die Softwareentwicklung	développement logiciel
+B1	der Softwareentwickler	développeur de logiciels
+C1	die Anforderungsanalyse	analyse des besoins
+B2	der Modultest	test unitaire
+C1	der Integrationstest	test d'intégration
+C1	der Systemtest	test système
+C1	der Lasttest	test de charge
+B2	der Testfall	cas de test
+C1	die Testabdeckung	couverture de test
+B2	der Fehlerbericht	rapport de bug
+C1	das Wasserfallmodell	modèle en cascade
+C1	die Wartbarkeit	maintenabilité
+C1	die Skalierbarkeit	évolutivité
+C1	das Entwurfsmuster	patron de conception
+C1	die Softwarearchitektur	architecture logicielle
+B2	der Patch	correctif
+B2	die Testumgebung	environnement de test
+C1	die Produktivumgebung	environnement de production
+C1	die kontinuierliche Integration	intégration continue
+B2	das Repository	dépôt
+B2	der Commit	commit
+B2	der Branch	branche
+B2	zusammenführen	fusionner
+B1	die Versionsnummer	numéro de version
+C1	versionieren	versionner
+B2	das Cloud-Computing	informatique en nuage
+B1	die Cloud	cloud
+B1	der Cloud-Speicher	stockage en ligne
+B2	das Rechenzentrum	centre de données
+B1	der Serverraum	salle des serveurs
+C1	die Ausfallsicherheit	tolérance aux pannes
+C1	die Hochverfügbarkeit	haute disponibilité
+B2	der Webdienst	service web
+C1	die Programmierschnittstelle	interface de programmation (API)
+B2	bereitstellen	déployer
+C1	die Datenmigration	migration de données
+B2	der Fernzugriff	accès à distance
+B2	der Systemadministrator	administrateur système
+B2	der Mikrocontroller	microcontrôleur
+B2	die Firmware	micrologiciel
+C1	das Echtzeitsystem	système temps réel
+C2	das Echtzeitbetriebssystem	système d'exploitation temps réel
+B2	der Flash-Speicher	mémoire flash
+C1	flashen	flasher
+C1	der Festwertspeicher	mémoire morte
+B1	die Menüleiste	barre de menus
+B1	die Schaltfläche	bouton (d'interface)
+B1	das Eingabefeld	champ de saisie
+B2	das Kontrollkästchen	case à cocher
+B1	das Dialogfenster	boîte de dialogue
+B1	die Bildschirmauflösung	résolution d'écran
+A2	der Mauszeiger	pointeur de la souris
+B1	das Tastenkürzel	raccourci clavier
+A2	die Eingabetaste	touche Entrée
+B2	das Bedienelement	élément de commande
+C1	die Bildlaufleiste	barre de défilement
+A2	scrollen	faire défiler
+B1	die Zwischenablage	presse-papiers
+B1	der Touchscreen	écran tactile
+A2	doppelklicken	double-cliquer
+A2	die Startseite	page d'accueil
+B2	die Datenverarbeitung	traitement des données
+B2	die Datenanalyse	analyse de données
+B2	die Datenmenge	volume de données
+B2	der Datenaustausch	échange de données
+B2	die Datenübertragung	transmission de données
+B1	die Tabellenkalkulation	tableur
+B2	das maschinelle Lernen	apprentissage automatique
+B1	die künstliche Intelligenz	intelligence artificielle
+C1	das neuronale Netz	réseau de neurones
+C1	die Mustererkennung	reconnaissance de formes
+C1	die Datenbereinigung	nettoyage des données
+C1	das Trennzeichen	séparateur
+C1	die Zeichenkodierung	encodage des caractères
+C1	der Zeichensatz	jeu de caractères
+C1	parsen	analyser (syntaxiquement)
+C1	die Stapelverarbeitung	traitement par lots
+B2	die Datenqualität	qualité des données
+C1	der Zeitstempel	horodatage
+B2	die Protokolldatei	fichier journal
+B2	die Statusmeldung	message d'état
+B1	das Gigabyte	gigaoctet
+B2	das Terabyte	téraoctet
+A2	die Speicherkarte	carte mémoire
+B2	der Speicherbedarf	besoin en mémoire
+B1	die Hardware	matériel (informatique)
+B2	die Codezeile	ligne de code
+B2	das Modul	module
+B2	das Plug-in	extension
+B1	das Netzlaufwerk	lecteur réseau
+B1	der Informatiker	informaticien
+B2	der Fachinformatiker	informaticien qualifié (formation professionnelle)
+B2	die Anwendungsentwicklung	développement d'applications
+C1	die Systemintegration	intégration de systèmes
+A2	die IT-Abteilung	service informatique
+B1	die Programmierung	programmation
+B2	codieren	coder
+B2	decodieren	décoder
+C1	die Bitrate	débit binaire
+B1	die Dockingstation	station d'accueil
+A2	die Webcam	webcam
+A2	der Posteingang	boîte de réception
+B1	das Suchergebnis	résultat de recherche
+B2	der Breitbandanschluss	connexion haut débit
+B1	einscannen	scanner
+B1	abspeichern	enregistrer
+B2	überschreiben	écraser (un fichier)
+B2	formatieren	formater
+C1	partitionieren	partitionner
+B2	booten	démarrer (booter)
+B2	konfigurieren	configurer
+B2	synchronisieren	synchroniser
+B1	verlinken	mettre un lien (vers)
+B1	umbenennen	renommer
+C1	zwischenspeichern	mettre en cache
+C1	protokollieren	journaliser
+B2	hacken	pirater
+C1	virtualisieren	virtualiser
+C1	iterieren	itérer
+C2	instanziieren	instancier
+C2	serialisieren	sérialiser
+C2	kapseln	encapsuler
+B1	deaktivieren	désactiver
+B2	verifizieren	vérifier
+B1	drahtlos	sans fil
+A2	offline	hors ligne
+C1	quelloffen	open source
+C1	proprietär	propriétaire (non libre)
+C1	fehlertolerant	tolérant aux pannes
+C1	das verteilte System	système distribué
+B2	objektorientiert	orienté objet
+C2	nichtflüchtig	non volatile
+C1	sequenziell	séquentiel
+C2	deterministisch	déterministe
+C1	performant	performant
+B2	cloudbasiert	basé sur le cloud
+B2	webbasiert	basé sur le web
+B2	intuitiv	intuitif
+C1	speicherintensiv	gourmand en mémoire
+C1	rechenintensiv	gourmand en calcul
+C1	zeitkritisch	critique en temps
+B1	passwortgeschützt	protégé par mot de passe
+B2	veraltet	obsolète
+C1	maschinenlesbar	lisible par machine
+B2	schreibgeschützt	protégé en écriture

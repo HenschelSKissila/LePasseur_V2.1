@@ -1,0 +1,939 @@
+{
+  "technik|die Trefferquote": {
+    "decision": "ok"
+  },
+  "technik|der Datenpunkt": {
+    "decision": "ok"
+  },
+  "technik|die Datenaufbereitung": {
+    "decision": "ok"
+  },
+  "technik|unstrukturiert": {
+    "decision": "ok"
+  },
+  "technik|alphanumerisch": {
+    "decision": "ok"
+  },
+  "technik|textbasiert": {
+    "decision": "ok"
+  },
+  "technik|portieren": {
+    "decision": "ok"
+  },
+  "technik|replizieren": {
+    "decision": "ok"
+  },
+  "technik|parallelisieren": {
+    "decision": "ok"
+  },
+  "technik|modularisieren": {
+    "decision": "ok"
+  },
+  "technik|modular": {
+    "decision": "ok"
+  },
+  "technik|skalierbar": {
+    "decision": "ok"
+  },
+  "technik|kryptografisch": {
+    "decision": "ok"
+  },
+  "technik|unverschlüsselt": {
+    "decision": "ok"
+  },
+  "technik|sicherheitskritisch": {
+    "decision": "ok"
+  },
+  "technik|der Videoanruf": {
+    "decision": "ok"
+  },
+  "technik|eingeben": {
+    "decision": "ok"
+  },
+  "technik|abspielen": {
+    "decision": "ok"
+  },
+  "technik|die Internetverbindung": {
+    "decision": "ok"
+  },
+  "technik|der Farbdrucker": {
+    "decision": "ok"
+  },
+  "technik|das Datenvolumen": {
+    "decision": "ok"
+  },
+  "technik|der Hotspot": {
+    "decision": "ok"
+  },
+  "technik|der Projektplan": {
+    "decision": "ok"
+  },
+  "technik|die Bildbearbeitung": {
+    "decision": "ok"
+  },
+  "technik|das Bildbearbeitungsprogramm": {
+    "decision": "ok"
+  },
+  "technik|pixelig": {
+    "decision": "ok"
+  },
+  "technik|papierlos": {
+    "decision": "ok"
+  },
+  "technik|das Release": {
+    "decision": "ok"
+  },
+  "technik|lauffähig": {
+    "decision": "ok"
+  },
+  "technik|der Statusbericht": {
+    "decision": "ok"
+  },
+  "technik|die Projektphase": {
+    "decision": "ok"
+  },
+  "technik|das Wartungsfenster": {
+    "decision": "ok"
+  },
+  "technik|verwerfen": {
+    "decision": "ok"
+  },
+  "technik|ausblenden": {
+    "decision": "ok"
+  },
+  "technik|einblenden": {
+    "decision": "ok"
+  },
+  "technik|personenbezogen": {
+    "decision": "ok"
+  },
+  "technik|anonymisieren": {
+    "decision": "ok"
+  },
+  "technik|datenschutzkonform": {
+    "decision": "ok"
+  },
+  "technik|die Löschung": {
+    "decision": "ok"
+  },
+  "technik|die Speicherdauer": {
+    "decision": "ok"
+  },
+  "technik|die Vektorgrafik": {
+    "decision": "ok"
+  },
+  "technik|die Bildwiederholrate": {
+    "decision": "ok"
+  },
+  "technik|die erweiterte Realität": {
+    "decision": "ok"
+  },
+  "technik|die Datenbrille": {
+    "decision": "fix",
+    "fr": "lunettes intelligentes;lunettes connectées;lunettes de réalité augmentée",
+    "note": "Datenbrille = smart glasses ; « lunettes intelligentes » plus usuel"
+  },
+  "technik|animieren": {
+    "decision": "ok"
+  },
+  "technik|vernetzt": {
+    "decision": "ok"
+  },
+  "technik|die intelligente Fabrik": {
+    "decision": "ok"
+  },
+  "technik|digitalisiert": {
+    "decision": "ok"
+  },
+  "technik|umleiten": {
+    "decision": "ok"
+  },
+  "technik|weiterentwickeln": {
+    "decision": "ok"
+  },
+  "technik|einbinden": {
+    "decision": "ok"
+  },
+  "technik|anbinden": {
+    "decision": "ok"
+  },
+  "technik|abhörsicher": {
+    "decision": "ok"
+  },
+  "technik|fehleranfällig": {
+    "decision": "ok"
+  },
+  "technik|zukunftssicher": {
+    "decision": "ok"
+  },
+  "technik|das Backlog": {
+    "decision": "ok"
+  },
+  "technik|die Aufwandsschätzung": {
+    "decision": "ok"
+  },
+  "technik|der Abnahmetest": {
+    "decision": "ok"
+  },
+  "technik|das Vorgehensmodell": {
+    "decision": "ok"
+  },
+  "technik|iterativ": {
+    "decision": "ok"
+  },
+  "technik|inkrementell": {
+    "decision": "ok"
+  },
+  "technik|pseudonymisieren": {
+    "decision": "ok"
+  },
+  "technik|das Auskunftsrecht": {
+    "decision": "ok"
+  },
+  "technik|datenschutzrechtlich": {
+    "decision": "ok"
+  },
+  "technik|ausspähen": {
+    "decision": "ok"
+  },
+  "technik|kapern": {
+    "decision": "ok"
+  },
+  "technik|der endliche Automat": {
+    "decision": "ok"
+  },
+  "technik|der reguläre Ausdruck": {
+    "decision": "ok"
+  },
+  "technik|verlustfrei": {
+    "decision": "ok"
+  },
+  "technik|der digitale Zwilling": {
+    "decision": "ok"
+  },
+  "technik|interoperabel": {
+    "decision": "ok"
+  },
+  "technik|die Auftragsverarbeitung": {
+    "decision": "ok"
+  },
+  "technik|die Zweckbindung": {
+    "decision": "ok"
+  },
+  "technik|entscheidbar": {
+    "decision": "ok"
+  },
+  "technik|unentscheidbar": {
+    "decision": "ok"
+  },
+  "technik|nichtdeterministisch": {
+    "decision": "ok"
+  },
+  "technik|die Kantenglättung": {
+    "decision": "ok"
+  },
+  "technik|das cyber-physische System": {
+    "decision": "ok"
+  },
+  "technik|vektorisieren": {
+    "decision": "ok"
+  },
+  "technik|anheften": {
+    "decision": "ok"
+  },
+  "technik|weiterklicken": {
+    "decision": "ok"
+  },
+  "technik|einpflegen": {
+    "decision": "ok"
+  },
+  "technik|verpixeln": {
+    "decision": "fix",
+    "fr": "pixéliser;flouter",
+    "note": "verpixeln = pixéliser au sens propre ; flouter en second"
+  },
+  "technik|umformatieren": {
+    "decision": "ok"
+  },
+  "technik|nachinstallieren": {
+    "decision": "ok"
+  },
+  "technik|umprogrammieren": {
+    "decision": "ok"
+  },
+  "technik|ausrollen": {
+    "decision": "ok"
+  },
+  "technik|rastern": {
+    "decision": "ok"
+  },
+  "technik|hochskalieren": {
+    "decision": "fix",
+    "fr": "augmenter les ressources;mettre à l'échelle",
+    "note": "« monter en charge » est intransitif et désigne la hausse de charge, pas l'action de hochskalieren"
+  },
+  "technik|computergestützt": {
+    "decision": "ok"
+  },
+  "technik|browserbasiert": {
+    "decision": "ok"
+  },
+  "technik|menügesteuert": {
+    "decision": "ok"
+  },
+  "technik|zustandslos": {
+    "decision": "ok"
+  },
+  "technik|ereignisgesteuert": {
+    "decision": "ok"
+  },
+  "technik|die Spannungsreihe": {
+    "decision": "ok"
+  },
+  "technik|der Lochfraß": {
+    "decision": "ok"
+  },
+  "technik|das Indikatorpapier": {
+    "decision": "ok"
+  },
+  "technik|das Filterpapier": {
+    "decision": "ok"
+  },
+  "technik|der CO2-Ausstoß": {
+    "decision": "ok"
+  },
+  "technik|der saure Regen": {
+    "decision": "ok"
+  },
+  "technik|die Trinkwasseraufbereitung": {
+    "decision": "ok"
+  },
+  "technik|der Aktivkohlefilter": {
+    "decision": "ok"
+  },
+  "technik|der Wertstoff": {
+    "decision": "ok"
+  },
+  "technik|der Gaswäscher": {
+    "decision": "ok"
+  },
+  "technik|das Grundwasser": {
+    "decision": "ok"
+  },
+  "technik|ausfällen": {
+    "decision": "ok"
+  },
+  "technik|einwiegen": {
+    "decision": "ok"
+  },
+  "technik|aufbereiten": {
+    "decision": "ok"
+  },
+  "technik|belasten": {
+    "decision": "ok"
+  },
+  "technik|abbauen": {
+    "decision": "ok"
+  },
+  "technik|binden": {
+    "decision": "ok"
+  },
+  "technik|umfüllen": {
+    "decision": "ok"
+  },
+  "technik|eindampfen": {
+    "decision": "ok"
+  },
+  "technik|dissoziieren": {
+    "decision": "ok"
+  },
+  "technik|katalysieren": {
+    "decision": "ok"
+  },
+  "technik|zentrifugieren": {
+    "decision": "ok"
+  },
+  "technik|ausgasen": {
+    "decision": "ok"
+  },
+  "technik|sich entzünden": {
+    "decision": "ok"
+  },
+  "technik|entsalzen": {
+    "decision": "ok"
+  },
+  "technik|enthärten": {
+    "decision": "ok"
+  },
+  "technik|sedimentieren": {
+    "decision": "ok"
+  },
+  "technik|versickern": {
+    "decision": "ok"
+  },
+  "technik|verwerten": {
+    "decision": "ok"
+  },
+  "technik|deponieren": {
+    "decision": "ok"
+  },
+  "technik|explosiv": {
+    "decision": "ok"
+  },
+  "technik|unlöslich": {
+    "decision": "ok"
+  },
+  "technik|umweltschädlich": {
+    "decision": "ok"
+  },
+  "technik|emissionsfrei": {
+    "decision": "ok"
+  },
+  "technik|klimaneutral": {
+    "decision": "ok"
+  },
+  "technik|unedel": {
+    "decision": "ok"
+  },
+  "technik|gesättigt": {
+    "decision": "ok"
+  },
+  "technik|konzentriert": {
+    "decision": "ok"
+  },
+  "technik|hygroskopisch": {
+    "decision": "ok"
+  },
+  "technik|gesundheitsschädlich": {
+    "decision": "ok"
+  },
+  "technik|umrühren": {
+    "decision": "ok"
+  },
+  "technik|das schwarze Loch": {
+    "decision": "ok"
+  },
+  "technik|das plancksche Wirkungsquantum": {
+    "decision": "ok"
+  },
+  "technik|die Strömungsgeschwindigkeit": {
+    "decision": "ok"
+  },
+  "technik|der statische Druck": {
+    "decision": "ok"
+  },
+  "technik|der Widerstandsbeiwert": {
+    "decision": "ok"
+  },
+  "technik|das archimedische Prinzip": {
+    "decision": "ok"
+  },
+  "technik|umkreisen": {
+    "decision": "ok"
+  },
+  "technik|kreisen": {
+    "decision": "ok"
+  },
+  "technik|strömen": {
+    "decision": "ok"
+  },
+  "technik|verwirbeln": {
+    "decision": "ok"
+  },
+  "technik|umströmen": {
+    "decision": "ok"
+  },
+  "technik|durchströmen": {
+    "decision": "ok"
+  },
+  "technik|expandieren": {
+    "decision": "ok"
+  },
+  "technik|aufheizen": {
+    "decision": "ok"
+  },
+  "technik|verglühen": {
+    "decision": "ok"
+  },
+  "technik|zuführen": {
+    "decision": "ok"
+  },
+  "technik|eintauchen": {
+    "decision": "ok"
+  },
+  "technik|relativistisch": {
+    "decision": "ok"
+  },
+  "technik|kompressibel": {
+    "decision": "ok"
+  },
+  "technik|stromlinienförmig": {
+    "decision": "ok"
+  },
+  "technik|schwerelos": {
+    "decision": "ok"
+  },
+  "technik|subatomar": {
+    "decision": "ok"
+  },
+  "technik|heliozentrisch": {
+    "decision": "ok"
+  },
+  "technik|infrarot": {
+    "decision": "ok"
+  },
+  "technik|der Lärmschutz": {
+    "decision": "ok"
+  },
+  "technik|die Schallquelle": {
+    "decision": "ok"
+  },
+  "technik|die Lautstärke": {
+    "decision": "ok"
+  },
+  "technik|der Körperschall": {
+    "decision": "ok"
+  },
+  "technik|die Lärmminderung": {
+    "decision": "ok"
+  },
+  "technik|der Hörbereich": {
+    "decision": "ok"
+  },
+  "technik|der radioaktive Zerfall": {
+    "decision": "ok"
+  },
+  "technik|der Kontrollbereich": {
+    "decision": "ok"
+  },
+  "technik|das Endlager": {
+    "decision": "ok"
+  },
+  "technik|die UV-Strahlung": {
+    "decision": "ok"
+  },
+  "technik|die Strahlenquelle": {
+    "decision": "ok"
+  },
+  "technik|die Messwerttabelle": {
+    "decision": "ok"
+  },
+  "technik|die Achsenbeschriftung": {
+    "decision": "ok"
+  },
+  "technik|die Fehlerrechnung": {
+    "decision": "ok"
+  },
+  "technik|die prozentuale Abweichung": {
+    "decision": "ok"
+  },
+  "technik|der Versuchsbericht": {
+    "decision": "ok"
+  },
+  "technik|der Kurvenverlauf": {
+    "decision": "ok"
+  },
+  "technik|die Versuchsreihe": {
+    "decision": "ok"
+  },
+  "technik|die Versuchsbedingung": {
+    "decision": "ok"
+  },
+  "technik|der Ablesefehler": {
+    "decision": "ok"
+  },
+  "technik|das Balkendiagramm": {
+    "decision": "fix",
+    "fr": "diagramme en barres;diagramme à barres",
+    "note": "« histogramme » = Histogramm (classes continues), pas Balkendiagramm"
+  },
+  "technik|die Trendlinie": {
+    "decision": "ok"
+  },
+  "technik|der Schnittpunkt": {
+    "decision": "ok"
+  },
+  "technik|die Näherung": {
+    "decision": "ok"
+  },
+  "technik|die Überschlagsrechnung": {
+    "decision": "ok"
+  },
+  "technik|der Umrechnungsfaktor": {
+    "decision": "ok"
+  },
+  "technik|die Temperaturdifferenz": {
+    "decision": "ok"
+  },
+  "technik|auftragen": {
+    "decision": "ok"
+  },
+  "technik|halbieren": {
+    "decision": "ok"
+  },
+  "technik|aufrunden": {
+    "decision": "ok"
+  },
+  "technik|potenzieren": {
+    "decision": "ok"
+  },
+  "technik|normieren": {
+    "decision": "ok"
+  },
+  "technik|abschwächen": {
+    "decision": "ok"
+  },
+  "technik|bestrahlen": {
+    "decision": "ok"
+  },
+  "technik|abklingen": {
+    "decision": "ok"
+  },
+  "technik|schalldämmend": {
+    "decision": "ok"
+  },
+  "technik|strahlungsarm": {
+    "decision": "ok"
+  },
+  "technik|kurzlebig": {
+    "decision": "ok"
+  },
+  "technik|quadratisch": {
+    "decision": "ok"
+  },
+  "technik|exponentiell": {
+    "decision": "ok"
+  },
+  "technik|signifikant": {
+    "decision": "ok"
+  },
+  "technik|metrisch": {
+    "decision": "ok"
+  },
+  "technik|annähernd": {
+    "decision": "ok"
+  },
+  "technik|zerstrahlen": {
+    "decision": "ok"
+  },
+  "technik|der Füllstand": {
+    "decision": "ok"
+  },
+  "technik|der Stellantrieb": {
+    "decision": "ok"
+  },
+  "technik|der Stellungsregler": {
+    "decision": "ok"
+  },
+  "technik|das Rührwerk": {
+    "decision": "ok"
+  },
+  "technik|der Differenzdruck": {
+    "decision": "ok"
+  },
+  "technik|die Messblende": {
+    "decision": "ok"
+  },
+  "technik|die Leitfähigkeitsmessung": {
+    "decision": "ok"
+  },
+  "technik|der Absperrschieber": {
+    "decision": "ok"
+  },
+  "technik|der Trockenlauf": {
+    "decision": "ok"
+  },
+  "technik|der Rücklauf": {
+    "decision": "ok"
+  },
+  "technik|der Vorlauf": {
+    "decision": "ok"
+  },
+  "technik|die Gebäudeautomation": {
+    "decision": "ok"
+  },
+  "technik|die Gebäudeleittechnik": {
+    "decision": "ok"
+  },
+  "technik|der Raumtemperaturregler": {
+    "decision": "ok"
+  },
+  "technik|die Jalousiesteuerung": {
+    "decision": "ok"
+  },
+  "technik|der Außentemperaturfühler": {
+    "decision": "ok"
+  },
+  "technik|die Einzelraumregelung": {
+    "decision": "ok"
+  },
+  "technik|die Zutrittskontrolle": {
+    "decision": "ok"
+  },
+  "technik|die Nachtabsenkung": {
+    "decision": "ok"
+  },
+  "technik|der Dämmerungsschalter": {
+    "decision": "ok"
+  },
+  "technik|der Druckluftschlauch": {
+    "decision": "ok"
+  },
+  "technik|die Steckverschraubung": {
+    "decision": "ok"
+  },
+  "technik|der Kompaktzylinder": {
+    "decision": "ok"
+  },
+  "technik|der Schwenkantrieb": {
+    "decision": "ok"
+  },
+  "technik|die Endlagendämpfung": {
+    "decision": "ok"
+  },
+  "technik|die Magnetspule": {
+    "decision": "ok"
+  },
+  "technik|die Linearachse": {
+    "decision": "ok"
+  },
+  "technik|der Wegaufnehmer": {
+    "decision": "ok"
+  },
+  "technik|abfallen": {
+    "decision": "ok"
+  },
+  "technik|ausströmen": {
+    "decision": "ok"
+  },
+  "technik|vereinzeln": {
+    "decision": "reject",
+    "note": "phrase allemande fautive : « einzeln vereinzelt » est un pléonasme non naturel"
+  },
+  "technik|beheizen": {
+    "decision": "ok"
+  },
+  "technik|zirkulieren": {
+    "decision": "ok"
+  },
+  "technik|elektropneumatisch": {
+    "decision": "ok"
+  },
+  "technik|mechatronisch": {
+    "decision": "ok"
+  },
+  "technik|diskontinuierlich": {
+    "decision": "ok"
+  },
+  "technik|zeitgesteuert": {
+    "decision": "ok"
+  },
+  "technik|bedarfsgerecht": {
+    "decision": "ok"
+  },
+  "technik|vorgesteuert": {
+    "decision": "ok"
+  },
+  "technik|die Markise": {
+    "decision": "ok"
+  },
+  "technik|die Türsprechanlage": {
+    "decision": "ok"
+  },
+  "technik|die Brandmeldeanlage": {
+    "decision": "ok"
+  },
+  "technik|die Sprinkleranlage": {
+    "decision": "ok"
+  },
+  "technik|durchmischen": {
+    "decision": "ok"
+  },
+  "technik|eindicken": {
+    "decision": "ok"
+  },
+  "technik|entgasen": {
+    "decision": "ok"
+  },
+  "technik|begasen": {
+    "decision": "fix",
+    "fr": "injecter du gaz;alimenter en gaz",
+    "note": "« gazer » = asphyxier par le gaz, faux sens"
+  },
+  "technik|überfüllen": {
+    "decision": "ok"
+  },
+  "technik|leerlaufen": {
+    "decision": "ok"
+  },
+  "technik|trockenlaufen": {
+    "decision": "ok"
+  },
+  "technik|zurückfließen": {
+    "decision": "ok"
+  },
+  "technik|nachströmen": {
+    "decision": "ok"
+  },
+  "technik|abdunkeln": {
+    "decision": "ok"
+  },
+  "technik|beschatten": {
+    "decision": "ok"
+  },
+  "technik|temperieren": {
+    "decision": "ok"
+  },
+  "technik|umpumpen": {
+    "decision": "ok"
+  },
+  "technik|nachdosieren": {
+    "decision": "ok"
+  },
+  "technik|beimischen": {
+    "decision": "ok"
+  },
+  "technik|warmlaufen": {
+    "decision": "ok"
+  },
+  "technik|vorwärmen": {
+    "decision": "ok"
+  },
+  "technik|rütteln": {
+    "decision": "ok"
+  },
+  "technik|palettieren": {
+    "decision": "ok"
+  },
+  "technik|umgreifen": {
+    "decision": "ok"
+  },
+  "technik|regelbar": {
+    "decision": "ok"
+  },
+  "technik|verschleißarm": {
+    "decision": "ok"
+  },
+  "technik|staubdicht": {
+    "decision": "ok"
+  },
+  "technik|spritzwassergeschützt": {
+    "decision": "ok"
+  },
+  "technik|gekapselt": {
+    "decision": "ok"
+  },
+  "technik|druckabhängig": {
+    "decision": "ok"
+  },
+  "technik|lastabhängig": {
+    "decision": "ok"
+  },
+  "technik|vollautomatisiert": {
+    "decision": "ok"
+  },
+  "technik|teilautomatisiert": {
+    "decision": "ok"
+  },
+  "technik|platzsparend": {
+    "decision": "ok"
+  },
+  "technik|verstopft": {
+    "decision": "ok"
+  },
+  "technik|pulsierend": {
+    "decision": "ok"
+  },
+  "technik|die Ortskurve": {
+    "decision": "ok"
+  },
+  "technik|der PI-Regler": {
+    "decision": "ok"
+  },
+  "technik|das Einschwingverhalten": {
+    "decision": "ok"
+  },
+  "technik|der Beharrungszustand": {
+    "decision": "ok"
+  },
+  "technik|das Störverhalten": {
+    "decision": "ok"
+  },
+  "technik|das Führungsverhalten": {
+    "decision": "ok"
+  },
+  "technik|das Zeitverhalten": {
+    "decision": "ok"
+  },
+  "technik|der Sollwertsprung": {
+    "decision": "ok"
+  },
+  "technik|die Linearisierung": {
+    "decision": "ok"
+  },
+  "technik|die Zustandsregelung": {
+    "decision": "fix",
+    "fr": "commande par retour d'état;régulation par retour d'état",
+    "note": "terme usuel français : commande par retour d'état"
+  },
+  "technik|der Werkstücknullpunkt": {
+    "decision": "ok"
+  },
+  "technik|der Maschinennullpunkt": {
+    "decision": "ok"
+  },
+  "technik|die Linearinterpolation": {
+    "decision": "ok"
+  },
+  "technik|die Kreisinterpolation": {
+    "decision": "ok"
+  },
+  "technik|der Verfahrweg": {
+    "decision": "ok"
+  },
+  "technik|der Eilgang": {
+    "decision": "ok"
+  },
+  "technik|die Positioniergenauigkeit": {
+    "decision": "ok"
+  },
+  "technik|die Wiederholgenauigkeit": {
+    "decision": "ok"
+  },
+  "technik|die Bewegungssteuerung": {
+    "decision": "ok"
+  },
+  "technik|das Bewegungsprofil": {
+    "decision": "ok"
+  },
+  "technik|der Gleichlauf": {
+    "decision": "ok"
+  },
+  "technik|der Software-Endschalter": {
+    "decision": "ok"
+  },
+  "technik|die Funkverbindung": {
+    "decision": "ok"
+  },
+  "technik|die Funkstrecke": {
+    "decision": "ok"
+  },
+  "technik|das Funkmodul": {
+    "decision": "ok"
+  },
+  "technik|die Ringtopologie": {
+    "decision": "ok"
+  },
+  "technik|die Sterntopologie": {
+    "decision": "ok"
+  },
+  "technik|die Gerätebeschreibungsdatei": {
+    "decision": "ok"
+  },
+  "technik|die Diagnosemeldung": {
+    "decision": "ok"
+  },
+  "technik|die Kommunikationsstörung": {
+    "decision": "ok"
+  }
+}

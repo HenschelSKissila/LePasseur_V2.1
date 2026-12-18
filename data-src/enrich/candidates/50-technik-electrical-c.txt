@@ -1,0 +1,124 @@
+# Lot 3 — Technik · electrical
+@src lot3-technik-2026-12
+@dom technik
+@sub electrical
+n|die Halogenlampe|lampe halogène|B1|b|Halogenlampen werden heute meist durch sparsame LED-Lampen ersetzt.|Les lampes halogènes sont aujourd'hui le plus souvent remplacées par des lampes LED économes.
+n|die Leuchtstofflampe|lampe fluorescente|B2|p|Die Leuchtstofflampe in der Werkstatt flackert beim Einschalten.|La lampe fluorescente de l'atelier vacille à l'allumage.
+n|die Deckenleuchte|plafonnier|A2|b|Die Deckenleuchte im Wohnzimmer hängt etwas schief.|Le plafonnier du salon est un peu de travers.
+n|die Stehlampe|lampadaire|A2|b|Die Stehlampe neben dem Sofa hat einen Fußschalter.|Le lampadaire à côté du canapé a un interrupteur au pied.
+n|die Lichterkette|guirlande lumineuse|A2|b|Die Lichterkette für den Balkon muss für den Außenbereich geeignet sein.|La guirlande lumineuse pour le balcon doit être adaptée à l'extérieur.
+n|die LED|LED|A2|b|Eine LED verbraucht viel weniger Strom als eine Glühbirne.|Une LED consomme beaucoup moins d'électricité qu'une ampoule à incandescence.
+n|die Natriumdampflampe|lampe à vapeur de sodium|C1|p|Die orangefarbene Natriumdampflampe wird in der Straßenbeleuchtung durch LED ersetzt.|La lampe orange à vapeur de sodium est remplacée par des LED dans l'éclairage public.
+n|die Neonröhre|tube néon|B1|b|Über der Werkbank summt eine alte Neonröhre.|Un vieux tube néon bourdonne au-dessus de l'établi.
+n|der Strahler|projecteur; spot|B1|b|Der Strahler beleuchtet die Hauswand von unten.|Le projecteur éclaire la façade par en dessous.
+n|die Wandleuchte|applique|B1|b|Neben dem Spiegel im Bad sind zwei Wandleuchten montiert.|Deux appliques sont montées à côté du miroir de la salle de bain.
+n|die Schreibtischlampe|lampe de bureau|A2|b|Die Schreibtischlampe hat einen beweglichen Arm.|La lampe de bureau a un bras orientable.
+n|die Nachttischlampe|lampe de chevet|A2|b|Die Nachttischlampe lässt sich durch Berühren heller und dunkler stellen.|On règle la luminosité de la lampe de chevet en la touchant.
+n|der Lampenschirm|abat-jour|A2|b|Der Lampenschirm aus Stoff ist durch die Hitze braun geworden.|L'abat-jour en tissu a bruni à cause de la chaleur.
+n|die Außenbeleuchtung|éclairage extérieur|B1|b|Die Außenbeleuchtung wird über einen Bewegungsmelder eingeschaltet.|L'éclairage extérieur est allumé par un détecteur de mouvement.
+n|die Straßenbeleuchtung|éclairage public|B1|b|Die Straßenbeleuchtung schaltet sich bei Dämmerung automatisch ein.|L'éclairage public s'allume automatiquement à la tombée de la nuit.
+n|das Kunstlicht|lumière artificielle|B1|b|Im Keller arbeiten die Mitarbeiter ausschließlich bei Kunstlicht.|À la cave, les employés travaillent exclusivement à la lumière artificielle.
+n|der Abstrahlwinkel|angle de diffusion|C1|p|Spots mit kleinem Abstrahlwinkel eignen sich für die Akzentbeleuchtung.|Les spots à angle de diffusion étroit conviennent à l'éclairage d'accentuation.
+n|der Farbwiedergabeindex|indice de rendu des couleurs|C2|a|Für Arbeitsplätze sollte der Farbwiedergabeindex mindestens achtzig betragen.|Pour les postes de travail, l'indice de rendu des couleurs doit être d'au moins quatre-vingts.
+n|das Lumen|lumen|B2|p|Die Helligkeit einer Lampe wird in Lumen angegeben.|La luminosité d'une lampe est indiquée en lumens.
+n|die Einbauleuchte|luminaire encastré; spot encastré|B2|p|In der abgehängten Decke sitzen zwölf Einbauleuchten.|Douze spots encastrés sont installés dans le faux plafond.
+n|die Lichtsteuerung|gestion de l'éclairage|C1|p|Eine tageslichtabhängige Lichtsteuerung spart im Büro viel Energie.|Une gestion de l'éclairage en fonction de la lumière du jour économise beaucoup d'énergie au bureau.
+n|die Leuchtdichte|luminance|C2|a|Eine zu hohe Leuchtdichte im Blickfeld führt zu Blendung.|Une luminance trop élevée dans le champ de vision provoque l'éblouissement.
+n|die Blendung|éblouissement|B2|p|Matte Bildschirme verringern die Blendung durch die Deckenleuchten.|Les écrans mats réduisent l'éblouissement dû aux plafonniers.
+n|die Lichtquelle|source lumineuse|B1|b|Die Lichtquelle sollte seitlich vom Bildschirm stehen.|La source lumineuse doit se trouver sur le côté de l'écran.
+n|die Messung|mesure|B1|b|Die Messung ergab einen Isolationswiderstand von über einem Megaohm.|La mesure a donné une résistance d'isolement de plus d'un mégohm.
+n|das Prüfgerät|appareil de contrôle|B2|p|Mit dem Prüfgerät werden alle Stromkreise nacheinander gemessen.|Avec l'appareil de contrôle, tous les circuits sont mesurés l'un après l'autre.
+n|die Prüfspannung|tension d'essai|C1|a|Die Prüfspannung für die Isolationsmessung beträgt meist 500 Volt.|La tension d'essai pour la mesure d'isolement est généralement de 500 volts.
+n|der Berührungsstrom|courant de contact|C2|a|Der Berührungsstrom am Gehäuse muss unter dem Grenzwert liegen.|Le courant de contact sur le boîtier doit rester sous la valeur limite.
+n|die Prüfplakette|étiquette de contrôle|B2|p|Die Prüfplakette zeigt das Datum der nächsten Prüfung.|L'étiquette de contrôle indique la date de la prochaine vérification.
+n|die Prüffrist|périodicité de contrôle|B2|p|Für Geräte auf Baustellen gilt eine kurze Prüffrist von drei Monaten.|Pour les appareils de chantier, la périodicité de contrôle est courte : trois mois.
+n|das CE-Kennzeichen|marquage CE|B2|p|Ohne CE-Kennzeichen darf das Ladegerät in der EU nicht verkauft werden.|Sans marquage CE, le chargeur ne peut pas être vendu dans l'UE.
+n|die Auslösezeit|temps de déclenchement|C1|p|Die gemessene Auslösezeit des Fehlerstromschutzschalters lag bei 25 Millisekunden.|Le temps de déclenchement mesuré du différentiel était de 25 millisecondes.
+n|die Netzimpedanz|impédance du réseau|C2|a|Eine hohe Netzimpedanz verlängert im Fehlerfall die Abschaltzeit.|Une impédance de réseau élevée allonge le temps de coupure en cas de défaut.
+n|die Fehlerstelle|emplacement du défaut|B2|p|Die Fehlerstelle im Erdkabel wurde mit einem Ortungsgerät gefunden.|L'emplacement du défaut sur le câble souterrain a été trouvé avec un appareil de localisation.
+n|der Totalausfall|panne totale|B2|b|Ein Totalausfall der Kühlung hätte die ganze Produktion gestoppt.|Une panne totale du refroidissement aurait arrêté toute la production.
+n|der Abbrand|usure des contacts par l'arc|C2|a|Der Abbrand an den Kontakten zeigt, dass das Schütz bald getauscht werden muss.|L'usure par l'arc sur les contacts montre que le contacteur devra bientôt être remplacé.
+n|die Brandgefahr|risque d'incendie|B1|b|Überlastete Mehrfachsteckdosen bedeuten eine erhebliche Brandgefahr.|Les multiprises surchargées représentent un risque d'incendie important.
+n|die Fehlauslösung|déclenchement intempestif|C1|p|Feuchtigkeit in der Außensteckdose führt immer wieder zu Fehlauslösungen.|L'humidité dans la prise extérieure provoque régulièrement des déclenchements intempestifs.
+n|der Brandgeruch|odeur de brûlé|B1|b|Bei Brandgeruch aus dem Verteiler muss sofort der Hauptschalter ausgeschaltet werden.|En cas d'odeur de brûlé provenant du tableau, il faut couper immédiatement l'interrupteur général.
+n|das Kondenswasser|eau de condensation|B1|b|In der kalten Garage sammelt sich Kondenswasser im Verteilerkasten.|Dans le garage froid, de l'eau de condensation s'accumule dans le coffret.
+n|der Kabelbruch|rupture de câble|B1|b|Wegen eines Kabelbruchs lädt das Handy nur noch in einer bestimmten Lage.|À cause d'une rupture de câble, le téléphone ne charge plus que dans une certaine position.
+n|der Übergangswiderstand|résistance de contact|C1|a|Ein hoher Übergangswiderstand an der Klemme führt zu gefährlicher Erwärmung.|Une résistance de contact élevée à la borne provoque un échauffement dangereux.
+n|der Isolationsfehler|défaut d'isolement|C1|p|Ein Isolationsfehler im Heizstab löst den Fehlerstromschutzschalter aus.|Un défaut d'isolement dans la résistance chauffante fait déclencher le différentiel.
+n|der Energieberater|conseiller en énergie|B1|b|Der Energieberater misst den Verbrauch aller Geräte im Haushalt.|Le conseiller en énergie mesure la consommation de tous les appareils du foyer.
+n|der Energieausweis|diagnostic de performance énergétique|B2|b|Beim Verkauf einer Wohnung muss der Energieausweis vorgelegt werden.|Lors de la vente d'un logement, le diagnostic de performance énergétique doit être présenté.
+n|die Energieeffizienzklasse|classe d'efficacité énergétique|B2|b|Der neue Kühlschrank hat die beste Energieeffizienzklasse.|Le nouveau réfrigérateur a la meilleure classe d'efficacité énergétique.
+n|der Lastabwurf|délestage|C1|a|Bei drohender Überlastung erfolgt ein automatischer Lastabwurf.|En cas de risque de surcharge, un délestage automatique a lieu.
+n|das Lastmanagement|gestion de la charge|B2|p|Ein Lastmanagement verteilt die Leistung gleichmäßig auf alle Wallboxen in der Tiefgarage.|Une gestion de la charge répartit la puissance uniformément entre toutes les bornes du parking souterrain.
+n|der Zweirichtungszähler|compteur bidirectionnel|C1|p|Der Zweirichtungszähler misst Bezug und Einspeisung getrennt.|Le compteur bidirectionnel mesure séparément le soutirage et l'injection.
+n|das Netzentgelt|tarif d'utilisation du réseau|C1|p|Ein großer Teil des Strompreises besteht aus Netzentgelten und Steuern.|Une grande partie du prix de l'électricité se compose des tarifs d'utilisation du réseau et des taxes.
+n|die Jahresabrechnung|facture annuelle; décompte annuel|B1|b|Laut Jahresabrechnung haben wir 3000 Kilowattstunden verbraucht.|Selon la facture annuelle, nous avons consommé 3000 kilowattheures.
+n|die Nachtspeicherheizung|radiateur à accumulation|B2|b|In vielen Altbauwohnungen gibt es noch eine Nachtspeicherheizung.|Dans de nombreux logements anciens, il y a encore des radiateurs à accumulation.
+n|der Stromfresser|appareil énergivore|B1|b|Der alte Gefrierschrank im Keller ist ein echter Stromfresser.|Le vieux congélateur de la cave est un vrai gouffre à électricité.
+n|die Amortisationszeit|temps de retour sur investissement|B2|p|Die Amortisationszeit der neuen Pumpen beträgt nur zwei Jahre.|Le temps de retour sur investissement des nouvelles pompes n'est que de deux ans.
+n|der Stromanbieter|fournisseur d'électricité|B1|b|Wir haben den Stromanbieter gewechselt, weil der Preis gestiegen ist.|Nous avons changé de fournisseur d'électricité parce que le prix avait augmenté.
+n|die Hausautomation|domotique|B2|p|Mit der Hausautomation lassen sich Licht und Heizung per App steuern.|Avec la domotique, on peut commander l'éclairage et le chauffage par application.
+n|das Smart Home|maison connectée|B1|b|Im Smart Home schalten sich die Lampen bei Dämmerung automatisch ein.|Dans la maison connectée, les lampes s'allument automatiquement au crépuscule.
+n|die Funksteckdose|prise télécommandée|B1|b|Über die Funksteckdose wird die Weihnachtsbeleuchtung per Fernbedienung geschaltet.|Les illuminations de Noël sont commandées à distance grâce à la prise télécommandée.
+n|das Bussystem|système de bus|C1|p|Über ein Bussystem kommunizieren alle Taster und Aktoren im Gebäude.|Tous les boutons-poussoirs et actionneurs du bâtiment communiquent par un système de bus.
+n|der Fensterkontakt|contact de fenêtre|B2|p|Der Fensterkontakt meldet der Heizung, dass gerade gelüftet wird.|Le contact de fenêtre signale au chauffage qu'on est en train d'aérer.
+n|die Alarmanlage|système d'alarme|A2|b|Die Alarmanlage wird beim Verlassen des Hauses eingeschaltet.|Le système d'alarme est activé en quittant la maison.
+n|die Sprachsteuerung|commande vocale|B1|b|Per Sprachsteuerung kann man das Licht im Wohnzimmer dimmen.|Grâce à la commande vocale, on peut faire varier l'éclairage du salon.
+n|der Temperaturfühler|sonde de température|B2|p|Der Temperaturfühler im Boden regelt die elektrische Fußbodenheizung.|La sonde de température dans le sol régule le plancher chauffant électrique.
+v|beleuchten|éclairer|B1|b|Die Fassade wird nachts von zwei Strahlern beleuchtet.|La façade est éclairée la nuit par deux projecteurs.
+v|blenden|éblouir|B1|b|Die Leuchte über dem Spiegel blendet beim Rasieren.|Le luminaire au-dessus du miroir éblouit lors du rasage.
+v|erhellen|éclairer; illuminer|B2|b|Eine einzige Glühbirne erhellt den ganzen Dachboden.|Une seule ampoule éclaire tout le grenier.
+v|aufhellen|éclaircir|B2|b|Helle Wände können einen dunklen Raum deutlich aufhellen.|Des murs clairs peuvent nettement éclaircir une pièce sombre.
+v|flimmern|scintiller|B2|b|Bei defektem Vorschaltgerät beginnt die Röhre zu flimmern.|Quand le ballast est défectueux, le tube commence à scintiller.
+v|angehen|s'allumer|A2|b|Das Licht im Flur sollte automatisch angehen, wenn jemand kommt.|La lumière du couloir devrait s'allumer automatiquement quand quelqu'un arrive.
+v|spiegeln|refléter|B1|b|Glänzende Oberflächen spiegeln das Licht der Deckenleuchten.|Les surfaces brillantes reflètent la lumière des plafonniers.
+v|glimmen|rougeoyer; luire faiblement|B2|b|In der Steckdosenleiste glimmt eine kleine Kontrolllampe.|Un petit voyant luit faiblement dans le bloc multiprise.
+v|aufblitzen|lancer un éclair; jaillir|B2|b|Beim Abziehen des Steckers ist ein kleiner Funke aufgeblitzt.|En retirant la fiche, une petite étincelle a jailli.
+v|abschmelzen|fondre|C1|p|Bei einem Kurzschluss soll der Draht im Sicherungseinsatz abschmelzen.|En cas de court-circuit, le fil de la cartouche fusible doit fondre.
+v|eindringen|s'infiltrer; pénétrer|B2|b|Durch die undichte Dose kann Wasser in die Leitung eindringen.|De l'eau peut s'infiltrer dans le câble par la boîte non étanche.
+v|durchschlagen|claquer (isolant)|C1|a|Bei der Hochspannungsprüfung ist die Isolierung durchgeschlagen.|Lors de l'essai haute tension, l'isolant a claqué.
+v|überschlagen|jaillir (étincelle); amorcer|C1|a|Bei Feuchtigkeit kann ein Funke zwischen den Kontakten überschlagen.|En présence d'humidité, une étincelle peut jaillir entre les contacts.
+v|entflammen|s'enflammer|C1|b|Der Staub im Verteiler kann durch einen einzigen Funken entflammen.|La poussière dans le tableau peut s'enflammer à cause d'une seule étincelle.
+v|verkohlen|se carboniser|C1|b|Die Isolierung an der Klemme ist vollständig verkohlt.|L'isolant au niveau de la borne est complètement carbonisé.
+v|beseitigen|éliminer|B2|b|Der Kurzschluss muss beseitigt werden, bevor die Sicherung wieder eingeschaltet wird.|Le court-circuit doit être éliminé avant de réenclencher le fusible.
+v|erneuern|remplacer; renouveler|B1|b|Die alten Stoffkabel im Dachgeschoss wurden komplett erneuert.|Les vieux câbles gainés de tissu des combles ont été entièrement remplacés.
+v|sanieren|rénover|B2|b|Beim Sanieren des Altbaus wird auch die Elektroinstallation erneuert.|Lors de la rénovation du bâtiment ancien, l'installation électrique est aussi refaite.
+v|modernisieren|moderniser|B1|b|Die Schaltanlage wurde modernisiert und mit digitalen Messgeräten ausgestattet.|Le poste a été modernisé et équipé d'appareils de mesure numériques.
+v|einsparen|économiser|B1|b|Mit einer Wärmepumpe lässt sich viel Heizenergie einsparen.|Avec une pompe à chaleur, on peut économiser beaucoup d'énergie de chauffage.
+v|verschwenden|gaspiller|B1|b|Geräte im Bereitschaftsmodus verschwenden unnötig Strom.|Les appareils en veille gaspillent inutilement de l'électricité.
+v|sich amortisieren|être rentabilisé; s'amortir|C1|p|Die Solaranlage wird sich nach etwa zehn Jahren amortisieren.|L'installation solaire sera rentabilisée au bout d'environ dix ans.
+v|abrechnen|facturer|B2|b|Der eingespeiste Strom wird einmal im Jahr abgerechnet.|L'électricité injectée est facturée une fois par an.
+v|steuern|commander; piloter|B1|b|Die Beleuchtung im Garten wird über das Smartphone gesteuert.|L'éclairage du jardin est commandé par smartphone.
+a|grell|cru; aveuglant|B1|b|Das grelle Licht der Baustellenlampe blendet die Autofahrer.|La lumière crue de la lampe de chantier éblouit les automobilistes.
+a|lichtstark|à fort flux lumineux|C1|p|Für die Halle werden besonders lichtstarke Leuchten gewählt.|Pour le hall, on choisit des luminaires à fort flux lumineux.
+a|matt|mat; dépoli|B1|b|Eine matte Abdeckung verhindert, dass man die einzelnen Leuchtpunkte sieht.|Un cache mat évite qu'on voie les points lumineux un à un.
+a|diffus|diffus|C1|p|Das diffuse Licht der Leuchte erzeugt kaum Schatten.|La lumière diffuse du luminaire ne produit presque pas d'ombres.
+a|flimmerfrei|sans scintillement|B2|p|Für Büroarbeitsplätze sollten flimmerfreie Leuchten verwendet werden.|Pour les postes de bureau, il faut utiliser des luminaires sans scintillement.
+a|unterbrochen|coupé; interrompu|B1|b|Das Messgerät zeigt, dass die Leitung irgendwo unterbrochen ist.|L'appareil de mesure montre que le câble est coupé quelque part.
+a|korrodiert|corrodé|B2|b|Die korrodierten Kontakte der Batterie werden mit einer Bürste gereinigt.|Les contacts corrodés de la batterie sont nettoyés avec une brosse.
+a|durchgebrannt|grillé|B1|b|Im Sicherungskasten finden wir eine durchgebrannte Schmelzsicherung.|Dans le tableau électrique, nous trouvons un fusible grillé.
+a|intakt|intact|B2|b|Nach dem Gewitter ist der Überspannungsschutz zum Glück noch intakt.|Après l'orage, le parafoudre est heureusement encore intact.
+a|brüchig|cassant|B2|b|Die Gummiisolierung der alten Leitung ist brüchig geworden.|L'isolant en caoutchouc du vieux câble est devenu cassant.
+a|verrußt|noirci de suie|C1|b|Nach dem Lichtbogen war die Innenseite des Verteilers völlig verrußt.|Après l'arc électrique, l'intérieur du tableau était entièrement noirci de suie.
+a|verbrannt|brûlé|B1|b|Es riecht verbrannt, irgendwo im Keller muss ein Kabel schmoren.|Ça sent le brûlé, un câble doit chauffer quelque part dans la cave.
+a|rissig|fissuré|B2|b|Das rissige Gehäuse der Steckdose muss ausgetauscht werden.|Le boîtier fissuré de la prise doit être remplacé.
+a|selektiv|sélectif|C1|a|Die Schutzgeräte sind selektiv abgestimmt, damit nur der fehlerhafte Stromkreis abschaltet.|Les protections sont coordonnées de manière sélective afin que seul le circuit en défaut se coupe.
+a|flink|rapide (fusible)|C1|p|Für die Elektronik wird eine flinke Feinsicherung eingesetzt.|Pour l'électronique, on utilise un fusible fin à action rapide.
+a|betriebssicher|sûr en fonctionnement|C1|p|Nach der Reparatur ist die Maschine wieder betriebssicher.|Après la réparation, la machine est de nouveau sûre en fonctionnement.
+a|smart|connecté; intelligent|B1|b|Der smarte Stromzähler sendet die Verbrauchsdaten automatisch.|Le compteur connecté envoie automatiquement les données de consommation.
+v|ausbrennen|brûler entièrement|B2|b|Ein Kurzschluss kann einen ganzen Verteilerschrank ausbrennen lassen.|Un court-circuit peut faire brûler entièrement une armoire de distribution.
+v|surren|ronronner; vrombir|B1|b|Der Lüfter im Netzteil surrt leise vor sich hin.|Le ventilateur du bloc d'alimentation ronronne doucement.
+v|pfeifen|siffler|B1|b|Das billige Netzteil pfeift, sobald das Handy geladen wird.|Le bloc d'alimentation bon marché siffle dès que le téléphone est en charge.
+v|fiepen|émettre un sifflement aigu|B2|b|Die Spulen auf der Grafikkarte fiepen unter hoher Last.|Les bobines de la carte graphique émettent un sifflement aigu sous forte charge.
+v|zischen|siffler; grésiller|B1|b|Als Wasser auf die heiße Platte tropfte, zischte es laut.|Quand l'eau a goutté sur la plaque chaude, ça a sifflé fort.
+v|erleuchten|illuminer|B2|b|Hunderte Leuchtdioden erleuchten nachts die neue Brücke.|Des centaines de LED illuminent la nuit le nouveau pont.
+v|ausknipsen|éteindre (d'un clic)|B1|b|Kannst du bitte das Licht im Keller ausknipsen?|Peux-tu éteindre la lumière de la cave, s'il te plaît ?
+v|anknipsen|allumer (d'un clic)|B1|b|Im dunklen Treppenhaus muss man zuerst das Licht anknipsen.|Dans la cage d'escalier sombre, il faut d'abord allumer la lumière.
+v|verdunkeln|occulter; obscurcir|B2|b|Für die Messung der Lichtstärke wird der Raum vollständig verdunkelt.|Pour mesurer l'intensité lumineuse, la pièce est entièrement occultée.
+v|nachleuchten|continuer à luire|B2|b|Manche LED-Lampen können nach dem Ausschalten noch schwach nachleuchten.|Certaines lampes LED peuvent encore luire faiblement après l'extinction.
+a|erweiterbar|extensible|B2|b|Das Bussystem ist jederzeit um weitere Taster erweiterbar.|Le système de bus peut être complété à tout moment par d'autres boutons-poussoirs.
+a|wasserfest|résistant à l'eau|A2|b|Die Taschenlampe ist wasserfest und schwimmt sogar.|La lampe de poche résiste à l'eau et flotte même.
+a|feuchtigkeitsempfindlich|sensible à l'humidité|B2|p|Feuchtigkeitsempfindliche Bauteile werden in einem Schutzbeutel gelagert.|Les composants sensibles à l'humidité sont stockés dans un sachet de protection.
+a|gefährdet|menacé|B2|b|Bei Hochwasser sind Verteiler im Keller besonders gefährdet.|En cas d'inondation, les tableaux situés en cave sont particulièrement menacés.
+a|glühend|incandescent|B1|b|Der glühende Draht im Toaster leuchtet orange.|Le fil incandescent du grille-pain brille en orange.
+a|verstaubt|poussiéreux|B1|b|Der verstaubte Lüfter kühlt den Wechselrichter nicht mehr richtig.|Le ventilateur poussiéreux ne refroidit plus correctement l'onduleur.

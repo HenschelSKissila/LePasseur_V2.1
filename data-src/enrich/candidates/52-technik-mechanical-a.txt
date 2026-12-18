@@ -1,0 +1,99 @@
+# Lot 3 — Technik · Maschinenbau / Mechanik (Fahrzeugtechnik, Luft- und Raumfahrt)
+@src lot3-technik-2026-12
+@dom technik
+@sub mechanical
+n|das Fahrwerk|train roulant; train d'atterrissage|B2|p|Nach der harten Landung wurde das Fahrwerk des Flugzeugs gründlich untersucht.|Après l'atterrissage brutal, le train d'atterrissage de l'avion a été minutieusement examiné.
+n|die Scheibenbremse|frein à disque|B2|p|Moderne Autos haben vorne fast immer eine Scheibenbremse.|Les voitures modernes ont presque toujours un frein à disque à l'avant.
+n|die Trommelbremse|frein à tambour|B2|p|Bei kleinen Autos sitzt hinten oft noch eine Trommelbremse.|Sur les petites voitures, il y a souvent encore un frein à tambour à l'arrière.
+n|der Bremsbelag|plaquette de frein; garniture de frein|B1|b|Der Bremsbelag ist nur noch drei Millimeter dick und muss erneuert werden.|La plaquette de frein ne fait plus que trois millimètres et doit être remplacée.
+n|die Bremsscheibe|disque de frein|B1|b|Die Bremsscheibe hat tiefe Riefen und wird deshalb ausgetauscht.|Le disque de frein présente de profondes rayures et sera donc remplacé.
+n|der Bremssattel|étrier de frein|B2|p|Der Bremssattel klemmt und die Scheibe wird beim Fahren heiß.|L'étrier de frein est grippé et le disque chauffe pendant la conduite.
+n|die Bremsflüssigkeit|liquide de frein|B1|b|Die Bremsflüssigkeit sollte alle zwei Jahre gewechselt werden.|Le liquide de frein devrait être changé tous les deux ans.
+n|der Bremskraftverstärker|servofrein|C1|a|Ohne Unterdruck arbeitet der Bremskraftverstärker nicht, und das Pedal wird hart.|Sans dépression, le servofrein ne fonctionne pas et la pédale devient dure.
+n|das Antiblockiersystem|système antiblocage; ABS|B2|p|Das Antiblockiersystem verhindert, dass die Räder bei einer Vollbremsung blockieren.|Le système antiblocage empêche les roues de se bloquer lors d'un freinage d'urgence.
+n|der Stoßdämpfer|amortisseur|B1|b|Ein defekter Stoßdämpfer lässt das Fahrzeug nach jeder Bodenwelle nachschwingen.|Un amortisseur défectueux fait osciller le véhicule après chaque bosse.
+n|die Servolenkung|direction assistée|B2|p|Bei laufendem Motor lässt sich das Lenkrad dank Servolenkung leicht drehen.|Moteur en marche, le volant tourne facilement grâce à la direction assistée.
+n|die Hinterachse|essieu arrière|B2|p|Beim Heckantrieb wird die Hinterachse über die Kardanwelle angetrieben.|Avec la propulsion arrière, l'essieu arrière est entraîné par l'arbre de transmission.
+n|die Radaufhängung|suspension de roue|B2|p|Die Radaufhängung verbindet das Rad beweglich mit der Karosserie.|La suspension de roue relie la roue de façon mobile à la carrosserie.
+n|die Federung|suspension|B2|b|Die Federung des Transporters ist für schwere Lasten ausgelegt.|La suspension de l'utilitaire est conçue pour de lourdes charges.
+n|der Querlenker|bras de suspension; triangle de suspension|C1|a|Das ausgeschlagene Gummilager am Querlenker verursacht ein Klopfen beim Bremsen.|Le silentbloc usé du bras de suspension provoque un cognement au freinage.
+n|die Felge|jante|B1|b|Beim Reifenwechsel wurde die Felge am Rand leicht verkratzt.|Lors du changement de pneu, la jante a été légèrement rayée sur le bord.
+n|der Motorblock|bloc-moteur|B2|p|Der Motorblock besteht bei diesem Modell aus einer Aluminiumlegierung.|Sur ce modèle, le bloc-moteur est en alliage d'aluminium.
+n|die Zündkerze|bougie d'allumage|B1|b|Eine verrußte Zündkerze kann Zündaussetzer verursachen.|Une bougie d'allumage encrassée peut provoquer des ratés d'allumage.
+n|die Glühkerze|bougie de préchauffage|B2|p|Bei Frost springt der Diesel mit einer defekten Glühkerze schlecht an.|Par temps de gel, le diesel démarre mal avec une bougie de préchauffage défectueuse.
+n|die Einspritzdüse|injecteur|B2|p|Die Einspritzdüse zerstäubt den Kraftstoff fein im Brennraum.|L'injecteur pulvérise finement le carburant dans la chambre de combustion.
+n|der Vergaser|carburateur|B2|p|Ältere Mopeds haben noch einen Vergaser statt einer Einspritzung.|Les cyclomoteurs plus anciens ont encore un carburateur au lieu d'une injection.
+n|der Kraftstoff|carburant|B1|b|Der Kraftstoff wird von einer elektrischen Pumpe zum Motor gefördert.|Le carburant est acheminé vers le moteur par une pompe électrique.
+n|der Kraftstofffilter|filtre à carburant|B2|p|Ein verstopfter Kraftstofffilter führt zu Leistungsverlust bei Vollgas.|Un filtre à carburant colmaté entraîne une perte de puissance à pleins gaz.
+n|der Luftfilter|filtre à air|B1|b|Der Luftfilter war so verschmutzt, dass der Motor kaum noch Luft bekam.|Le filtre à air était si encrassé que le moteur ne recevait presque plus d'air.
+n|der Ölfilter|filtre à huile|B1|b|Bei jedem Ölwechsel wird auch der Ölfilter erneuert.|À chaque vidange, on remplace aussi le filtre à huile.
+n|der Kühler|radiateur|B1|b|Der Kühler ist undicht, und das Kühlwasser tropft auf den Boden.|Le radiateur fuit et le liquide de refroidissement goutte sur le sol.
+n|der Auspuff|échappement; pot d'échappement|B1|b|Der Auspuff ist durchgerostet und das Auto wird sehr laut.|Le pot d'échappement est rouillé de part en part et la voiture devient très bruyante.
+n|der Dieselmotor|moteur diesel|B1|b|Ein Dieselmotor arbeitet mit Selbstzündung und braucht keine Zündkerzen.|Un moteur diesel fonctionne par auto-allumage et n'a pas besoin de bougies.
+n|der Ottomotor|moteur à essence|B2|p|Im Ottomotor wird das Gemisch durch einen Zündfunken entzündet.|Dans le moteur à essence, le mélange est enflammé par une étincelle.
+n|der Viertaktmotor|moteur à quatre temps|B2|p|Der Viertaktmotor braucht zwei Kurbelwellenumdrehungen für einen Arbeitszyklus.|Le moteur à quatre temps a besoin de deux tours de vilebrequin pour un cycle.
+n|der Zweitaktmotor|moteur à deux temps|B2|p|Viele Kettensägen haben einen kleinen Zweitaktmotor mit Gemischschmierung.|Beaucoup de tronçonneuses ont un petit moteur à deux temps à lubrification par mélange.
+n|das Verdichtungsverhältnis|taux de compression|C1|a|Dieselmotoren haben ein deutlich höheres Verdichtungsverhältnis als Benziner.|Les moteurs diesel ont un taux de compression nettement plus élevé que les moteurs à essence.
+n|die Ölwanne|carter d'huile|B2|p|Beim Aufsetzen auf einen Stein wurde die Ölwanne eingedrückt.|En touchant une pierre, le carter d'huile a été enfoncé.
+n|das Schaltgetriebe|boîte de vitesses manuelle|B2|p|Beim Schaltgetriebe wählt der Fahrer den Gang selbst über den Schalthebel.|Avec une boîte manuelle, le conducteur choisit lui-même le rapport avec le levier.
+n|das Automatikgetriebe|boîte de vitesses automatique|B2|p|Das Automatikgetriebe schaltet je nach Last und Geschwindigkeit selbstständig.|La boîte automatique change de rapport toute seule selon la charge et la vitesse.
+n|der Rückwärtsgang|marche arrière|B1|b|Der Rückwärtsgang lässt sich nur bei stehendem Fahrzeug einlegen.|La marche arrière ne s'engage que lorsque le véhicule est à l'arrêt.
+n|der Drehzahlmesser|compte-tours|B2|p|Der Drehzahlmesser zeigt an, wann der rote Bereich erreicht ist.|Le compte-tours indique quand la zone rouge est atteinte.
+n|die Karosserie|carrosserie|B1|b|Die Karosserie besteht zum großen Teil aus verzinktem Stahlblech.|La carrosserie est en grande partie en tôle d'acier galvanisée.
+n|die Knautschzone|zone de déformation|C1|p|Bei einem Aufprall nimmt die Knautschzone einen großen Teil der Energie auf.|Lors d'un choc, la zone de déformation absorbe une grande partie de l'énergie.
+n|die Anhängerkupplung|attelage de remorque|B2|b|Mit der Anhängerkupplung darf das Auto bis zu zwei Tonnen ziehen.|Avec l'attelage, la voiture peut tracter jusqu'à deux tonnes.
+n|der Allradantrieb|transmission intégrale; quatre roues motrices|B2|p|Mit Allradantrieb kommt der Traktor auch auf nassem Boden gut voran.|Avec la transmission intégrale, le tracteur avance bien même sur sol humide.
+n|der Frontantrieb|traction avant|B2|p|Beim Frontantrieb übertragen die Vorderräder die Antriebskraft auf die Straße.|Avec la traction avant, ce sont les roues avant qui transmettent la force motrice à la route.
+n|der Hybridantrieb|propulsion hybride|B2|p|Der Hybridantrieb kombiniert einen Verbrennungsmotor mit einem Elektromotor.|La propulsion hybride combine un moteur thermique et un moteur électrique.
+n|die Hauptuntersuchung|contrôle technique|B2|b|Ohne neue Bremsbeläge besteht der Wagen die Hauptuntersuchung nicht.|Sans plaquettes neuves, la voiture ne passera pas le contrôle technique.
+n|der Anlasser|démarreur|B1|b|Der Anlasser dreht den Motor beim Starten kurz durch.|Le démarreur fait tourner brièvement le moteur au démarrage.
+n|die Bremsleitung|conduite de frein|B2|p|Eine korrodierte Bremsleitung ist ein schwerer Mangel bei der Prüfung.|Une conduite de frein corrodée est un défaut grave lors du contrôle.
+n|der Rollwiderstand|résistance au roulement|C1|a|Breite Reifen erhöhen den Rollwiderstand und damit den Verbrauch.|Les pneus larges augmentent la résistance au roulement et donc la consommation.
+n|der Kraftstoffverbrauch|consommation de carburant|B1|b|Ein zu niedriger Reifendruck erhöht den Kraftstoffverbrauch spürbar.|Une pression des pneus trop basse augmente sensiblement la consommation de carburant.
+n|die Abgasnorm|norme antipollution; norme d'émissions|B2|p|Ältere Lastwagen erfüllen die aktuelle Abgasnorm nicht mehr.|Les camions plus anciens ne respectent plus la norme antipollution actuelle.
+n|der Dieselpartikelfilter|filtre à particules diesel|B2|p|Bei vielen Kurzstrecken setzt sich der Dieselpartikelfilter schneller zu.|Avec de nombreux petits trajets, le filtre à particules se colmate plus vite.
+n|die Kardanwelle|arbre de transmission; arbre à cardan|C1|a|Die Kardanwelle überträgt das Drehmoment vom Getriebe zur Hinterachse.|L'arbre de transmission transmet le couple de la boîte de vitesses à l'essieu arrière.
+n|das Kühlwasser|eau de refroidissement; liquide de refroidissement|B1|b|Das Kühlwasser darf nur bei kaltem Motor nachgefüllt werden.|Le liquide de refroidissement ne doit être complété que moteur froid.
+n|der Brennraum|chambre de combustion|C1|a|Im Brennraum entstehen Temperaturen von weit über tausend Grad.|Dans la chambre de combustion, les températures dépassent largement mille degrés.
+n|die Luftfahrt|aéronautique; aviation|B1|b|In der Luftfahrt werden Bauteile besonders streng geprüft.|Dans l'aéronautique, les pièces sont contrôlées de manière particulièrement stricte.
+n|der Tragflügel|aile portante; voilure|B2|p|Am Tragflügel entsteht durch die Umströmung ein Auftrieb.|Sur l'aile portante, l'écoulement de l'air crée une portance.
+n|das Triebwerk|réacteur; moteur d'avion|B2|p|Das linke Triebwerk wurde nach einem Vogelschlag abgeschaltet.|Le réacteur gauche a été coupé après une collision avec un oiseau.
+n|das Strahltriebwerk|turboréacteur|C1|a|Ein Strahltriebwerk saugt Luft an, verdichtet sie und stößt sie beschleunigt aus.|Un turboréacteur aspire l'air, le comprime et l'expulse accéléré.
+n|das Höhenruder|gouverne de profondeur|C1|a|Mit dem Höhenruder steuert der Pilot die Nase nach oben oder unten.|Avec la gouverne de profondeur, le pilote oriente le nez vers le haut ou vers le bas.
+n|das Seitenruder|gouverne de direction|C1|a|Das Seitenruder sitzt hinten am senkrechten Leitwerk.|La gouverne de direction se trouve à l'arrière de la dérive.
+n|die Landeklappe|volet d'atterrissage; volet hypersustentateur|C1|a|Vor der Landung werden die Landeklappen ganz ausgefahren.|Avant l'atterrissage, les volets sont entièrement sortis.
+n|die Trägerrakete|lanceur|C1|a|Die Trägerrakete bringt den Satelliten in eine Umlaufbahn.|Le lanceur place le satellite en orbite.
+n|der Schub|poussée|B2|p|Beim Start liefern die Triebwerke ihren maximalen Schub.|Au décollage, les réacteurs fournissent leur poussée maximale.
+n|das Leitwerk|empennage|C1|a|Das Leitwerk stabilisiert das Flugzeug um die Hoch- und Querachse.|L'empennage stabilise l'avion autour de ses axes de lacet et de tangage.
+v|lenken|diriger; braquer|B1|b|Bei Glätte sollte man vorsichtig lenken und nicht ruckartig bremsen.|Sur route glissante, il faut braquer prudemment et ne pas freiner brusquement.
+v|anspringen|démarrer (moteur)|B1|b|Bei minus zwanzig Grad will der alte Diesel nicht anspringen.|Par moins vingt degrés, le vieux diesel ne veut pas démarrer.
+v|abwürgen|caler (le moteur)|B2|b|Wer die Kupplung zu schnell kommen lässt, kann den Motor beim Anfahren abwürgen.|Celui qui lâche l'embrayage trop vite peut caler au démarrage.
+v|einspritzen|injecter|B2|p|Moderne Dieselmotoren können den Kraftstoff mit über zweitausend bar einspritzen.|Les diesels modernes peuvent injecter le carburant à plus de deux mille bars.
+v|einbauen|monter; installer|B1|b|Die neue Kupplung wird morgen in das Fahrzeug eingebaut.|Le nouvel embrayage sera monté dans le véhicule demain.
+v|ausbauen|démonter; déposer|B1|b|Um an das Lager zu kommen, muss die Antriebswelle ausgebaut werden.|Pour accéder au roulement, il faut déposer l'arbre de transmission.
+v|blockieren|bloquer; se bloquer|B1|b|Bei einer Vollbremsung auf Eis können die Räder blockieren.|Lors d'un freinage brusque sur la glace, les roues peuvent se bloquer.
+v|ruckeln|brouter; avoir des à-coups|B2|b|Bei niedriger Drehzahl ruckelt der Wagen im dritten Gang.|À bas régime, la voiture a des à-coups en troisième.
+v|verbrennen|brûler|B1|b|Im Zylinder verbrennt das Gemisch aus Luft und Kraftstoff.|Dans le cylindre, le mélange d'air et de carburant brûle.
+v|rollen|rouler|A2|b|Ohne angezogene Handbremse kann das Auto am Hang rollen.|Sans frein à main serré, la voiture peut rouler dans la pente.
+v|abschleppen|remorquer; dépanner|B1|b|Das liegengebliebene Fahrzeug muss in die Werkstatt abgeschleppt werden.|Le véhicule en panne doit être remorqué jusqu'au garage.
+v|verstopfen|boucher; colmater|B1|b|Ruß kann die feinen Düsen mit der Zeit verstopfen.|La suie peut boucher les fins injecteurs avec le temps.
+v|durchdrehen|patiner (roues); tourner à vide|B2|b|Auf Schnee können die Räder beim Anfahren leicht durchdrehen, wenn man zu viel Gas gibt.|Sur la neige, les roues peuvent facilement patiner au démarrage si l'on accélère trop.
+a|aerodynamisch|aérodynamique|B2|p|Die aerodynamische Form des Rumpfes spart viel Treibstoff.|La forme aérodynamique du fuselage économise beaucoup de carburant.
+a|abgefahren|usé (pneu)|B1|b|Mit abgefahrenen Reifen verlängert sich der Bremsweg erheblich.|Avec des pneus usés, la distance de freinage s'allonge considérablement.
+a|verbrauchsarm|économe en carburant; sobre|B2|p|Der neue Motor ist leistungsstark und trotzdem verbrauchsarm.|Le nouveau moteur est puissant et pourtant sobre.
+a|schadstoffarm|peu polluant|B2|p|Schadstoffarme Fahrzeuge dürfen in die Umweltzone fahren.|Les véhicules peu polluants peuvent circuler dans la zone à faibles émissions.
+a|fahrtüchtig|en état de rouler|B2|b|Nach der Reparatur ist der Lieferwagen wieder fahrtüchtig.|Après la réparation, la camionnette est de nouveau en état de rouler.
+a|verkehrssicher|conforme aux règles de sécurité routière|C1|p|Ein Fahrzeug mit defekten Bremsen ist nicht verkehrssicher.|Un véhicule aux freins défectueux n'est pas conforme à la sécurité routière.
+a|wartungsarm|nécessitant peu d'entretien|B2|p|Zahnriemen sind leiser, Ketten dagegen wartungsarm und langlebig.|Les courroies sont plus silencieuses, les chaînes en revanche demandent peu d'entretien et durent longtemps.
+a|stufenlos|en continu; continu|B2|p|Das stufenlose Getriebe ändert die Übersetzung ohne spürbaren Ruck.|La transmission à variation continue change le rapport sans à-coup perceptible.
+v|auskuppeln|débrayer|B2|b|Vor dem Schalten muss man vollständig auskuppeln.|Avant de changer de vitesse, il faut débrayer complètement.
+v|hochschalten|passer la vitesse supérieure|B1|b|Bei zweitausend Umdrehungen kann man schon in den nächsten Gang hochschalten.|À deux mille tours, on peut déjà passer la vitesse supérieure.
+v|herunterschalten|rétrograder|B1|b|Vor einer steilen Abfahrt sollte man herunterschalten und mit dem Motor bremsen.|Avant une descente raide, il faut rétrograder et freiner avec le moteur.
+v|durchtreten|enfoncer à fond (pédale)|B2|b|Bei einer Notbremsung muss das Bremspedal kräftig durchgetreten werden.|Lors d'un freinage d'urgence, la pédale de frein doit être enfoncée à fond avec force.
+v|qualmen|fumer; dégager de la fumée|B1|b|Der alte Traktor qualmt beim Kaltstart stark aus dem Auspuff.|Le vieux tracteur fume beaucoup par l'échappement au démarrage à froid.
+v|verrußen|s'encrasser (de suie)|C1|p|Bei vielen Kurzstrecken verrußen die Zündkerzen schneller.|Avec de nombreux petits trajets, les bougies s'encrassent plus vite.
+v|vorglühen|préchauffer (diesel)|C1|p|Bei Kälte muss der Dieselmotor vor dem Starten länger vorglühen.|Par temps froid, le moteur diesel doit préchauffer plus longtemps avant le démarrage.
+v|schleudern|déraper; partir en dérapage|B1|b|Auf nasser Fahrbahn kann ein Auto mit abgefahrenen Reifen leicht schleudern.|Sur chaussée mouillée, une voiture aux pneus usés peut facilement déraper.
+v|einfedern|se comprimer (suspension)|C1|p|Beim Überfahren einer Schwelle soll das Vorderrad sanft einfedern.|En passant sur un ralentisseur, la roue avant doit se comprimer en douceur.
+v|anfahren|démarrer (véhicule)|B1|b|Mit voller Beladung muss der Lkw am Berg im ersten Gang anfahren.|À pleine charge, le camion doit démarrer en première dans la côte.
+a|ausgeleiert|distendu; usé (par l'usage)|B2|b|Die ausgeleierte Feder hält die Klappe nicht mehr zu.|Le ressort distendu ne maintient plus le clapet fermé.

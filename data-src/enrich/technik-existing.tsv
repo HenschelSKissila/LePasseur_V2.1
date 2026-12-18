@@ -1,0 +1,598 @@
+40000	die Addition	addition	B2	noun
+40001	die Subtraktion	soustraction	B2	noun
+40002	die Multiplikation	multiplication	B2	noun
+40003	die Division	division	B2	noun
+40004	der Summand	terme	B2	noun
+40005	die Summe	somme	B2	noun
+40006	der Minuend	minuende	B2	noun
+40007	der Subtrahend	subtrahend	B2	noun
+40008	die Differenz	différence	B2	noun
+40009	der Faktor	facteur	B2	noun
+40010	das Produkt	produit	B2	noun
+40011	der Dividend	dividende	B2	noun
+40012	der Divisor	diviseur	B2	noun
+40013	der Quotient	quotient	B2	noun
+40014	die Potenz	puissance	B2	noun
+40015	die Basis	base	B2	noun
+40016	der Exponent	exposant	B2	noun
+40017	die Wurzel	racine	B2	noun
+40018	der Radikand	radicande	B2	noun
+40019	der Wurzelexponent	indice	B2	noun
+40020	die Quadratwurzel	racine carrée	B2	noun
+40021	die Klammer	parenthèse	B2	noun
+40022	der Term	terme	B2	noun
+40023	die Gleichung	équation	B2	noun
+40024	die Lösungsmenge	solutions	B2	noun
+40025	die Variable	variable	B2	noun
+40026	die Konstante	constante	B2	noun
+40027	der Koeffizient	coefficient	B2	noun
+40028	der Bruch	fraction	B1	noun
+40029	der Zähler	numérateur	B1	noun
+40030	der Nenner	dénominateur	B1	noun
+40031	der Kehrwert	inverse	B2	noun
+40032	das Kürzen	simplification	B2	noun
+40033	das Erweitern	élargissement	B2	noun
+40034	der Hauptnenner	dénominateur commun	B2	noun
+40035	die Dezimalzahl	décimal	B1	noun
+40036	der Dezimalbruch	fraction décimale	B2	noun
+40037	das Dezimalsystem	système décimal	B2	noun
+40038	das Dualsystem	binaire	B2	noun
+40039	die Binärzahl	nombre binaire	B2	noun
+40040	das Bit	bit	B1	noun
+40041	das Byte	octet	B1	noun
+40042	die Zehnerpotenz	puissance de 10	B2	noun
+40043	die Menge	ensemble	B2	noun
+40044	die Teilmenge	sous-ensemble	B2	noun
+40045	die Schnittmenge	intersection	B2	noun
+40046	die Vereinigungsmenge	réunion	B2	noun
+40047	die Differenzmenge	différence	B2	noun
+40048	die leere Menge	ensemble vide	B2	noun
+40049	das Element	élément	B1	noun
+40050	die Grundmenge	référence	B2	noun
+40051	der Graph	graphique	B2	noun
+40052	die Funktion	fonction	B2	noun
+40053	der Definitionsbereich	domaine	B2	noun
+40054	die Wertemenge	ensemble image	B2	noun
+40055	der Funktionswert	valeur	B2	noun
+40056	die unabhängige Variable	variable indépendante	B2	noun
+40057	die abhängige Variable	variable dépendante	B2	noun
+40058	die Nullstelle	zéro	B2	noun
+40059	die Textaufgabe	problème	B2	noun
+40060	die Bestimmungsgleichung	équation	B2	noun
+40061	die Wertetabelle	tableau de valeurs	B2	noun
+40062	das Kommutativgesetz	commutativité	B2	noun
+40063	das Assoziativgesetz	associativité	B2	noun
+40064	das Distributivgesetz	distributivité	B2	noun
+40065	die natürliche Zahl	entier naturel	B1	noun
+40066	die ganze Zahl	entier relatif	B1	noun
+40067	die rationale Zahl	rationnel	B2	noun
+40068	die irrationale Zahl	irrationnel	B2	noun
+40069	die reelle Zahl	réel	B2	noun
+40070	die Geometrie	géométrie	B2	noun
+40071	die euklidische Geometrie	géométrie euclidienne	B2	noun
+40072	die fraktale Geometrie	géométrie fractale	C1	noun
+40073	das Dreieck	triangle	A2	noun
+40074	das rechtwinklige Dreieck	triangle rectangle	B1	noun
+40075	die Kathete	cathète	B2	noun
+40076	die Hypotenuse	hypoténuse	B2	noun
+40077	der Satz des Pythagoras	Pythagore	B2	noun
+40078	der Kreis	cercle	A2	noun
+40079	die Kugel	sphère	B1	noun
+40080	der Kegel	cône	B1	noun
+40081	der Zylinder	cylindre	B1	noun
+40082	die Pyramide	pyramide	B1	noun
+40083	der Quader	parallélépipède	B1	noun
+40084	der Würfel	cube	A2	noun
+40085	das Prisma	prisme	B1	noun
+40086	die Fläche	surface	B1	noun
+40087	der Körper	corps	B1	noun
+40088	die Ebene	plan	B1	noun
+40089	der Raum	espace	B1	noun
+40090	der Winkel	angle	B1	noun
+40091	die Tangente	tangente	B2	noun
+40092	die Parabel	parabole	B2	noun
+40093	die Ableitung	dérivée	B2	noun
+40094	die Differenzierung	différentiation	B2	noun
+40095	die stetige Funktion	fonction continue	B2	noun
+40096	der Unstetigkeitspunkt	discontinuité	B2	noun
+40097	die Dimension	dimension	B2	noun
+40098	die Selbstähnlichkeit	autosimilarité	C1	noun
+40099	die Iteration	itération	C1	noun
+40100	der Initiator	initiateur	C1	noun
+40101	der Generator	générateur	B2	noun
+40102	die Koch-Kurve	courbe de Koch	C1	noun
+40103	der Beweis	preuve	B2	noun
+40104	die Voraussetzung	condition	B2	noun
+40105	die Behauptung	thèse	B2	noun
+40106	die Konstruktion	construction	B2	noun
+40107	das Polygon	polygone	B1	noun
+40108	die Ellipse	ellipse	B1	noun
+40109	der Rhombus	losange	B1	noun
+40110	das Trapez	trapèze	B1	noun
+40111	das Rechteck	rectangle	A2	noun
+40112	das Quadrat	carré	A2	noun
+40113	die Chemie	chimie	B1	noun
+40114	das Atom	atome	B2	noun
+40115	das Molekül	molécule	B2	noun
+40117	die Verbindung	composé	B2	noun
+40118	die Synthese	synthèse	B2	noun
+40119	die Zerlegung	décomposition	B2	noun
+40120	die Reaktionsgleichung	équation de réaction	B2	noun
+40121	der Ausgangsstoff	réactif	B2	noun
+40122	das Reaktionsprodukt	produit	B2	noun
+40123	der Reaktionspfeil	flèche	B2	noun
+40124	der Doppelpfeil	double flèche	B2	noun
+40125	die Säure	acide	B2	noun
+40126	die Base	base	B2	noun
+40127	die Lauge	alcali	B2	noun
+40128	das Salz	sel	B2	noun
+40129	der pH-Wert	pH	B2	noun
+40130	das Nichtmetall	non-métal	B2	noun
+40131	das Metall	métal	B2	noun
+40132	die Legierung	alliage	B2	noun
+40133	das Periodensystem	tableau périodique	B2	noun
+40134	die Ordnungszahl	numéro atomique	B2	noun
+40135	die Massenzahl	nombre de masse	B2	noun
+40136	die Periode	période	B2	noun
+40137	die Hauptgruppe	groupe principal	B2	noun
+40138	die Nebengruppe	groupe secondaire	B2	noun
+40139	der Aggregatzustand	état	B1	noun
+40140	die Festigkeit	résistance	B2	noun
+40141	die Schmelztemperatur	point de fusion	B2	noun
+40142	der Siedepunkt	ébullition	B2	noun
+40143	die Dichte	densité	B2	noun
+40144	die elektrische Leitfähigkeit	conductivité	B2	noun
+40145	die Ionenbindung	liaison ionique	B2	noun
+40146	die kovalente Bindung	liaison covalente	B2	noun
+40147	die metallische Bindung	liaison métallique	B2	noun
+40148	die Oxidation	oxydation	B2	noun
+40149	die Reduktion	réduction	B2	noun
+40150	der Katalysator	catalyseur	B2	noun
+40151	die Lösung	solution	B2	noun
+40152	das Lösungsmittel	solvant	B2	noun
+40153	die Konzentration	concentration	B2	noun
+40154	die Verdünnung	dilution	B2	noun
+40155	die Destillation	distillation	B2	noun
+40156	die Filtration	filtration	B2	noun
+40157	die Werkstoffkunde	science des matériaux	B2	noun
+40158	der Werkstoff	matériau	B2	noun
+40159	der Konstruktionswerkstoff	matériau de structure	B2	noun
+40160	der Funktionswerkstoff	matériau fonctionnel	B2	noun
+40161	der Verbundwerkstoff	composite	B2	noun
+40162	die Korrosion	corrosion	B2	noun
+40163	die Korrosionsbeständigkeit	anticorrosion	B2	noun
+40164	der Verschleiß	usure	B2	noun
+40165	die Zähigkeit	ténacité	B2	noun
+40166	die Verformbarkeit	déformabilité	B2	noun
+40167	die Sprödigkeit	fragilité	B2	noun
+40168	die Härte	dureté	B2	noun
+40169	das Kupfer	cuivre	B1	noun
+40170	das Eisen	fer	B1	noun
+40171	der Stahl	acier	B1	noun
+40172	der Kohlenstoff	carbone	B2	noun
+40173	die Bronze	bronze	B2	noun
+40174	das Gusseisen	fonte	B2	noun
+40175	der Stahlschrott	ferraille	B2	noun
+40176	die Keramik	céramique	B2	noun
+40177	das Porzellan	porcelaine	B2	noun
+40178	das Glas	verre	B2	noun
+40179	das Silizium	silicium	B2	noun
+40180	das Aluminiumoxid	oxyde d'aluminium	B2	noun
+40181	der Kunststoff	plastique	B2	noun
+40182	das Polymer	polymère	B2	noun
+40183	das Makromolekül	macromolécule	B2	noun
+40184	das Monomer	monomère	B2	noun
+40185	die Polymerisation	polymérisation	B2	noun
+40186	der Thermoplast	thermoplastique	B2	noun
+40187	der Duroplast	thermodurcissable	B2	noun
+40188	der Elastomer	élastomère	B2	noun
+40189	der Weichmacher	plastifiant	B2	noun
+40190	das Smart Material	matériau intelligent	C1	noun
+40191	die Nanotechnologie	nanotechnologie	C1	noun
+40192	die Oberfläche	surface	B2	noun
+40193	die Beschichtung	revêtement	B2	noun
+40194	die Haltbarkeit	durabilité	B2	noun
+40195	die Temperaturbeständigkeit	résistance thermique	B2	noun
+40196	die Oxidkeramik	céramique oxydée	B2	noun
+40197	die Nichtoxidkeramik	céramique non-oxyde	B2	noun
+40198	der Stahlhersteller	producteur d'acier	B2	noun
+40199	der Hochofen	haut-fourneau	B2	noun
+40200	der Konverter	convertisseur	B2	noun
+40201	die Sekundärmetallurgie	métallurgie secondaire	B2	noun
+40202	die Elektrotechnik	électrotechnique	B1	noun
+40203	der Stromkreis	circuit	B1	noun
+40204	die Spannungsquelle	source de tension	B2	noun
+40205	der Verbraucher	récepteur	B2	noun
+40206	die Leitung	conducteur	B2	noun
+40207	die Spannung	tension	B1	noun
+40208	die Stromstärke	intensité	B1	noun
+40209	der Widerstand	résistance	B1	noun
+40210	das Ohmsche Gesetz	loi d'Ohm	B2	noun
+40211	der Kondensator	condensateur	B2	noun
+40212	die Spule	bobine	B2	noun
+40213	der Transistor	transistor	B2	noun
+40214	die Diode	diode	B2	noun
+40215	der Schalter	interrupteur	B2	noun
+40216	die Batterie	batterie	B2	noun
+40217	der Leiter	conducteur	B2	noun
+40218	der Halbleiter	semi-conducteur	B2	noun
+40219	die Schaltung	circuit	B2	noun
+40220	der Schaltplan	schéma	B2	noun
+40221	das Schaltzeichen	symbole	B2	noun
+40222	die DIN-Norm	norme DIN	B2	noun
+40223	das Messgerät	appareil de mesure	B2	noun
+40224	das digitale Messgerät	numérique	B2	noun
+40225	das Oszilloskop	oscilloscope	B2	noun
+40226	die Frequenz	fréquence	B2	noun
+40227	die Amplitude	amplitude	B2	noun
+40228	die Gleichspannung	tension continue	B2	noun
+40229	die Wechselspannung	tension alternative	B2	noun
+40230	der Phasenwinkel	angle de phase	B2	noun
+40231	die Lissajous-Figur	figure de Lissajous	B2	noun
+40232	das Versuchsprotokoll	rapport	B2	noun
+40233	die Ultraschallprüfung	contrôle par ultrasons	B2	noun
+40234	die zerstörungsfreie Prüfung	contrôle non destructif	B2	noun
+40235	die Messkette	chaîne de mesure	B2	noun
+40236	der Messbereich	plage de mesure	B2	noun
+40237	der Anzeigewert	affichage	B2	noun
+40238	der Messwert	mesure	B2	noun
+40239	die Energie	énergie	B2	noun
+40240	die mechanische Energie	énergie mécanique	B2	noun
+40241	die kinetische Energie	énergie cinétique	B2	noun
+40242	die potenzielle Energie	énergie potentielle	B2	noun
+40243	die thermische Energie	énergie thermique	B2	noun
+40244	die elektromagnetische Energie	énergie électromagnétique	B2	noun
+40245	die Bindungsenergie	énergie de liaison	B2	noun
+40246	die chemische Energie	énergie chimique	B2	noun
+40247	die Primärenergie	énergie primaire	B2	noun
+40248	die Endenergie	énergie finale	B2	noun
+40249	die Nutzenergie	énergie utile	B2	noun
+40250	der Energieträger	vecteur	B2	noun
+40251	der Brennwert	pouvoir calorifique	B2	noun
+40252	die Kilowattstunde	kWh	B2	noun
+40253	das Joule	joule	B2	noun
+40254	die Leistung	puissance	B1	noun
+40255	das Watt	watt	B1	noun
+40256	die Pferdestärke	CV	B2	noun
+40257	der Wirkungsgrad	rendement	B2	noun
+40258	die Erhaltungsgröße	grandeur conservée	B2	noun
+40259	die regenerative Energie	renouvelable	B2	noun
+40260	die fossile Energie	fossile	B2	noun
+40261	die Photovoltaik	photovoltaïque	B2	noun
+40262	die Solarzelle	cellule solaire	B2	noun
+40263	die Dotierung	dopage	B2	noun
+40264	das Photon	photon	B2	noun
+40265	der Ladungsträger	porteur de charge	B2	noun
+40266	die Solarthermie	solaire thermique	B2	noun
+40267	der Solarkollektor	capteur solaire	B2	noun
+40268	die Geothermie	géothermie	B2	noun
+40269	die Wärmepumpe	pompe à chaleur	B2	noun
+40270	der Pufferspeicher	tampon	B2	noun
+40271	die Windenergie	éolienne	B2	noun
+40272	die Windkraftanlage	éolienne	B2	noun
+40273	das Rotorblatt	pale	B2	noun
+40274	der Rotor	rotor	B2	noun
+40275	die Gondel	nacelle	B2	noun
+40276	der Turm	mât	B2	noun
+40277	das Fundament	fondation	B2	noun
+40279	das Getriebe	multiplicateur	B2	noun
+40280	die Nennleistung	puissance nominale	B2	noun
+40281	die Stromnachfrage	demande	B2	noun
+40282	der Strombedarf	besoin	B2	noun
+40283	das Stromnetz	réseau	B2	noun
+40284	die Grundlast	charge de base	B2	noun
+40285	die Mittellast	charge intermédiaire	B2	noun
+40286	die Spitzenlast	charge de pointe	B2	noun
+40287	die Wasserkraft	hydraulique	B2	noun
+40288	das Wasserkraftwerk	centrale hydroélectrique	B2	noun
+40289	das Laufwasserkraftwerk	centrale au fil de l'eau	B2	noun
+40290	das Speicherkraftwerk	centrale de stockage	B2	noun
+40291	das Pumpspeicherwerk	pompage-turbinage	B2	noun
+40292	die Turbine	turbine	B2	noun
+40293	die Pelton-Turbine	turbine Pelton	B2	noun
+40294	die Kaplan-Turbine	turbine Kaplan	B2	noun
+40295	die Francis-Turbine	turbine Francis	B2	noun
+40296	der Staudamm	barrage	B2	noun
+40297	die Fallhöhe	chute	B2	noun
+40298	der Volumenstrom	débit	B2	noun
+40299	die Informatik	informatique	B2	noun
+40300	die Information	information	B2	noun
+40301	das Datum (Daten)	donnée	B2	noun
+40302	die Datei	fichier	B2	noun
+40303	das Dateisystem	système de fichiers	B2	noun
+40304	die Schnittstelle	interface	B2	noun
+40305	das Protokoll	protocole	B2	noun
+40306	der Bus	bus	B2	noun
+40307	die CPU	CPU	B2	noun
+40308	das Rechenwerk	ALU	B2	noun
+40309	das Steuerwerk	unité de commande	B2	noun
+40310	das Speicherwerk	mémoire	B2	noun
+40311	die Peripherie	périphérique	B2	noun
+40312	das Embedded System	système embarqué	B2	noun
+40313	der Taktgeber	horloge	B2	noun
+40314	der Datenspeicher	disque	B2	noun
+40315	das Schichtenmodell	modèle en couches	B2	noun
+40316	die theoretische Informatik	informatique théorique	B2	noun
+40317	die praktische Informatik	informatique pratique	B2	noun
+40318	die technische Informatik	informatique technique	B2	noun
+40319	die angewandte Informatik	informatique appliquée	B2	noun
+40320	die Rechnerarchitektur	architecture	B2	noun
+40321	die logische Ebene	niveau logique	B2	noun
+40322	die elektrische Ebene	niveau électrique	B2	noun
+40323	die physikalische Ebene	niveau physique	B2	noun
+40324	der Adressbus	bus d'adresses	B2	noun
+40325	der Datenbus	bus de données	B2	noun
+40326	die Steuerleitung	ligne de commande	B2	noun
+40327	das Betriebssystem	système d'exploitation	B2	noun
+40328	die Anwendung	application	B2	noun
+40329	die Programmiersprache	langage de programmation	B2	noun
+40330	die Bionik	bionique	B2	noun
+40331	die Automatisierungstechnik	automatisation	B2	noun
+40332	die Pneumatik	pneumatique	B2	noun
+40333	die Steuerung	commande	B2	noun
+40334	die Regelung	régulation	B2	noun
+40335	der Aktor	actionneur	B2	noun
+40336	der Sensor	capteur	B2	noun
+40337	das Exoskelett	exosquelette	B2	noun
+40338	der NanoForceGripper	préhenseur	C1	noun
+40339	der Lotus-Effekt	effet lotus	B2	noun
+40340	die Selbstreinigung	auto-nettoyage	B2	noun
+40341	die Mikrostruktur	microstructure	B2	noun
+40342	das Nanopartikel	nanoparticule	C1	noun
+40343	der FinRay Effect	effet FinRay	C1	noun
+40344	die Funktionsintegration	intégration fonctionnelle	C1	noun
+40345	der Leichtbau	construction légère	C1	noun
+40346	der Top-Down-Prozess	processus descendant	B2	noun
+40347	der Bottom-Up-Prozess	processus ascendant	B2	noun
+40348	die Energieeffizienz	efficacité énergétique	B2	noun
+40349	die Biomechatronik	biomécatronique	C1	noun
+40350	das Bionic Learning Network	réseau bionique	B2	noun
+40351	der BionicOpter	BionicOpter	B2	noun
+40352	der Bionic Handling-Assistent	assistant bionique	B2	noun
+40353	der AquaPenguin	AquaPenguin	B2	noun
+40354	die CAD-Programmierung	CAO	B2	noun
+40355	der Algorithmus	algorithme	B2	noun
+40356	die Regelungstechnik	régulation	B2	noun
+40357	die Messtechnik	mesure	B2	noun
+40358	das Formelzeichen	symbole	B2	noun
+40359	die Maßeinheit	unité	B2	noun
+40360	die Toleranz	tolérance	B2	noun
+40361	die Normung	normalisation	B2	noun
+40362	die Qualitätssicherung	assurance qualité	B2	noun
+40363	das Diagramm	diagramme	B2	noun
+40364	die Grafik	graphique	B2	noun
+40365	das Koordinatensystem	coordonnées	B2	noun
+40366	die Kalibrierung	étalonnage	B2	noun
+40367	die Homogenisierung	homogénéisation	B2	noun
+40368	die Vereinfachung	simplification	B2	noun
+40369	die Optimierung	optimisation	B2	noun
+40370	die Simulation	simulation	B2	noun
+40371	die Validierung	validation	B2	noun
+40372	das Ingenieurwesen	ingénierie	B2	noun
+40373	die Fachrichtung	spécialité	B2	noun
+40374	der Maschinenbau	construction mécanique	B2	noun
+40375	die Verfahrenstechnik	génie des procédés	B2	noun
+40376	die Architektur	architecture	B2	noun
+40377	die Forschung	recherche	B2	noun
+40378	die Entwicklung	développement	B2	noun
+40380	die Produktion	production	B2	noun
+40381	die Instandhaltung	maintenance	B2	noun
+40382	die Montage	montage	B2	noun
+40383	die Inbetriebnahme	mise en service	B2	noun
+40384	der Vertrieb	vente	B2	noun
+40385	der Kundendienst	SAV	B2	noun
+40386	die Hochschule	université	B1	noun
+40387	die Universität	université	B1	noun
+40388	die Fachhochschule	école d'ingénieurs	B1	noun
+40389	das Studium	études	B1	noun
+40390	der Studiengang	filière	B1	noun
+40391	die Fakultät	faculté	B2	noun
+40392	die Promotion	doctorat	B2	noun
+40393	der Absolvent	diplômé	B2	noun
+40394	das Praktikum	stage	B2	noun
+40395	der DAAD	DAAD	B2	noun
+40396	das Stipendium	bourse	B2	noun
+40397	die Studiengebühren	frais d'inscription	B2	noun
+40398	der Semesterbeitrag	contribution	B2	noun
+40399	die Lebenshaltungskosten	coût de la vie	B2	noun
+40400	das Studienkolleg	cours préparatoire	B2	noun
+40401	die Abschlussarbeit	mémoire	B2	noun
+40402	der Verein	association	B2	noun
+40403	der VDI	VDI	B2	noun
+40404	die engineerING card	carte ingeniorat	B2	noun
+40405	die Berufsausbildung	formation professionnelle	B2	noun
+40406	der Werkstudent	étudiant salarié	B2	noun
+40407	der Azubi (Auszubildender)	apprenti	B2	noun
+40408	der Trainee	trainee	B2	noun
+40409	das Motivationsschreiben	lettre de motivation	B2	noun
+40410	der Lebenslauf	CV	B2	noun
+40411	auflösen	résoudre	B2	verb
+40412	aufstellen	établir	B2	verb
+40413	ausführen	exécuter	B2	verb
+40414	ableiten	dériver	B2	verb
+40415	anwenden	appliquer	B2	verb
+40416	berechnen	calculer	B2	verb
+40417	bestimmen	déterminer	B2	verb
+40418	betragen	valoir	B2	verb
+40419	beweisen	démontrer	B2	verb
+40420	darstellen	représenter	B2	verb
+40421	durchführen	effectuer	B2	verb
+40422	einsetzen	substituer	B2	verb
+40423	entwickeln	développer	B2	verb
+40424	erfinden	inventer	B2	verb
+40425	erhalten	obtenir	B2	verb
+40426	ermitteln	déterminer	B2	verb
+40427	ersetzen	remplacer	B2	verb
+40428	erwärmen	chauffer	B2	verb
+40429	erzeugen	produire	B2	verb
+40430	festlegen	fixer	B2	verb
+40431	fließen	couler	B2	verb
+40432	freisetzen	libérer	B2	verb
+40433	gewinnen	extraire	B2	verb
+40434	herstellen	fabriquer	B2	verb
+40435	kontrollieren	contrôler	B2	verb
+40436	kürzen	simplifier	B2	verb
+40437	leiten	conduire	B2	verb
+40438	lösen	résoudre	B2	verb
+40439	messen	mesurer	B2	verb
+40440	ordnen	classer	B2	verb
+40441	planen	planifier	B2	verb
+40442	prüfen	tester	B2	verb
+40443	reagieren	réagir	B2	verb
+40444	recyceln	recycler	B2	verb
+40445	reduzieren	réduire	B2	verb
+40446	regeln	réguler	B2	verb
+40447	schmelzen	fondre	B2	verb
+40448	schneiden	couper	B2	verb
+40449	schützen	protéger	B2	verb
+40450	senken	baisser	B2	verb
+40451	speichern	stocker	B2	verb
+40452	steigern	augmenter	B2	verb
+40453	subtrahieren	soustraire	B2	verb
+40454	teilen	diviser	B2	verb
+40455	übertragen	transmettre	B2	verb
+40456	umformen	transformer	B2	verb
+40457	umwandeln	convertir	B2	verb
+40458	unterscheiden	distinguer	B2	verb
+40459	untersuchen	analyser	B2	verb
+40460	verändern	modifier	B2	verb
+40461	verbinden	connecter	B2	verb
+40462	verbrauchen	consommer	B2	verb
+40463	vereinfachen	simplifier	B2	verb
+40464	vergleichen	comparer	B2	verb
+40465	vergrößern	agrandir	B2	verb
+40466	verkleinern	réduire	B2	verb
+40467	verlängern	prolonger	B2	verb
+40468	vermindern	diminuer	B2	verb
+40469	verrichten	accomplir	B2	verb
+40470	versetzen	déplacer	B2	verb
+40471	vertauschen	échanger	B2	verb
+40472	verwenden	utiliser	B2	verb
+40473	vorkommen	apparaître	B2	verb
+40474	wachsen	croître	B2	verb
+40475	wählen	choisir	B2	verb
+40476	zeichnen	dessiner	B2	verb
+40477	zeigen	montrer	B2	verb
+40478	zerlegen	décomposer	B2	verb
+40479	zunehmen	augmenter	B2	verb
+40480	zusammensetzen	composer	B2	verb
+40481	zusammenfassen	résumer	B2	verb
+40482	abhängig	dépendant	B2	adj
+40483	abstrakt	abstrait	B2	adj
+40484	algebraisch	algébrique	B2	adj
+40485	amorph	amorphe	B2	adj
+40486	anorganisch	inorganique	B2	adj
+40487	atomar	atomique	B2	adj
+40488	automatisch	automatique	B2	adj
+40489	beständig	résistant	B2	adj
+40490	beweglich	mobile	B2	adj
+40491	binär	binaire	B2	adj
+40492	chemisch	chimique	B2	adj
+40493	dehnbar	ductile	B2	adj
+40494	dicht	dense	B2	adj
+40495	digital	numérique	B2	adj
+40496	dünn	mince	B2	adj
+40497	durchlässig	perméable	B2	adj
+40498	eindeutig	univoque	B2	adj
+40499	eindimensional	unidimensionnel	B2	adj
+40500	einfach	simple	B2	adj
+40501	elastisch	élastique	B2	adj
+40502	elektrisch	électrique	B2	adj
+40503	elektronisch	électronique	B2	adj
+40504	endlich	fini	B2	adj
+40505	exakt	précis	B2	adj
+40506	experimentell	expérimental	B2	adj
+40507	fest	solide	B2	adj
+40508	flüssig	liquide	B2	adj
+40509	formbar	malléable	B2	adj
+40510	formstabil	stable	B2	adj
+40511	fossil	fossile	B2	adj
+40512	frei	libre	B2	adj
+40513	gasförmig	gazeux	B2	adj
+40514	gebräuchlich	courant	B2	adj
+40515	gekrümmt	courbe	B2	adj
+40516	genau	exact	B2	adj
+40517	genormt	normalisé	B2	adj
+40518	gerade	droit	B2	adj
+40519	glatt	lisse	B2	adj
+40520	hart	dur	B2	adj
+40521	hochwertig	de qualité	B2	adj
+40522	homogen	homogène	B2	adj
+40523	horizontal	horizontal	B2	adj
+40524	hybrid	hybride	B2	adj
+40525	innovativ	innovant	B2	adj
+40526	interdisziplinär	interdisciplinaire	B2	adj
+40527	irregulär	irrégulier	B2	adj
+40528	isoliert	isolé	B2	adj
+40529	kausal	causal	B2	adj
+40530	kinetisch	cinétique	B2	adj
+40531	komplex	complexe	B2	adj
+40532	konstant	constant	B2	adj
+40533	konstruktiv	constructif	B2	adj
+40534	konventionell	conventionnel	B2	adj
+40535	korrosionsbeständig	anticorrosion	B2	adj
+40536	kristallin	cristallin	B2	adj
+40537	kubisch	cubique	B2	adj
+40538	linear	linéaire	B2	adj
+40539	logisch	logique	B2	adj
+40540	lösbar	résoluble	B2	adj
+40541	magnetisch	magnétique	B2	adj
+40542	maßgeschneidert	sur mesure	B2	adj
+40543	mathematisch	mathématique	B2	adj
+40544	mechanisch	mécanique	B2	adj
+40545	molekular	moléculaire	B2	adj
+40546	möglich	possible	B2	adj
+40547	nachhaltig	durable	B2	adj
+40548	neuartig	nouveau	B2	adj
+40549	normalisiert	normalisé	B2	adj
+40550	nuklear	nucléaire	B2	adj
+40551	optimal	optimal	B2	adj
+40552	optisch	optique	B2	adj
+40553	organisch	organique	B2	adj
+40554	parallel	parallèle	B2	adj
+40555	periodisch	périodique	B2	adj
+40556	physikalisch	physique	B2	adj
+40557	plastisch	plastique	B2	adj
+40558	pneumatisch	pneumatique	B2	adj
+40559	polar	polaire	B2	adj
+40560	potenziell	potentiel	B2	adj
+40561	praxisorientiert	pratique	B2	adj
+40562	präzise	précis	B2	adj
+40563	qualitativ	qualitatif	B2	adj
+40564	quantitativ	quantitatif	B2	adj
+40565	reaktionsfähig	réactif	B2	adj
+40566	reaktionsträge	inerte	B2	adj
+40567	reell	réel	B2	adj
+40568	regenerativ	renouvelable	B2	adj
+40569	regulär	régulier	B2	adj
+40570	reversibel	réversible	B2	adj
+40571	rotativ	rotatif	B2	adj
+40572	schmelzbar	fusible	B2	adj
+40573	schmiedbar	forgeable	B2	adj
+40574	selbstähnlich	auto-similaire	B2	adj
+40575	seriell	sériel	B2	adj
+40576	spezifisch	spécifique	B2	adj
+40577	spröde	fragile	B2	adj
+40578	standardisiert	standardisé	B2	adj
+40579	stetig	continu	B2	adj
+40580	technisch	technique	B2	adj
+40581	theoretisch	théorique	B2	adj
+40582	thermisch	thermique	B2	adj
+40583	trennbar	séparable	B2	adj
+40584	umkehrbar	réversible	B2	adj
+40585	unabhängig	indépendant	B2	adj
+40586	universell	universel	B2	adj
+40587	variabel	variable	B2	adj
+40588	veränderlich	variable	B2	adj
+40589	verformbar	déformable	B2	adj
+40590	verknüpft	lié	B2	adj
+40591	verlässlich	fiable	B2	adj
+40592	verschleißfest	anti-usure	B2	adj
+40593	vertikal	vertical	B2	adj
+40594	virtuell	virtuel	B2	adj
+40595	wahr	vrai	B2	adj
+40596	wissenschaftlich	scientifique	B2	adj
+40597	zäh	tenace	B2	adj
+40598	zerstörungsfrei	non destructif	B2	adj
+40599	zweidimensional	bidimensionnel	B2	adj
+40600	zweiwertig	bivalent	B2	adj

@@ -1,0 +1,3433 @@
+[
+ {
+  "key": "pflege|sturzgefährdet",
+  "de": "sturzgefährdet",
+  "kind": "a",
+  "fr": "à risque de chute",
+  "niv": "C1",
+  "exDe": "Sturzgefährdete Bewohner bekommen eine Klingel in Reichweite.",
+  "exFr": "Les résidents à risque de chute reçoivent une sonnette à portée de main.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Elektrosicherheit",
+  "de": "die Elektrosicherheit",
+  "kind": "n",
+  "fr": "sécurité électrique",
+  "niv": "B2",
+  "exDe": "Jeder neue Mitarbeiter erhält eine Unterweisung zur Elektrosicherheit.",
+  "exFr": "Chaque nouvel employé reçoit une formation à la sécurité électrique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der LED-Treiber",
+  "de": "der LED-Treiber",
+  "kind": "n",
+  "fr": "driver LED",
+  "niv": "B2",
+  "exDe": "Der LED-Treiber liefert einen konstanten Strom für das Panel.",
+  "exFr": "Le driver LED fournit un courant constant pour le panneau.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Sperrrichtung",
+  "de": "die Sperrrichtung",
+  "kind": "n",
+  "fr": "sens bloquant ; polarisation inverse",
+  "niv": "B2",
+  "exDe": "Die Z-Diode wird bewusst in Sperrrichtung betrieben.",
+  "exFr": "La diode Zener est volontairement utilisée en polarisation inverse.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Programmieradapter",
+  "de": "der Programmieradapter",
+  "kind": "n",
+  "fr": "adaptateur de programmation ; programmateur",
+  "niv": "B2",
+  "exDe": "Mit dem Programmieradapter wird die neue Firmware direkt auf den Chip geschrieben.",
+  "exFr": "Avec l'adaptateur de programmation, le nouveau micrologiciel est écrit directement sur la puce.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Helligkeitssensor",
+  "de": "der Helligkeitssensor",
+  "kind": "n",
+  "fr": "capteur de luminosité",
+  "niv": "B1",
+  "exDe": "Der Helligkeitssensor passt die Displayhelligkeit automatisch an das Umgebungslicht an.",
+  "exFr": "Le capteur de luminosité adapte automatiquement la luminosité de l'écran à la lumière ambiante.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Gewindesteigung",
+  "de": "die Gewindesteigung",
+  "kind": "n",
+  "fr": "pas de vis",
+  "niv": "B2",
+  "exDe": "Die Gewindesteigung einer Schraube M8 beträgt im Regelgewinde 1,25 Millimeter.",
+  "exFr": "Le pas de vis d'une vis M8 est de 1,25 millimètre en filetage normal.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|ausknicken",
+  "de": "ausknicken",
+  "kind": "v",
+  "fr": "flamber",
+  "niv": "C1",
+  "exDe": "Eine zu schlanke Kolbenstange kann unter Druck ausknicken.",
+  "exFr": "Une tige de piston trop élancée peut flamber sous l'effet de la compression.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Hubkraft",
+  "de": "die Hubkraft",
+  "kind": "n",
+  "fr": "force de levage",
+  "niv": "B2",
+  "exDe": "Der Zylinder erreicht bei 200 bar eine Hubkraft von fünf Tonnen.",
+  "exFr": "À 200 bars, le vérin atteint une force de levage de cinq tonnes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|nachspannen",
+  "de": "nachspannen",
+  "kind": "v",
+  "fr": "retendre",
+  "niv": "B2",
+  "exDe": "Der Keilriemen muss nach den ersten Betriebsstunden nachgespannt werden.",
+  "exFr": "La courroie trapézoïdale doit être retendue après les premières heures de service.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Subnetzmaske",
+  "de": "die Subnetzmaske",
+  "kind": "n",
+  "fr": "masque de sous-réseau",
+  "niv": "C1",
+  "exDe": "Mit einer falschen Subnetzmaske erreicht der Rechner die anderen Geräte im Netz nicht.",
+  "exFr": "Avec un mauvais masque de sous-réseau, l'ordinateur n'atteint pas les autres appareils du réseau.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Schleppfehler",
+  "de": "der Schleppfehler",
+  "kind": "n",
+  "fr": "erreur de poursuite",
+  "niv": "C1",
+  "exDe": "Ist der Schleppfehler zu groß, schaltet der Antrieb mit einer Fehlermeldung ab.",
+  "exFr": "Si l'erreur de poursuite est trop grande, l'entraînement s'arrête avec un message d'erreur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Bremsrampe",
+  "de": "die Bremsrampe",
+  "kind": "n",
+  "fr": "rampe de décélération",
+  "niv": "B2",
+  "exDe": "Mit einer längeren Bremsrampe rutscht die Ware auf dem Band nicht mehr.",
+  "exFr": "Avec une rampe de décélération plus longue, la marchandise ne glisse plus sur la bande.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Knickarmroboter",
+  "de": "der Knickarmroboter",
+  "kind": "n",
+  "fr": "robot articulé ; robot polyarticulé",
+  "niv": "B2",
+  "exDe": "Der Knickarmroboter hat sechs Achsen und kann fast jede Lage erreichen.",
+  "exFr": "Le robot articulé a six axes et peut atteindre presque n'importe quelle position.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Telegrammverkehr",
+  "de": "der Telegrammverkehr",
+  "kind": "n",
+  "fr": "échange de télégrammes",
+  "niv": "C2",
+  "exDe": "Mit einem Analysator lässt sich der Telegrammverkehr auf dem Bus mitschneiden.",
+  "exFr": "Avec un analyseur, on peut enregistrer l'échange de télégrammes sur le bus.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Diagnosepuffer",
+  "de": "der Diagnosepuffer",
+  "kind": "n",
+  "fr": "tampon de diagnostic",
+  "niv": "C1",
+  "exDe": "Im Diagnosepuffer der Steuerung steht genau, wann der Fehler aufgetreten ist.",
+  "exFr": "Le tampon de diagnostic de l'automate indique précisément quand le défaut est survenu.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Quetschstelle",
+  "de": "die Quetschstelle",
+  "kind": "n",
+  "fr": "point d'écrasement",
+  "niv": "C1",
+  "exDe": "An der Presse wurden alle Quetschstellen gelb-schwarz markiert.",
+  "exFr": "Sur la presse, tous les points d'écrasement ont été marqués en jaune et noir.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Hallenkran",
+  "de": "der Hallenkran",
+  "kind": "n",
+  "fr": "pont roulant",
+  "niv": "B2",
+  "exDe": "Mit dem Hallenkran wird das schwere Getriebe auf den Prüfstand gehoben.",
+  "exFr": "Avec le pont roulant, la lourde boîte de vitesses est soulevée sur le banc d'essai.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Netzkabel",
+  "de": "das Netzkabel",
+  "kind": "n",
+  "fr": "câble d'alimentation ; cordon secteur",
+  "niv": "A2",
+  "exDe": "Zieh bitte das Netzkabel aus der Steckdose, bevor du den Drucker öffnest.",
+  "exFr": "Débranche le câble d'alimentation de la prise avant d'ouvrir l'imprimante.",
+  "sourcesFr": [
+   "cable d'alimentation",
+   "Netzkabel"
+  ]
+ },
+ {
+  "key": "technik|das Telefonkabel",
+  "de": "das Telefonkabel",
+  "kind": "n",
+  "fr": "câble téléphonique",
+  "niv": "A2",
+  "exDe": "Das Telefonkabel liegt im selben Leerrohr wie die Netzwerkleitung.",
+  "exFr": "Le câble téléphonique passe dans la même gaine que le câble réseau.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Lampenfassung",
+  "de": "die Lampenfassung",
+  "kind": "n",
+  "fr": "douille",
+  "niv": "B1",
+  "exDe": "Vor dem Wechsel der Lampenfassung muss der Stromkreis abgeschaltet werden.",
+  "exFr": "Avant de changer la douille, il faut couper le circuit.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Elektrik",
+  "de": "die Elektrik",
+  "kind": "n",
+  "fr": "électricité (d'un bâtiment) ; partie électrique",
+  "niv": "B1",
+  "exDe": "In dem Altbau muss die gesamte Elektrik erneuert werden.",
+  "exFr": "Dans ce bâtiment ancien, toute l'électricité doit être refaite.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Starkstromkabel",
+  "de": "das Starkstromkabel",
+  "kind": "n",
+  "fr": "câble de puissance",
+  "niv": "B1",
+  "exDe": "Für die Wallbox wird ein dickes Starkstromkabel in die Garage gezogen.",
+  "exFr": "Pour la borne murale, on tire un gros câble de puissance jusqu'au garage.",
+  "sourcesFr": [
+   "câble électrique à haute tension",
+   "Cable electrique a haute tension",
+   "Conducteurs haute tension"
+  ]
+ },
+ {
+  "key": "technik|das Datenkabel",
+  "de": "das Datenkabel",
+  "kind": "n",
+  "fr": "câble de données",
+  "niv": "B1",
+  "exDe": "Datenkabel und Stromkabel sollten mit ausreichendem Abstand verlegt werden.",
+  "exFr": "Les câbles de données et les câbles électriques doivent être posés avec un écart suffisant.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Kabelsalat",
+  "de": "der Kabelsalat",
+  "kind": "n",
+  "fr": "fouillis de câbles",
+  "niv": "B1",
+  "exDe": "Hinter dem Schreibtisch herrscht ein unübersichtlicher Kabelsalat.",
+  "exFr": "Derrière le bureau règne un fouillis de câbles inextricable.",
+  "sourcesFr": [
+   "câbles emmêlés"
+  ]
+ },
+ {
+  "key": "technik|der Kupferdraht",
+  "de": "der Kupferdraht",
+  "kind": "n",
+  "fr": "fil de cuivre",
+  "niv": "B1",
+  "exDe": "Die Spule ist aus lackiertem Kupferdraht gewickelt.",
+  "exFr": "La bobine est enroulée en fil de cuivre émaillé.",
+  "sourcesFr": [
+   "fil en cuivre"
+  ]
+ },
+ {
+  "key": "technik|die Schutzausrüstung",
+  "de": "die Schutzausrüstung",
+  "kind": "n",
+  "fr": "équipement de protection",
+  "niv": "B1",
+  "exDe": "Bei Arbeiten im Schaltschrank ist die persönliche Schutzausrüstung Pflicht.",
+  "exFr": "Pour les travaux dans l'armoire électrique, l'équipement de protection individuelle est obligatoire.",
+  "sourcesFr": [
+   "équipement de sécurité pour motard"
+  ]
+ },
+ {
+  "key": "technik|der Verteilerkasten",
+  "de": "der Verteilerkasten",
+  "kind": "n",
+  "fr": "coffret de distribution",
+  "niv": "B1",
+  "exDe": "Im Verteilerkasten auf dem Flur sitzen die Sicherungen der Wohnung.",
+  "exFr": "Les fusibles de l'appartement se trouvent dans le coffret de distribution du couloir.",
+  "sourcesFr": [
+   "tableau électrique",
+   "tableau electrique",
+   "armoire de rue"
+  ]
+ },
+ {
+  "key": "technik|der Drehschalter",
+  "de": "der Drehschalter",
+  "kind": "n",
+  "fr": "commutateur rotatif",
+  "niv": "B1",
+  "exDe": "Mit dem Drehschalter wählt man die Stufe des Heizlüfters.",
+  "exFr": "Avec le commutateur rotatif, on choisit l'allure du radiateur soufflant.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Kippschalter",
+  "de": "der Kippschalter",
+  "kind": "n",
+  "fr": "interrupteur à levier",
+  "niv": "B1",
+  "exDe": "Der Kippschalter an der Rückseite schaltet das Netzteil ein.",
+  "exFr": "L'interrupteur à levier situé à l'arrière met le bloc d'alimentation en marche.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Zeitschalter",
+  "de": "der Zeitschalter",
+  "kind": "n",
+  "fr": "minuterie",
+  "niv": "B1",
+  "exDe": "Der Zeitschalter schaltet das Treppenlicht nach drei Minuten aus.",
+  "exFr": "La minuterie éteint l'éclairage de l'escalier au bout de trois minutes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Elektrohandwerk",
+  "de": "das Elektrohandwerk",
+  "kind": "n",
+  "fr": "métiers de l'électricité",
+  "niv": "B2",
+  "exDe": "Im Elektrohandwerk fehlen derzeit viele gut ausgebildete Fachkräfte.",
+  "exFr": "Dans les métiers de l'électricité, il manque actuellement beaucoup de professionnels bien formés.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Elektroplaner",
+  "de": "der Elektroplaner",
+  "kind": "n",
+  "fr": "ingénieur d'études en électricité",
+  "niv": "B2",
+  "exDe": "Der Elektroplaner legt die Lage aller Steckdosen im Grundriss fest.",
+  "exFr": "L'ingénieur d'études en électricité définit l'emplacement de toutes les prises sur le plan.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Zuleitung",
+  "de": "die Zuleitung",
+  "kind": "n",
+  "fr": "ligne d'alimentation",
+  "niv": "B2",
+  "exDe": "Die Zuleitung zur Unterverteilung muss für 63 Ampere ausgelegt sein.",
+  "exFr": "La ligne d'alimentation du tableau divisionnaire doit être dimensionnée pour 63 ampères.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Anschlussleitung",
+  "de": "die Anschlussleitung",
+  "kind": "n",
+  "fr": "cordon de raccordement",
+  "niv": "B2",
+  "exDe": "Die Anschlussleitung der Waschmaschine ist am Stecker eingerissen.",
+  "exFr": "Le cordon de raccordement du lave-linge est déchiré au niveau de la fiche.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Zwischenstecker",
+  "de": "der Zwischenstecker",
+  "kind": "n",
+  "fr": "prise intermédiaire",
+  "niv": "B2",
+  "exDe": "Ein Zwischenstecker misst den Stromverbrauch der alten Kühltruhe.",
+  "exFr": "Une prise intermédiaire mesure la consommation du vieux congélateur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Klemmschraube",
+  "de": "die Klemmschraube",
+  "kind": "n",
+  "fr": "vis de serrage",
+  "niv": "B2",
+  "exDe": "Eine lockere Klemmschraube kann einen Wackelkontakt verursachen.",
+  "exFr": "Une vis de serrage desserrée peut provoquer un faux contact.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Herdanschluss",
+  "de": "der Herdanschluss",
+  "kind": "n",
+  "fr": "raccordement de la cuisinière",
+  "niv": "B2",
+  "exDe": "Der Herdanschluss liegt in der Küche hinter dem Unterschrank.",
+  "exFr": "Le raccordement de la cuisinière se trouve dans la cuisine derrière le meuble bas.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Installationsrohr",
+  "de": "das Installationsrohr",
+  "kind": "n",
+  "fr": "conduit ; tube d'installation",
+  "niv": "B2",
+  "exDe": "Auf Putz werden die Leitungen in einem grauen Installationsrohr geführt.",
+  "exFr": "En apparent, les câbles sont posés dans un conduit gris.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Kabelisolierung",
+  "de": "die Kabelisolierung",
+  "kind": "n",
+  "fr": "isolant du câble",
+  "niv": "B2",
+  "exDe": "Durch die ständige Hitze ist die Kabelisolierung spröde geworden.",
+  "exFr": "À cause de la chaleur permanente, l'isolant du câble est devenu cassant.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Kreuzschaltung",
+  "de": "die Kreuzschaltung",
+  "kind": "n",
+  "fr": "montage permutateur",
+  "niv": "B2",
+  "exDe": "Mit einer Kreuzschaltung lässt sich das Licht von drei Stellen aus schalten.",
+  "exFr": "Avec un montage permutateur, on peut commander la lumière depuis trois endroits.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Wechselschalter",
+  "de": "der Wechselschalter",
+  "kind": "n",
+  "fr": "interrupteur va-et-vient",
+  "niv": "B2",
+  "exDe": "Am oberen und am unteren Ende der Treppe sitzt je ein Wechselschalter.",
+  "exFr": "Un interrupteur va-et-vient se trouve en haut et en bas de l'escalier.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Serienschalter",
+  "de": "der Serienschalter",
+  "kind": "n",
+  "fr": "interrupteur double allumage",
+  "niv": "B2",
+  "exDe": "Der Serienschalter hat zwei Wippen für das Deckenlicht und die Wandleuchte.",
+  "exFr": "L'interrupteur double allumage a deux touches pour le plafonnier et l'applique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Meldeleuchte",
+  "de": "die Meldeleuchte",
+  "kind": "n",
+  "fr": "voyant de signalisation",
+  "niv": "B2",
+  "exDe": "Eine rote Meldeleuchte an der Schaltschranktür zeigt eine Störung an.",
+  "exFr": "Un voyant rouge sur la porte de l'armoire signale un défaut.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Steigleitung",
+  "de": "die Steigleitung",
+  "kind": "n",
+  "fr": "colonne montante",
+  "niv": "B2",
+  "exDe": "Die Steigleitung versorgt die Zähler in allen Stockwerken des Hauses.",
+  "exFr": "La colonne montante alimente les compteurs de tous les étages de l'immeuble.",
+  "sourcesFr": [
+   "Colonne humide",
+   "Colonnes humides"
+  ]
+ },
+ {
+  "key": "technik|der Übersichtsschaltplan",
+  "de": "der Übersichtsschaltplan",
+  "kind": "n",
+  "fr": "schéma unifilaire",
+  "niv": "C1",
+  "exDe": "Der Übersichtsschaltplan zeigt die gesamte Anlage in einpoliger Darstellung.",
+  "exFr": "Le schéma unifilaire représente toute l'installation sous forme unipolaire.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Verdrahtungsplan",
+  "de": "der Verdrahtungsplan",
+  "kind": "n",
+  "fr": "plan de câblage",
+  "niv": "C1",
+  "exDe": "Nach dem Verdrahtungsplan werden die Adern im Schaltschrank angeschlossen.",
+  "exFr": "Les conducteurs sont raccordés dans l'armoire selon le plan de câblage.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Wechsler",
+  "de": "der Wechsler",
+  "kind": "n",
+  "fr": "contact inverseur",
+  "niv": "C1",
+  "exDe": "Das kleine Relais besitzt zwei Wechsler mit je drei Anschlüssen.",
+  "exFr": "Le petit relais possède deux contacts inverseurs à trois bornes chacun.",
+  "sourcesFr": [
+   "Wechsler"
+  ]
+ },
+ {
+  "key": "technik|die Wendeschaltung",
+  "de": "die Wendeschaltung",
+  "kind": "n",
+  "fr": "montage inverseur",
+  "niv": "C1",
+  "exDe": "Mit der Wendeschaltung kann das Förderband vorwärts und rückwärts laufen.",
+  "exFr": "Avec le montage inverseur, le convoyeur peut tourner en avant et en arrière.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Lasttrennschalter",
+  "de": "der Lasttrennschalter",
+  "kind": "n",
+  "fr": "interrupteur-sectionneur",
+  "niv": "C1",
+  "exDe": "Mit dem Lasttrennschalter kann die Anlage auch unter Last abgeschaltet werden.",
+  "exFr": "Avec l'interrupteur-sectionneur, l'installation peut aussi être coupée en charge.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Motorschutzrelais",
+  "de": "das Motorschutzrelais",
+  "kind": "n",
+  "fr": "relais thermique ; relais de protection moteur",
+  "niv": "C1",
+  "exDe": "Das Motorschutzrelais löst bei Überlast mit einer Verzögerung aus.",
+  "exFr": "Le relais thermique déclenche avec un retard en cas de surcharge.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Phasenfolge",
+  "de": "die Phasenfolge",
+  "kind": "n",
+  "fr": "ordre des phases",
+  "niv": "C1",
+  "exDe": "Vor dem Anschluss des Motors wird die Phasenfolge gemessen.",
+  "exFr": "Avant de raccorder le moteur, on mesure l'ordre des phases.",
+  "sourcesFr": [
+   "feu de circulation",
+   "lumière",
+   "feu tricolore",
+   "feux de circulation"
+  ]
+ },
+ {
+  "key": "technik|das Rechtsdrehfeld",
+  "de": "das Rechtsdrehfeld",
+  "kind": "n",
+  "fr": "champ tournant à droite",
+  "niv": "C2",
+  "exDe": "Alle Steckdosen für Drehstrom müssen ein Rechtsdrehfeld haben.",
+  "exFr": "Toutes les prises triphasées doivent avoir un champ tournant à droite.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|stemmen",
+  "de": "stemmen",
+  "kind": "v",
+  "fr": "buriner",
+  "niv": "B2",
+  "exDe": "Für die Unterputzdosen müssen Löcher in die Wand gestemmt werden.",
+  "exFr": "Pour les boîtes d'encastrement, il faut buriner des trous dans le mur.",
+  "sourcesFr": [
+   "lever",
+   "soulever",
+   "appuyer",
+   "creuser",
+   "s'opposer"
+  ]
+ },
+ {
+  "key": "technik|schlitzen",
+  "de": "schlitzen",
+  "kind": "v",
+  "fr": "rainurer ; faire des saignées",
+  "niv": "C1",
+  "exDe": "In der Ziegelwand wird mit der Mauernutfräse sauber geschlitzt.",
+  "exFr": "Dans le mur en brique, on fait proprement des saignées à la rainureuse.",
+  "sourcesFr": [
+   "tailler",
+   "entailler",
+   "couper"
+  ]
+ },
+ {
+  "key": "technik|herausfliegen",
+  "de": "herausfliegen",
+  "kind": "v",
+  "fr": "sauter (fusible)",
+  "niv": "B1",
+  "exDe": "Bei einer Überlast kann die Sicherung jederzeit herausfliegen.",
+  "exFr": "En cas de surcharge, le fusible peut sauter à tout moment.",
+  "sourcesFr": [
+   "s'envoler",
+   "sortir",
+   "tomber de",
+   "évacuer par avion"
+  ]
+ },
+ {
+  "key": "technik|eindrehen",
+  "de": "eindrehen",
+  "kind": "v",
+  "fr": "visser (en tournant)",
+  "niv": "A2",
+  "exDe": "Die neue Lampe muss nur in die Fassung eingedreht werden.",
+  "exFr": "Il suffit de visser la nouvelle ampoule dans la douille.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|herausdrehen",
+  "de": "herausdrehen",
+  "kind": "v",
+  "fr": "dévisser",
+  "niv": "B1",
+  "exDe": "Die Schmelzsicherung wird vorsichtig aus dem Sockel herausgedreht.",
+  "exFr": "Le fusible est dévissé avec précaution de son socle.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verpressen",
+  "de": "verpressen",
+  "kind": "v",
+  "fr": "sertir",
+  "niv": "B2",
+  "exDe": "Die Aderendhülse wird mit der Crimpzange fest verpresst.",
+  "exFr": "L'embout est serti fermement avec la pince à sertir.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|durchtrennen",
+  "de": "durchtrennen",
+  "kind": "v",
+  "fr": "sectionner",
+  "niv": "B2",
+  "exDe": "Der Bagger hat das Erdkabel bei den Arbeiten vollständig durchtrennt.",
+  "exFr": "Pendant les travaux, la pelleteuse a complètement sectionné le câble souterrain.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|ummanteln",
+  "de": "ummanteln",
+  "kind": "v",
+  "fr": "gainer",
+  "niv": "C1",
+  "exDe": "Die einzelnen Adern sind zusätzlich mit Kunststoff ummantelt.",
+  "exFr": "Les différents conducteurs sont en outre gainés de plastique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|umstecken",
+  "de": "umstecken",
+  "kind": "v",
+  "fr": "rebrancher (ailleurs)",
+  "niv": "B1",
+  "exDe": "Der Drucker wurde auf eine andere Steckdose umgesteckt.",
+  "exFr": "L'imprimante a été rebranchée sur une autre prise.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|elektrisieren",
+  "de": "elektrisieren",
+  "kind": "v",
+  "fr": "électriser",
+  "niv": "B2",
+  "exDe": "Beim Anfassen des Metallgehäuses wurde der Lehrling elektrisiert.",
+  "exFr": "En touchant le boîtier métallique, l'apprenti s'est fait électriser.",
+  "sourcesFr": [
+   "électrifier"
+  ]
+ },
+ {
+  "key": "technik|projektieren",
+  "de": "projektieren",
+  "kind": "v",
+  "fr": "concevoir (un projet) ; étudier",
+  "niv": "C1",
+  "exDe": "Das Ingenieurbüro projektiert die gesamte Elektrotechnik des neuen Krankenhauses.",
+  "exFr": "Le bureau d'études conçoit toute l'électrotechnique du nouvel hôpital.",
+  "sourcesFr": [
+   "projeter"
+  ]
+ },
+ {
+  "key": "technik|vorschalten",
+  "de": "vorschalten",
+  "kind": "v",
+  "fr": "monter en amont",
+  "niv": "C1",
+  "exDe": "Der Leuchtdiode wird ein Widerstand vorgeschaltet, um den Strom zu begrenzen.",
+  "exFr": "Une résistance est montée en amont de la LED pour limiter le courant.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|parallelschalten",
+  "de": "parallelschalten",
+  "kind": "v",
+  "fr": "monter en parallèle",
+  "niv": "B2",
+  "exDe": "Man kann zwei gleiche Netzteile parallelschalten, um mehr Strom zu liefern.",
+  "exFr": "On peut monter deux blocs d'alimentation identiques en parallèle pour fournir plus de courant.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|kontaktieren",
+  "de": "kontaktieren",
+  "kind": "v",
+  "fr": "établir le contact",
+  "niv": "C1",
+  "exDe": "Die Federkraftklemme kontaktiert den Leiter ganz ohne Schraube.",
+  "exFr": "La borne à ressort établit le contact avec le conducteur sans aucune vis.",
+  "sourcesFr": [
+   "contacter"
+  ]
+ },
+ {
+  "key": "technik|rattern",
+  "de": "rattern",
+  "kind": "v",
+  "fr": "claquer ; vibrer bruyamment",
+  "niv": "B2",
+  "exDe": "Bei zu niedriger Steuerspannung rattert das Schütz laut.",
+  "exFr": "Si la tension de commande est trop basse, le contacteur claque bruyamment.",
+  "sourcesFr": [
+   "brouter",
+   "ferrailler",
+   "pétarader"
+  ]
+ },
+ {
+  "key": "technik|schmoren",
+  "de": "schmoren",
+  "kind": "v",
+  "fr": "se consumer lentement ; chauffer",
+  "niv": "B2",
+  "exDe": "Unter der losen Klemme hat die Isolierung schon geschmort.",
+  "exFr": "Sous la borne desserrée, l'isolant a déjà commencé à se consumer.",
+  "sourcesFr": [
+   "braiser",
+   "mariner"
+  ]
+ },
+ {
+  "key": "technik|angeschlossen",
+  "de": "angeschlossen",
+  "kind": "a",
+  "fr": "raccordé ; branché",
+  "niv": "B1",
+  "exDe": "Ist der Herd schon angeschlossen oder fehlt noch die Leitung?",
+  "exFr": "La cuisinière est-elle déjà raccordée ou manque-t-il encore le câble ?",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|einpolig",
+  "de": "einpolig",
+  "kind": "a",
+  "fr": "unipolaire",
+  "niv": "B2",
+  "exDe": "Ein einpoliger Schalter unterbricht nur den Außenleiter.",
+  "exFr": "Un interrupteur unipolaire n'interrompt que le conducteur de phase.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|mehradrig",
+  "de": "mehradrig",
+  "kind": "a",
+  "fr": "multiconducteur",
+  "niv": "B2",
+  "exDe": "Eine mehradrige Leitung enthält mehrere isolierte Adern in einem Mantel.",
+  "exFr": "Un câble multiconducteur contient plusieurs conducteurs isolés dans une même gaine.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|unsachgemäß",
+  "de": "unsachgemäß",
+  "kind": "a",
+  "fr": "non conforme ; inapproprié",
+  "niv": "C1",
+  "exDe": "Eine unsachgemäß angeschlossene Leuchte kann einen Brand auslösen.",
+  "exFr": "Un luminaire raccordé de manière non conforme peut provoquer un incendie.",
+  "sourcesFr": [
+   "incorrect",
+   "inadéquat",
+   "impropre"
+  ]
+ },
+ {
+  "key": "technik|anschlussfertig",
+  "de": "anschlussfertig",
+  "kind": "a",
+  "fr": "prêt à raccorder",
+  "niv": "C1",
+  "exDe": "Der Verteiler wird fertig verdrahtet und anschlussfertig auf die Baustelle geliefert.",
+  "exFr": "Le tableau est livré sur le chantier entièrement câblé et prêt à raccorder.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verdeckt",
+  "de": "verdeckt",
+  "kind": "a",
+  "fr": "encastré ; caché",
+  "niv": "B2",
+  "exDe": "In den Wohnräumen werden die Leitungen verdeckt unter dem Putz verlegt.",
+  "exFr": "Dans les pièces d'habitation, les câbles sont posés de manière encastrée sous l'enduit.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|eingipsen",
+  "de": "eingipsen",
+  "kind": "v",
+  "fr": "sceller au plâtre",
+  "niv": "B2",
+  "exDe": "Die Unterputzdosen werden mit schnell abbindendem Gips eingegipst.",
+  "exFr": "Les boîtes d'encastrement sont scellées avec du plâtre à prise rapide.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|vergipsen",
+  "de": "vergipsen",
+  "kind": "v",
+  "fr": "reboucher au plâtre",
+  "niv": "B2",
+  "exDe": "Nach dem Verlegen der Leitungen werden die Schlitze vergipst.",
+  "exFr": "Après la pose des câbles, les saignées sont rebouchées au plâtre.",
+  "sourcesFr": [
+   "plâtrer"
+  ]
+ },
+ {
+  "key": "technik|aufbohren",
+  "de": "aufbohren",
+  "kind": "v",
+  "fr": "agrandir (un trou) au foret",
+  "niv": "B2",
+  "exDe": "Für die Kabelverschraubung muss das Loch im Gehäuse aufgebohrt werden.",
+  "exFr": "Pour le presse-étoupe, le trou du boîtier doit être agrandi au foret.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|durchbohren",
+  "de": "durchbohren",
+  "kind": "v",
+  "fr": "percer de part en part",
+  "niv": "B2",
+  "exDe": "Für die Außenleitung wird die Hauswand schräg durchbohrt.",
+  "exFr": "Pour le câble extérieur, le mur de la maison est percé de part en part en biais.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verdübeln",
+  "de": "verdübeln",
+  "kind": "v",
+  "fr": "cheviller",
+  "niv": "B2",
+  "exDe": "Der schwere Zählerschrank wird an sechs Punkten verdübelt.",
+  "exFr": "La lourde armoire de comptage est chevillée en six points.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|beschildern",
+  "de": "beschildern",
+  "kind": "v",
+  "fr": "signaliser ; poser des panneaux",
+  "niv": "B2",
+  "exDe": "Alle Verteiler im Gebäude müssen deutlich beschildert werden.",
+  "exFr": "Tous les tableaux du bâtiment doivent être clairement signalisés.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|abschaltbar",
+  "de": "abschaltbar",
+  "kind": "a",
+  "fr": "pouvant être coupé",
+  "niv": "B2",
+  "exDe": "Jede Steckdose der Leiste ist einzeln abschaltbar.",
+  "exFr": "Chaque prise du bloc peut être coupée individuellement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|austauschbar",
+  "de": "austauschbar",
+  "kind": "a",
+  "fr": "remplaçable ; interchangeable",
+  "niv": "B1",
+  "exDe": "Bei dieser Leuchte ist das Leuchtmittel leider nicht austauschbar.",
+  "exFr": "Sur ce luminaire, la source lumineuse n'est malheureusement pas remplaçable.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|gefahrlos",
+  "de": "gefahrlos",
+  "kind": "a",
+  "fr": "sans risque",
+  "niv": "B2",
+  "exDe": "Mit dem Spannungsprüfer kann man gefahrlos feststellen, ob eine Leitung Spannung führt.",
+  "exFr": "Avec le vérificateur, on peut constater sans risque si un câble est sous tension.",
+  "sourcesFr": [
+   "sans danger"
+  ]
+ },
+ {
+  "key": "technik|abschließbar",
+  "de": "abschließbar",
+  "kind": "a",
+  "fr": "verrouillable",
+  "niv": "B2",
+  "exDe": "Der Zählerschrank im Treppenhaus muss abschließbar sein.",
+  "exFr": "L'armoire de comptage de la cage d'escalier doit être verrouillable.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|plombiert",
+  "de": "plombiert",
+  "kind": "a",
+  "fr": "plombé",
+  "niv": "C2",
+  "exDe": "Der Zähler ist plombiert und darf nur vom Netzbetreiber geöffnet werden.",
+  "exFr": "Le compteur est plombé et ne peut être ouvert que par le gestionnaire de réseau.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Solaranlage",
+  "de": "die Solaranlage",
+  "kind": "n",
+  "fr": "installation solaire",
+  "niv": "A2",
+  "exDe": "Auf dem Dach der Schule wurde eine Solaranlage gebaut.",
+  "exFr": "Une installation solaire a été construite sur le toit de l'école.",
+  "sourcesFr": [
+   "centrale solaire photovoltaïque",
+   "centrale électrique solaire",
+   "centrale solaire"
+  ]
+ },
+ {
+  "key": "technik|der Turbogenerator",
+  "de": "der Turbogenerator",
+  "kind": "n",
+  "fr": "turbo-alternateur",
+  "niv": "C1",
+  "exDe": "Der Turbogenerator ist direkt mit der Dampfturbine gekuppelt.",
+  "exFr": "Le turbo-alternateur est directement accouplé à la turbine à vapeur.",
+  "sourcesFr": [
+   "turboalternateur",
+   "groupe turbine-alternateur",
+   "turbo-générateur"
+  ]
+ },
+ {
+  "key": "technik|die Regelenergie",
+  "de": "die Regelenergie",
+  "kind": "n",
+  "fr": "énergie de réglage",
+  "niv": "C1",
+  "exDe": "Wenn die Netzfrequenz sinkt, wird sofort Regelenergie abgerufen.",
+  "exFr": "Quand la fréquence du réseau baisse, de l'énergie de réglage est appelée immédiatement.",
+  "sourcesFr": [
+   "réserve de puissance",
+   "puissance de réglage",
+   "Regelenergie"
+  ]
+ },
+ {
+  "key": "technik|der Kohleausstieg",
+  "de": "der Kohleausstieg",
+  "kind": "n",
+  "fr": "sortie du charbon",
+  "niv": "B2",
+  "exDe": "Der Kohleausstieg soll in Deutschland bis spätestens 2038 abgeschlossen sein.",
+  "exFr": "La sortie du charbon doit être achevée en Allemagne au plus tard en 2038.",
+  "sourcesFr": [
+   "abandon du charbon"
+  ]
+ },
+ {
+  "key": "technik|der Strommix",
+  "de": "der Strommix",
+  "kind": "n",
+  "fr": "mix électrique",
+  "niv": "B2",
+  "exDe": "Im Strommix des letzten Jahres lag der Anteil der Windenergie bei über dreißig Prozent.",
+  "exFr": "Dans le mix électrique de l'année dernière, la part de l'éolien dépassait trente pour cent.",
+  "sourcesFr": [
+   "facteur d'émission",
+   "facteur d'emission"
+  ]
+ },
+ {
+  "key": "technik|der Atomstrom",
+  "de": "der Atomstrom",
+  "kind": "n",
+  "fr": "électricité nucléaire",
+  "niv": "B1",
+  "exDe": "Frankreich exportiert viel Atomstrom in die Nachbarländer.",
+  "exFr": "La France exporte beaucoup d'électricité nucléaire vers les pays voisins.",
+  "sourcesFr": [
+   "électricité produite à partir d'énergie nucléaire",
+   "énergie nucléaire"
+  ]
+ },
+ {
+  "key": "technik|die Biogasanlage",
+  "de": "die Biogasanlage",
+  "kind": "n",
+  "fr": "unité de méthanisation ; installation de biogaz",
+  "niv": "B2",
+  "exDe": "Die Biogasanlage des Bauernhofs erzeugt Strom aus Gülle und Mais.",
+  "exFr": "L'unité de méthanisation de la ferme produit de l'électricité à partir de lisier et de maïs.",
+  "sourcesFr": [
+   "digesteur",
+   "réacteur à biogaz",
+   "méthaniseur"
+  ]
+ },
+ {
+  "key": "technik|der Stromabnehmer",
+  "de": "der Stromabnehmer",
+  "kind": "n",
+  "fr": "pantographe",
+  "niv": "B2",
+  "exDe": "Der Stromabnehmer auf dem Dach des Zuges berührt die Oberleitung.",
+  "exFr": "Le pantographe sur le toit du train touche la caténaire.",
+  "sourcesFr": [
+   "collecteur de courant",
+   "captage du courant"
+  ]
+ },
+ {
+  "key": "technik|die Ladekarte",
+  "de": "die Ladekarte",
+  "kind": "n",
+  "fr": "carte de recharge",
+  "niv": "B1",
+  "exDe": "An der Ladesäule wird der Ladevorgang mit der Ladekarte gestartet.",
+  "exFr": "À la borne, la recharge est lancée avec la carte de recharge.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Ladesäule",
+  "de": "die Ladesäule",
+  "kind": "n",
+  "fr": "borne de recharge publique",
+  "niv": "B1",
+  "exDe": "An der Autobahn stehen immer mehr Ladesäulen für Elektroautos.",
+  "exFr": "Il y a de plus en plus de bornes de recharge pour voitures électriques le long de l'autoroute.",
+  "sourcesFr": [
+   "station de recharge",
+   "borne électrique",
+   "Bornes de recharge électrique de véhicules",
+   "Infrastructures de Recharge pour Véhicules Électriques",
+   "IRVE",
+   "station de recharge pour véhicule électrique"
+  ]
+ },
+ {
+  "key": "technik|der Schnelllader",
+  "de": "der Schnelllader",
+  "kind": "n",
+  "fr": "chargeur rapide",
+  "niv": "B2",
+  "exDe": "Am Schnelllader ist der Akku in zwanzig Minuten zu achtzig Prozent voll.",
+  "exFr": "Sur le chargeur rapide, la batterie est chargée à quatre-vingts pour cent en vingt minutes.",
+  "sourcesFr": [
+   "Chargeur Circuit électrique de niveau 3"
+  ]
+ },
+ {
+  "key": "technik|das Schnellladen",
+  "de": "das Schnellladen",
+  "kind": "n",
+  "fr": "recharge rapide",
+  "niv": "B2",
+  "exDe": "Häufiges Schnellladen kann die Lebensdauer der Batterie verkürzen.",
+  "exFr": "La recharge rapide fréquente peut réduire la durée de vie de la batterie.",
+  "sourcesFr": [
+   "Charge rapide"
+  ]
+ },
+ {
+  "key": "technik|die Ladebuchse",
+  "de": "die Ladebuchse",
+  "kind": "n",
+  "fr": "prise de recharge (du véhicule)",
+  "niv": "B2",
+  "exDe": "Die Ladebuchse des Autos befindet sich hinter einer Klappe vorne links.",
+  "exFr": "La prise de recharge de la voiture se trouve derrière une trappe à l'avant gauche.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Ladeinfrastruktur",
+  "de": "die Ladeinfrastruktur",
+  "kind": "n",
+  "fr": "infrastructure de recharge",
+  "niv": "B2",
+  "exDe": "Der Ausbau der Ladeinfrastruktur hinkt der Zahl der Elektroautos hinterher.",
+  "exFr": "Le développement de l'infrastructure de recharge est en retard sur le nombre de voitures électriques.",
+  "sourcesFr": [
+   "appareil de charge"
+  ]
+ },
+ {
+  "key": "technik|die Ladeleistung",
+  "de": "die Ladeleistung",
+  "kind": "n",
+  "fr": "puissance de charge",
+  "niv": "B2",
+  "exDe": "Die Wallbox hat eine maximale Ladeleistung von elf Kilowatt.",
+  "exFr": "La borne murale a une puissance de charge maximale de onze kilowatts.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Bordnetz",
+  "de": "das Bordnetz",
+  "kind": "n",
+  "fr": "réseau de bord",
+  "niv": "C1",
+  "exDe": "Das Bordnetz des Autos arbeitet mit einer Spannung von zwölf Volt.",
+  "exFr": "Le réseau de bord de la voiture fonctionne sous une tension de douze volts.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Hochvoltbatterie",
+  "de": "die Hochvoltbatterie",
+  "kind": "n",
+  "fr": "batterie haute tension",
+  "niv": "C1",
+  "exDe": "Arbeiten an der Hochvoltbatterie dürfen nur geschulte Fachkräfte durchführen.",
+  "exFr": "Seuls des professionnels formés peuvent intervenir sur la batterie haute tension.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Reichweitenangst",
+  "de": "die Reichweitenangst",
+  "kind": "n",
+  "fr": "peur de manquer d'autonomie",
+  "niv": "B2",
+  "exDe": "Viele Käufer haben Reichweitenangst, obwohl sie täglich nur kurze Strecken fahren.",
+  "exFr": "Beaucoup d'acheteurs ont peur de manquer d'autonomie, alors qu'ils ne font que de courts trajets chaque jour.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Verbrenner",
+  "de": "der Verbrenner",
+  "kind": "n",
+  "fr": "voiture thermique",
+  "niv": "B1",
+  "exDe": "Im Vergleich zum Verbrenner hat das Elektroauto weniger Verschleißteile.",
+  "exFr": "Par rapport à une voiture thermique, la voiture électrique a moins de pièces d'usure.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Elektroantrieb",
+  "de": "der Elektroantrieb",
+  "kind": "n",
+  "fr": "motorisation électrique",
+  "niv": "B2",
+  "exDe": "Der Elektroantrieb liefert schon beim Anfahren das volle Drehmoment.",
+  "exFr": "La motorisation électrique fournit le couple maximal dès le démarrage.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Antriebsbatterie",
+  "de": "die Antriebsbatterie",
+  "kind": "n",
+  "fr": "batterie de traction",
+  "niv": "C1",
+  "exDe": "Die Antriebsbatterie liegt flach im Unterboden des Fahrzeugs.",
+  "exFr": "La batterie de traction est logée à plat dans le soubassement du véhicule.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Batteriezelle",
+  "de": "die Batteriezelle",
+  "kind": "n",
+  "fr": "cellule de batterie",
+  "niv": "B2",
+  "exDe": "Eine defekte Batteriezelle kann das ganze Modul unbrauchbar machen.",
+  "exFr": "Une cellule de batterie défectueuse peut rendre tout le module inutilisable.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Batteriemanagementsystem",
+  "de": "das Batteriemanagementsystem",
+  "kind": "n",
+  "fr": "système de gestion de batterie",
+  "niv": "C1",
+  "exDe": "Das Batteriemanagementsystem überwacht die Spannung jeder einzelnen Zelle.",
+  "exFr": "Le système de gestion de batterie surveille la tension de chaque cellule.",
+  "sourcesFr": [
+   "Battery Management System"
+  ]
+ },
+ {
+  "key": "technik|die Selbstentladung",
+  "de": "die Selbstentladung",
+  "kind": "n",
+  "fr": "autodécharge",
+  "niv": "B2",
+  "exDe": "Durch Selbstentladung verliert der Akku auch im Schrank langsam an Ladung.",
+  "exFr": "Par autodécharge, la batterie perd lentement sa charge même rangée dans un placard.",
+  "sourcesFr": [
+   "auto-décharge"
+  ]
+ },
+ {
+  "key": "technik|der Ladezyklus",
+  "de": "der Ladezyklus",
+  "kind": "n",
+  "fr": "cycle de charge",
+  "niv": "B2",
+  "exDe": "Der Hersteller garantiert für den Akku mindestens tausend Ladezyklen.",
+  "exFr": "Le fabricant garantit au moins mille cycles de charge pour la batterie.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Tiefentladung",
+  "de": "die Tiefentladung",
+  "kind": "n",
+  "fr": "décharge profonde",
+  "niv": "C1",
+  "exDe": "Eine Tiefentladung kann den Bleiakku dauerhaft schädigen.",
+  "exFr": "Une décharge profonde peut endommager durablement la batterie au plomb.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Ladeschlussspannung",
+  "de": "die Ladeschlussspannung",
+  "kind": "n",
+  "fr": "tension de fin de charge",
+  "niv": "C2",
+  "exDe": "Beim Erreichen der Ladeschlussspannung beendet das Ladegerät den Ladevorgang.",
+  "exFr": "Lorsque la tension de fin de charge est atteinte, le chargeur termine la recharge.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Laderegler",
+  "de": "der Laderegler",
+  "kind": "n",
+  "fr": "régulateur de charge",
+  "niv": "B2",
+  "exDe": "Der Laderegler schützt die Solarbatterie vor einer Überladung.",
+  "exFr": "Le régulateur de charge protège la batterie solaire contre une surcharge.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Volllast",
+  "de": "die Volllast",
+  "kind": "n",
+  "fr": "pleine charge",
+  "niv": "B2",
+  "exDe": "Unter Volllast nimmt der Motor seinen vollen Nennstrom auf.",
+  "exFr": "À pleine charge, le moteur absorbe la totalité de son courant nominal.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Spaltpolmotor",
+  "de": "der Spaltpolmotor",
+  "kind": "n",
+  "fr": "moteur à bague de déphasage",
+  "niv": "C2",
+  "exDe": "Kleine Lüfter und Pumpen werden oft von einem Spaltpolmotor angetrieben.",
+  "exFr": "Les petits ventilateurs et pompes sont souvent entraînés par un moteur à bague de déphasage.",
+  "sourcesFr": [
+   "moteur à bague de démarrage"
+  ]
+ },
+ {
+  "key": "technik|der Anlaufkondensator",
+  "de": "der Anlaufkondensator",
+  "kind": "n",
+  "fr": "condensateur de démarrage",
+  "niv": "C1",
+  "exDe": "Ohne Anlaufkondensator läuft der Wechselstrommotor nicht von selbst an.",
+  "exFr": "Sans condensateur de démarrage, le moteur monophasé ne démarre pas tout seul.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Polpaarzahl",
+  "de": "die Polpaarzahl",
+  "kind": "n",
+  "fr": "nombre de paires de pôles",
+  "niv": "C2",
+  "exDe": "Die Drehzahl des Motors hängt von der Polpaarzahl und der Netzfrequenz ab.",
+  "exFr": "La vitesse du moteur dépend du nombre de paires de pôles et de la fréquence du réseau.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Windungsschluss",
+  "de": "der Windungsschluss",
+  "kind": "n",
+  "fr": "court-circuit entre spires",
+  "niv": "C2",
+  "exDe": "Ein Windungsschluss in der Wicklung führt zu starker Erwärmung des Motors.",
+  "exFr": "Un court-circuit entre spires dans le bobinage provoque un fort échauffement du moteur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Erregerwicklung",
+  "de": "die Erregerwicklung",
+  "kind": "n",
+  "fr": "enroulement d'excitation",
+  "niv": "C1",
+  "exDe": "Die Erregerwicklung erzeugt das Magnetfeld im Ständer der Maschine.",
+  "exFr": "L'enroulement d'excitation produit le champ magnétique dans le stator de la machine.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|reversieren",
+  "de": "reversieren",
+  "kind": "v",
+  "fr": "inverser le sens de marche",
+  "niv": "C2",
+  "exDe": "Für das Zurückfahren der Säge muss der Antrieb reversiert werden.",
+  "exFr": "Pour faire revenir la scie, il faut inverser le sens de marche de l'entraînement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|sich erwärmen",
+  "de": "sich erwärmen",
+  "kind": "v",
+  "fr": "s'échauffer",
+  "niv": "B2",
+  "exDe": "Bei Überlast kann sich die Wicklung sehr schnell erwärmen.",
+  "exFr": "En cas de surcharge, le bobinage peut s'échauffer très vite.",
+  "sourcesFr": [
+   "faire chauffer",
+   "réchauffer"
+  ]
+ },
+ {
+  "key": "technik|vergießen",
+  "de": "vergießen",
+  "kind": "v",
+  "fr": "noyer dans la résine ; surmouler",
+  "niv": "C1",
+  "exDe": "Der Hersteller lässt die Elektronik des Ladegeräts mit Harz vergießen.",
+  "exFr": "Le fabricant fait noyer l'électronique du chargeur dans de la résine.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verstromen",
+  "de": "verstromen",
+  "kind": "v",
+  "fr": "transformer en électricité",
+  "niv": "C1",
+  "exDe": "Im Heizkraftwerk wird Erdgas verstromt und die Abwärme genutzt.",
+  "exFr": "Dans la centrale de cogénération, le gaz naturel est transformé en électricité et la chaleur perdue est valorisée.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|aufstauen",
+  "de": "aufstauen",
+  "kind": "v",
+  "fr": "retenir (l'eau)",
+  "niv": "B2",
+  "exDe": "Für das Wasserkraftwerk wird der Fluss mit einem Wehr aufgestaut.",
+  "exFr": "Pour la centrale hydraulique, la rivière est retenue par un barrage.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verfeuern",
+  "de": "verfeuern",
+  "kind": "v",
+  "fr": "brûler (un combustible)",
+  "niv": "B2",
+  "exDe": "Im Kraftwerk werden jeden Tag Tausende Tonnen Kohle verfeuert.",
+  "exFr": "Dans la centrale, des milliers de tonnes de charbon sont brûlées chaque jour.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|aufgeladen",
+  "de": "aufgeladen",
+  "kind": "a",
+  "fr": "chargé",
+  "niv": "A2",
+  "exDe": "Ist der Akku vollständig aufgeladen, leuchtet die Anzeige grün.",
+  "exFr": "Quand la batterie est complètement chargée, le voyant s'allume en vert.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|energieintensiv",
+  "de": "energieintensiv",
+  "kind": "a",
+  "fr": "énergivore",
+  "niv": "C1",
+  "exDe": "Die Herstellung von Aluminium ist extrem energieintensiv.",
+  "exFr": "La production d'aluminium est extrêmement énergivore.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|überhitzt",
+  "de": "überhitzt",
+  "kind": "a",
+  "fr": "en surchauffe",
+  "niv": "B2",
+  "exDe": "Der überhitzte Motor hat sich durch den Thermoschutz selbst abgeschaltet.",
+  "exFr": "Le moteur en surchauffe s'est coupé tout seul grâce à la protection thermique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|ineffizient",
+  "de": "ineffizient",
+  "kind": "a",
+  "fr": "peu efficace",
+  "niv": "B2",
+  "exDe": "Alte Umwälzpumpen sind sehr ineffizient und verbrauchen viel Strom.",
+  "exFr": "Les vieux circulateurs sont très peu efficaces et consomment beaucoup d'électricité.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|schwankend",
+  "de": "schwankend",
+  "kind": "a",
+  "fr": "fluctuant",
+  "niv": "B2",
+  "exDe": "Die schwankende Einspeisung aus Wind und Sonne erschwert die Netzsteuerung.",
+  "exFr": "L'injection fluctuante de l'éolien et du solaire complique la conduite du réseau.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verschalten",
+  "de": "verschalten",
+  "kind": "v",
+  "fr": "interconnecter",
+  "niv": "C1",
+  "exDe": "Die Solarmodule werden in zwei Strängen miteinander verschaltet.",
+  "exFr": "Les modules solaires sont interconnectés en deux chaînes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|rückbauen",
+  "de": "rückbauen",
+  "kind": "v",
+  "fr": "démonter ; déposer",
+  "niv": "C1",
+  "exDe": "Der Netzbetreiber will die alte Freileitung im nächsten Jahr rückbauen.",
+  "exFr": "Le gestionnaire de réseau veut démonter l'ancienne ligne aérienne l'année prochaine.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|instandhalten",
+  "de": "instandhalten",
+  "kind": "v",
+  "fr": "entretenir ; maintenir en état",
+  "niv": "B2",
+  "exDe": "Das Team muss die Anlagen des Umspannwerks laufend instandhalten.",
+  "exFr": "L'équipe doit entretenir en permanence les installations du poste de transformation.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|pulsieren",
+  "de": "pulsieren",
+  "kind": "v",
+  "fr": "pulser",
+  "niv": "C1",
+  "exDe": "Bei der Pulsweitenmodulation pulsiert der Strom mit hoher Frequenz.",
+  "exFr": "Avec la modulation de largeur d'impulsion, le courant pulse à haute fréquence.",
+  "sourcesFr": [
+   "battre",
+   "circuler",
+   "être trépidant"
+  ]
+ },
+ {
+  "key": "technik|nachrüstbar",
+  "de": "nachrüstbar",
+  "kind": "a",
+  "fr": "installable ultérieurement",
+  "niv": "B2",
+  "exDe": "Ein Batteriespeicher ist bei den meisten Solaranlagen problemlos nachrüstbar.",
+  "exFr": "Une batterie de stockage peut être ajoutée sans problème à la plupart des installations solaires.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|hitzeempfindlich",
+  "de": "hitzeempfindlich",
+  "kind": "a",
+  "fr": "sensible à la chaleur",
+  "niv": "B2",
+  "exDe": "Der Akku ist hitzeempfindlich und darf nicht in der prallen Sonne liegen.",
+  "exFr": "La batterie est sensible à la chaleur et ne doit pas rester en plein soleil.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|mehrphasig",
+  "de": "mehrphasig",
+  "kind": "a",
+  "fr": "polyphasé",
+  "niv": "C2",
+  "exDe": "Mehrphasige Systeme übertragen die Leistung gleichmäßiger als einphasige.",
+  "exFr": "Les systèmes polyphasés transmettent la puissance plus régulièrement que les systèmes monophasés.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|aufgeheizt",
+  "de": "aufgeheizt",
+  "kind": "a",
+  "fr": "échauffé",
+  "niv": "B2",
+  "exDe": "Der aufgeheizte Schaltschrank braucht dringend eine bessere Kühlung.",
+  "exFr": "L'armoire échauffée a besoin d'urgence d'un meilleur refroidissement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verkalkt",
+  "de": "verkalkt",
+  "kind": "a",
+  "fr": "entartré",
+  "niv": "B1",
+  "exDe": "Der Heizstab im Boiler ist stark verkalkt und heizt kaum noch.",
+  "exFr": "La résistance du chauffe-eau est très entartrée et ne chauffe presque plus.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Leuchtstofflampe",
+  "de": "die Leuchtstofflampe",
+  "kind": "n",
+  "fr": "lampe fluorescente",
+  "niv": "B2",
+  "exDe": "Die Leuchtstofflampe in der Werkstatt flackert beim Einschalten.",
+  "exFr": "La lampe fluorescente de l'atelier vacille à l'allumage.",
+  "sourcesFr": [
+   "lampe fluorescent",
+   "tube fluorescent",
+   "Agapito Flores",
+   "Lampe au néon",
+   "Tubes à fluorescence",
+   "Tubes luminescents",
+   "Tube luminescent"
+  ]
+ },
+ {
+  "key": "technik|die Lichterkette",
+  "de": "die Lichterkette",
+  "kind": "n",
+  "fr": "guirlande lumineuse",
+  "niv": "A2",
+  "exDe": "Die Lichterkette für den Balkon muss für den Außenbereich geeignet sein.",
+  "exFr": "La guirlande lumineuse pour le balcon doit être adaptée à l'extérieur.",
+  "sourcesFr": [
+   "chaîne lumineuse",
+   "Illuminations de Noël",
+   "Lichterkette"
+  ]
+ },
+ {
+  "key": "technik|die Neonröhre",
+  "de": "die Neonröhre",
+  "kind": "n",
+  "fr": "tube néon",
+  "niv": "B1",
+  "exDe": "Über der Werkbank summt eine alte Neonröhre.",
+  "exFr": "Un vieux tube néon bourdonne au-dessus de l'établi.",
+  "sourcesFr": [
+   "éclairage au néon"
+  ]
+ },
+ {
+  "key": "technik|die Außenbeleuchtung",
+  "de": "die Außenbeleuchtung",
+  "kind": "n",
+  "fr": "éclairage extérieur",
+  "niv": "B1",
+  "exDe": "Die Außenbeleuchtung wird über einen Bewegungsmelder eingeschaltet.",
+  "exFr": "L'éclairage extérieur est allumé par un détecteur de mouvement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Abstrahlwinkel",
+  "de": "der Abstrahlwinkel",
+  "kind": "n",
+  "fr": "angle de diffusion",
+  "niv": "C1",
+  "exDe": "Spots mit kleinem Abstrahlwinkel eignen sich für die Akzentbeleuchtung.",
+  "exFr": "Les spots à angle de diffusion étroit conviennent à l'éclairage d'accentuation.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Einbauleuchte",
+  "de": "die Einbauleuchte",
+  "kind": "n",
+  "fr": "luminaire encastré ; spot encastré",
+  "niv": "B2",
+  "exDe": "In der abgehängten Decke sitzen zwölf Einbauleuchten.",
+  "exFr": "Douze spots encastrés sont installés dans le faux plafond.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Lichtsteuerung",
+  "de": "die Lichtsteuerung",
+  "kind": "n",
+  "fr": "gestion de l'éclairage",
+  "niv": "C1",
+  "exDe": "Eine tageslichtabhängige Lichtsteuerung spart im Büro viel Energie.",
+  "exFr": "Une gestion de l'éclairage en fonction de la lumière du jour économise beaucoup d'énergie au bureau.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Prüfgerät",
+  "de": "das Prüfgerät",
+  "kind": "n",
+  "fr": "appareil de contrôle",
+  "niv": "B2",
+  "exDe": "Mit dem Prüfgerät werden alle Stromkreise nacheinander gemessen.",
+  "exFr": "Avec l'appareil de contrôle, tous les circuits sont mesurés l'un après l'autre.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Prüfspannung",
+  "de": "die Prüfspannung",
+  "kind": "n",
+  "fr": "tension d'essai",
+  "niv": "C1",
+  "exDe": "Die Prüfspannung für die Isolationsmessung beträgt meist 500 Volt.",
+  "exFr": "La tension d'essai pour la mesure d'isolement est généralement de 500 volts.",
+  "sourcesFr": [
+   "tension d’épreuve"
+  ]
+ },
+ {
+  "key": "technik|der Berührungsstrom",
+  "de": "der Berührungsstrom",
+  "kind": "n",
+  "fr": "courant de contact",
+  "niv": "C2",
+  "exDe": "Der Berührungsstrom am Gehäuse muss unter dem Grenzwert liegen.",
+  "exFr": "Le courant de contact sur le boîtier doit rester sous la valeur limite.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Prüfplakette",
+  "de": "die Prüfplakette",
+  "kind": "n",
+  "fr": "étiquette de contrôle",
+  "niv": "B2",
+  "exDe": "Die Prüfplakette zeigt das Datum der nächsten Prüfung.",
+  "exFr": "L'étiquette de contrôle indique la date de la prochaine vérification.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Prüffrist",
+  "de": "die Prüffrist",
+  "kind": "n",
+  "fr": "périodicité de contrôle",
+  "niv": "B2",
+  "exDe": "Für Geräte auf Baustellen gilt eine kurze Prüffrist von drei Monaten.",
+  "exFr": "Pour les appareils de chantier, la périodicité de contrôle est courte : trois mois.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Auslösezeit",
+  "de": "die Auslösezeit",
+  "kind": "n",
+  "fr": "temps de déclenchement",
+  "niv": "C1",
+  "exDe": "Die gemessene Auslösezeit des Fehlerstromschutzschalters lag bei 25 Millisekunden.",
+  "exFr": "Le temps de déclenchement mesuré du différentiel était de 25 millisecondes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Netzimpedanz",
+  "de": "die Netzimpedanz",
+  "kind": "n",
+  "fr": "impédance du réseau",
+  "niv": "C2",
+  "exDe": "Eine hohe Netzimpedanz verlängert im Fehlerfall die Abschaltzeit.",
+  "exFr": "Une impédance de réseau élevée allonge le temps de coupure en cas de défaut.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Fehlerstelle",
+  "de": "die Fehlerstelle",
+  "kind": "n",
+  "fr": "emplacement du défaut",
+  "niv": "B2",
+  "exDe": "Die Fehlerstelle im Erdkabel wurde mit einem Ortungsgerät gefunden.",
+  "exFr": "L'emplacement du défaut sur le câble souterrain a été trouvé avec un appareil de localisation.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Totalausfall",
+  "de": "der Totalausfall",
+  "kind": "n",
+  "fr": "panne totale",
+  "niv": "B2",
+  "exDe": "Ein Totalausfall der Kühlung hätte die ganze Produktion gestoppt.",
+  "exFr": "Une panne totale du refroidissement aurait arrêté toute la production.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Abbrand",
+  "de": "der Abbrand",
+  "kind": "n",
+  "fr": "usure des contacts par l'arc",
+  "niv": "C2",
+  "exDe": "Der Abbrand an den Kontakten zeigt, dass das Schütz bald getauscht werden muss.",
+  "exFr": "L'usure par l'arc sur les contacts montre que le contacteur devra bientôt être remplacé.",
+  "sourcesFr": [
+   "Abbrand"
+  ]
+ },
+ {
+  "key": "technik|die Brandgefahr",
+  "de": "die Brandgefahr",
+  "kind": "n",
+  "fr": "risque d'incendie",
+  "niv": "B1",
+  "exDe": "Überlastete Mehrfachsteckdosen bedeuten eine erhebliche Brandgefahr.",
+  "exFr": "Les multiprises surchargées représentent un risque d'incendie important.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Fehlauslösung",
+  "de": "die Fehlauslösung",
+  "kind": "n",
+  "fr": "déclenchement intempestif",
+  "niv": "C1",
+  "exDe": "Feuchtigkeit in der Außensteckdose führt immer wieder zu Fehlauslösungen.",
+  "exFr": "L'humidité dans la prise extérieure provoque régulièrement des déclenchements intempestifs.",
+  "sourcesFr": [
+   "fixation de ski"
+  ]
+ },
+ {
+  "key": "technik|der Brandgeruch",
+  "de": "der Brandgeruch",
+  "kind": "n",
+  "fr": "odeur de brûlé",
+  "niv": "B1",
+  "exDe": "Bei Brandgeruch aus dem Verteiler muss sofort der Hauptschalter ausgeschaltet werden.",
+  "exFr": "En cas d'odeur de brûlé provenant du tableau, il faut couper immédiatement l'interrupteur général.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Kabelbruch",
+  "de": "der Kabelbruch",
+  "kind": "n",
+  "fr": "rupture de câble",
+  "niv": "B1",
+  "exDe": "Wegen eines Kabelbruchs lädt das Handy nur noch in einer bestimmten Lage.",
+  "exFr": "À cause d'une rupture de câble, le téléphone ne charge plus que dans une certaine position.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Isolationsfehler",
+  "de": "der Isolationsfehler",
+  "kind": "n",
+  "fr": "défaut d'isolement",
+  "niv": "C1",
+  "exDe": "Ein Isolationsfehler im Heizstab löst den Fehlerstromschutzschalter aus.",
+  "exFr": "Un défaut d'isolement dans la résistance chauffante fait déclencher le différentiel.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Energieeffizienzklasse",
+  "de": "die Energieeffizienzklasse",
+  "kind": "n",
+  "fr": "classe d'efficacité énergétique",
+  "niv": "B2",
+  "exDe": "Der neue Kühlschrank hat die beste Energieeffizienzklasse.",
+  "exFr": "Le nouveau réfrigérateur a la meilleure classe d'efficacité énergétique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Lastmanagement",
+  "de": "das Lastmanagement",
+  "kind": "n",
+  "fr": "gestion de la charge",
+  "niv": "B2",
+  "exDe": "Ein Lastmanagement verteilt die Leistung gleichmäßig auf alle Wallboxen in der Tiefgarage.",
+  "exFr": "Une gestion de la charge répartit la puissance uniformément entre toutes les bornes du parking souterrain.",
+  "sourcesFr": [
+   "maîtrise de la demande en énergie",
+   "Maitrise de la demande en electricité",
+   "Maitrise de la demande en energie",
+   "Maitrise de la demande en énergie",
+   "Maîtrise de la Demande en Énergie",
+   "Maîtrise de la demande énergétique"
+  ]
+ },
+ {
+  "key": "technik|der Zweirichtungszähler",
+  "de": "der Zweirichtungszähler",
+  "kind": "n",
+  "fr": "compteur bidirectionnel",
+  "niv": "C1",
+  "exDe": "Der Zweirichtungszähler misst Bezug und Einspeisung getrennt.",
+  "exFr": "Le compteur bidirectionnel mesure séparément le soutirage et l'injection.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Netzentgelt",
+  "de": "das Netzentgelt",
+  "kind": "n",
+  "fr": "tarif d'utilisation du réseau",
+  "niv": "C1",
+  "exDe": "Ein großer Teil des Strompreises besteht aus Netzentgelten und Steuern.",
+  "exFr": "Une grande partie du prix de l'électricité se compose des tarifs d'utilisation du réseau et des taxes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Jahresabrechnung",
+  "de": "die Jahresabrechnung",
+  "kind": "n",
+  "fr": "facture annuelle ; décompte annuel",
+  "niv": "B1",
+  "exDe": "Laut Jahresabrechnung haben wir 3000 Kilowattstunden verbraucht.",
+  "exFr": "Selon la facture annuelle, nous avons consommé 3000 kilowattheures.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Nachtspeicherheizung",
+  "de": "die Nachtspeicherheizung",
+  "kind": "n",
+  "fr": "radiateur à accumulation",
+  "niv": "B2",
+  "exDe": "In vielen Altbauwohnungen gibt es noch eine Nachtspeicherheizung.",
+  "exFr": "Dans de nombreux logements anciens, il y a encore des radiateurs à accumulation.",
+  "sourcesFr": [
+   "Accumulateur de chaleur"
+  ]
+ },
+ {
+  "key": "technik|der Stromfresser",
+  "de": "der Stromfresser",
+  "kind": "n",
+  "fr": "appareil énergivore",
+  "niv": "B1",
+  "exDe": "Der alte Gefrierschrank im Keller ist ein echter Stromfresser.",
+  "exFr": "Le vieux congélateur de la cave est un vrai gouffre à électricité.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Amortisationszeit",
+  "de": "die Amortisationszeit",
+  "kind": "n",
+  "fr": "temps de retour sur investissement",
+  "niv": "B2",
+  "exDe": "Die Amortisationszeit der neuen Pumpen beträgt nur zwei Jahre.",
+  "exFr": "Le temps de retour sur investissement des nouvelles pompes n'est que de deux ans.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Smart Home",
+  "de": "das Smart Home",
+  "kind": "n",
+  "fr": "maison connectée",
+  "niv": "B1",
+  "exDe": "Im Smart Home schalten sich die Lampen bei Dämmerung automatisch ein.",
+  "exFr": "Dans la maison connectée, les lampes s'allument automatiquement au crépuscule.",
+  "sourcesFr": [
+   "maison intelligente"
+  ]
+ },
+ {
+  "key": "technik|die Funksteckdose",
+  "de": "die Funksteckdose",
+  "kind": "n",
+  "fr": "prise télécommandée",
+  "niv": "B1",
+  "exDe": "Über die Funksteckdose wird die Weihnachtsbeleuchtung per Fernbedienung geschaltet.",
+  "exFr": "Les illuminations de Noël sont commandées à distance grâce à la prise télécommandée.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Bussystem",
+  "de": "das Bussystem",
+  "kind": "n",
+  "fr": "système de bus",
+  "niv": "C1",
+  "exDe": "Über ein Bussystem kommunizieren alle Taster und Aktoren im Gebäude.",
+  "exFr": "Tous les boutons-poussoirs et actionneurs du bâtiment communiquent par un système de bus.",
+  "sourcesFr": [
+   "Bussystem",
+   "bus informatique",
+   "bus",
+   "bus d'entrée/sortie",
+   "bus d'entrées/sorties",
+   "bus d'extension",
+   "bus informatiques",
+   "bus local",
+   "réseau de bus",
+   "système de transport utilisant l’autobus"
+  ]
+ },
+ {
+  "key": "technik|der Fensterkontakt",
+  "de": "der Fensterkontakt",
+  "kind": "n",
+  "fr": "contact de fenêtre",
+  "niv": "B2",
+  "exDe": "Der Fensterkontakt meldet der Heizung, dass gerade gelüftet wird.",
+  "exFr": "Le contact de fenêtre signale au chauffage qu'on est en train d'aérer.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Sprachsteuerung",
+  "de": "die Sprachsteuerung",
+  "kind": "n",
+  "fr": "commande vocale",
+  "niv": "B1",
+  "exDe": "Per Sprachsteuerung kann man das Licht im Wohnzimmer dimmen.",
+  "exFr": "Grâce à la commande vocale, on peut faire varier l'éclairage du salon.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Temperaturfühler",
+  "de": "der Temperaturfühler",
+  "kind": "n",
+  "fr": "sonde de température",
+  "niv": "B2",
+  "exDe": "Der Temperaturfühler im Boden regelt die elektrische Fußbodenheizung.",
+  "exFr": "La sonde de température dans le sol régule le plancher chauffant électrique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|abschmelzen",
+  "de": "abschmelzen",
+  "kind": "v",
+  "fr": "fondre",
+  "niv": "C1",
+  "exDe": "Bei einem Kurzschluss soll der Draht im Sicherungseinsatz abschmelzen.",
+  "exFr": "En cas de court-circuit, le fil de la cartouche fusible doit fondre.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|durchschlagen",
+  "de": "durchschlagen",
+  "kind": "v",
+  "fr": "claquer (isolant)",
+  "niv": "C1",
+  "exDe": "Bei der Hochspannungsprüfung ist die Isolierung durchgeschlagen.",
+  "exFr": "Lors de l'essai haute tension, l'isolant a claqué.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|überschlagen",
+  "de": "überschlagen",
+  "kind": "v",
+  "fr": "jaillir (étincelle) ; amorcer",
+  "niv": "C1",
+  "exDe": "Bei Feuchtigkeit kann ein Funke zwischen den Kontakten überschlagen.",
+  "exFr": "En présence d'humidité, une étincelle peut jaillir entre les contacts.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|entflammen",
+  "de": "entflammen",
+  "kind": "v",
+  "fr": "s'enflammer",
+  "niv": "C1",
+  "exDe": "Der Staub im Verteiler kann durch einen einzigen Funken entflammen.",
+  "exFr": "La poussière dans le tableau peut s'enflammer à cause d'une seule étincelle.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|sanieren",
+  "de": "sanieren",
+  "kind": "v",
+  "fr": "rénover",
+  "niv": "B2",
+  "exDe": "Beim Sanieren des Altbaus wird auch die Elektroinstallation erneuert.",
+  "exFr": "Lors de la rénovation du bâtiment ancien, l'installation électrique est aussi refaite.",
+  "sourcesFr": [
+   "assainir",
+   "guérir",
+   "rétablir"
+  ]
+ },
+ {
+  "key": "technik|einsparen",
+  "de": "einsparen",
+  "kind": "v",
+  "fr": "économiser",
+  "niv": "B1",
+  "exDe": "Mit einer Wärmepumpe lässt sich viel Heizenergie einsparen.",
+  "exFr": "Avec une pompe à chaleur, on peut économiser beaucoup d'énergie de chauffage.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|abrechnen",
+  "de": "abrechnen",
+  "kind": "v",
+  "fr": "facturer",
+  "niv": "B2",
+  "exDe": "Der eingespeiste Strom wird einmal im Jahr abgerechnet.",
+  "exFr": "L'électricité injectée est facturée une fois par an.",
+  "sourcesFr": [
+   "comptabiliser",
+   "réaliser",
+   "solder",
+   "solder ses comptes",
+   "règler ses comptes",
+   "tirer un trait",
+   "défalquer"
+  ]
+ },
+ {
+  "key": "technik|steuern",
+  "de": "steuern",
+  "kind": "v",
+  "fr": "commander ; piloter",
+  "niv": "B1",
+  "exDe": "Die Beleuchtung im Garten wird über das Smartphone gesteuert.",
+  "exFr": "L'éclairage du jardin est commandé par smartphone.",
+  "sourcesFr": [
+   "conduire",
+   "contrôler",
+   "payer impôt",
+   "payer la taxe"
+  ]
+ },
+ {
+  "key": "technik|grell",
+  "de": "grell",
+  "kind": "a",
+  "fr": "cru ; aveuglant",
+  "niv": "B1",
+  "exDe": "Das grelle Licht der Baustellenlampe blendet die Autofahrer.",
+  "exFr": "La lumière crue de la lampe de chantier éblouit les automobilistes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|lichtstark",
+  "de": "lichtstark",
+  "kind": "a",
+  "fr": "à fort flux lumineux",
+  "niv": "C1",
+  "exDe": "Für die Halle werden besonders lichtstarke Leuchten gewählt.",
+  "exFr": "Pour le hall, on choisit des luminaires à fort flux lumineux.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|flimmerfrei",
+  "de": "flimmerfrei",
+  "kind": "a",
+  "fr": "sans scintillement",
+  "niv": "B2",
+  "exDe": "Für Büroarbeitsplätze sollten flimmerfreie Leuchten verwendet werden.",
+  "exFr": "Pour les postes de bureau, il faut utiliser des luminaires sans scintillement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|unterbrochen",
+  "de": "unterbrochen",
+  "kind": "a",
+  "fr": "coupé ; interrompu",
+  "niv": "B1",
+  "exDe": "Das Messgerät zeigt, dass die Leitung irgendwo unterbrochen ist.",
+  "exFr": "L'appareil de mesure montre que le câble est coupé quelque part.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|durchgebrannt",
+  "de": "durchgebrannt",
+  "kind": "a",
+  "fr": "grillé",
+  "niv": "B1",
+  "exDe": "Im Sicherungskasten finden wir eine durchgebrannte Schmelzsicherung.",
+  "exFr": "Dans le tableau électrique, nous trouvons un fusible grillé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verrußt",
+  "de": "verrußt",
+  "kind": "a",
+  "fr": "noirci de suie",
+  "niv": "C1",
+  "exDe": "Nach dem Lichtbogen war die Innenseite des Verteilers völlig verrußt.",
+  "exFr": "Après l'arc électrique, l'intérieur du tableau était entièrement noirci de suie.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|rissig",
+  "de": "rissig",
+  "kind": "a",
+  "fr": "fissuré",
+  "niv": "B2",
+  "exDe": "Das rissige Gehäuse der Steckdose muss ausgetauscht werden.",
+  "exFr": "Le boîtier fissuré de la prise doit être remplacé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|selektiv",
+  "de": "selektiv",
+  "kind": "a",
+  "fr": "sélectif",
+  "niv": "C1",
+  "exDe": "Die Schutzgeräte sind selektiv abgestimmt, damit nur der fehlerhafte Stromkreis abschaltet.",
+  "exFr": "Les protections sont coordonnées de manière sélective afin que seul le circuit en défaut se coupe.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|flink",
+  "de": "flink",
+  "kind": "a",
+  "fr": "rapide (fusible)",
+  "niv": "C1",
+  "exDe": "Für die Elektronik wird eine flinke Feinsicherung eingesetzt.",
+  "exFr": "Pour l'électronique, on utilise un fusible fin à action rapide.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|betriebssicher",
+  "de": "betriebssicher",
+  "kind": "a",
+  "fr": "sûr en fonctionnement",
+  "niv": "C1",
+  "exDe": "Nach der Reparatur ist die Maschine wieder betriebssicher.",
+  "exFr": "Après la réparation, la machine est de nouveau sûre en fonctionnement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|smart",
+  "de": "smart",
+  "kind": "a",
+  "fr": "connecté ; intelligent",
+  "niv": "B1",
+  "exDe": "Der smarte Stromzähler sendet die Verbrauchsdaten automatisch.",
+  "exFr": "Le compteur connecté envoie automatiquement les données de consommation.",
+  "sourcesFr": [
+   "rusé",
+   "élégant",
+   "smart",
+   "Micro Compact Car",
+   "Swatch Mercedes Art",
+   "Smart"
+  ]
+ },
+ {
+  "key": "technik|ausbrennen",
+  "de": "ausbrennen",
+  "kind": "v",
+  "fr": "brûler entièrement",
+  "niv": "B2",
+  "exDe": "Ein Kurzschluss kann einen ganzen Verteilerschrank ausbrennen lassen.",
+  "exFr": "Un court-circuit peut faire brûler entièrement une armoire de distribution.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|surren",
+  "de": "surren",
+  "kind": "v",
+  "fr": "ronronner ; vrombir",
+  "niv": "B1",
+  "exDe": "Der Lüfter im Netzteil surrt leise vor sich hin.",
+  "exFr": "Le ventilateur du bloc d'alimentation ronronne doucement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|fiepen",
+  "de": "fiepen",
+  "kind": "v",
+  "fr": "émettre un sifflement aigu",
+  "niv": "B2",
+  "exDe": "Die Spulen auf der Grafikkarte fiepen unter hoher Last.",
+  "exFr": "Les bobines de la carte graphique émettent un sifflement aigu sous forte charge.",
+  "sourcesFr": [
+   "pleurer",
+   "couiner"
+  ]
+ },
+ {
+  "key": "technik|ausknipsen",
+  "de": "ausknipsen",
+  "kind": "v",
+  "fr": "éteindre (d'un clic)",
+  "niv": "B1",
+  "exDe": "Kannst du bitte das Licht im Keller ausknipsen?",
+  "exFr": "Peux-tu éteindre la lumière de la cave, s'il te plaît ?",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|anknipsen",
+  "de": "anknipsen",
+  "kind": "v",
+  "fr": "allumer (d'un clic)",
+  "niv": "B1",
+  "exDe": "Im dunklen Treppenhaus muss man zuerst das Licht anknipsen.",
+  "exFr": "Dans la cage d'escalier sombre, il faut d'abord allumer la lumière.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|nachleuchten",
+  "de": "nachleuchten",
+  "kind": "v",
+  "fr": "continuer à luire",
+  "niv": "B2",
+  "exDe": "Manche LED-Lampen können nach dem Ausschalten noch schwach nachleuchten.",
+  "exFr": "Certaines lampes LED peuvent encore luire faiblement après l'extinction.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|erweiterbar",
+  "de": "erweiterbar",
+  "kind": "a",
+  "fr": "extensible",
+  "niv": "B2",
+  "exDe": "Das Bussystem ist jederzeit um weitere Taster erweiterbar.",
+  "exFr": "Le système de bus peut être complété à tout moment par d'autres boutons-poussoirs.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|wasserfest",
+  "de": "wasserfest",
+  "kind": "a",
+  "fr": "résistant à l'eau",
+  "niv": "A2",
+  "exDe": "Die Taschenlampe ist wasserfest und schwimmt sogar.",
+  "exFr": "La lampe de poche résiste à l'eau et flotte même.",
+  "sourcesFr": [
+   "imperméable",
+   "étanche",
+   "lessivable"
+  ]
+ },
+ {
+  "key": "technik|gefährdet",
+  "de": "gefährdet",
+  "kind": "a",
+  "fr": "menacé",
+  "niv": "B2",
+  "exDe": "Bei Hochwasser sind Verteiler im Keller besonders gefährdet.",
+  "exFr": "En cas d'inondation, les tableaux situés en cave sont particulièrement menacés.",
+  "sourcesFr": [
+   "espèce vulnérable",
+   "espèce préoccupante",
+   "VU",
+   "en péril",
+   "en danger"
+  ]
+ },
+ {
+  "key": "technik|glühend",
+  "de": "glühend",
+  "kind": "a",
+  "fr": "incandescent",
+  "niv": "B1",
+  "exDe": "Der glühende Draht im Toaster leuchtet orange.",
+  "exFr": "Le fil incandescent du grille-pain brille en orange.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Batteriefach",
+  "de": "das Batteriefach",
+  "kind": "n",
+  "fr": "compartiment à piles",
+  "niv": "A2",
+  "exDe": "Im Batteriefach der Fernbedienung haben die Kontakte Grünspan angesetzt.",
+  "exFr": "Dans le compartiment à piles de la télécommande, les contacts se sont couverts de vert-de-gris.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Bildqualität",
+  "de": "die Bildqualität",
+  "kind": "n",
+  "fr": "qualité d'image",
+  "niv": "B1",
+  "exDe": "Ein besseres Kabel hat die Bildqualität am Projektor kaum verändert.",
+  "exFr": "Un meilleur câble n'a guère changé la qualité d'image sur le projecteur.",
+  "sourcesFr": [
+   "qualité image",
+   "qualité perceptuelle d'images"
+  ]
+ },
+ {
+  "key": "technik|das Funkgerät",
+  "de": "das Funkgerät",
+  "kind": "n",
+  "fr": "émetteur-récepteur radio ; talkie-walkie",
+  "niv": "B1",
+  "exDe": "Auf der Baustelle verständigen sich die Monteure über Funkgeräte.",
+  "exFr": "Sur le chantier, les monteurs communiquent par talkies-walkies.",
+  "sourcesFr": [
+   "émetteur récepteur radio",
+   "radio bidirectionnelle",
+   "radio avec émetteur-récepteur"
+  ]
+ },
+ {
+  "key": "technik|das Navigationsgerät",
+  "de": "das Navigationsgerät",
+  "kind": "n",
+  "fr": "GPS (appareil de navigation)",
+  "niv": "B1",
+  "exDe": "Das Navigationsgerät verliert im Tunnel kurz das Satellitensignal.",
+  "exFr": "Le GPS perd brièvement le signal satellite dans le tunnel.",
+  "sourcesFr": [
+   "appareil  de navigation",
+   "traceur",
+   "assistant de navigation personnel",
+   "personal navigation device",
+   "récepteurs GPS"
+  ]
+ },
+ {
+  "key": "technik|die Satellitenschüssel",
+  "de": "die Satellitenschüssel",
+  "kind": "n",
+  "fr": "antenne parabolique (satellite)",
+  "niv": "B1",
+  "exDe": "Nach dem Sturm musste die Satellitenschüssel neu ausgerichtet werden.",
+  "exFr": "Après la tempête, il a fallu réorienter l'antenne parabolique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Ladeanzeige",
+  "de": "die Ladeanzeige",
+  "kind": "n",
+  "fr": "indicateur de charge",
+  "niv": "B1",
+  "exDe": "Die Ladeanzeige springt nach wenigen Minuten von voll auf halb.",
+  "exFr": "L'indicateur de charge passe en quelques minutes de plein à moitié.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Antennenkabel",
+  "de": "das Antennenkabel",
+  "kind": "n",
+  "fr": "câble d'antenne",
+  "niv": "B1",
+  "exDe": "Ein geknicktes Antennenkabel kann den Empfang stark verschlechtern.",
+  "exFr": "Un câble d'antenne plié peut fortement dégrader la réception.",
+  "sourcesFr": [
+   "câble coaxial",
+   "cable coaxial",
+   "câbles coaxiaux",
+   "coaxial",
+   "ligne coaxiale"
+  ]
+ },
+ {
+  "key": "technik|der Sendemast",
+  "de": "der Sendemast",
+  "kind": "n",
+  "fr": "pylône émetteur",
+  "niv": "B1",
+  "exDe": "Der neue Sendemast versorgt das ganze Tal mit Mobilfunk.",
+  "exFr": "Le nouveau pylône émetteur couvre toute la vallée en téléphonie mobile.",
+  "sourcesFr": [
+   "émetteur de télévision",
+   "emetteur de television",
+   "émetteurs de télévision"
+  ]
+ },
+ {
+  "key": "technik|das Testbild",
+  "de": "das Testbild",
+  "kind": "n",
+  "fr": "mire (de test)",
+  "niv": "B1",
+  "exDe": "Mit einem Testbild prüft man Schärfe und Farben des Bildschirms.",
+  "exFr": "Avec une mire, on contrôle la netteté et les couleurs de l'écran.",
+  "sourcesFr": [
+   "mire de réglage",
+   "image de test standard"
+  ]
+ },
+ {
+  "key": "technik|die Bildstörung",
+  "de": "die Bildstörung",
+  "kind": "n",
+  "fr": "perturbation de l'image",
+  "niv": "B1",
+  "exDe": "Die Bildstörung tritt nur auf, wenn der Staubsauger läuft.",
+  "exFr": "La perturbation de l'image n'apparaît que lorsque l'aspirateur fonctionne.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Blickwinkel",
+  "de": "der Blickwinkel",
+  "kind": "n",
+  "fr": "angle de vision",
+  "niv": "B1",
+  "exDe": "Bei flachem Blickwinkel verliert das billige Display deutlich an Farbe.",
+  "exFr": "Sous un angle de vision rasant, l'écran bon marché perd nettement ses couleurs.",
+  "sourcesFr": [
+   "aspect",
+   "point de vue",
+   "direction du point de vue"
+  ]
+ },
+ {
+  "key": "technik|der Lautsprecheranschluss",
+  "de": "der Lautsprecheranschluss",
+  "kind": "n",
+  "fr": "borne de haut-parleur",
+  "niv": "B1",
+  "exDe": "Am Lautsprecheranschluss des Verstärkers ist die Polarität farbig markiert.",
+  "exFr": "Sur la borne de haut-parleur de l'amplificateur, la polarité est repérée par des couleurs.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Klinkenstecker",
+  "de": "der Klinkenstecker",
+  "kind": "n",
+  "fr": "fiche jack",
+  "niv": "B1",
+  "exDe": "Der Klinkenstecker sitzt locker und der Ton setzt immer wieder aus.",
+  "exFr": "La fiche jack a du jeu et le son se coupe régulièrement.",
+  "sourcesFr": [
+   "prise jack",
+   "jack",
+   "jack 3.5",
+   "jack 6.5",
+   "Minijack"
+  ]
+ },
+ {
+  "key": "technik|die Funkzelle",
+  "de": "die Funkzelle",
+  "kind": "n",
+  "fr": "cellule radio",
+  "niv": "B2",
+  "exDe": "Beim Bahnfahren wechselt das Handy ständig die Funkzelle.",
+  "exFr": "En train, le portable change constamment de cellule radio.",
+  "sourcesFr": [
+   "antenne-relais de téléphonie mobile"
+  ]
+ },
+ {
+  "key": "technik|die Sendeleistung",
+  "de": "die Sendeleistung",
+  "kind": "n",
+  "fr": "puissance d'émission",
+  "niv": "B2",
+  "exDe": "Die Sendeleistung des Moduls ist gesetzlich auf zehn Milliwatt begrenzt.",
+  "exFr": "La puissance d'émission du module est limitée par la loi à dix milliwatts.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Mittelwelle",
+  "de": "die Mittelwelle",
+  "kind": "n",
+  "fr": "ondes moyennes",
+  "niv": "B2",
+  "exDe": "Die Mittelwelle wird heute kaum noch für den Rundfunk genutzt.",
+  "exFr": "Les ondes moyennes ne sont presque plus utilisées aujourd'hui pour la radiodiffusion.",
+  "sourcesFr": [
+   "moyenne fréquence"
+  ]
+ },
+ {
+  "key": "technik|die Ultrakurzwelle",
+  "de": "die Ultrakurzwelle",
+  "kind": "n",
+  "fr": "ondes ultracourtes ; bande FM",
+  "niv": "B2",
+  "exDe": "Auf Ultrakurzwelle ist der Empfang klar, aber die Reichweite begrenzt.",
+  "exFr": "En ondes ultracourtes, la réception est claire mais la portée limitée.",
+  "sourcesFr": [
+   "très haute fréquence",
+   "VHF",
+   "tres haute frequence",
+   "onde ultra-courte"
+  ]
+ },
+ {
+  "key": "technik|die Stabantenne",
+  "de": "die Stabantenne",
+  "kind": "n",
+  "fr": "antenne fouet",
+  "niv": "B2",
+  "exDe": "Das Handfunkgerät hat eine kurze, flexible Stabantenne.",
+  "exFr": "Le talkie-walkie possède une antenne fouet courte et flexible.",
+  "sourcesFr": [
+   "antenne monopôle",
+   "antenne Marconi",
+   "antenne monopolaire",
+   "antenne monopole"
+  ]
+ },
+ {
+  "key": "technik|die Richtantenne",
+  "de": "die Richtantenne",
+  "kind": "n",
+  "fr": "antenne directive",
+  "niv": "B2",
+  "exDe": "Mit einer Richtantenne lässt sich die Funkstrecke zum Nachbargebäude überbrücken.",
+  "exFr": "Avec une antenne directive, on peut établir la liaison radio vers le bâtiment voisin.",
+  "sourcesFr": [
+   "antenne directionnelle"
+  ]
+ },
+ {
+  "key": "technik|die Sendeantenne",
+  "de": "die Sendeantenne",
+  "kind": "n",
+  "fr": "antenne d'émission",
+  "niv": "B2",
+  "exDe": "Die Sendeantenne steht möglichst hoch, damit die Reichweite groß ist.",
+  "exFr": "L'antenne d'émission est placée le plus haut possible pour que la portée soit grande.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Antennenverstärker",
+  "de": "der Antennenverstärker",
+  "kind": "n",
+  "fr": "amplificateur d'antenne",
+  "niv": "B2",
+  "exDe": "Ein Antennenverstärker gleicht die Dämpfung des langen Kabels aus.",
+  "exFr": "Un amplificateur d'antenne compense l'atténuation du long câble.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Sendersuchlauf",
+  "de": "der Sendersuchlauf",
+  "kind": "n",
+  "fr": "recherche automatique des stations",
+  "niv": "B2",
+  "exDe": "Nach dem Umzug muss am Fernseher ein neuer Sendersuchlauf gestartet werden.",
+  "exFr": "Après le déménagement, il faut lancer une nouvelle recherche des chaînes sur le téléviseur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Funkverkehr",
+  "de": "der Funkverkehr",
+  "kind": "n",
+  "fr": "trafic radio",
+  "niv": "B2",
+  "exDe": "Am Flughafen wird der Funkverkehr mit den Piloten aufgezeichnet.",
+  "exFr": "À l'aéroport, le trafic radio avec les pilotes est enregistré.",
+  "sourcesFr": [
+   "radiocommunication"
+  ]
+ },
+ {
+  "key": "technik|die Bilddiagonale",
+  "de": "die Bilddiagonale",
+  "kind": "n",
+  "fr": "diagonale d'écran",
+  "niv": "B2",
+  "exDe": "Die Bilddiagonale wird bei Fernsehern meist in Zoll angegeben.",
+  "exFr": "La diagonale d'écran des téléviseurs est généralement indiquée en pouces.",
+  "sourcesFr": [
+   "diagonale de l'écran"
+  ]
+ },
+ {
+  "key": "technik|der Bildpunkt",
+  "de": "der Bildpunkt",
+  "kind": "n",
+  "fr": "point d'image ; pixel",
+  "niv": "B2",
+  "exDe": "Jeder Bildpunkt besteht aus einem roten, grünen und blauen Subpixel.",
+  "exFr": "Chaque point d'image se compose d'un sous-pixel rouge, vert et bleu.",
+  "sourcesFr": [
+   "Bildpunkt",
+   "bild.punkt"
+  ]
+ },
+ {
+  "key": "technik|die Infrarotdiode",
+  "de": "die Infrarotdiode",
+  "kind": "n",
+  "fr": "diode infrarouge",
+  "niv": "B2",
+  "exDe": "Die Infrarotdiode der Fernbedienung sendet Licht, das für das Auge unsichtbar ist.",
+  "exFr": "La diode infrarouge de la télécommande émet une lumière invisible à l'œil.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Glimmlampe",
+  "de": "die Glimmlampe",
+  "kind": "n",
+  "fr": "lampe au néon (témoin)",
+  "niv": "B2",
+  "exDe": "Im Phasenprüfer leuchtet eine kleine Glimmlampe auf.",
+  "exFr": "Dans le tournevis testeur, une petite lampe au néon s'allume.",
+  "sourcesFr": [
+   "lampe néon",
+   "néon",
+   "Lampe neon",
+   "Tube néon"
+  ]
+ },
+ {
+  "key": "technik|die Tontechnik",
+  "de": "die Tontechnik",
+  "kind": "n",
+  "fr": "technique du son",
+  "niv": "B2",
+  "exDe": "In der Tontechnik werden symmetrische Kabel gegen Brummen eingesetzt.",
+  "exFr": "En technique du son, on utilise des câbles symétriques contre le ronflement.",
+  "sourcesFr": [
+   "technologie du son"
+  ]
+ },
+ {
+  "key": "technik|der Frequenzbereich",
+  "de": "der Frequenzbereich",
+  "kind": "n",
+  "fr": "gamme de fréquences",
+  "niv": "B2",
+  "exDe": "Der Kopfhörer deckt einen Frequenzbereich von 20 Hertz bis 20 Kilohertz ab.",
+  "exFr": "Le casque couvre une gamme de fréquences de 20 hertz à 20 kilohertz.",
+  "sourcesFr": [
+   "Frequenzbereich",
+   "bande de fréquence",
+   "bande de fréquences"
+  ]
+ },
+ {
+  "key": "technik|der Tieftöner",
+  "de": "der Tieftöner",
+  "kind": "n",
+  "fr": "haut-parleur de graves ; woofer",
+  "niv": "B2",
+  "exDe": "Der Tieftöner braucht ein großes Gehäuse, um sauber zu spielen.",
+  "exFr": "Le haut-parleur de graves a besoin d'un grand caisson pour sonner proprement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Tonspur",
+  "de": "die Tonspur",
+  "kind": "n",
+  "fr": "piste audio",
+  "niv": "B2",
+  "exDe": "Beim Schnitt ist die Tonspur gegenüber dem Bild verrutscht.",
+  "exFr": "Au montage, la piste audio s'est décalée par rapport à l'image.",
+  "sourcesFr": [
+   "canal audio"
+  ]
+ },
+ {
+  "key": "technik|der Röhrenverstärker",
+  "de": "der Röhrenverstärker",
+  "kind": "n",
+  "fr": "amplificateur à lampes",
+  "niv": "B2",
+  "exDe": "Viele Gitarristen schwören auf den warmen Klang ihres Röhrenverstärkers.",
+  "exFr": "Beaucoup de guitaristes ne jurent que par le son chaud de leur amplificateur à lampes.",
+  "sourcesFr": [
+   "Ampli à lampe",
+   "Ampli à lampes"
+  ]
+ },
+ {
+  "key": "technik|die Klinke",
+  "de": "die Klinke",
+  "kind": "n",
+  "fr": "jack",
+  "niv": "B2",
+  "exDe": "Das Mikrofon wird über eine Klinke mit 3,5 Millimetern angeschlossen.",
+  "exFr": "Le microphone se branche par un jack de 3,5 millimètres.",
+  "sourcesFr": [
+   "béquille",
+   "clenchette",
+   "Klinke"
+  ]
+ },
+ {
+  "key": "technik|der Tonkopf",
+  "de": "der Tonkopf",
+  "kind": "n",
+  "fr": "tête magnétique",
+  "niv": "B2",
+  "exDe": "Ein verschmutzter Tonkopf macht die Wiedergabe dumpf.",
+  "exFr": "Une tête magnétique encrassée rend la restitution sourde.",
+  "sourcesFr": [
+   "Tête de lecture à technologie GMR"
+  ]
+ },
+ {
+  "key": "technik|der Wellenwiderstand",
+  "de": "der Wellenwiderstand",
+  "kind": "n",
+  "fr": "impédance caractéristique",
+  "niv": "C1",
+  "exDe": "Das Antennenkabel hat einen Wellenwiderstand von fünfundsiebzig Ohm.",
+  "exFr": "Le câble d'antenne a une impédance caractéristique de soixante-quinze ohms.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Störsender",
+  "de": "der Störsender",
+  "kind": "n",
+  "fr": "brouilleur",
+  "niv": "C1",
+  "exDe": "Der Betrieb eines Störsenders ist in Deutschland verboten.",
+  "exFr": "L'utilisation d'un brouilleur est interdite en Allemagne.",
+  "sourcesFr": [
+   "émetteur de brouillage radio",
+   "brouillage radio"
+  ]
+ },
+ {
+  "key": "technik|der Modulator",
+  "de": "der Modulator",
+  "kind": "n",
+  "fr": "modulateur",
+  "niv": "C1",
+  "exDe": "Der Modulator prägt das Datensignal der Trägerfrequenz auf.",
+  "exFr": "Le modulateur imprime le signal de données sur la fréquence porteuse.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Fototransistor",
+  "de": "der Fototransistor",
+  "kind": "n",
+  "fr": "phototransistor",
+  "niv": "C1",
+  "exDe": "Ein Fototransistor schaltet durch, sobald genug Licht auf ihn fällt.",
+  "exFr": "Un phototransistor devient passant dès qu'assez de lumière tombe sur lui.",
+  "sourcesFr": [
+   "fototransistor"
+  ]
+ },
+ {
+  "key": "technik|die Frequenzweiche",
+  "de": "die Frequenzweiche",
+  "kind": "n",
+  "fr": "filtre de séparation (de haut-parleur)",
+  "niv": "C1",
+  "exDe": "Die Frequenzweiche verteilt das Signal auf Hochtöner und Tieftöner.",
+  "exFr": "Le filtre de séparation répartit le signal entre le tweeter et le woofer.",
+  "sourcesFr": [
+   "crossover (audio)",
+   "cross-over",
+   "cross-over (effet)",
+   "Frequenzweiche"
+  ]
+ },
+ {
+  "key": "technik|die Schwingspule",
+  "de": "die Schwingspule",
+  "kind": "n",
+  "fr": "bobine mobile",
+  "niv": "C1",
+  "exDe": "Die Schwingspule bewegt sich im Feld des Dauermagneten.",
+  "exFr": "La bobine mobile se déplace dans le champ de l'aimant permanent.",
+  "sourcesFr": [
+   "bobine à voix"
+  ]
+ },
+ {
+  "key": "technik|der Hohlleiter",
+  "de": "der Hohlleiter",
+  "kind": "n",
+  "fr": "guide d'ondes",
+  "niv": "C2",
+  "exDe": "Im Radargerät führt ein Hohlleiter die Mikrowellen zur Antenne.",
+  "exFr": "Dans le radar, un guide d'ondes conduit les micro-ondes jusqu'à l'antenne.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Lochmaske",
+  "de": "die Lochmaske",
+  "kind": "n",
+  "fr": "masque perforé ; masque d'ombre",
+  "niv": "C2",
+  "exDe": "Die Lochmaske sorgt dafür, dass jeder Strahl nur seine Farbe trifft.",
+  "exFr": "Le masque perforé fait en sorte que chaque faisceau n'atteigne que sa couleur.",
+  "sourcesFr": [
+   "shadow mask"
+  ]
+ },
+ {
+  "key": "technik|piepsen",
+  "de": "piepsen",
+  "kind": "v",
+  "fr": "biper",
+  "niv": "A2",
+  "exDe": "Der Rauchmelder piepst, weil seine Batterie fast leer ist.",
+  "exFr": "Le détecteur de fumée bipe parce que sa pile est presque vide.",
+  "sourcesFr": [
+   "parler d'une petite voix grêle",
+   "piailler"
+  ]
+ },
+ {
+  "key": "technik|scharfstellen",
+  "de": "scharfstellen",
+  "kind": "v",
+  "fr": "faire la mise au point",
+  "niv": "B1",
+  "exDe": "Vor der Aufnahme muss man das Objektiv auf die Platine scharfstellen.",
+  "exFr": "Avant la prise de vue, il faut faire la mise au point de l'objectif sur la carte.",
+  "sourcesFr": [
+   "mettre au point"
+  ]
+ },
+ {
+  "key": "technik|aussteuern",
+  "de": "aussteuern",
+  "kind": "v",
+  "fr": "régler le niveau (d'enregistrement)",
+  "niv": "C1",
+  "exDe": "Vor der Aufnahme muss jedes Mikrofon richtig ausgesteuert werden.",
+  "exFr": "Avant l'enregistrement, chaque microphone doit être correctement réglé en niveau.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|einpegeln",
+  "de": "einpegeln",
+  "kind": "v",
+  "fr": "régler le niveau",
+  "niv": "C1",
+  "exDe": "Der Tontechniker muss die Kanäle vor dem Konzert einpegeln.",
+  "exFr": "Le technicien du son doit régler le niveau des voies avant le concert.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|entzerren",
+  "de": "entzerren",
+  "kind": "v",
+  "fr": "égaliser ; corriger (la réponse)",
+  "niv": "C1",
+  "exDe": "Das Signal des Tonabnehmers muss im Vorverstärker entzerrt werden.",
+  "exFr": "Le signal de la cellule doit être corrigé dans le préamplificateur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|peilen",
+  "de": "peilen",
+  "kind": "v",
+  "fr": "relever (la direction) ; goniométrer",
+  "niv": "C1",
+  "exDe": "Mit der Richtantenne lässt sich der Sender genau peilen.",
+  "exFr": "Avec l'antenne directive, on peut relever précisément la direction de l'émetteur.",
+  "sourcesFr": [
+   "sonder"
+  ]
+ },
+ {
+  "key": "technik|entspiegeln",
+  "de": "entspiegeln",
+  "kind": "v",
+  "fr": "traiter antireflet",
+  "niv": "C1",
+  "exDe": "Die Displays werden entspiegelt, damit man sie auch im Freien ablesen kann.",
+  "exFr": "Les écrans sont traités antireflet pour qu'on puisse aussi les lire en extérieur.",
+  "sourcesFr": [
+   "traiter avec un antireflet"
+  ]
+ },
+ {
+  "key": "technik|rückkoppeln",
+  "de": "rückkoppeln",
+  "kind": "v",
+  "fr": "réinjecter (par rétroaction)",
+  "niv": "C1",
+  "exDe": "Man muss einen Teil des Ausgangssignals auf den Eingang rückkoppeln.",
+  "exFr": "Il faut réinjecter une partie du signal de sortie sur l'entrée.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|blinkend",
+  "de": "blinkend",
+  "kind": "a",
+  "fr": "clignotant",
+  "niv": "A2",
+  "exDe": "Eine blinkende Leuchtdiode zeigt an, dass das Gerät Daten sendet.",
+  "exFr": "Une LED clignotante indique que l'appareil envoie des données.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|leuchtend",
+  "de": "leuchtend",
+  "kind": "a",
+  "fr": "lumineux",
+  "niv": "A2",
+  "exDe": "Die leuchtenden Ziffern sind auch im Dunkeln gut lesbar.",
+  "exFr": "Les chiffres lumineux sont bien lisibles même dans le noir.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|schnurlos",
+  "de": "schnurlos",
+  "kind": "a",
+  "fr": "sans fil (téléphone)",
+  "niv": "B1",
+  "exDe": "Das schnurlose Telefon stört manchmal das Babyfon.",
+  "exFr": "Le téléphone sans fil perturbe parfois le babyphone.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|gedimmt",
+  "de": "gedimmt",
+  "kind": "a",
+  "fr": "tamisé ; atténué",
+  "niv": "B2",
+  "exDe": "Im Nachtmodus läuft das Display mit gedimmter Helligkeit.",
+  "exFr": "En mode nuit, l'écran fonctionne avec une luminosité atténuée.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|reflektierend",
+  "de": "reflektierend",
+  "kind": "a",
+  "fr": "réfléchissant",
+  "niv": "B2",
+  "exDe": "Die reflektierende Folie hinter dem Display verstärkt die Hintergrundbeleuchtung.",
+  "exFr": "Le film réfléchissant derrière l'écran renforce le rétroéclairage.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|übersteuert",
+  "de": "übersteuert",
+  "kind": "a",
+  "fr": "saturé",
+  "niv": "B2",
+  "exDe": "Die Aufnahme klingt übersteuert, weil der Pegel zu hoch war.",
+  "exFr": "L'enregistrement sonne saturé parce que le niveau était trop élevé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|funkgesteuert",
+  "de": "funkgesteuert",
+  "kind": "a",
+  "fr": "radiocommandé",
+  "niv": "B2",
+  "exDe": "Die funkgesteuerte Steckdose lässt sich vom Sofa aus schalten.",
+  "exFr": "La prise radiocommandée peut être commutée depuis le canapé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|polarisiert",
+  "de": "polarisiert",
+  "kind": "a",
+  "fr": "polarisé",
+  "niv": "C1",
+  "exDe": "Das Display sendet polarisiertes Licht aus, das man durch manche Sonnenbrillen kaum sieht.",
+  "exFr": "L'écran émet une lumière polarisée qu'on voit à peine à travers certaines lunettes de soleil.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verzerrungsfrei",
+  "de": "verzerrungsfrei",
+  "kind": "a",
+  "fr": "sans distorsion",
+  "niv": "C1",
+  "exDe": "Bis zehn Watt arbeitet die Endstufe nahezu verzerrungsfrei.",
+  "exFr": "Jusqu'à dix watts, l'étage de sortie fonctionne presque sans distorsion.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Monozelle",
+  "de": "die Monozelle",
+  "kind": "n",
+  "fr": "pile R20 ; pile D",
+  "niv": "B1",
+  "exDe": "Die große Taschenlampe braucht zwei Monozellen.",
+  "exFr": "La grosse lampe de poche a besoin de deux piles R20.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Mignonzelle",
+  "de": "die Mignonzelle",
+  "kind": "n",
+  "fr": "pile AA ; pile LR6",
+  "niv": "B1",
+  "exDe": "Für die Funkmaus genügt eine einzige Mignonzelle.",
+  "exFr": "Pour la souris sans fil, une seule pile AA suffit.",
+  "sourcesFr": [
+   "batterie AA"
+  ]
+ },
+ {
+  "key": "technik|das Steckernetzteil",
+  "de": "das Steckernetzteil",
+  "kind": "n",
+  "fr": "adaptateur secteur ; bloc secteur",
+  "niv": "B1",
+  "exDe": "Das Steckernetzteil liefert zwölf Volt Gleichspannung für den Router.",
+  "exFr": "L'adaptateur secteur fournit douze volts de tension continue pour le routeur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Netzgerät",
+  "de": "das Netzgerät",
+  "kind": "n",
+  "fr": "bloc d'alimentation",
+  "niv": "B1",
+  "exDe": "Das Netzgerät liefert eine einstellbare Spannung bis dreißig Volt.",
+  "exFr": "Le bloc d'alimentation fournit une tension réglable jusqu'à trente volts.",
+  "sourcesFr": [
+   "alimentation électrique",
+   "alimentation electrique",
+   "alimentation éléctrique"
+  ]
+ },
+ {
+  "key": "technik|der Netzschalter",
+  "de": "der Netzschalter",
+  "kind": "n",
+  "fr": "interrupteur secteur",
+  "niv": "B1",
+  "exDe": "Der Netzschalter trennt das Gerät zweipolig vom Stromnetz.",
+  "exFr": "L'interrupteur secteur sépare l'appareil du réseau sur les deux pôles.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Betriebsanzeige",
+  "de": "die Betriebsanzeige",
+  "kind": "n",
+  "fr": "voyant de fonctionnement",
+  "niv": "B1",
+  "exDe": "Die Betriebsanzeige bleibt dunkel, obwohl Spannung anliegt.",
+  "exFr": "Le voyant de fonctionnement reste éteint bien que la tension soit présente.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Lichtsensor",
+  "de": "der Lichtsensor",
+  "kind": "n",
+  "fr": "capteur de lumière",
+  "niv": "B1",
+  "exDe": "Der Lichtsensor regelt die Helligkeit des Displays automatisch nach.",
+  "exFr": "Le capteur de lumière réajuste automatiquement la luminosité de l'écran.",
+  "sourcesFr": [
+   "photodétecteur",
+   "détecteur de lumière",
+   "détecteur optique",
+   "détecteur photosensible"
+  ]
+ },
+ {
+  "key": "technik|das Flachbandkabel",
+  "de": "das Flachbandkabel",
+  "kind": "n",
+  "fr": "câble plat ; nappe",
+  "niv": "B1",
+  "exDe": "Das Flachbandkabel verbindet die Bedieneinheit mit der Hauptplatine.",
+  "exFr": "Le câble plat relie l'unité de commande à la carte mère.",
+  "sourcesFr": [
+   "Limande"
+  ]
+ },
+ {
+  "key": "technik|der Lötrauch",
+  "de": "der Lötrauch",
+  "kind": "n",
+  "fr": "fumée de soudage",
+  "niv": "B1",
+  "exDe": "Eine Absaugung entfernt den Lötrauch direkt am Arbeitsplatz.",
+  "exFr": "Une aspiration élimine la fumée de soudage directement au poste de travail.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Anschlussdraht",
+  "de": "der Anschlussdraht",
+  "kind": "n",
+  "fr": "fil de connexion ; patte",
+  "niv": "B1",
+  "exDe": "Nach dem Einlöten werden die Anschlussdrähte mit dem Seitenschneider gekürzt.",
+  "exFr": "Après la soudure, les fils de connexion sont raccourcis à la pince coupante.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Schaltsymbol",
+  "de": "das Schaltsymbol",
+  "kind": "n",
+  "fr": "symbole de schéma",
+  "niv": "B1",
+  "exDe": "Das Schaltsymbol einer Diode zeigt ein Dreieck mit einem Strich.",
+  "exFr": "Le symbole de schéma d'une diode montre un triangle avec un trait.",
+  "sourcesFr": [
+   "symbole électronique",
+   "symbole electronique",
+   "symboles électroniques"
+  ]
+ },
+ {
+  "key": "technik|der Abstandssensor",
+  "de": "der Abstandssensor",
+  "kind": "n",
+  "fr": "capteur de distance",
+  "niv": "B2",
+  "exDe": "Der Abstandssensor am Roboter misst mit Ultraschall bis zu zwei Meter.",
+  "exFr": "Le capteur de distance du robot mesure par ultrasons jusqu'à deux mètres.",
+  "sourcesFr": [
+   "Capteur de position"
+  ]
+ },
+ {
+  "key": "technik|der Messfühler",
+  "de": "der Messfühler",
+  "kind": "n",
+  "fr": "sonde de mesure",
+  "niv": "B2",
+  "exDe": "Der Messfühler steckt direkt im Kühlkörper des Transistors.",
+  "exFr": "La sonde de mesure est insérée directement dans le dissipateur du transistor.",
+  "sourcesFr": [
+   "capteur",
+   "élément de mesure",
+   "senseur"
+  ]
+ },
+ {
+  "key": "technik|die Spannungsversorgung",
+  "de": "die Spannungsversorgung",
+  "kind": "n",
+  "fr": "alimentation en tension",
+  "niv": "B2",
+  "exDe": "Die Spannungsversorgung der Schaltung ist mit einer Feinsicherung abgesichert.",
+  "exFr": "L'alimentation en tension du circuit est protégée par un fusible miniature.",
+  "sourcesFr": [
+   "source de tension"
+  ]
+ },
+ {
+  "key": "technik|die Unterspannung",
+  "de": "die Unterspannung",
+  "kind": "n",
+  "fr": "sous-tension",
+  "niv": "B2",
+  "exDe": "Bei Unterspannung schaltet der Mikrocontroller sicher ab.",
+  "exFr": "En cas de sous-tension, le microcontrôleur se coupe en sécurité.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Kurzschlussschutz",
+  "de": "der Kurzschlussschutz",
+  "kind": "n",
+  "fr": "protection contre les courts-circuits",
+  "niv": "B2",
+  "exDe": "Dank Kurzschlussschutz übersteht das Netzteil auch vertauschte Kabel.",
+  "exFr": "Grâce à la protection contre les courts-circuits, l'alimentation résiste même à des câbles inversés.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Ladestrom",
+  "de": "der Ladestrom",
+  "kind": "n",
+  "fr": "courant de charge",
+  "niv": "B2",
+  "exDe": "Der Ladestrom sinkt, sobald der Akku fast voll ist.",
+  "exFr": "Le courant de charge diminue dès que la batterie est presque pleine.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Lötseite",
+  "de": "die Lötseite",
+  "kind": "n",
+  "fr": "côté soudure",
+  "niv": "B2",
+  "exDe": "Auf der Lötseite der Platine sieht man nur Leiterbahnen und Lötstellen.",
+  "exFr": "Sur le côté soudure de la carte, on ne voit que des pistes et des soudures.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Bestückungsplan",
+  "de": "der Bestückungsplan",
+  "kind": "n",
+  "fr": "plan d'implantation",
+  "niv": "B2",
+  "exDe": "Laut Bestückungsplan gehört der Kondensator C12 direkt neben den Regler.",
+  "exFr": "D'après le plan d'implantation, le condensateur C12 va juste à côté du régulateur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Kabelbaum",
+  "de": "der Kabelbaum",
+  "kind": "n",
+  "fr": "faisceau de câbles",
+  "niv": "B2",
+  "exDe": "Im Auto führt ein dicker Kabelbaum vom Motorraum zum Armaturenbrett.",
+  "exFr": "Dans la voiture, un épais faisceau de câbles va du compartiment moteur au tableau de bord.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Lötöse",
+  "de": "die Lötöse",
+  "kind": "n",
+  "fr": "cosse à souder",
+  "niv": "B2",
+  "exDe": "Die Litze wird durch die Lötöse gesteckt und dann verlötet.",
+  "exFr": "Le fil multibrin est passé dans la cosse à souder puis soudé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Bauform",
+  "de": "die Bauform",
+  "kind": "n",
+  "fr": "forme de boîtier ; format",
+  "niv": "B2",
+  "exDe": "Den gleichen Widerstand gibt es in vielen verschiedenen Bauformen.",
+  "exFr": "La même résistance existe dans de nombreux formats de boîtier différents.",
+  "sourcesFr": [
+   "conception des bâtiments",
+   "conception (des bâtiments)",
+   "méthode de fabrication",
+   "façon",
+   "fabrication",
+   "par",
+   "culture",
+   "élevage",
+   "procédé de fabrication",
+   "technique de fabrication"
+  ]
+ },
+ {
+  "key": "technik|die Prüfspitze",
+  "de": "die Prüfspitze",
+  "kind": "n",
+  "fr": "pointe de touche",
+  "niv": "B2",
+  "exDe": "Die Prüfspitze muss fest auf das Lötauge gedrückt werden.",
+  "exFr": "La pointe de touche doit être appuyée fermement sur la pastille.",
+  "sourcesFr": [
+   "sonde"
+  ]
+ },
+ {
+  "key": "technik|der Messaufbau",
+  "de": "der Messaufbau",
+  "kind": "n",
+  "fr": "montage de mesure",
+  "niv": "B2",
+  "exDe": "Der Messaufbau wird vor jeder Messreihe fotografiert und dokumentiert.",
+  "exFr": "Le montage de mesure est photographié et documenté avant chaque série de mesures.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Halbleiterchip",
+  "de": "der Halbleiterchip",
+  "kind": "n",
+  "fr": "puce semi-conductrice",
+  "niv": "B2",
+  "exDe": "Der Halbleiterchip ist kleiner als ein Fingernagel und enthält Milliarden Transistoren.",
+  "exFr": "La puce semi-conductrice est plus petite qu'un ongle et contient des milliards de transistors.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Speicherchip",
+  "de": "der Speicherchip",
+  "kind": "n",
+  "fr": "puce mémoire",
+  "niv": "B2",
+  "exDe": "Der Speicherchip auf der Platine behält seine Daten auch ohne Strom.",
+  "exFr": "La puce mémoire de la carte conserve ses données même sans courant.",
+  "sourcesFr": [
+   "mémoire à semiconducteurs",
+   "mémoire à semi-conducteurs"
+  ]
+ },
+ {
+  "key": "technik|die Isolierschicht",
+  "de": "die Isolierschicht",
+  "kind": "n",
+  "fr": "couche isolante",
+  "niv": "B2",
+  "exDe": "Zwischen den Kupferlagen liegt eine Isolierschicht aus Epoxidharz.",
+  "exFr": "Entre les couches de cuivre se trouve une couche isolante en résine époxy.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Kontaktfehler",
+  "de": "der Kontaktfehler",
+  "kind": "n",
+  "fr": "défaut de contact",
+  "niv": "B2",
+  "exDe": "Ein Kontaktfehler im Stecker verursacht die zeitweisen Aussetzer.",
+  "exFr": "Un défaut de contact dans la fiche provoque les coupures intermittentes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Frequenzzähler",
+  "de": "der Frequenzzähler",
+  "kind": "n",
+  "fr": "fréquencemètre",
+  "niv": "B2",
+  "exDe": "Der Frequenzzähler zeigt die Taktfrequenz bis auf ein Hertz genau an.",
+  "exFr": "Le fréquencemètre affiche la fréquence d'horloge à un hertz près.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Übertrager",
+  "de": "der Übertrager",
+  "kind": "n",
+  "fr": "transformateur de signal",
+  "niv": "C1",
+  "exDe": "Ein kleiner Übertrager trennt die Telefonleitung galvanisch vom Modem.",
+  "exFr": "Un petit transformateur de signal isole galvaniquement la ligne téléphonique du modem.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Ringkerntransformator",
+  "de": "der Ringkerntransformator",
+  "kind": "n",
+  "fr": "transformateur torique",
+  "niv": "C1",
+  "exDe": "Der Ringkerntransformator brummt leiser als ein gewöhnlicher Trafo.",
+  "exFr": "Le transformateur torique ronfle moins qu'un transfo ordinaire.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Konstantstromquelle",
+  "de": "die Konstantstromquelle",
+  "kind": "n",
+  "fr": "source de courant constant",
+  "niv": "C1",
+  "exDe": "Leuchtdioden werden am besten über eine Konstantstromquelle betrieben.",
+  "exFr": "Les LED sont de préférence alimentées par une source de courant constant.",
+  "sourcesFr": [
+   "alimentation stabilisée en courant"
+  ]
+ },
+ {
+  "key": "technik|die Oberflächenmontage",
+  "de": "die Oberflächenmontage",
+  "kind": "n",
+  "fr": "montage en surface (CMS)",
+  "niv": "C1",
+  "exDe": "Bei der Oberflächenmontage werden die Bauteile direkt auf die Pads gesetzt.",
+  "exFr": "Lors du montage en surface, les composants sont posés directement sur les pastilles.",
+  "sourcesFr": [
+   "technologie de composants montés en surface",
+   "SMD",
+   "SMT"
+  ]
+ },
+ {
+  "key": "technik|der Prüfadapter",
+  "de": "der Prüfadapter",
+  "kind": "n",
+  "fr": "adaptateur de test",
+  "niv": "C1",
+  "exDe": "Im Prüfadapter wird jede Platine nach der Fertigung elektrisch getestet.",
+  "exFr": "Dans l'adaptateur de test, chaque carte est testée électriquement après la fabrication.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Vergussmasse",
+  "de": "die Vergussmasse",
+  "kind": "n",
+  "fr": "résine d'enrobage",
+  "niv": "C1",
+  "exDe": "Die Vergussmasse schützt die Elektronik des Sensors vor Feuchtigkeit.",
+  "exFr": "La résine d'enrobage protège l'électronique du capteur contre l'humidité.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Schutzlack",
+  "de": "der Schutzlack",
+  "kind": "n",
+  "fr": "vernis de protection ; vernis de tropicalisation",
+  "niv": "C1",
+  "exDe": "Nach dem Löten wird die Baugruppe mit einem Schutzlack überzogen.",
+  "exFr": "Après le brasage, la carte est recouverte d'un vernis de protection.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Rastermaß",
+  "de": "das Rastermaß",
+  "kind": "n",
+  "fr": "pas (de grille)",
+  "niv": "C1",
+  "exDe": "Die meisten Stiftleisten haben ein Rastermaß von 2,54 Millimetern.",
+  "exFr": "La plupart des barrettes à broches ont un pas de 2,54 millimètres.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Ausschussquote",
+  "de": "die Ausschussquote",
+  "kind": "n",
+  "fr": "taux de rebut",
+  "niv": "C1",
+  "exDe": "Nach der Umstellung des Lötprofils sank die Ausschussquote deutlich.",
+  "exFr": "Après la modification du profil de brasage, le taux de rebut a nettement baissé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Ersatzschaltbild",
+  "de": "das Ersatzschaltbild",
+  "kind": "n",
+  "fr": "schéma équivalent",
+  "niv": "C1",
+  "exDe": "Im Ersatzschaltbild wird der Akku als Spannungsquelle mit Innenwiderstand dargestellt.",
+  "exFr": "Dans le schéma équivalent, la batterie est représentée comme une source de tension avec résistance interne.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Kennlinienfeld",
+  "de": "das Kennlinienfeld",
+  "kind": "n",
+  "fr": "réseau de caractéristiques",
+  "niv": "C1",
+  "exDe": "Im Kennlinienfeld des Transistors liest man den Kollektorstrom ab.",
+  "exFr": "Dans le réseau de caractéristiques du transistor, on lit le courant de collecteur.",
+  "sourcesFr": [
+   "courbe caractéristique"
+  ]
+ },
+ {
+  "key": "technik|die Normreihe",
+  "de": "die Normreihe",
+  "kind": "n",
+  "fr": "série normalisée",
+  "niv": "C1",
+  "exDe": "Der berechnete Wert wird auf den nächsten Wert der Normreihe gerundet.",
+  "exFr": "La valeur calculée est arrondie à la valeur la plus proche de la série normalisée.",
+  "sourcesFr": [
+   "CEI 60063",
+   "E192"
+  ]
+ },
+ {
+  "key": "technik|die Siliziumscheibe",
+  "de": "die Siliziumscheibe",
+  "kind": "n",
+  "fr": "plaquette de silicium",
+  "niv": "C1",
+  "exDe": "Die Siliziumscheibe wird vor der Belichtung mit Fotolack beschichtet.",
+  "exFr": "La plaquette de silicium est recouverte de résine photosensible avant l'insolation.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Strukturbreite",
+  "de": "die Strukturbreite",
+  "kind": "n",
+  "fr": "finesse de gravure",
+  "niv": "C1",
+  "exDe": "Mit kleinerer Strukturbreite passen mehr Transistoren auf den gleichen Chip.",
+  "exFr": "Avec une finesse de gravure plus petite, davantage de transistors tiennent sur la même puce.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Oxidschicht",
+  "de": "die Oxidschicht",
+  "kind": "n",
+  "fr": "couche d'oxyde",
+  "niv": "C1",
+  "exDe": "Eine dünne Oxidschicht isoliert das Gate vom Kanal des Transistors.",
+  "exFr": "Une fine couche d'oxyde isole la grille du canal du transistor.",
+  "sourcesFr": []
+ }
+]

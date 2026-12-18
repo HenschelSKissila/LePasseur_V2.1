@@ -1,0 +1,95 @@
+# Lot 3 — Technik · Produktion und Instandhaltung (Betriebsalltag, Lager, Logistik, Einkauf)
+@src lot3-technik-2026-12
+@dom technik
+@sub production
+v|einstempeln|pointer (à l'arrivée)|B1|b|Vor Schichtbeginn musst du dich am Terminal einstempeln.|Avant le début du poste, tu dois pointer à la borne.
+v|ausstempeln|pointer (au départ)|B1|b|Wer früher geht, muss sich trotzdem ordnungsgemäß ausstempeln.|Celui qui part plus tôt doit quand même pointer correctement à la sortie.
+n|der Schichtwechsel|changement d'équipe|B1|b|Beim Schichtwechsel um 14 Uhr ist auf dem Parkplatz immer viel los.|Au changement d'équipe à 14 heures, il y a toujours beaucoup de monde sur le parking.
+n|die Spätschicht|équipe d'après-midi; poste d'après-midi|B1|b|Diese Woche arbeite ich in der Spätschicht bis 22 Uhr.|Cette semaine, je travaille dans l'équipe d'après-midi jusqu'à 22 heures.
+n|die Wechselschicht|travail posté alterné|B2|p|In der Gießerei wird im Dreischichtbetrieb mit Wechselschicht gearbeitet.|À la fonderie, on travaille en trois-huit avec des postes alternés.
+n|der Werksausweis|badge d'usine; carte d'accès|B1|b|Ohne Werksausweis kommt man morgens nicht durch die Schranke.|Sans badge d'usine, on ne passe pas la barrière le matin.
+n|das Werkstor|portail de l'usine|B1|b|Der Lkw wartet seit einer Stunde vor dem Werkstor auf die Einfahrt.|Le camion attend depuis une heure devant le portail de l'usine pour entrer.
+n|die Werkshalle|hall de production; atelier|B1|b|In der neuen Werkshalle stehen zwanzig moderne Fräszentren.|Dans le nouveau hall de production se trouvent vingt centres de fraisage modernes.
+n|der Spind|casier; vestiaire individuel|B1|b|Die Arbeitskleidung bleibt nach Feierabend im Spind in der Umkleide.|Les vêtements de travail restent dans le casier du vestiaire après le travail.
+n|die Arbeitskleidung|vêtements de travail|A2|b|Die Firma stellt jedem Mitarbeiter zwei Sätze Arbeitskleidung zur Verfügung.|L'entreprise fournit à chaque employé deux tenues de travail.
+n|der Blaumann|bleu de travail|B1|b|Er kommt jeden Morgen schon im Blaumann in die Werkstatt.|Il arrive chaque matin à l'atelier déjà en bleu de travail.
+n|die Arbeitsanweisung|instruction de travail; mode opératoire|B1|b|Die Arbeitsanweisung hängt laminiert direkt an der Maschine.|L'instruction de travail est affichée, plastifiée, directement sur la machine.
+n|der Lieferschein|bon de livraison|B1|b|Bitte den Lieferschein unterschreiben und eine Kopie ins Büro bringen.|Merci de signer le bon de livraison et d'en apporter une copie au bureau.
+v|anlernen|former (sur le tas)|B2|b|Der neue Kollege wird zwei Wochen lang an der Presse angelernt.|Le nouveau collègue est formé sur le tas à la presse pendant deux semaines.
+n|der Hilfsarbeiter|manœuvre; ouvrier non qualifié|B1|b|Für das Sortieren der Teile wurden zwei Hilfsarbeiter eingestellt.|Deux manœuvres ont été embauchés pour trier les pièces.
+n|der Facharbeiter|ouvrier qualifié|B1|b|Gut ausgebildete Facharbeiter sind in der Region schwer zu finden.|Des ouvriers qualifiés bien formés sont difficiles à trouver dans la région.
+n|der Industriemeister|agent de maîtrise industriel|B2|p|Nach fünf Jahren im Betrieb will sie den Industriemeister machen.|Après cinq ans dans l'entreprise, elle veut passer le diplôme d'agent de maîtrise industriel.
+v|fegen|balayer|A2|b|Am Ende der Schicht muss jeder seinen Arbeitsbereich fegen.|À la fin du poste, chacun doit balayer sa zone de travail.
+n|der Maschinenbediener|opérateur machine|B1|b|Der Maschinenbediener meldet jede Störung sofort dem Schichtleiter.|L'opérateur machine signale immédiatement tout incident au chef d'équipe.
+v|anliefern|livrer|B1|b|Das Rohmaterial wird jeden Dienstag von der Spedition angeliefert.|La matière première est livrée chaque mardi par le transporteur.
+n|die Anlieferung|livraison|B1|b|Die Anlieferung der Bleche hat sich um einen Tag verschoben.|La livraison des tôles a été décalée d'un jour.
+n|der Spediteur|transporteur; transitaire|B2|p|Der Spediteur holt die Paletten erst morgen früh ab.|Le transporteur ne vient chercher les palettes que demain matin.
+n|die Spedition|entreprise de transport|B1|b|Wir haben eine neue Spedition für die Exportaufträge beauftragt.|Nous avons mandaté une nouvelle entreprise de transport pour les commandes à l'export.
+v|verladen|charger|B1|b|Die Maschinen werden mit dem Hallenkran auf den Tieflader verladen.|Les machines sont chargées sur le porte-engins avec le pont roulant.
+n|die Laderampe|quai de chargement|B1|b|An der Laderampe stehen schon drei Lkw und warten.|Trois camions attendent déjà au quai de chargement.
+v|beladen|charger|A2|b|Der Lkw wird von hinten mit dem Stapler beladen.|Le camion est chargé par l'arrière avec le chariot élévateur.
+n|das Umreifungsband|feuillard|C1|p|Das Umreifungsband hält die Blechstapel auf der Palette zusammen.|Le feuillard maintient les piles de tôles ensemble sur la palette.
+v|etikettieren|étiqueter|B2|b|Jeder Karton wird vor dem Versand automatisch etikettiert.|Chaque carton est étiqueté automatiquement avant l'expédition.
+n|der Strichcode|code-barres|B1|b|Der Strichcode auf dem Behälter enthält die Artikelnummer und die Menge.|Le code-barres sur le bac contient la référence et la quantité.
+n|der Handscanner|scanner portable; lecteur portable|B1|b|Mit dem Handscanner wird jede Entnahme im System gebucht.|Chaque prélèvement est enregistré dans le système avec le lecteur portable.
+n|der Lagerarbeiter|magasinier|B1|b|Der Lagerarbeiter bringt die Kisten mit dem Hubwagen an die Linie.|Le magasinier apporte les caisses à la ligne avec le transpalette.
+n|der Warenausgang|sortie de marchandises; expédition|B1|b|Im Warenausgang wird jede Sendung noch einmal gewogen.|À la sortie des marchandises, chaque envoi est pesé une nouvelle fois.
+n|die Inventur|inventaire|B1|b|Zwischen Weihnachten und Neujahr findet die jährliche Inventur statt.|L'inventaire annuel a lieu entre Noël et le Nouvel An.
+n|der Meldebestand|stock d'alerte; point de commande|C1|p|Sobald der Meldebestand erreicht ist, löst das System eine Bestellung aus.|Dès que le stock d'alerte est atteint, le système déclenche une commande.
+n|der Sicherheitsbestand|stock de sécurité|B2|p|Für kritische Dichtungen halten wir einen Sicherheitsbestand von zwei Wochen.|Pour les joints critiques, nous gardons un stock de sécurité de deux semaines.
+n|der Mindestbestand|stock minimum|B2|p|Der Mindestbestand an Schrauben wurde letzte Woche unterschritten.|Le stock minimum de vis a été franchi la semaine dernière.
+n|der Lagerplatz|emplacement de stockage|B1|b|Jeder Lagerplatz ist mit einer eindeutigen Nummer gekennzeichnet.|Chaque emplacement de stockage est marqué d'un numéro unique.
+n|das Palettenregal|rayonnage à palettes|B2|p|Das Palettenregal wird jedes Jahr auf Beschädigungen geprüft.|Le rayonnage à palettes est contrôlé chaque année pour détecter les dommages.
+n|die Lagerlogistik|logistique d'entrepôt|B2|p|Sie macht eine Ausbildung zur Fachkraft für Lagerlogistik.|Elle suit une formation de spécialiste en logistique d'entrepôt.
+n|die Lieferkette|chaîne d'approvisionnement|B2|p|Durch den Hafenstreik ist die ganze Lieferkette ins Stocken geraten.|À cause de la grève du port, toute la chaîne d'approvisionnement s'est enrayée.
+n|der Einkäufer|acheteur|B1|b|Der Einkäufer vergleicht drei Angebote, bevor er bestellt.|L'acheteur compare trois offres avant de commander.
+n|die Auftragsbestätigung|confirmation de commande|B2|p|Die Auftragsbestätigung des Lieferanten nennt einen späteren Termin als vereinbart.|La confirmation de commande du fournisseur indique une date plus tardive que convenu.
+n|die Lieferzeit|délai de livraison|B1|b|Für Sonderanfertigungen beträgt die Lieferzeit etwa acht Wochen.|Pour les fabrications spéciales, le délai de livraison est d'environ huit semaines.
+n|der Lieferverzug|retard de livraison|C1|p|Wegen des Lieferverzugs mussten wir die Montage um eine Woche verschieben.|À cause du retard de livraison, nous avons dû repousser le montage d'une semaine.
+v|nachbestellen|recommander; réapprovisionner|B1|b|Die Schleifscheiben gehen zur Neige, wir müssen dringend nachbestellen.|Les meules s'épuisent, nous devons recommander d'urgence.
+v|disponieren|planifier les besoins; gérer l'approvisionnement|C1|p|Die Rohstoffe werden monatlich anhand der Absatzprognose disponiert.|Les matières premières sont planifiées chaque mois d'après les prévisions de vente.
+n|der Disponent|gestionnaire d'approvisionnement; planificateur|C1|p|Der Disponent sorgt dafür, dass die Linie nie ohne Material steht.|Le gestionnaire d'approvisionnement veille à ce que la ligne ne manque jamais de matière.
+n|die Bedarfsermittlung|détermination des besoins|C1|p|Die Bedarfsermittlung erfolgt automatisch über die Stücklisten im ERP-System.|La détermination des besoins se fait automatiquement via les nomenclatures du système ERP.
+n|der Abruf|appel de livraison|C1|p|Jeder Abruf aus dem Rahmenvertrag wird per E-Mail an den Lieferanten geschickt.|Chaque appel de livraison sur le contrat-cadre est envoyé par e-mail au fournisseur.
+n|die Lieferantenbewertung|évaluation des fournisseurs|C1|p|In der Lieferantenbewertung zählen Qualität, Preis und Liefertreue.|Dans l'évaluation des fournisseurs, la qualité, le prix et la fiabilité des livraisons comptent.
+n|die Fracht|fret; chargement|B2|b|Die Fracht wird per Bahn bis zum Hafen transportiert.|Le fret est transporté par rail jusqu'au port.
+v|versenden|expédier|B1|b|Die Ersatzteile werden noch heute per Express versendet.|Les pièces de rechange sont expédiées aujourd'hui même en express.
+n|die Kommissionierliste|liste de préparation; liste de prélèvement|B2|p|Auf der Kommissionierliste stehen alle Teile für den Auftrag 4711.|La liste de préparation contient toutes les pièces de la commande 4711.
+a|vorrätig|en stock; disponible|B1|b|Die gängigen Lagergrößen haben wir immer vorrätig.|Nous avons toujours en stock les tailles de roulements courantes.
+a|lieferbar|livrable; disponible|B1|b|Das alte Steuerungsmodell ist leider nicht mehr lieferbar.|L'ancien modèle de commande n'est malheureusement plus livrable.
+a|sperrig|encombrant|B2|b|Sperrige Teile werden nicht im Kleinteilelager, sondern im Freilager abgestellt.|Les pièces encombrantes ne sont pas stockées au magasin de petites pièces mais en stockage extérieur.
+a|zerbrechlich|fragile|B1|b|Die Glasscheiben sind zerbrechlich und müssen gepolstert verpackt werden.|Les vitres sont fragiles et doivent être emballées avec du rembourrage.
+a|stapelbar|empilable|B2|b|Die neuen Kunststoffbehälter sind stapelbar und sparen viel Platz.|Les nouveaux bacs en plastique sont empilables et font gagner beaucoup de place.
+n|das Gefahrgut|marchandise dangereuse|B2|p|Gefahrgut darf nur von geschulten Mitarbeitern verladen werden.|Les marchandises dangereuses ne doivent être chargées que par du personnel formé.
+n|das Flurförderzeug|engin de manutention|C1|p|Für jedes Flurförderzeug ist eine jährliche Prüfung vorgeschrieben.|Un contrôle annuel est obligatoire pour chaque engin de manutention.
+n|der Kommissionierer|préparateur de commandes|B2|p|Ein erfahrener Kommissionierer schafft über hundert Positionen pro Stunde.|Un préparateur de commandes expérimenté traite plus de cent lignes par heure.
+v|anschlagen|élinguer|C1|p|Die Last muss vor dem Anheben korrekt angeschlagen werden.|La charge doit être correctement élinguée avant le levage.
+n|das Anschlagmittel|accessoire d'élingage|C1|p|Beschädigte Anschlagmittel werden sofort aussortiert und gekennzeichnet.|Les accessoires d'élingage endommagés sont immédiatement retirés et marqués.
+n|die Traglast|charge admissible|B2|p|Die Traglast des Regals ist auf jedem Fach deutlich angegeben.|La charge admissible du rayonnage est clairement indiquée sur chaque niveau.
+n|die Ladungssicherung|arrimage du chargement|B2|p|Bei der Kontrolle bemängelte die Polizei die fehlende Ladungssicherung.|Lors du contrôle, la police a reproché l'absence d'arrimage du chargement.
+n|der Zurrgurt|sangle d'arrimage|B2|p|Die Maschine wird mit vier Zurrgurten auf der Ladefläche befestigt.|La machine est fixée sur le plateau avec quatre sangles d'arrimage.
+v|anfordern|demander; commander|B2|b|Für die Reparatur müssen wir einen Servicetechniker beim Hersteller anfordern.|Pour la réparation, nous devons demander un technicien de service au fabricant.
+v|reklamieren|faire une réclamation; réclamer|B1|b|Die verbogenen Profile haben wir beim Lieferanten reklamiert.|Nous avons fait une réclamation auprès du fournisseur pour les profilés tordus.
+v|zurücksenden|renvoyer; retourner|B1|b|Wir müssen die falsch gelieferten Schrauben auf Kosten des Händlers zurücksenden.|Nous devons renvoyer les vis livrées par erreur aux frais du distributeur.
+v|einbuchen|enregistrer en stock|B2|p|Jede Lieferung wird nach der Kontrolle sofort im System eingebucht.|Chaque livraison est enregistrée en stock dans le système juste après le contrôle.
+v|ausbuchen|sortir du stock (en comptabilité)|B2|p|Verschrottete Teile müssen auch im Lagerbestand ausgebucht werden.|Les pièces mises au rebut doivent aussi être sorties du stock dans le système.
+v|nachliefern|livrer ultérieurement; compléter la livraison|B2|p|Die fehlenden zwanzig Flansche will der Lieferant nächste Woche nachliefern.|Le fournisseur veut livrer la semaine prochaine les vingt brides manquantes.
+n|die Teillieferung|livraison partielle|B2|p|Wir akzeptieren eine Teillieferung, damit die Montage weiterlaufen kann.|Nous acceptons une livraison partielle pour que le montage puisse continuer.
+v|beschaffen|se procurer; acheter|B2|b|Ein passendes Ersatzgetriebe konnten wir nur gebraucht beschaffen.|Nous n'avons pu nous procurer une boîte de vitesses de rechange adaptée que d'occasion.
+v|stornieren|annuler|B2|b|Der Kunde hat die Hälfte seiner Bestellung kurzfristig storniert.|Le client a annulé la moitié de sa commande au dernier moment.
+v|einarbeiten|former (un nouvel employé)|B2|b|Die neue Kollegin wird von unserem erfahrensten Einrichter eingearbeitet.|La nouvelle collègue est formée par notre régleur le plus expérimenté.
+v|ablösen|relever; relayer|B2|b|Um sechs Uhr wird die Nachtschicht von der Frühschicht abgelöst.|À six heures, l'équipe de nuit est relevée par l'équipe du matin.
+v|abwiegen|peser (une quantité)|B1|b|Für jede Charge muss der Bediener das Granulat genau abwiegen.|Pour chaque lot, l'opérateur doit peser précisément le granulé.
+v|abfüllen|conditionner; mettre en bouteille|B2|p|Das Hydrauliköl wird aus dem Fass in kleine Kanister abgefüllt.|L'huile hydraulique est transvasée du fût dans de petits bidons.
+v|einräumen|ranger|A2|b|Die gelieferten Werkzeuge müssen noch in den Schrank eingeräumt werden.|Les outils livrés doivent encore être rangés dans l'armoire.
+v|bereitlegen|préparer; disposer|B1|b|Kannst du die Zeichnungen und das Messwerkzeug für den Auftrag bereitlegen?|Peux-tu préparer les plans et les instruments de mesure pour la commande ?
+v|stillstehen|être à l'arrêt|B1|b|Jede Stunde, in der die Linie stillsteht, kostet mehrere tausend Euro.|Chaque heure où la ligne est à l'arrêt coûte plusieurs milliers d'euros.
+a|einsatzbereit|opérationnel; prêt à l'emploi|B2|b|Nach dem Austausch des Lagers ist die Pumpe wieder einsatzbereit.|Après le remplacement du roulement, la pompe est de nouveau opérationnelle.
+a|versandfertig|prêt à l'expédition|B1|b|Die Paletten stehen versandfertig an der Rampe.|Les palettes sont prêtes à l'expédition au quai.
+a|lagerfähig|stockable|C1|p|Das Zweikomponentenharz ist nur sechs Monate lagerfähig.|La résine bicomposant n'est stockable que six mois.
+a|staubig|poussiéreux|A2|b|Die Filter sind sehr staubig und müssen gewechselt werden.|Les filtres sont très poussiéreux et doivent être changés.
+a|stumpf|émoussé|B1|b|Ein stumpfer Bohrer erzeugt Hitze und schlechte Bohrungen.|Un foret émoussé produit de la chaleur et de mauvais perçages.
+a|lose|desserré; lâche|B1|b|Eine lose Schraube am Schutzgitter kann gefährlich werden.|Une vis desserrée sur la grille de protection peut devenir dangereuse.
+a|verbogen|tordu|B1|b|Beim Transport ist eine Halterung verbogen worden.|Pendant le transport, un support a été tordu.
+a|reparaturbedürftig|à réparer; nécessitant une réparation|C1|b|Drei Hubwagen sind reparaturbedürftig und wurden aus dem Verkehr gezogen.|Trois transpalettes nécessitent une réparation et ont été retirés du service.
+v|abstellen|arrêter; poser|A2|b|Bei ungewöhnlichen Geräuschen die Maschine sofort abstellen.|En cas de bruits inhabituels, arrêter immédiatement la machine.

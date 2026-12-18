@@ -1,0 +1,133 @@
+# Lot 3 — Technik · Maschinenbau / Mechanik (Fördertechnik, Heizung-Klima-Kälte, Pumpen, Baumaschinen)
+@src lot3-technik-2026-12
+@dom technik
+@sub mechanical
+n|der Kran|grue|A2|b|Der Kran hebt die schweren Stahlträger auf das Dach.|La grue soulève les lourdes poutres d'acier sur le toit.
+n|der Brückenkran|pont roulant|B2|p|Der Brückenkran fährt über die ganze Länge der Montagehalle.|Le pont roulant se déplace sur toute la longueur du hall de montage.
+n|der Portalkran|portique; grue portique|C1|p|Im Containerhafen laden Portalkrane die Schiffe in wenigen Stunden ab.|Au port à conteneurs, des portiques déchargent les navires en quelques heures.
+n|der Turmdrehkran|grue à tour|B2|p|Der Turmdrehkran auf der Baustelle wird jeden Morgen auf Windstärke geprüft.|La grue à tour du chantier est contrôlée chaque matin en fonction de la force du vent.
+n|der Mobilkran|grue mobile|B2|p|Für die Montage der Lüftungsgeräte wurde ein Mobilkran bestellt.|Une grue mobile a été commandée pour le montage des centrales de ventilation.
+n|der Ausleger|flèche (de grue); bras|B2|p|Je weiter der Ausleger ausgefahren ist, desto geringer wird die zulässige Last.|Plus la flèche est déployée, plus la charge admissible diminue.
+n|die Laufkatze|chariot (de pont roulant)|C1|a|Die Laufkatze bewegt die Last quer zur Fahrtrichtung des Krans.|Le chariot déplace la charge perpendiculairement au sens de translation de la grue.
+n|der Kranhaken|crochet de grue|B1|b|Der Kranhaken hat eine Sicherungsklappe, damit die Kette nicht herausrutscht.|Le crochet de grue a un linguet de sécurité pour que la chaîne ne glisse pas.
+n|das Hebezeug|appareil de levage|B2|p|Jedes Hebezeug muss einmal im Jahr von einem Sachkundigen geprüft werden.|Chaque appareil de levage doit être contrôlé une fois par an par une personne compétente.
+n|der Kettenzug|palan à chaîne|B2|p|Mit dem Kettenzug hebt ein einzelner Monteur den Motor aus dem Gehäuse.|Avec le palan à chaîne, un seul monteur soulève le moteur hors du carter.
+n|die Seilwinde|treuil (à câble)|B2|p|Die Seilwinde zieht das Boot langsam auf den Anhänger.|Le treuil tire lentement le bateau sur la remorque.
+n|das Drahtseil|câble métallique|B1|b|Ein Drahtseil mit gebrochenen Drähten darf nicht mehr verwendet werden.|Un câble métallique avec des fils rompus ne doit plus être utilisé.
+n|die Förderanlage|installation de convoyage|B2|p|Die Förderanlage transportiert die Pakete vom Wareneingang zum Versand.|L'installation de convoyage transporte les colis de la réception à l'expédition.
+n|die Förderschnecke|vis d'Archimède; vis de convoyage|C1|a|Die Förderschnecke dosiert das Granulat gleichmäßig in den Trichter.|La vis de convoyage dose régulièrement le granulé dans la trémie.
+n|das Becherwerk|élévateur à godets|C2|a|Das Becherwerk hebt das Getreide senkrecht in das Silo.|L'élévateur à godets monte le grain verticalement dans le silo.
+n|der Lastenaufzug|monte-charge|B1|b|Die Paletten werden mit dem Lastenaufzug in den ersten Stock gebracht.|Les palettes sont montées au premier étage avec le monte-charge.
+n|die Rolltreppe|escalier mécanique; escalator|A2|b|Die Rolltreppe im Bahnhof steht wegen einer Reparatur still.|L'escalier mécanique de la gare est à l'arrêt pour réparation.
+n|das Gegengewicht|contrepoids|B2|b|Das Gegengewicht verhindert, dass der Kran unter der Last umkippt.|Le contrepoids empêche la grue de basculer sous la charge.
+n|die Fördertechnik|technique de manutention; convoyage|B2|p|In der Fördertechnik spielen Sicherheit und Verfügbarkeit eine große Rolle.|Dans la manutention, la sécurité et la disponibilité jouent un grand rôle.
+n|der Heizkessel|chaudière|B1|b|Der alte Heizkessel im Keller verbraucht viel zu viel Öl.|La vieille chaudière de la cave consomme beaucoup trop de fioul.
+n|der Brenner|brûleur|B1|b|Der Brenner zündet nicht mehr, weil die Düse verschmutzt ist.|Le brûleur ne s'allume plus parce que le gicleur est encrassé.
+n|der Heizkörper|radiateur (de chauffage)|A2|b|Der Heizkörper im Bad wird nicht richtig warm.|Le radiateur de la salle de bains ne chauffe pas correctement.
+n|die Fußbodenheizung|chauffage par le sol; plancher chauffant|B1|b|Eine Fußbodenheizung arbeitet mit niedriger Vorlauftemperatur und passt gut zur Wärmepumpe.|Un plancher chauffant fonctionne à basse température de départ et convient bien à une pompe à chaleur.
+n|das Thermostatventil|robinet thermostatique|B2|p|Das Thermostatventil regelt den Durchfluss je nach Raumtemperatur.|Le robinet thermostatique règle le débit selon la température de la pièce.
+n|die Umwälzpumpe|circulateur; pompe de circulation|B2|p|Eine moderne Umwälzpumpe braucht nur noch wenige Watt.|Un circulateur moderne ne consomme plus que quelques watts.
+n|das Ausdehnungsgefäß|vase d'expansion|C1|p|Das Ausdehnungsgefäß gleicht die Volumenänderung des Heizwassers aus.|Le vase d'expansion compense la variation de volume de l'eau de chauffage.
+n|das Kältemittel|fluide frigorigène|B2|p|Beim Austausch des Kompressors muss das Kältemittel fachgerecht abgesaugt werden.|Lors du remplacement du compresseur, le fluide frigorigène doit être récupéré dans les règles.
+n|der Verflüssiger|condenseur|C1|a|Der Verflüssiger gibt die Wärme des Kältemittels an die Außenluft ab.|Le condenseur cède la chaleur du fluide frigorigène à l'air extérieur.
+n|der Verdampfer|évaporateur|B2|p|Am Verdampfer nimmt das Kältemittel Wärme aus dem Innenraum auf.|Dans l'évaporateur, le fluide frigorigène absorbe la chaleur de l'intérieur.
+n|das Expansionsventil|détendeur; vanne de détente|C1|a|Das Expansionsventil senkt den Druck des flüssigen Kältemittels vor dem Verdampfer.|Le détendeur abaisse la pression du fluide frigorigène liquide avant l'évaporateur.
+n|die Kältetechnik|technique du froid; froid industriel|B2|p|In der Kältetechnik arbeitet man heute oft mit natürlichen Kältemitteln.|Dans le froid industriel, on travaille aujourd'hui souvent avec des fluides naturels.
+n|die Klimatechnik|climatisation; génie climatique|B2|p|Die Klimatechnik sorgt in Reinräumen für konstante Temperatur und Feuchte.|Le génie climatique assure une température et une humidité constantes dans les salles blanches.
+n|die Lüftungsanlage|installation de ventilation|B2|p|Die Lüftungsanlage tauscht die Luft im Klassenzimmer alle zwanzig Minuten aus.|L'installation de ventilation renouvelle l'air de la salle de classe toutes les vingt minutes.
+n|der Ventilator|ventilateur|A2|b|Im Sommer läuft der Ventilator in der Werkstatt den ganzen Tag.|En été, le ventilateur de l'atelier tourne toute la journée.
+n|das Gebläse|soufflante; ventilateur|B2|p|Das Gebläse drückt die Verbrennungsluft in den Kessel.|La soufflante pousse l'air de combustion dans la chaudière.
+n|der Luftkanal|gaine d'air; conduit d'air|B2|p|Der Luftkanal verläuft oberhalb der abgehängten Decke.|La gaine d'air passe au-dessus du faux plafond.
+n|die Wärmerückgewinnung|récupération de chaleur|B2|p|Durch Wärmerückgewinnung wird die Zuluft mit der warmen Abluft vorgewärmt.|Grâce à la récupération de chaleur, l'air neuf est préchauffé par l'air extrait chaud.
+n|die Abluft|air extrait; air vicié|B2|p|Die Abluft aus der Lackiererei wird über einen Filter nach außen geführt.|L'air extrait de la cabine de peinture est évacué à l'extérieur par un filtre.
+n|die Zuluft|air soufflé; air neuf|B2|p|Die Zuluft wird im Winter vor dem Einblasen erwärmt.|En hiver, l'air soufflé est réchauffé avant d'être insufflé.
+n|die Frischluft|air frais|A2|b|Die Maschine braucht genug Frischluft zum Kühlen.|La machine a besoin d'assez d'air frais pour se refroidir.
+n|die Luftfeuchtigkeit|humidité de l'air|B1|b|In der Halle darf die Luftfeuchtigkeit nicht über sechzig Prozent steigen.|Dans le hall, l'humidité de l'air ne doit pas dépasser soixante pour cent.
+n|die Raumtemperatur|température ambiante|B1|b|Das Öl sollte bei Raumtemperatur gelagert werden.|L'huile doit être stockée à température ambiante.
+n|die Leistungszahl|coefficient de performance|C1|a|Eine Leistungszahl von vier bedeutet viermal so viel Wärme wie eingesetzter Strom.|Un coefficient de performance de quatre signifie quatre fois plus de chaleur que d'électricité consommée.
+n|die Jahresarbeitszahl|coefficient de performance annuel|C2|a|Die Jahresarbeitszahl der Erdwärmepumpe lag im letzten Jahr bei 4,5.|Le coefficient de performance annuel de la pompe géothermique était de 4,5 l'an dernier.
+n|der Taupunkt|point de rosée|B2|p|Fällt die Oberflächentemperatur unter den Taupunkt, bildet sich Kondenswasser.|Si la température de surface descend sous le point de rosée, de la condensation se forme.
+n|das Kondensat|condensat|B2|p|Das Kondensat aus dem Klimagerät wird über einen Schlauch abgeleitet.|Le condensat du climatiseur est évacué par un tuyau.
+n|die Erdwärme|géothermie|B2|b|Das neue Bürogebäude wird vollständig mit Erdwärme beheizt.|Le nouvel immeuble de bureaux est entièrement chauffé par géothermie.
+n|der Kühlturm|tour de refroidissement; tour aéroréfrigérante|B2|p|Aus dem Kühlturm steigt an kalten Tagen eine weiße Dampfwolke auf.|Par temps froid, un nuage de vapeur blanc s'élève de la tour de refroidissement.
+n|der Brennwertkessel|chaudière à condensation|C1|p|Der Brennwertkessel nutzt auch die Wärme im Wasserdampf der Abgase.|La chaudière à condensation exploite aussi la chaleur de la vapeur d'eau des fumées.
+n|die Fernwärme|chauffage urbain|B2|b|Das Viertel wird über ein Netz mit Fernwärme aus dem Kraftwerk versorgt.|Le quartier est alimenté en chauffage urbain par un réseau relié à la centrale.
+n|die Membranpumpe|pompe à membrane|C1|p|Für aggressive Chemikalien verwendet man oft eine Membranpumpe.|Pour les produits chimiques agressifs, on utilise souvent une pompe à membrane.
+n|die Tauchpumpe|pompe submersible; pompe immergée|B2|b|Mit der Tauchpumpe wurde der überflutete Keller leergepumpt.|La cave inondée a été vidée avec la pompe submersible.
+n|die Vakuumpumpe|pompe à vide|B2|p|Vor dem Befüllen wird die Kälteanlage mit der Vakuumpumpe evakuiert.|Avant le remplissage, l'installation frigorifique est mise sous vide avec la pompe à vide.
+n|die Pumpenkennlinie|courbe caractéristique de la pompe|C2|a|Aus der Pumpenkennlinie liest man die Förderhöhe beim gewünschten Volumenstrom ab.|Sur la courbe caractéristique de la pompe, on lit la hauteur manométrique au débit souhaité.
+n|die Fördermenge|débit refoulé; débit|B2|p|Bei verschlissenem Laufrad sinkt die Fördermenge der Pumpe deutlich.|Avec une roue usée, le débit de la pompe baisse nettement.
+n|der Schieber|vanne à opercule; registre|B2|p|Vor der Wartung wird der Schieber in der Zulaufleitung geschlossen.|Avant l'entretien, on ferme la vanne à opercule de la conduite d'arrivée.
+n|die Armatur|robinetterie; organe de robinetterie|B2|p|Alle Armaturen der Heizungsanlage wurden mit Schildern beschriftet.|Toute la robinetterie de l'installation de chauffage a été étiquetée.
+n|der Druckstoß|coup de bélier|C1|a|Ein zu schnell geschlossenes Ventil kann einen gefährlichen Druckstoß auslösen.|Une vanne fermée trop vite peut provoquer un dangereux coup de bélier.
+n|die Wasserturbine|turbine hydraulique|B2|p|Die kleine Wasserturbine am Mühlbach erzeugt Strom für zwanzig Haushalte.|La petite turbine hydraulique du bief produit de l'électricité pour vingt foyers.
+n|das Wasserrad|roue hydraulique; roue à aubes|B1|b|Früher trieb ein Wasserrad die Sägemühle an.|Autrefois, une roue à aubes entraînait la scierie.
+n|der Bagger|pelleteuse; excavatrice|A2|b|Der Bagger gräbt eine tiefe Grube für das Fundament.|La pelleteuse creuse une fosse profonde pour les fondations.
+n|der Radlader|chargeuse sur pneus|B2|p|Der Radlader füllt den Sand in den Kipper.|La chargeuse sur pneus charge le sable dans le camion-benne.
+n|die Planierraupe|bouteur; bulldozer|B2|p|Die Planierraupe schiebt die Erde zu einer ebenen Fläche zusammen.|Le bouteur repousse la terre pour former une surface plane.
+n|der Kipper|camion-benne; benne|B1|b|Der Kipper bringt den Aushub zur Deponie.|Le camion-benne transporte les déblais à la décharge.
+n|der Muldenkipper|tombereau|C1|p|Im Steinbruch transportieren Muldenkipper bis zu hundert Tonnen Gestein.|Dans la carrière, des tombereaux transportent jusqu'à cent tonnes de roche.
+n|die Walze|rouleau compresseur; cylindre|B1|b|Nach dem Asphaltieren fährt die Walze mehrmals über die Straße.|Après l'asphaltage, le rouleau compresseur passe plusieurs fois sur la route.
+n|der Betonmischer|bétonnière|B1|b|Der Betonmischer dreht sich ständig, damit der Beton nicht hart wird.|La bétonnière tourne en permanence pour que le béton ne durcisse pas.
+n|die Gleiskette|chenille|B2|p|Durch die breiten Gleisketten sinkt der Bagger im Schlamm nicht ein.|Grâce à ses larges chenilles, la pelleteuse ne s'enfonce pas dans la boue.
+n|die Baumaschine|engin de chantier|B1|b|Baumaschinen müssen nach jedem Einsatz gereinigt und abgeschmiert werden.|Les engins de chantier doivent être nettoyés et graissés après chaque utilisation.
+n|der Minibagger|mini-pelle|B1|b|Im engen Hinterhof kann nur ein Minibagger arbeiten.|Dans l'arrière-cour étroite, seule une mini-pelle peut travailler.
+n|der Traktor|tracteur|A2|b|Der Traktor zieht den schweren Pflug über das Feld.|Le tracteur tire la lourde charrue à travers le champ.
+n|der Mähdrescher|moissonneuse-batteuse|B1|b|Der Mähdrescher schneidet das Getreide und trennt gleichzeitig die Körner.|La moissonneuse-batteuse coupe les céréales et sépare en même temps les grains.
+n|die Zapfwelle|prise de force|C1|a|Über die Zapfwelle treibt der Traktor die Pumpe des Güllefasses an.|Par la prise de force, le tracteur entraîne la pompe de la tonne à lisier.
+v|anheben|soulever|A2|b|Die Kiste ist zu schwer, man kann sie allein nicht anheben.|La caisse est trop lourde, on ne peut pas la soulever seul.
+v|absenken|abaisser; descendre|B1|b|Die Last darf nur langsam und gleichmäßig abgesenkt werden.|La charge ne doit être descendue que lentement et régulièrement.
+v|hieven|hisser|B2|b|Der Motor wird mit dem Kran aus dem Schiff gehievt.|Le moteur est hissé hors du navire avec la grue.
+v|schwenken|pivoter; faire pivoter|B2|p|Der Kranführer darf die Last nicht über Personen schwenken.|Le grutier ne doit pas faire pivoter la charge au-dessus des personnes.
+v|kippen|basculer; renverser|A2|b|Der Arbeiter kippt den Sand aus der Schubkarre.|L'ouvrier renverse le sable de la brouette.
+v|umkippen|se renverser; basculer|B1|b|Bei zu großer Ausladung kann der Mobilkran umkippen.|Avec une portée trop grande, la grue mobile peut se renverser.
+v|abseilen|descendre (à la corde)|B2|b|Das Bauteil wurde vom Dach vorsichtig abgeseilt.|La pièce a été descendue du toit avec précaution à l'aide d'une corde.
+v|aufrollen|enrouler|A2|b|Nach der Arbeit muss das Kabel wieder aufgerollt werden.|Après le travail, il faut réenrouler le câble.
+v|schleppen|traîner; remorquer|B1|b|Die Arbeiter schleppen die schweren Rohre zur Baustelle.|Les ouvriers traînent les tubes lourds jusqu'au chantier.
+v|rangieren|manœuvrer|B2|b|Der Lkw musste lange rangieren, um an die Rampe zu kommen.|Le camion a dû manœuvrer longtemps pour atteindre le quai.
+v|kühlen|refroidir|A2|b|Ein Ventilator kühlt den Motor.|Un ventilateur refroidit le moteur.
+v|lüften|aérer|A2|b|Nach dem Lackieren muss man den Raum gut lüften.|Après la peinture, il faut bien aérer la pièce.
+v|klimatisieren|climatiser|B2|p|Der Serverraum wird rund um die Uhr klimatisiert.|La salle des serveurs est climatisée jour et nuit.
+v|abtauen|dégivrer|B2|b|Der vereiste Verdampfer muss regelmäßig abgetaut werden.|L'évaporateur givré doit être dégivré régulièrement.
+v|vereisen|givrer; geler|B2|b|Bei hoher Luftfeuchtigkeit vereisen die Lamellen der Außeneinheit schnell.|Par forte humidité, les ailettes de l'unité extérieure givrent rapidement.
+v|einfrieren|geler|B1|b|Ohne Frostschutz können die Leitungen im Winter einfrieren.|Sans antigel, les conduites peuvent geler en hiver.
+v|entfeuchten|déshumidifier|B2|p|Im Sommer muss die Zuluft gekühlt und entfeuchtet werden.|En été, l'air soufflé doit être refroidi et déshumidifié.
+v|befeuchten|humidifier|B2|p|In der Druckerei wird die Luft befeuchtet, damit das Papier nicht wellig wird.|Dans l'imprimerie, l'air est humidifié pour que le papier ne gondole pas.
+v|pumpen|pomper|A2|b|Die Feuerwehr pumpt das Wasser aus dem Keller.|Les pompiers pompent l'eau de la cave.
+v|abpumpen|pomper; évacuer par pompage|B1|b|Das Regenwasser in der Baugrube wird jeden Morgen abgepumpt.|L'eau de pluie de la fouille est pompée chaque matin.
+v|umwälzen|faire circuler; brasser|C1|p|Die Pumpe soll das Heizwasser auch nachts im Kreislauf umwälzen.|La pompe doit faire circuler l'eau de chauffage dans le circuit même la nuit.
+v|befüllen|remplir|B1|b|Die Anlage darf nur mit enthärtetem Wasser befüllt werden.|L'installation ne doit être remplie qu'avec de l'eau adoucie.
+v|saugen|aspirer|B1|b|Die Pumpe saugt das Wasser aus fünf Metern Tiefe.|La pompe aspire l'eau à cinq mètres de profondeur.
+v|graben|creuser|A2|b|Für die Leitung muss ein Graben von einem Meter Tiefe gegraben werden.|Pour la conduite, il faut creuser une tranchée d'un mètre de profondeur.
+v|baggern|excaver; creuser à la pelleteuse|B1|b|Seit dem frühen Morgen wird auf dem Grundstück gebaggert.|On creuse à la pelleteuse sur le terrain depuis tôt ce matin.
+v|planieren|niveler; aplanir|B2|p|Vor dem Pflastern wird der Untergrund sorgfältig planiert.|Avant le pavage, le sol est soigneusement nivelé.
+v|aufschütten|remblayer|C1|p|Die Böschung wurde mit Kies aufgeschüttet und verdichtet.|Le talus a été remblayé avec du gravier et compacté.
+v|ausheben|creuser; excaver|B2|b|Der Bagger soll die Baugrube in zwei Tagen ausheben.|La pelleteuse doit creuser la fouille en deux jours.
+v|abkippen|décharger (en basculant)|B2|b|Der Lkw darf den Bauschutt nur an der Deponie abkippen.|Le camion ne peut décharger les gravats qu'à la décharge.
+v|einebnen|aplanir; niveler|C1|p|Die Planierraupe soll das Gelände bis zum Abend einebnen.|Le bouteur doit niveler le terrain d'ici ce soir.
+v|rammen|enfoncer (par battage)|C1|p|Die Spundwände werden mit einem Vibrationsgerät in den Boden gerammt.|Les palplanches sont enfoncées dans le sol avec un vibrofonceur.
+a|schwenkbar|pivotant; orientable|B2|p|Der schwenkbare Ausleger erreicht jede Ecke der Halle.|La flèche pivotante atteint chaque coin du hall.
+a|kippsicher|stable; anti-basculement|C1|p|Das Regal muss kippsicher an der Wand befestigt werden.|L'étagère doit être fixée au mur de manière à ne pas basculer.
+a|standsicher|stable|C1|p|Ein Kran ist nur auf festem Untergrund standsicher.|Une grue n'est stable que sur un sol ferme.
+a|fahrbar|mobile; sur roues|B2|b|Der fahrbare Kompressor wird an verschiedenen Baustellen eingesetzt.|Le compresseur sur roues est utilisé sur différents chantiers.
+a|höhenverstellbar|réglable en hauteur|B1|b|Die höhenverstellbare Werkbank schont den Rücken.|L'établi réglable en hauteur ménage le dos.
+a|tragfähig|porteur; capable de supporter une charge|B2|p|Der Boden der Halle ist für Lasten bis zehn Tonnen tragfähig.|Le sol du hall supporte des charges jusqu'à dix tonnes.
+a|belastbar|résistant; capable de supporter une charge|B2|b|Die Konsole ist mit bis zu fünfzig Kilogramm belastbar.|La console peut supporter jusqu'à cinquante kilogrammes.
+a|klimatisiert|climatisé|B1|b|Die Messgeräte werden in einem klimatisierten Raum aufbewahrt.|Les instruments de mesure sont conservés dans une pièce climatisée.
+a|frostsicher|résistant au gel; hors gel|B2|p|Die Leitung wird frostsicher achtzig Zentimeter tief verlegt.|La conduite est posée hors gel à quatre-vingts centimètres de profondeur.
+a|luftdicht|étanche à l'air; hermétique|B1|b|Das Granulat wird in luftdichten Behältern gelagert.|Le granulé est stocké dans des récipients hermétiques.
+a|gasdicht|étanche aux gaz|B2|p|Alle Verbindungen der Kälteanlage müssen gasdicht sein.|Tous les raccords de l'installation frigorifique doivent être étanches aux gaz.
+a|geräuschlos|silencieux; sans bruit|B1|b|Die neue Umwälzpumpe arbeitet fast geräuschlos.|Le nouveau circulateur fonctionne presque sans bruit.
+a|leistungsstark|puissant; performant|B1|b|Für den harten Boden braucht man einen leistungsstarken Bagger.|Pour ce sol dur, il faut une pelleteuse puissante.
+a|robust|robuste|B1|b|Baumaschinen müssen besonders robust gebaut sein.|Les engins de chantier doivent être particulièrement robustes.
+a|langlebig|durable; de longue durée de vie|B1|b|Edelstahlpumpen sind teurer, aber auch langlebiger.|Les pompes en inox sont plus chères, mais aussi plus durables.
+a|kompakt|compact|B1|b|Das kompakte Klimagerät passt in jeden Schaltschrank.|Le climatiseur compact s'adapte à chaque armoire électrique.
+a|kostengünstig|économique; bon marché|B1|b|Eine Kreiselpumpe ist eine kostengünstige Lösung für sauberes Wasser.|Une pompe centrifuge est une solution économique pour l'eau propre.
+a|wartungsintensiv|qui demande beaucoup d'entretien|C1|p|Ältere Ölbrenner sind deutlich wartungsintensiver als Gasbrenner.|Les anciens brûleurs à fioul demandent nettement plus d'entretien que les brûleurs à gaz.
+a|selbstansaugend|auto-amorçant|C2|a|Eine selbstansaugende Pumpe muss vor dem Start nicht befüllt werden.|Une pompe auto-amorçante n'a pas besoin d'être remplie avant le démarrage.
+v|lecken|fuir|B1|b|Die Pumpe leckt an der Gleitringdichtung und muss abgedichtet werden.|La pompe fuit au niveau de la garniture mécanique et doit être étanchéifiée.
+v|ausblasen|souffler; nettoyer à l'air comprimé|B1|b|Der verstaubte Kühler wird mit Druckluft ausgeblasen.|Le radiateur poussiéreux est nettoyé à l'air comprimé.
+v|absaugen|aspirer; extraire|B1|b|Die Späne und der Staub werden direkt an der Maschine abgesaugt.|Les copeaux et la poussière sont aspirés directement à la machine.
+v|schütten|verser|A2|b|Die Arbeiter schütten den Kies in den Betonmischer.|Les ouvriers versent le gravier dans la bétonnière.
+v|auffüllen|remplir; compléter|B1|b|Der Druck in der Heizung ist zu niedrig, wir müssen Wasser auffüllen.|La pression du chauffage est trop basse, nous devons rajouter de l'eau.
+v|dröhnen|vrombir; gronder|B2|b|Wenn der Bagger unter Volllast arbeitet, dröhnt der Motor laut.|Quand la pelleteuse travaille à pleine charge, le moteur gronde fort.

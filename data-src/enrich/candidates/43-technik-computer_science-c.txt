@@ -1,0 +1,83 @@
+# Lot 2 — Technik · Informatik (traitement des données, verbes et adjectifs)
+@src lot2-technik-2026-12
+@dom technik
+@sub computer_science
+n|das maschinelle Lernen|apprentissage automatique|B2|p|Mit maschinellem Lernen erkennt das System Verschleiß an den Lagern frühzeitig.|Grâce à l'apprentissage automatique, le système détecte précocement l'usure des roulements.
+n|die künstliche Intelligenz|intelligence artificielle|B1|b|Die künstliche Intelligenz sortiert eingehende Rechnungen automatisch nach Lieferanten.|L'intelligence artificielle trie automatiquement les factures entrantes par fournisseur.
+n|das neuronale Netz|réseau de neurones|C1|a|Das neuronale Netz wurde mit zehntausend Fotos fehlerhafter Bauteile trainiert.|Le réseau de neurones a été entraîné avec dix mille photos de pièces défectueuses.
+n|die Mustererkennung|reconnaissance de formes|C1|a|Die Mustererkennung findet auf den Röntgenbildern selbst feinste Risse.|La reconnaissance de formes détecte même les fissures les plus fines sur les radiographies.
+n|die Datenbereinigung|nettoyage des données|C1|p|Vor der Auswertung entfernt die Datenbereinigung doppelte und unvollständige Einträge.|Avant l'analyse, le nettoyage des données supprime les entrées en double et incomplètes.
+n|die CSV-Datei|fichier CSV|B2|p|Die Messwerte werden als CSV-Datei exportiert und in die Tabellenkalkulation geladen.|Les valeurs mesurées sont exportées sous forme de fichier CSV et chargées dans le tableur.
+n|das Trennzeichen|séparateur; délimiteur|C1|p|Als Trennzeichen zwischen den Spalten dient hier ein Semikolon.|Ici, c'est un point-virgule qui sert de séparateur entre les colonnes.
+n|die Zeichenkodierung|encodage des caractères|C1|a|Wegen falscher Zeichenkodierung erscheinen die Umlaute als seltsame Symbole.|À cause d'un mauvais encodage des caractères, les trémas s'affichent sous forme de symboles bizarres.
+n|der Zeichensatz|jeu de caractères|C1|p|Der Zeichensatz enthält neben lateinischen auch griechische und kyrillische Buchstaben.|Le jeu de caractères contient, outre les lettres latines, des lettres grecques et cyrilliques.
+v|parsen|analyser (syntaxiquement); parser|C1|a|Das Programm muss die Konfigurationsdatei beim Start parsen.|Le programme doit analyser le fichier de configuration au démarrage.
+n|die Stapelverarbeitung|traitement par lots|C1|a|Die Gehaltsabrechnung läuft jeden Monat als Stapelverarbeitung über Nacht.|La paie s'exécute chaque mois en traitement par lots pendant la nuit.
+n|die Datenqualität|qualité des données|B2|p|Schlechte Datenqualität führt zu falschen Prognosen im Lager.|Une mauvaise qualité des données entraîne de fausses prévisions dans l'entrepôt.
+n|der Zeitstempel|horodatage|C1|p|Jeder Messwert wird mit einem Zeitstempel versehen.|Chaque valeur mesurée est assortie d'un horodatage.
+n|die Protokolldatei|fichier journal|B2|p|In der Protokolldatei steht genau, wann der Dienst gestoppt wurde.|Le fichier journal indique précisément quand le service a été arrêté.
+n|die Statusmeldung|message d'état|B2|b|Unten im Fenster zeigt eine Statusmeldung den Fortschritt des Imports an.|En bas de la fenêtre, un message d'état affiche la progression de l'importation.
+n|das Gigabyte|gigaoctet|B1|b|Das Update ist fast zwei Gigabyte groß und braucht etwas Zeit.|La mise à jour pèse presque deux gigaoctets et prend un peu de temps.
+n|das Terabyte|téraoctet|B2|b|Das Archiv der Kamerabilder umfasst inzwischen mehr als zehn Terabyte.|Les archives des images de caméra dépassent désormais dix téraoctets.
+n|die Speicherkarte|carte mémoire|A2|b|Die Kamera speichert die Prüfbilder auf einer Speicherkarte.|L'appareil photo enregistre les images de contrôle sur une carte mémoire.
+n|der Speicherbedarf|besoin en mémoire|B2|p|Der Speicherbedarf der Anwendung hat sich seit der letzten Version verdoppelt.|Le besoin en mémoire de l'application a doublé depuis la dernière version.
+n|die Hardware|matériel (informatique)|B1|b|Die Hardware ist veraltet und kann die neue Software kaum noch ausführen.|Le matériel est dépassé et peut à peine encore faire tourner le nouveau logiciel.
+n|die Codezeile|ligne de code|B2|b|Das gesamte Projekt umfasst rund zwanzigtausend Codezeilen.|L'ensemble du projet comprend environ vingt mille lignes de code.
+n|das Modul|module|B2|p|Das Modul für die Rechnungsstellung kann unabhängig vom Rest getestet werden.|Le module de facturation peut être testé indépendamment du reste.
+n|das Plug-in|extension; plug-in|B2|b|Mit einem zusätzlichen Plug-in kann der Editor auch Tabellen darstellen.|Avec une extension supplémentaire, l'éditeur peut aussi afficher des tableaux.
+n|das Netzlaufwerk|lecteur réseau|B1|b|Speichere die Zeichnungen bitte auf dem Netzlaufwerk, nicht auf dem Desktop.|Enregistre les plans sur le lecteur réseau, s'il te plaît, pas sur le bureau.
+n|der Informatiker|informaticien|B1|b|Als Informatiker arbeitet er eng mit den Maschinenbauern zusammen.|En tant qu'informaticien, il travaille en étroite collaboration avec les ingénieurs en mécanique.
+n|der Fachinformatiker|informaticien qualifié (formation professionnelle)|B2|b|Die Ausbildung zum Fachinformatiker dauert in der Regel drei Jahre.|La formation d'informaticien qualifié dure en général trois ans.
+n|die Anwendungsentwicklung|développement d'applications|B2|p|In der Anwendungsentwicklung lernen die Auszubildenden, eigene Programme zu schreiben.|Dans le développement d'applications, les apprentis apprennent à écrire leurs propres programmes.
+n|die Systemintegration|intégration de systèmes|C1|p|Die Fachrichtung Systemintegration kümmert sich um Netzwerke und Server.|La spécialité intégration de systèmes s'occupe des réseaux et des serveurs.
+n|die IT-Abteilung|service informatique|A2|b|Bei Problemen mit dem Passwort wende dich an die IT-Abteilung.|En cas de problème de mot de passe, adresse-toi au service informatique.
+n|die Programmierung|programmation|B1|b|Die Programmierung der Steuerung hat länger gedauert als der mechanische Aufbau.|La programmation de la commande a pris plus de temps que le montage mécanique.
+v|codieren|coder; encoder|B2|p|Die Daten werden vor der Übertragung codiert, um Speicherplatz zu sparen.|Les données sont encodées avant la transmission pour économiser de l'espace.
+v|decodieren|décoder|B2|p|Der Empfänger muss das Signal zuerst decodieren, bevor er es anzeigen kann.|Le récepteur doit d'abord décoder le signal avant de pouvoir l'afficher.
+n|die Bitrate|débit binaire|C1|p|Eine höhere Bitrate verbessert die Videoqualität, braucht aber mehr Bandbreite.|Un débit binaire plus élevé améliore la qualité vidéo mais nécessite plus de bande passante.
+n|die Dockingstation|station d'accueil|B1|b|Im Büro steckt sie den Laptop einfach in die Dockingstation.|Au bureau, elle branche simplement son ordinateur portable sur la station d'accueil.
+n|die Webcam|webcam|A2|b|Für die Videokonferenz braucht jeder Teilnehmer eine Webcam.|Pour la visioconférence, chaque participant a besoin d'une webcam.
+n|der Posteingang|boîte de réception|A2|b|Im Posteingang warten schon wieder zwanzig ungelesene Nachrichten.|Vingt messages non lus attendent de nouveau dans la boîte de réception.
+n|das Suchergebnis|résultat de recherche|B1|b|Das erste Suchergebnis führt direkt zur Bedienungsanleitung des Geräts.|Le premier résultat de recherche mène directement au mode d'emploi de l'appareil.
+n|der Breitbandanschluss|connexion haut débit|B2|b|Auch im Gewerbegebiet gibt es inzwischen einen schnellen Breitbandanschluss.|Même dans la zone d'activités, il y a désormais une connexion haut débit rapide.
+v|einscannen|scanner|B1|b|Die unterschriebenen Prüfprotokolle werden eingescannt und im System abgelegt.|Les procès-verbaux d'essai signés sont scannés et archivés dans le système.
+v|abspeichern|enregistrer|B1|b|Vergiss nicht, die Zeichnung unter einem neuen Namen abzuspeichern.|N'oublie pas d'enregistrer le plan sous un nouveau nom.
+v|überschreiben|écraser (un fichier)|B2|b|Pass auf, dass du beim Speichern nicht die alte Version überschreibst.|Fais attention à ne pas écraser l'ancienne version en enregistrant.
+v|formatieren|formater|B2|b|Bevor du den Stick neu formatierst, sichere bitte die Daten darauf.|Avant de reformater la clé, sauvegarde les données qu'elle contient.
+v|partitionieren|partitionner|C1|a|Die neue Festplatte wurde in zwei Bereiche für System und Daten partitioniert.|Le nouveau disque dur a été partitionné en deux zones pour le système et les données.
+v|booten|démarrer (booter)|B2|p|Der Rechner lässt sich zur Reparatur auch vom USB-Stick booten.|Pour la réparation, l'ordinateur peut aussi démarrer depuis une clé USB.
+v|konfigurieren|configurer|B2|p|Der Router muss vor dem ersten Einsatz richtig konfiguriert werden.|Le routeur doit être correctement configuré avant sa première utilisation.
+v|synchronisieren|synchroniser|B2|b|Kalender und Kontakte werden zwischen Handy und Laptop automatisch synchronisiert.|L'agenda et les contacts sont synchronisés automatiquement entre le téléphone et l'ordinateur portable.
+v|verlinken|mettre un lien (vers)|B1|b|Im Bericht sollst du die Messdaten direkt verlinken, statt sie anzuhängen.|Dans le rapport, tu dois mettre un lien direct vers les données de mesure au lieu de les joindre.
+v|umbenennen|renommer|B1|b|Bitte die Dateien nach dem Schema Datum und Projektnummer umbenennen.|Merci de renommer les fichiers selon le schéma date et numéro de projet.
+v|zwischenspeichern|mettre en cache; enregistrer temporairement|C1|p|Der Webserver soll häufig abgefragte Ergebnisse zwischenspeichern, um die Datenbank zu entlasten.|Le serveur web doit mettre en cache les résultats fréquemment demandés pour soulager la base de données.
+v|protokollieren|journaliser; consigner|C1|p|Jeder Zugriff auf die Personaldaten wird protokolliert.|Chaque accès aux données du personnel est journalisé.
+v|hacken|pirater|B2|b|Das Konto des Geschäftsführers wurde gehackt und für Spam missbraucht.|Le compte du directeur a été piraté et utilisé à des fins de spam.
+v|virtualisieren|virtualiser|C1|a|Wir wollen die alten Server virtualisieren, um Strom und Platz zu sparen.|Nous voulons virtualiser les anciens serveurs pour économiser de l'électricité et de la place.
+v|iterieren|itérer|C1|a|Das Skript soll über alle Dateien im Ordner iterieren und sie umbenennen.|Le script doit itérer sur tous les fichiers du dossier et les renommer.
+v|instanziieren|instancier|C2|a|Eine abstrakte Klasse lässt sich nicht direkt instanziieren.|Une classe abstraite ne peut pas être instanciée directement.
+v|serialisieren|sérialiser|C2|a|Vor dem Versand werden die Objekte in das JSON-Format serialisiert.|Avant l'envoi, les objets sont sérialisés au format JSON.
+v|kapseln|encapsuler|C2|a|Der Zugriff auf die Hardware wird in einer eigenen Klasse gekapselt.|L'accès au matériel est encapsulé dans une classe dédiée.
+v|deaktivieren|désactiver|B1|b|Für die Installation musst du den Virenscanner kurz deaktivieren.|Pour l'installation, tu dois désactiver brièvement l'antivirus.
+v|verifizieren|vérifier|B2|p|Nach dem Kopieren wird die Sicherung verifiziert, um Lesefehler auszuschließen.|Après la copie, la sauvegarde est vérifiée pour exclure les erreurs de lecture.
+a|drahtlos|sans fil|B1|b|Die Sensoren senden ihre Werte drahtlos an die Zentrale.|Les capteurs envoient leurs valeurs sans fil à la centrale.
+adv|offline|hors ligne|A2|b|Die App funktioniert auch offline, die Daten werden später übertragen.|L'application fonctionne aussi hors ligne, les données sont transmises plus tard.
+a|quelloffen|open source; à code source ouvert|C1|p|Wir setzen bevorzugt quelloffene Software ein, deren Code jeder prüfen kann.|Nous utilisons de préférence des logiciels open source, dont chacun peut vérifier le code.
+a|proprietär|propriétaire (non libre)|C1|a|Das proprietäre Dateiformat lässt sich nur mit der Software des Herstellers öffnen.|Le format de fichier propriétaire ne peut être ouvert qu'avec le logiciel du fabricant.
+a|fehlertolerant|tolérant aux pannes|C1|a|Das System ist fehlertolerant und läuft auch beim Ausfall einer Festplatte weiter.|Le système est tolérant aux pannes et continue de fonctionner en cas de défaillance d'un disque dur.
+n|das verteilte System|système distribué|C1|a|In einem verteilten System arbeiten viele Rechner gemeinsam an einer Aufgabe.|Dans un système distribué, de nombreux ordinateurs travaillent ensemble à une même tâche.
+a|objektorientiert|orienté objet|B2|p|Java ist eine objektorientierte Sprache, in der fast alles ein Objekt ist.|Java est un langage orienté objet dans lequel presque tout est un objet.
+a|nichtflüchtig|non volatile|C2|a|Nichtflüchtige Speicher behalten ihre Daten auch nach dem Abschalten.|Les mémoires non volatiles conservent leurs données même après l'extinction.
+a|sequenziell|séquentiel|C1|p|Die Befehle werden hier streng sequenziell, also einer nach dem anderen, abgearbeitet.|Ici, les instructions sont traitées de manière strictement séquentielle, c'est-à-dire l'une après l'autre.
+a|deterministisch|déterministe|C2|a|Ein deterministischer Algorithmus liefert bei gleicher Eingabe immer dasselbe Ergebnis.|Un algorithme déterministe donne toujours le même résultat pour une même entrée.
+a|performant|performant|C1|p|Die neue Datenbank ist deutlich performanter als das alte System.|La nouvelle base de données est nettement plus performante que l'ancien système.
+a|cloudbasiert|basé sur le cloud|B2|p|Das Unternehmen nutzt eine cloudbasierte Lösung für die Zeiterfassung.|L'entreprise utilise une solution basée sur le cloud pour la saisie des heures.
+a|webbasiert|basé sur le web|B2|p|Die webbasierte Wartungsplanung lässt sich von jedem Rechner aus öffnen.|La planification de maintenance basée sur le web peut être ouverte depuis n'importe quel ordinateur.
+a|intuitiv|intuitif|B2|b|Die Bedienung ist so intuitiv, dass kaum eine Schulung nötig ist.|L'utilisation est si intuitive qu'une formation est à peine nécessaire.
+a|speicherintensiv|gourmand en mémoire|C1|p|Die Bildverarbeitung ist sehr speicherintensiv und braucht viel Arbeitsspeicher.|Le traitement d'images est très gourmand en mémoire et nécessite beaucoup de mémoire vive.
+a|rechenintensiv|gourmand en calcul|C1|p|Rechenintensive Simulationen laufen nachts auf dem Großrechner.|Les simulations gourmandes en calcul tournent la nuit sur l'ordinateur central.
+a|zeitkritisch|critique en temps|C1|p|Zeitkritische Aufgaben wie die Motorsteuerung haben immer Vorrang.|Les tâches critiques en temps comme la commande du moteur sont toujours prioritaires.
+a|passwortgeschützt|protégé par mot de passe|B1|b|Die Datei mit den Kundendaten ist passwortgeschützt.|Le fichier contenant les données clients est protégé par mot de passe.
+a|veraltet|obsolète; dépassé|B2|b|Die veraltete Version des Browsers wird aus Sicherheitsgründen nicht mehr unterstützt.|La version obsolète du navigateur n'est plus prise en charge pour des raisons de sécurité.
+a|maschinenlesbar|lisible par machine|C1|p|Die Rechnungen müssen in einem maschinenlesbaren Format übermittelt werden.|Les factures doivent être transmises dans un format lisible par machine.
+a|schreibgeschützt|protégé en écriture; en lecture seule|B2|p|Die Vorlage ist schreibgeschützt, damit niemand sie versehentlich ändert.|Le modèle est protégé en écriture pour que personne ne le modifie par erreur.

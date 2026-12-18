@@ -1,0 +1,131 @@
+# Lot 3 — Technik · electrical
+@src lot3-technik-2026-12
+@dom technik
+@sub electrical
+n|die Glühbirne|ampoule à incandescence; ampoule|A2|b|Die alte Glühbirne im Flur ist durchgebrannt und muss ersetzt werden.|L'ancienne ampoule du couloir a grillé et doit être remplacée.
+n|die Taschenlampe|lampe de poche|A2|b|Im dunklen Keller leuchtet der Elektriker mit der Taschenlampe in den Verteiler.|Dans la cave sombre, l'électricien éclaire le tableau avec sa lampe de poche.
+n|der Draht|fil|A2|b|Der dünne Draht ist direkt an der Klemme abgebrochen.|Le fil fin s'est cassé juste au niveau de la borne.
+n|die Türklingel|sonnette|A2|b|Nach dem Umbau funktioniert die Türklingel wieder einwandfrei.|Après les travaux, la sonnette fonctionne de nouveau parfaitement.
+n|das Elektrogerät|appareil électrique|A2|b|Defekte Elektrogeräte dürfen nicht in den Hausmüll geworfen werden.|Les appareils électriques défectueux ne doivent pas être jetés avec les ordures ménagères.
+n|das Netzkabel|câble d'alimentation; cordon secteur|A2|b|Zieh bitte das Netzkabel aus der Steckdose, bevor du den Drucker öffnest.|Débranche le câble d'alimentation de la prise avant d'ouvrir l'imprimante.
+n|der Adapter|adaptateur|A2|b|Für den alten Stecker braucht man einen passenden Adapter.|Pour l'ancienne fiche, il faut un adaptateur adapté.
+n|der Reiseadapter|adaptateur de voyage|A2|b|In Großbritannien brauchen deutsche Geräte einen Reiseadapter für die Steckdose.|Au Royaume-Uni, les appareils allemands ont besoin d'un adaptateur de voyage pour la prise.
+n|die Steckdosenleiste|bloc multiprise|A2|b|Die Steckdosenleiste mit Schalter trennt alle Geräte gleichzeitig vom Netz.|Le bloc multiprise à interrupteur coupe tous les appareils du réseau en même temps.
+n|die Stehleiter|escabeau|A2|b|Für die Deckenleuchte stellt der Elektriker eine stabile Stehleiter auf.|Pour le plafonnier, l'électricien installe un escabeau stable.
+n|das Telefonkabel|câble téléphonique|A2|b|Das Telefonkabel liegt im selben Leerrohr wie die Netzwerkleitung.|Le câble téléphonique passe dans la même gaine que le câble réseau.
+n|der Elektroherd|cuisinière électrique|B1|b|Der Elektroherd wird an einen eigenen Drehstromanschluss angeschlossen.|La cuisinière électrique est raccordée à son propre branchement triphasé.
+n|die Gegensprechanlage|interphone|B1|b|Die neue Gegensprechanlage hat auch eine Kamera am Hauseingang.|Le nouvel interphone a aussi une caméra à l'entrée de l'immeuble.
+n|die Lampenfassung|douille|B1|b|Vor dem Wechsel der Lampenfassung muss der Stromkreis abgeschaltet werden.|Avant de changer la douille, il faut couper le circuit.
+n|der Elektromeister|maître électricien|B1|p|Der Elektromeister unterschreibt das Prüfprotokoll der neuen Anlage.|Le maître électricien signe le procès-verbal d'essai de la nouvelle installation.
+n|die Stromleitung|ligne électrique; câble électrique|B1|b|Beim Bohren in die Wand wurde eine Stromleitung beschädigt.|En perçant le mur, on a endommagé une ligne électrique.
+n|die Elektrik|électricité (d'un bâtiment); partie électrique|B1|b|In dem Altbau muss die gesamte Elektrik erneuert werden.|Dans ce bâtiment ancien, toute l'électricité doit être refaite.
+n|der Elektroinstallateur|installateur électricien|B1|p|Der Elektroinstallateur verlegt die Leitungen im Neubau.|L'installateur électricien pose les câbles dans le bâtiment neuf.
+n|das Starkstromkabel|câble de puissance|B1|b|Für die Wallbox wird ein dickes Starkstromkabel in die Garage gezogen.|Pour la borne murale, on tire un gros câble de puissance jusqu'au garage.
+n|das Datenkabel|câble de données|B1|b|Datenkabel und Stromkabel sollten mit ausreichendem Abstand verlegt werden.|Les câbles de données et les câbles électriques doivent être posés avec un écart suffisant.
+n|der Kabelsalat|fouillis de câbles|B1|b|Hinter dem Schreibtisch herrscht ein unübersichtlicher Kabelsalat.|Derrière le bureau règne un fouillis de câbles inextricable.
+n|der Kupferdraht|fil de cuivre|B1|b|Die Spule ist aus lackiertem Kupferdraht gewickelt.|La bobine est enroulée en fil de cuivre émaillé.
+n|die Schutzausrüstung|équipement de protection|B1|b|Bei Arbeiten im Schaltschrank ist die persönliche Schutzausrüstung Pflicht.|Pour les travaux dans l'armoire électrique, l'équipement de protection individuelle est obligatoire.
+n|der Bohrhammer|perforateur|B1|b|Mit dem Bohrhammer werden die Löcher für die Dosen in den Beton gebohrt.|Avec le perforateur, on perce dans le béton les trous pour les boîtes.
+n|der Verteilerkasten|coffret de distribution|B1|b|Im Verteilerkasten auf dem Flur sitzen die Sicherungen der Wohnung.|Les fusibles de l'appartement se trouvent dans le coffret de distribution du couloir.
+n|der Drehschalter|commutateur rotatif|B1|b|Mit dem Drehschalter wählt man die Stufe des Heizlüfters.|Avec le commutateur rotatif, on choisit l'allure du radiateur soufflant.
+n|der Kippschalter|interrupteur à levier|B1|b|Der Kippschalter an der Rückseite schaltet das Netzteil ein.|L'interrupteur à levier situé à l'arrière met le bloc d'alimentation en marche.
+n|der Zeitschalter|minuterie|B1|b|Der Zeitschalter schaltet das Treppenlicht nach drei Minuten aus.|La minuterie éteint l'éclairage de l'escalier au bout de trois minutes.
+n|das Elektrohandwerk|métiers de l'électricité|B2|p|Im Elektrohandwerk fehlen derzeit viele gut ausgebildete Fachkräfte.|Dans les métiers de l'électricité, il manque actuellement beaucoup de professionnels bien formés.
+n|der Elektroplaner|ingénieur d'études en électricité|B2|p|Der Elektroplaner legt die Lage aller Steckdosen im Grundriss fest.|L'ingénieur d'études en électricité définit l'emplacement de toutes les prises sur le plan.
+n|die Hausinstallation|installation électrique domestique|B2|p|Die Hausinstallation beginnt hinter dem Zähler des Netzbetreibers.|L'installation électrique domestique commence après le compteur du gestionnaire de réseau.
+n|die Zuleitung|ligne d'alimentation|B2|p|Die Zuleitung zur Unterverteilung muss für 63 Ampere ausgelegt sein.|La ligne d'alimentation du tableau divisionnaire doit être dimensionnée pour 63 ampères.
+n|die Anschlussleitung|cordon de raccordement|B2|p|Die Anschlussleitung der Waschmaschine ist am Stecker eingerissen.|Le cordon de raccordement du lave-linge est déchiré au niveau de la fiche.
+n|der Zwischenstecker|prise intermédiaire|B2|b|Ein Zwischenstecker misst den Stromverbrauch der alten Kühltruhe.|Une prise intermédiaire mesure la consommation du vieux congélateur.
+n|die Lüsterklemme|domino; barrette de connexion|B2|b|Die Lampe wurde provisorisch mit einer Lüsterklemme angeschlossen.|Le luminaire a été raccordé provisoirement avec un domino.
+n|die Klemmschraube|vis de serrage|B2|p|Eine lockere Klemmschraube kann einen Wackelkontakt verursachen.|Une vis de serrage desserrée peut provoquer un faux contact.
+n|der Mauerschlitz|saignée|B2|p|Der Mauerschlitz für die Leitung wird anschließend zugegipst.|La saignée pour le câble est ensuite rebouchée au plâtre.
+n|der Herdanschluss|raccordement de la cuisinière|B2|p|Der Herdanschluss liegt in der Küche hinter dem Unterschrank.|Le raccordement de la cuisinière se trouve dans la cuisine derrière le meuble bas.
+n|das Installationsrohr|conduit; tube d'installation|B2|p|Auf Putz werden die Leitungen in einem grauen Installationsrohr geführt.|En apparent, les câbles sont posés dans un conduit gris.
+n|das Koaxialkabel|câble coaxial|B2|p|Das Koaxialkabel verbindet die Satellitenschüssel mit dem Receiver.|Le câble coaxial relie l'antenne parabolique au récepteur.
+n|die Kabelisolierung|isolant du câble|B2|p|Durch die ständige Hitze ist die Kabelisolierung spröde geworden.|À cause de la chaleur permanente, l'isolant du câble est devenu cassant.
+n|die Kabelschelle|collier de fixation|B2|p|Die Kabelschelle hält die Leitung alle dreißig Zentimeter an der Wand.|Le collier de fixation maintient le câble au mur tous les trente centimètres.
+n|der Brandschutz|protection incendie|B2|p|Beim Durchbruch durch die Brandwand muss der Brandschutz beachtet werden.|Lors de la traversée d'un mur coupe-feu, il faut respecter la protection incendie.
+n|der Hauptstromkreis|circuit de puissance; circuit principal|B2|p|Im Hauptstromkreis fließt der Motorstrom, im Steuerstromkreis nur ein kleiner Strom.|Dans le circuit de puissance circule le courant du moteur, dans le circuit de commande seulement un faible courant.
+n|das Zeitrelais|relais temporisé|B2|p|Das Zeitrelais schaltet den Lüfter mit zehn Sekunden Verzögerung ab.|Le relais temporisé coupe le ventilateur avec dix secondes de retard.
+n|die Kreuzschaltung|montage permutateur|B2|p|Mit einer Kreuzschaltung lässt sich das Licht von drei Stellen aus schalten.|Avec un montage permutateur, on peut commander la lumière depuis trois endroits.
+n|der Kreuzschalter|permutateur|B2|p|Für den langen Flur wird zwischen den beiden Wechselschaltern ein Kreuzschalter eingebaut.|Pour le long couloir, on installe un permutateur entre les deux va-et-vient.
+n|der Wechselschalter|interrupteur va-et-vient|B2|b|Am oberen und am unteren Ende der Treppe sitzt je ein Wechselschalter.|Un interrupteur va-et-vient se trouve en haut et en bas de l'escalier.
+n|der Serienschalter|interrupteur double allumage|B2|b|Der Serienschalter hat zwei Wippen für das Deckenlicht und die Wandleuchte.|L'interrupteur double allumage a deux touches pour le plafonnier et l'applique.
+n|der Trennschalter|sectionneur|B2|p|Der Trennschalter darf nur im lastfreien Zustand betätigt werden.|Le sectionneur ne doit être manœuvré qu'à vide.
+n|die Meldeleuchte|voyant de signalisation|B2|p|Eine rote Meldeleuchte an der Schaltschranktür zeigt eine Störung an.|Un voyant rouge sur la porte de l'armoire signale un défaut.
+n|die Steigleitung|colonne montante|B2|p|Die Steigleitung versorgt die Zähler in allen Stockwerken des Hauses.|La colonne montante alimente les compteurs de tous les étages de l'immeuble.
+n|der Übersichtsschaltplan|schéma unifilaire|C1|p|Der Übersichtsschaltplan zeigt die gesamte Anlage in einpoliger Darstellung.|Le schéma unifilaire représente toute l'installation sous forme unipolaire.
+n|der Verdrahtungsplan|plan de câblage|C1|p|Nach dem Verdrahtungsplan werden die Adern im Schaltschrank angeschlossen.|Les conducteurs sont raccordés dans l'armoire selon le plan de câblage.
+n|der Personenschutz|protection des personnes|C1|p|Für den Personenschutz ist ein Fehlerstromschutzschalter mit 30 Milliampere vorgeschrieben.|Pour la protection des personnes, un différentiel de 30 milliampères est obligatoire.
+n|der Hilfskontakt|contact auxiliaire|C1|p|Über einen Hilfskontakt meldet das Schütz seine Stellung an die Steuerung.|Par un contact auxiliaire, le contacteur signale sa position à l'automate.
+n|der Wechsler|contact inverseur|C1|p|Das kleine Relais besitzt zwei Wechsler mit je drei Anschlüssen.|Le petit relais possède deux contacts inverseurs à trois bornes chacun.
+n|die Wendeschaltung|montage inverseur|C1|p|Mit der Wendeschaltung kann das Förderband vorwärts und rückwärts laufen.|Avec le montage inverseur, le convoyeur peut tourner en avant et en arrière.
+n|der Stromstoßschalter|télérupteur|C1|p|Im Treppenhaus steuert ein Stromstoßschalter das Licht über mehrere Taster.|Dans la cage d'escalier, un télérupteur commande la lumière à partir de plusieurs boutons-poussoirs.
+n|der Lasttrennschalter|interrupteur-sectionneur|C1|p|Mit dem Lasttrennschalter kann die Anlage auch unter Last abgeschaltet werden.|Avec l'interrupteur-sectionneur, l'installation peut aussi être coupée en charge.
+n|das Motorschutzrelais|relais thermique; relais de protection moteur|C1|p|Das Motorschutzrelais löst bei Überlast mit einer Verzögerung aus.|Le relais thermique déclenche avec un retard en cas de surcharge.
+n|die Phasenfolge|ordre des phases|C1|p|Vor dem Anschluss des Motors wird die Phasenfolge gemessen.|Avant de raccorder le moteur, on mesure l'ordre des phases.
+n|der Phasenausfall|perte de phase|C1|p|Bei einem Phasenausfall brummt der Drehstrommotor und wird sehr heiß.|En cas de perte de phase, le moteur triphasé ronfle et devient très chaud.
+n|das Schaltvermögen|pouvoir de coupure|C2|a|Das Schaltvermögen des Leitungsschutzschalters beträgt sechs Kiloampere.|Le pouvoir de coupure du disjoncteur divisionnaire est de six kiloampères.
+n|das Rechtsdrehfeld|champ tournant à droite|C2|a|Alle Steckdosen für Drehstrom müssen ein Rechtsdrehfeld haben.|Toutes les prises triphasées doivent avoir un champ tournant à droite.
+v|stemmen|buriner|B2|p|Für die Unterputzdosen müssen Löcher in die Wand gestemmt werden.|Pour les boîtes d'encastrement, il faut buriner des trous dans le mur.
+v|schlitzen|rainurer; faire des saignées|C1|p|In der Ziegelwand wird mit der Mauernutfräse sauber geschlitzt.|Dans le mur en brique, on fait proprement des saignées à la rainureuse.
+v|herausfliegen|sauter (fusible)|B1|b|Bei einer Überlast kann die Sicherung jederzeit herausfliegen.|En cas de surcharge, le fusible peut sauter à tout moment.
+v|eindrehen|visser (en tournant)|A2|b|Die neue Lampe muss nur in die Fassung eingedreht werden.|Il suffit de visser la nouvelle ampoule dans la douille.
+v|herausdrehen|dévisser|B1|b|Die Schmelzsicherung wird vorsichtig aus dem Sockel herausgedreht.|Le fusible est dévissé avec précaution de son socle.
+v|anbringen|fixer; installer|B1|b|Der Elektriker will die neue Leuchte über dem Esstisch anbringen.|L'électricien veut fixer le nouveau luminaire au-dessus de la table.
+v|abmanteln|dégainer|C1|p|Die Mantelleitung wird mit einem speziellen Messer abgemantelt.|Le câble sous gaine est dégainé avec un couteau spécial.
+v|verpressen|sertir|B2|p|Die Aderendhülse wird mit der Crimpzange fest verpresst.|L'embout est serti fermement avec la pince à sertir.
+v|abstreifen|retirer (l'isolant)|B2|p|Die Isolierung lässt sich mit der Abisolierzange leicht abstreifen.|L'isolant se retire facilement avec la pince à dénuder.
+v|durchtrennen|sectionner|B2|b|Der Bagger hat das Erdkabel bei den Arbeiten vollständig durchtrennt.|Pendant les travaux, la pelleteuse a complètement sectionné le câble souterrain.
+v|ummanteln|gainer|C1|p|Die einzelnen Adern sind zusätzlich mit Kunststoff ummantelt.|Les différents conducteurs sont en outre gainés de plastique.
+v|umstecken|rebrancher (ailleurs)|B1|b|Der Drucker wurde auf eine andere Steckdose umgesteckt.|L'imprimante a été rebranchée sur une autre prise.
+v|herausziehen|retirer; débrancher|A2|b|Bei Gewitter sollte man den Stecker des Fernsehers herausziehen.|En cas d'orage, il faut débrancher la fiche du téléviseur.
+v|abziehen|retirer; débrancher|B1|b|Man sollte das Ladekabel erst nach dem Ende des Ladevorgangs abziehen.|Il ne faut retirer le câble de recharge qu'à la fin de la recharge.
+v|berühren|toucher|A2|b|Blanke Leitungen darf man auf keinen Fall berühren.|Il ne faut en aucun cas toucher des fils dénudés.
+v|elektrisieren|électriser|B2|b|Beim Anfassen des Metallgehäuses wurde der Lehrling elektrisiert.|En touchant le boîtier métallique, l'apprenti s'est fait électriser.
+v|beauftragen|charger (qqn de qqch); mandater|B1|b|Der Vermieter hat einen Elektrobetrieb mit der Reparatur beauftragt.|Le propriétaire a chargé une entreprise d'électricité de la réparation.
+v|anmelden|déclarer|B1|b|Die neue Photovoltaikanlage muss beim Netzbetreiber angemeldet werden.|La nouvelle installation photovoltaïque doit être déclarée au gestionnaire de réseau.
+v|projektieren|concevoir (un projet); étudier|C1|p|Das Ingenieurbüro projektiert die gesamte Elektrotechnik des neuen Krankenhauses.|Le bureau d'études conçoit toute l'électrotechnique du nouvel hôpital.
+v|auslegen|dimensionner; concevoir|B2|p|Die Anlage ist für eine Leistung von 30 Kilowatt ausgelegt.|L'installation est conçue pour une puissance de 30 kilowatts.
+v|vorschalten|monter en amont|C1|a|Der Leuchtdiode wird ein Widerstand vorgeschaltet, um den Strom zu begrenzen.|Une résistance est montée en amont de la LED pour limiter le courant.
+v|parallelschalten|monter en parallèle|B2|p|Man kann zwei gleiche Netzteile parallelschalten, um mehr Strom zu liefern.|On peut monter deux blocs d'alimentation identiques en parallèle pour fournir plus de courant.
+v|kontaktieren|établir le contact|C1|a|Die Federkraftklemme kontaktiert den Leiter ganz ohne Schraube.|La borne à ressort établit le contact avec le conducteur sans aucune vis.
+v|signalisieren|signaler|B2|p|Eine grüne Leuchte signalisiert, dass die Anlage betriebsbereit ist.|Un voyant vert signale que l'installation est prête à fonctionner.
+v|rattern|claquer; vibrer bruyamment|B2|b|Bei zu niedriger Steuerspannung rattert das Schütz laut.|Si la tension de commande est trop basse, le contacteur claque bruyamment.
+v|knacken|craquer|B1|b|Beim Einschalten knackt es kurz im Lautsprecher.|À la mise en marche, le haut-parleur craque brièvement.
+v|summen|bourdonner|B1|b|Der kleine Transformator summt leise im Hintergrund.|Le petit transformateur bourdonne doucement en arrière-plan.
+v|knistern|grésiller|B1|b|Wenn es in der Steckdose knistert, sollte man sofort die Sicherung ausschalten.|Si la prise grésille, il faut couper immédiatement le fusible.
+v|schmoren|se consumer lentement; chauffer|B2|b|Unter der losen Klemme hat die Isolierung schon geschmort.|Sous la borne desserrée, l'isolant a déjà commencé à se consumer.
+a|angeschlossen|raccordé; branché|B1|b|Ist der Herd schon angeschlossen oder fehlt noch die Leitung?|La cuisinière est-elle déjà raccordée ou manque-t-il encore le câble ?
+a|mehrpolig|multipolaire|B2|p|Der Hauptschalter trennt die Anlage mehrpolig vom Netz.|L'interrupteur général sépare l'installation du réseau sur plusieurs pôles.
+a|einpolig|unipolaire|B2|p|Ein einpoliger Schalter unterbricht nur den Außenleiter.|Un interrupteur unipolaire n'interrompt que le conducteur de phase.
+a|mehradrig|multiconducteur|B2|p|Eine mehradrige Leitung enthält mehrere isolierte Adern in einem Mantel.|Un câble multiconducteur contient plusieurs conducteurs isolés dans une même gaine.
+a|wackelig|branlant|B1|b|Die Steckdose sitzt wackelig in der Wand und muss neu befestigt werden.|La prise est branlante dans le mur et doit être refixée.
+a|unsachgemäß|non conforme; inapproprié|C1|p|Eine unsachgemäß angeschlossene Leuchte kann einen Brand auslösen.|Un luminaire raccordé de manière non conforme peut provoquer un incendie.
+a|vorschriftsmäßig|réglementaire|B2|p|Die Leitungen sind vorschriftsmäßig in den Installationszonen verlegt.|Les câbles sont posés de façon réglementaire dans les zones d'installation.
+a|ordnungsgemäß|en bonne et due forme|B2|p|Der Elektriker bestätigt, dass die Anlage ordnungsgemäß errichtet wurde.|L'électricien confirme que l'installation a été réalisée en bonne et due forme.
+a|anschlussfertig|prêt à raccorder|C1|p|Der Verteiler wird fertig verdrahtet und anschlussfertig auf die Baustelle geliefert.|Le tableau est livré sur le chantier entièrement câblé et prêt à raccorder.
+a|verdeckt|encastré; caché|B2|b|In den Wohnräumen werden die Leitungen verdeckt unter dem Putz verlegt.|Dans les pièces d'habitation, les câbles sont posés de manière encastrée sous l'enduit.
+a|freiliegend|à nu; exposé|C1|p|Freiliegende Adern müssen vor dem Einschalten isoliert werden.|Les conducteurs à nu doivent être isolés avant la remise sous tension.
+a|ungefährlich|sans danger|B1|b|Eine Spannung von zwölf Volt ist für den Menschen ungefährlich.|Une tension de douze volts est sans danger pour l'homme.
+v|verlöten|souder (ensemble)|B2|p|Die Litzen werden vor dem Einbau sauber miteinander verlötet.|Les fils souples sont soudés proprement ensemble avant le montage.
+v|aufwickeln|enrouler|B1|b|Nach der Arbeit wird das Verlängerungskabel ordentlich aufgewickelt.|Après le travail, la rallonge est soigneusement enroulée.
+v|abwickeln|dérouler|B1|b|Bei hoher Last muss man die Kabeltrommel ganz abwickeln, damit sie nicht überhitzt.|Sous forte charge, il faut dérouler complètement l'enrouleur pour qu'il ne surchauffe pas.
+v|eingipsen|sceller au plâtre|B2|p|Die Unterputzdosen werden mit schnell abbindendem Gips eingegipst.|Les boîtes d'encastrement sont scellées avec du plâtre à prise rapide.
+v|vergipsen|reboucher au plâtre|B2|p|Nach dem Verlegen der Leitungen werden die Schlitze vergipst.|Après la pose des câbles, les saignées sont rebouchées au plâtre.
+v|aufbohren|agrandir (un trou) au foret|B2|p|Für die Kabelverschraubung muss das Loch im Gehäuse aufgebohrt werden.|Pour le presse-étoupe, le trou du boîtier doit être agrandi au foret.
+v|durchbohren|percer de part en part|B2|b|Für die Außenleitung wird die Hauswand schräg durchbohrt.|Pour le câble extérieur, le mur de la maison est percé de part en part en biais.
+v|verdübeln|cheviller|B2|p|Der schwere Zählerschrank wird an sechs Punkten verdübelt.|La lourde armoire de comptage est chevillée en six points.
+v|beschildern|signaliser; poser des panneaux|B2|p|Alle Verteiler im Gebäude müssen deutlich beschildert werden.|Tous les tableaux du bâtiment doivent être clairement signalisés.
+v|verschweißen|souder (contacts collés)|C1|a|Durch den hohen Kurzschlussstrom sind die Kontakte des Schützes verschweißt.|À cause du fort courant de court-circuit, les contacts du contacteur se sont soudés.
+v|abbrennen|brûler (contacts)|B2|p|Bei häufigem Schalten unter Last können die Kontakte abbrennen.|En cas de commutations fréquentes en charge, les contacts peuvent brûler.
+a|abschaltbar|pouvant être coupé|B2|p|Jede Steckdose der Leiste ist einzeln abschaltbar.|Chaque prise du bloc peut être coupée individuellement.
+a|austauschbar|remplaçable; interchangeable|B1|b|Bei dieser Leuchte ist das Leuchtmittel leider nicht austauschbar.|Sur ce luminaire, la source lumineuse n'est malheureusement pas remplaçable.
+a|wiederverwendbar|réutilisable|B1|b|Die alten Klemmen sind nicht wiederverwendbar und kommen in den Schrott.|Les anciennes bornes ne sont pas réutilisables et partent à la ferraille.
+a|gefahrlos|sans risque|B2|b|Mit dem Spannungsprüfer kann man gefahrlos feststellen, ob eine Leitung Spannung führt.|Avec le vérificateur, on peut constater sans risque si un câble est sous tension.
+a|unzugänglich|inaccessible|B2|b|Die Abzweigdose liegt unzugänglich hinter dem Einbauschrank.|La boîte de dérivation est inaccessible derrière le placard encastré.
+a|abschließbar|verrouillable|B2|b|Der Zählerschrank im Treppenhaus muss abschließbar sein.|L'armoire de comptage de la cage d'escalier doit être verrouillable.
+a|plombiert|plombé|C2|a|Der Zähler ist plombiert und darf nur vom Netzbetreiber geöffnet werden.|Le compteur est plombé et ne peut être ouvert que par le gestionnaire de réseau.
+a|zweiadrig|à deux conducteurs|B2|p|Für den einfachen Taster reicht eine zweiadrige Leitung.|Pour le simple bouton-poussoir, un câble à deux conducteurs suffit.
+a|dreiadrig|à trois conducteurs|B2|p|Die Lampe wird mit einer dreiadrigen Leitung angeschlossen.|La lampe est raccordée avec un câble à trois conducteurs.
+a|fünfadrig|à cinq conducteurs|B2|p|Der Herd braucht eine fünfadrige Zuleitung mit Neutralleiter und Schutzleiter.|La cuisinière a besoin d'un câble d'alimentation à cinq conducteurs avec neutre et terre.

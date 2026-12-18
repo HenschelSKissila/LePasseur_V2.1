@@ -105,46 +105,11 @@
   "detail": "general:der Ausschlag"
  },
  {
-  "at": "11-medizin-symptome.txt:44",
-  "dom": "medizin",
-  "de": "die Halsschmerzen",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "11-medizin-symptome.txt:45",
-  "dom": "medizin",
-  "de": "die Bauchschmerzen",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "11-medizin-symptome.txt:51",
   "dom": "medizin",
   "de": "die Unruhe",
   "reason": "doublon-existant",
   "detail": "general:die Unruhe"
- },
- {
-  "at": "11-medizin-symptome.txt:53",
-  "dom": "medizin",
-  "de": "das Taubheitsgefühl",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "11-medizin-symptome.txt:62",
-  "dom": "medizin",
-  "de": "der Gewichtsanstieg",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "11-medizin-symptome.txt:71",
-  "dom": "medizin",
-  "de": "der Kältereiz",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "11-medizin-symptome.txt:86",
@@ -215,34 +180,6 @@
   "de": "erbrechen",
   "reason": "doublon-existant",
   "detail": "pflege:das Erbrechen"
- },
- {
-  "at": "12-medizin-kardio-pneumo.txt:12",
-  "dom": "medizin",
-  "de": "die Herzklappenerkrankung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "12-medizin-kardio-pneumo.txt:23",
-  "dom": "medizin",
-  "de": "der Ruhepuls",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "12-medizin-kardio-pneumo.txt:27",
-  "dom": "medizin",
-  "de": "der Herzultraschall",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "12-medizin-kardio-pneumo.txt:28",
-  "dom": "medizin",
-  "de": "die Herzleistung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "12-medizin-kardio-pneumo.txt:37",
@@ -441,13 +378,6 @@
   "detail": "general:die Untersuchung"
  },
  {
-  "at": "15-medizin-diagnostik-labor-radio.txt:11",
-  "dom": "medizin",
-  "de": "das Abtasten",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "15-medizin-diagnostik-labor-radio.txt:15",
   "dom": "medizin",
   "de": "die Prognose",
@@ -497,6 +427,13 @@
   "detail": "general:diagnostizieren"
  },
  {
+  "at": "15-medizin-diagnostik-labor-radio.txt:32",
+  "dom": "medizin",
+  "de": "abtasten",
+  "reason": "doublon-lot",
+  "detail": "medizin:das Abtasten"
+ },
+ {
   "at": "15-medizin-diagnostik-labor-radio.txt:34",
   "dom": "medizin",
   "de": "feststellen",
@@ -504,23 +441,9 @@
   "detail": "general:feststellen"
  },
  {
-  "at": "15-medizin-diagnostik-labor-radio.txt:38",
-  "dom": "medizin",
-  "de": "der Entzündungswert",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "15-medizin-diagnostik-labor-radio.txt:40",
   "dom": "medizin",
   "de": "der Nierenwert",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "15-medizin-diagnostik-labor-radio.txt:43",
-  "dom": "medizin",
-  "de": "der Hämoglobinwert",
   "reason": "lemme-non-atteste",
   "detail": "absent de Wiktionary DE et de Wikidata"
  },
@@ -549,13 +472,6 @@
   "at": "15-medizin-diagnostik-labor-radio.txt:57",
   "dom": "medizin",
   "de": "der INR-Wert",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "15-medizin-diagnostik-labor-radio.txt:64",
-  "dom": "medizin",
-  "de": "das Antibiogramm",
   "reason": "lemme-non-atteste",
   "detail": "absent de Wiktionary DE et de Wikidata"
  },
@@ -623,13 +539,6 @@
   "detail": "general:der Schnitt"
  },
  {
-  "at": "16-medizin-chirurgie-notfall.txt:12",
-  "dom": "medizin",
-  "de": "die Schlüssellochoperation",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "16-medizin-chirurgie-notfall.txt:16",
   "dom": "medizin",
   "de": "die Prothese",
@@ -642,20 +551,6 @@
   "de": "der Chirurg",
   "reason": "doublon-existant",
   "detail": "general:der Chirurg"
- },
- {
-  "at": "16-medizin-chirurgie-notfall.txt:23",
-  "dom": "medizin",
-  "de": "der Operationstermin",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "16-medizin-chirurgie-notfall.txt:25",
-  "dom": "medizin",
-  "de": "die Wundheilungsstörung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "16-medizin-chirurgie-notfall.txt:26",
@@ -698,13 +593,6 @@
   "de": "entfernen",
   "reason": "doublon-existant",
   "detail": "general:entfernen"
- },
- {
-  "at": "16-medizin-chirurgie-notfall.txt:52",
-  "dom": "medizin",
-  "de": "die Kreislaufüberwachung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "16-medizin-chirurgie-notfall.txt:56",
@@ -896,13 +784,6 @@
   "detail": "general:der Tropfen"
  },
  {
-  "at": "17-medizin-pharma-geraete-akte.txt:29",
-  "dom": "medizin",
-  "de": "das Schmerzpflaster",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "17-medizin-pharma-geraete-akte.txt:32",
   "dom": "medizin",
   "de": "die Einnahme",
@@ -952,13 +833,6 @@
   "detail": "general:wirken"
  },
  {
-  "at": "17-medizin-pharma-geraete-akte.txt:53",
-  "dom": "medizin",
-  "de": "der Herzschrittmacher-Ausweis",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "17-medizin-pharma-geraete-akte.txt:54",
   "dom": "medizin",
   "de": "das Pulsoximeter",
@@ -978,27 +852,6 @@
   "de": "die Zahnspange",
   "reason": "doublon-existant",
   "detail": "general:die Zahnspange"
- },
- {
-  "at": "17-medizin-pharma-geraete-akte.txt:65",
-  "dom": "medizin",
-  "de": "die Ernährungspumpe",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "17-medizin-pharma-geraete-akte.txt:68",
-  "dom": "medizin",
-  "de": "das Einmalprodukt",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "17-medizin-pharma-geraete-akte.txt:69",
-  "dom": "medizin",
-  "de": "der Herzmonitor",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "17-medizin-pharma-geraete-akte.txt:70",
@@ -1050,25 +903,11 @@
   "detail": "general:die Visite"
  },
  {
-  "at": "17-medizin-pharma-geraete-akte.txt:85",
-  "dom": "medizin",
-  "de": "die Chefarztvisite",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "17-medizin-pharma-geraete-akte.txt:86",
   "dom": "medizin",
   "de": "die Aufklärung",
   "reason": "doublon-existant",
   "detail": "general:die Aufklärung"
- },
- {
-  "at": "17-medizin-pharma-geraete-akte.txt:87",
-  "dom": "medizin",
-  "de": "der Aufklärungsbogen",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "17-medizin-pharma-geraete-akte.txt:88",
@@ -1097,13 +936,6 @@
   "de": "die Klinik",
   "reason": "doublon-existant",
   "detail": "general:die Klinik"
- },
- {
-  "at": "17-medizin-pharma-geraete-akte.txt:106",
-  "dom": "medizin",
-  "de": "die Diagnoseverschlüsselung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "17-medizin-pharma-geraete-akte.txt:109",
@@ -1281,30 +1113,9 @@
   "detail": "general:sterben"
  },
  {
-  "at": "19-medizin-ergaenzung.txt:9",
-  "dom": "medizin",
-  "de": "die Lungenembolie-Gefahr",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "19-medizin-ergaenzung.txt:17",
-  "dom": "medizin",
-  "de": "die Wirbelfraktur",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "19-medizin-ergaenzung.txt:20",
   "dom": "medizin",
   "de": "die Nierenschwäche",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "19-medizin-ergaenzung.txt:24",
-  "dom": "medizin",
-  "de": "der Bluthochdruckpatient",
   "reason": "lemme-non-atteste",
   "detail": "absent de Wiktionary DE et de Wikidata"
  },
@@ -1351,27 +1162,6 @@
   "detail": "pflege:der OP (Operationssaal)"
  },
  {
-  "at": "19-medizin-ergaenzung.txt:53",
-  "dom": "medizin",
-  "de": "das Operationsrisiko",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "19-medizin-ergaenzung.txt:59",
-  "dom": "medizin",
-  "de": "das Abnehmmittel",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "19-medizin-ergaenzung.txt:62",
-  "dom": "medizin",
-  "de": "das Abführzäpfchen",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "19-medizin-ergaenzung.txt:65",
   "dom": "medizin",
   "de": "der Säureblocker",
@@ -1389,13 +1179,6 @@
   "at": "19-medizin-ergaenzung.txt:74",
   "dom": "medizin",
   "de": "der Blasenkatheter-Beutel",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "19-medizin-ergaenzung.txt:75",
-  "dom": "medizin",
-  "de": "das Fieberzäpfchen",
   "reason": "lemme-non-atteste",
   "detail": "absent de Wiktionary DE et de Wikidata"
  },
@@ -1428,13 +1211,6 @@
   "detail": "general:die Anmeldung"
  },
  {
-  "at": "19-medizin-ergaenzung.txt:91",
-  "dom": "medizin",
-  "de": "die Aufnahmeuntersuchung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "20-medizin-mesh-auswahl.txt:117",
   "dom": "medizin",
   "de": "die Mundtrockenheit",
@@ -1463,32 +1239,11 @@
   "detail": "general:der Hygieneplan"
  },
  {
-  "at": "30-pflege-hygiene-mobilisation.txt:10",
-  "dom": "pflege",
-  "de": "der Schutzkittel",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "30-pflege-hygiene-mobilisation.txt:14",
-  "dom": "pflege",
-  "de": "die Flächendesinfektion",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "30-pflege-hygiene-mobilisation.txt:19",
   "dom": "pflege",
   "de": "die Kontamination",
   "reason": "doublon-existant",
   "detail": "general:die Kontamination"
- },
- {
-  "at": "30-pflege-hygiene-mobilisation.txt:22",
-  "dom": "pflege",
-  "de": "der Hautschutz",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "30-pflege-hygiene-mobilisation.txt:23",
@@ -1512,34 +1267,6 @@
   "detail": "general:anziehen"
  },
  {
-  "at": "30-pflege-hygiene-mobilisation.txt:36",
-  "dom": "pflege",
-  "de": "die Frühmobilisation",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "30-pflege-hygiene-mobilisation.txt:37",
-  "dom": "pflege",
-  "de": "die Gehübung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "30-pflege-hygiene-mobilisation.txt:38",
-  "dom": "pflege",
-  "de": "der Gehwagen",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "30-pflege-hygiene-mobilisation.txt:39",
-  "dom": "pflege",
-  "de": "das Rutschbrett",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "30-pflege-hygiene-mobilisation.txt:40",
   "dom": "pflege",
   "de": "der Patientenlifter",
@@ -1561,20 +1288,6 @@
   "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
-  "at": "30-pflege-hygiene-mobilisation.txt:46",
-  "dom": "pflege",
-  "de": "das Lagerungskissen",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "30-pflege-hygiene-mobilisation.txt:47",
-  "dom": "pflege",
-  "de": "der Lagerungsplan",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "30-pflege-hygiene-mobilisation.txt:48",
   "dom": "pflege",
   "de": "der Sturz",
@@ -1582,32 +1295,11 @@
   "detail": "general:der Sturz"
  },
  {
-  "at": "30-pflege-hygiene-mobilisation.txt:49",
-  "dom": "pflege",
-  "de": "das Sturzrisiko",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "30-pflege-hygiene-mobilisation.txt:50",
-  "dom": "pflege",
-  "de": "die Hüftschutzhose",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "30-pflege-hygiene-mobilisation.txt:54",
   "dom": "pflege",
   "de": "die Mobilität",
   "reason": "doublon-existant",
   "detail": "general:die Mobilität"
- },
- {
-  "at": "30-pflege-hygiene-mobilisation.txt:59",
-  "dom": "pflege",
-  "de": "sturzgefährdet",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "30-pflege-hygiene-mobilisation.txt:60",
@@ -1645,51 +1337,9 @@
   "detail": "general:die Mahlzeit"
  },
  {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:8",
-  "dom": "pflege",
-  "de": "die Trinkmenge",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:9",
-  "dom": "pflege",
-  "de": "das Trinkprotokoll",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:11",
-  "dom": "pflege",
-  "de": "die Trinknahrung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "31-pflege-ernaehrung-ausscheidung.txt:12",
   "dom": "pflege",
   "de": "das Andickungsmittel",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:14",
-  "dom": "pflege",
-  "de": "die Ernährungssonde",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:18",
-  "dom": "pflege",
-  "de": "die Nahrungskarenz",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:19",
-  "dom": "pflege",
-  "de": "die Essenshilfe",
   "reason": "lemme-non-atteste",
   "detail": "absent de Wiktionary DE et de Wikidata"
  },
@@ -1729,34 +1379,6 @@
   "detail": "general:wiegen"
  },
  {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:38",
-  "dom": "pflege",
-  "de": "die Urinausscheidung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:40",
-  "dom": "pflege",
-  "de": "das Steckbecken",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:41",
-  "dom": "pflege",
-  "de": "die Inkontinenzvorlage",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:42",
-  "dom": "pflege",
-  "de": "das Toilettentraining",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "31-pflege-ernaehrung-ausscheidung.txt:43",
   "dom": "pflege",
   "de": "der Stuhl",
@@ -1767,20 +1389,6 @@
   "at": "31-pflege-ernaehrung-ausscheidung.txt:46",
   "dom": "pflege",
   "de": "der Stomabeutel",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:47",
-  "dom": "pflege",
-  "de": "die Stomaversorgung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "31-pflege-ernaehrung-ausscheidung.txt:49",
-  "dom": "pflege",
-  "de": "der Restharn",
   "reason": "lemme-non-atteste",
   "detail": "absent de Wiktionary DE et de Wikidata"
  },
@@ -1804,20 +1412,6 @@
   "de": "der Blutdruck",
   "reason": "doublon-existant",
   "detail": "general:der Blutdruck"
- },
- {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:11",
-  "dom": "pflege",
-  "de": "die Krankenbeobachtung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:13",
-  "dom": "pflege",
-  "de": "die Schmerzskala",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:14",
@@ -1853,13 +1447,6 @@
   "de": "die Hautfarbe",
   "reason": "doublon-existant",
   "detail": "general:die Hautfarbe"
- },
- {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:19",
-  "dom": "pflege",
-  "de": "der Hautzustand",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:21",
@@ -1911,32 +1498,11 @@
   "detail": "general:einschätzen"
  },
  {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:32",
-  "dom": "pflege",
-  "de": "die Ganzkörperwäsche",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:33",
-  "dom": "pflege",
-  "de": "die Teilwäsche",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:34",
   "dom": "pflege",
   "de": "das Duschen",
   "reason": "doublon-existant",
   "detail": "general:duschen"
- },
- {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:35",
-  "dom": "pflege",
-  "de": "der Duschstuhl",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:37",
@@ -1953,25 +1519,11 @@
   "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:40",
-  "dom": "pflege",
-  "de": "der Bettwäschewechsel",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:45",
   "dom": "pflege",
   "de": "der Tagesablauf",
   "reason": "doublon-existant",
   "detail": "general:der Tagesablauf"
- },
- {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:48",
-  "dom": "pflege",
-  "de": "die Selbstpflege",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:52",
@@ -1995,20 +1547,6 @@
   "detail": "pflege:die Wundversorgung"
  },
  {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:59",
-  "dom": "pflege",
-  "de": "die Wundauflage",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:61",
-  "dom": "pflege",
-  "de": "die Wunddokumentation",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:68",
   "dom": "pflege",
   "de": "die Wundspülung",
@@ -2030,20 +1568,6 @@
   "detail": "general:spülen"
  },
  {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:80",
-  "dom": "pflege",
-  "de": "die Medikamentengabe",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:81",
-  "dom": "pflege",
-  "de": "der Medikamentenwagen",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:83",
   "dom": "pflege",
   "de": "der Tablettenmörser",
@@ -2054,27 +1578,6 @@
   "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:84",
   "dom": "pflege",
   "de": "die Bedarfsmedikation",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:86",
-  "dom": "pflege",
-  "de": "die Thrombosespritze",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:87",
-  "dom": "pflege",
-  "de": "die Infusionsflasche",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "32-pflege-ueberwachung-koerperpflege-wunden.txt:88",
-  "dom": "pflege",
-  "de": "die Tropfgeschwindigkeit",
   "reason": "lemme-non-atteste",
   "detail": "absent de Wiktionary DE et de Wikidata"
  },
@@ -2100,53 +1603,11 @@
   "detail": "general:abhängen (von)"
  },
  {
-  "at": "33-pflege-doku-kommunikation-orga.txt:6",
-  "dom": "pflege",
-  "de": "der Pflegebericht",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:7",
-  "dom": "pflege",
-  "de": "die Pflegeanamnese",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:8",
-  "dom": "pflege",
-  "de": "das Pflegeziel",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:11",
-  "dom": "pflege",
-  "de": "der Bilanzbogen",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:12",
-  "dom": "pflege",
-  "de": "das Sturzprotokoll",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "33-pflege-doku-kommunikation-orga.txt:13",
   "dom": "pflege",
   "de": "das Formular",
   "reason": "doublon-existant",
   "detail": "general:das Formular"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:15",
-  "dom": "pflege",
-  "de": "die Schichtübergabe",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "33-pflege-doku-kommunikation-orga.txt:19",
@@ -2182,13 +1643,6 @@
   "de": "der Angehörige",
   "reason": "doublon-existant",
   "detail": "general:die Angehörige"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:25",
-  "dom": "pflege",
-  "de": "das Angehörigengespräch",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "33-pflege-doku-kommunikation-orga.txt:27",
@@ -2296,13 +1750,6 @@
   "detail": "general:der Personalmangel"
  },
  {
-  "at": "33-pflege-doku-kommunikation-orga.txt:55",
-  "dom": "pflege",
-  "de": "die Praxisanleitung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "33-pflege-doku-kommunikation-orga.txt:56",
   "dom": "pflege",
   "de": "die Stationsleitung",
@@ -2310,32 +1757,11 @@
   "detail": "pflege:die Stationsleitung"
  },
  {
-  "at": "33-pflege-doku-kommunikation-orga.txt:57",
-  "dom": "pflege",
-  "de": "das Stationszimmer",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:58",
-  "dom": "pflege",
-  "de": "die Teambesprechung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "33-pflege-doku-kommunikation-orga.txt:59",
   "dom": "pflege",
   "de": "die Fortbildung",
   "reason": "doublon-existant",
   "detail": "general:die Fortbildung"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:60",
-  "dom": "pflege",
-  "de": "der Pflegestandard",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "33-pflege-doku-kommunikation-orga.txt:61",
@@ -2387,13 +1813,6 @@
   "detail": "general:der Tod"
  },
  {
-  "at": "33-pflege-doku-kommunikation-orga.txt:89",
-  "dom": "pflege",
-  "de": "die Schmerzpumpe",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "33-pflege-doku-kommunikation-orga.txt:96",
   "dom": "pflege",
   "de": "das Alter",
@@ -2406,34 +1825,6 @@
   "de": "der Senior",
   "reason": "doublon-existant",
   "detail": "general:Senior"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:101",
-  "dom": "pflege",
-  "de": "die Biografiearbeit",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:102",
-  "dom": "pflege",
-  "de": "die Tagesstruktur",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:103",
-  "dom": "pflege",
-  "de": "die Gedächtnisübung",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "33-pflege-doku-kommunikation-orga.txt:105",
-  "dom": "pflege",
-  "de": "die Betreuungskraft",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "33-pflege-doku-kommunikation-orga.txt:108",
@@ -2469,13 +1860,6 @@
   "de": "die Bettpfanne",
   "reason": "doublon-existant",
   "detail": "pflege:die Bettpfanne"
- },
- {
-  "at": "34-pflege-ergaenzung.txt:19",
-  "dom": "pflege",
-  "de": "das Inkontinenzmaterial",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
   "at": "34-pflege-ergaenzung.txt:20",
@@ -2548,24 +1932,1466 @@
   "detail": "absent de Wiktionary DE et de Wikidata"
  },
  {
-  "at": "34-pflege-ergaenzung.txt:49",
-  "dom": "pflege",
-  "de": "die Retardtablette",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
-  "at": "34-pflege-ergaenzung.txt:51",
-  "dom": "pflege",
-  "de": "der Betäubungsmittelschrank",
-  "reason": "lemme-non-atteste",
-  "detail": "absent de Wiktionary DE et de Wikidata"
- },
- {
   "at": "34-pflege-ergaenzung.txt:53",
   "dom": "pflege",
   "de": "einreiben",
   "reason": "mot-absent",
   "detail": "Die Salbe wird zweimal täglich auf das Knie eingerieben."
+ },
+ {
+  "at": "40-technik-electrical-a.txt:95",
+  "dom": "technik",
+  "de": "dreiphasig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-b.txt:59",
+  "dom": "technik",
+  "de": "gegen Wiedereinschalten sichern",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-b.txt:69",
+  "dom": "technik",
+  "de": "die Stromzange",
+  "reason": "phrase-modele",
+  "detail": "Mit der Stromzange misst man den Strom, ohne die Leitung aufzutrennen."
+ },
+ {
+  "at": "40-technik-electrical-b.txt:85",
+  "dom": "technik",
+  "de": "der Netzanalysator",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-b.txt:97",
+  "dom": "technik",
+  "de": "allpolig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-b.txt:101",
+  "dom": "technik",
+  "de": "bürstenlos",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-b.txt:121",
+  "dom": "technik",
+  "de": "außer Betrieb nehmen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-b.txt:125",
+  "dom": "technik",
+  "de": "ausstecken",
+  "reason": "rejet-relecture",
+  "detail": "régionalisme (süddt./österr./schweiz.) pour « den Stecker ziehen / ausstöpseln » : pas l'usage standard pour un niveau B1 — relecture lot 2, 2026-12"
+ },
+ {
+  "at": "40-technik-electrical-b.txt:126",
+  "dom": "technik",
+  "de": "spannungsfrei schalten",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-b.txt:128",
+  "dom": "technik",
+  "de": "dreipolig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-c.txt:28",
+  "dom": "technik",
+  "de": "die Hauptverteilung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-c.txt:36",
+  "dom": "technik",
+  "de": "der Stromlaufplan in aufgelöster Darstellung",
+  "reason": "genre-incoherent",
+  "detail": "article der, sources : f"
+ },
+ {
+  "at": "40-technik-electrical-c.txt:75",
+  "dom": "technik",
+  "de": "der Lux",
+  "reason": "genre-incoherent",
+  "detail": "article der, sources : n"
+ },
+ {
+  "at": "40-technik-electrical-c.txt:81",
+  "dom": "technik",
+  "de": "crimpen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-c.txt:93",
+  "dom": "technik",
+  "de": "unter Putz",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-c.txt:94",
+  "dom": "technik",
+  "de": "auf Putz",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "40-technik-electrical-c.txt:95",
+  "dom": "technik",
+  "de": "feindrähtig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-a.txt:8",
+  "dom": "technik",
+  "de": "das Trimmpotentiometer",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-a.txt:25",
+  "dom": "technik",
+  "de": "das SMD-Bauteil",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-a.txt:37",
+  "dom": "technik",
+  "de": "der pn-Übergang",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-a.txt:42",
+  "dom": "technik",
+  "de": "der IGBT",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-a.txt:107",
+  "dom": "technik",
+  "de": "die Mehrlagenleiterplatte",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-a.txt:109",
+  "dom": "technik",
+  "de": "das Erdungsarmband",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-a.txt:121",
+  "dom": "technik",
+  "de": "verpolen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-a.txt:122",
+  "dom": "technik",
+  "de": "bestromen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-a.txt:131",
+  "dom": "technik",
+  "de": "verpolungssicher",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-a.txt:132",
+  "dom": "technik",
+  "de": "bedrahtet",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-b.txt:17",
+  "dom": "technik",
+  "de": "der Signalpegel",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-b.txt:20",
+  "dom": "technik",
+  "de": "das UND-Gatter",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-b.txt:21",
+  "dom": "technik",
+  "de": "das ODER-Gatter",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-b.txt:22",
+  "dom": "technik",
+  "de": "das NICHT-Gatter",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-b.txt:57",
+  "dom": "technik",
+  "de": "der Phasenregelkreis",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-b.txt:72",
+  "dom": "technik",
+  "de": "der Klappferrit",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-b.txt:92",
+  "dom": "technik",
+  "de": "multiplexen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-b.txt:94",
+  "dom": "technik",
+  "de": "filtern",
+  "reason": "rejet-relecture",
+  "detail": "phrase fautive pour l'entrée : elle emploie « herausfiltern » (verbe distinct), pas « filtern » ; la traduction de la phrase ne contient pas non plus « filtrer » — relecture lot 2, 2026-12"
+ },
+ {
+  "at": "41-technik-electronics-b.txt:98",
+  "dom": "technik",
+  "de": "flankengesteuert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-b.txt:100",
+  "dom": "technik",
+  "de": "astabil",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-c.txt:21",
+  "dom": "technik",
+  "de": "die Gatespannung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-c.txt:24",
+  "dom": "technik",
+  "de": "die Referenzspannung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-c.txt:32",
+  "dom": "technik",
+  "de": "die Gleichtaktunterdrückung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-c.txt:56",
+  "dom": "technik",
+  "de": "unbestückt",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-c.txt:59",
+  "dom": "technik",
+  "de": "oberflächenmontierbar",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-c.txt:60",
+  "dom": "technik",
+  "de": "quarzgesteuert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-c.txt:62",
+  "dom": "technik",
+  "de": "potentialfrei",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "41-technik-electronics-c.txt:63",
+  "dom": "technik",
+  "de": "schmalbandig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-a.txt:71",
+  "dom": "technik",
+  "de": "die Abtriebswelle",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-a.txt:123",
+  "dom": "technik",
+  "de": "selbsthemmend",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-a.txt:124",
+  "dom": "technik",
+  "de": "formschlüssig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-a.txt:125",
+  "dom": "technik",
+  "de": "kraftschlüssig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-a.txt:126",
+  "dom": "technik",
+  "de": "stoffschlüssig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-a.txt:144",
+  "dom": "technik",
+  "de": "kugelgelagert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-a.txt:145",
+  "dom": "technik",
+  "de": "selbstschmierend",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-b.txt:65",
+  "dom": "technik",
+  "de": "die Maßtoleranz",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-b.txt:71",
+  "dom": "technik",
+  "de": "die Koaxialität",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-b.txt:81",
+  "dom": "technik",
+  "de": "die Maßlinie",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-b.txt:89",
+  "dom": "technik",
+  "de": "die Linienart",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-b.txt:93",
+  "dom": "technik",
+  "de": "das CAD-Modell",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-b.txt:126",
+  "dom": "technik",
+  "de": "unlegiert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-b.txt:136",
+  "dom": "technik",
+  "de": "ölbeständig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-c.txt:11",
+  "dom": "technik",
+  "de": "das Drosselventil",
+  "reason": "phrase-modele",
+  "detail": "Mit dem Drosselventil wird die Ausfahrgeschwindigkeit des Zylinders eingestellt."
+ },
+ {
+  "at": "42-technik-mechanical-c.txt:28",
+  "dom": "technik",
+  "de": "der Luftverbrauch",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-c.txt:101",
+  "dom": "technik",
+  "de": "meißeln",
+  "reason": "rejet-relecture",
+  "detail": "phrase fautive pour l'entrée : elle emploie « wegmeißeln » (weggemeißelt), pas « meißeln » ; « le mortier doit être buriné » peu naturel (enlevé au burin) — relecture lot 2, 2026-12"
+ },
+ {
+  "at": "42-technik-mechanical-c.txt:110",
+  "dom": "technik",
+  "de": "aufbocken",
+  "reason": "rejet-relecture",
+  "detail": "traduction inexacte : aufbocken = surélever sur chandelles/tréteaux ; « caler » = immobiliser avec une cale, et la phrase FR (« la remorque doit être calée ») reprend ce contresens — relecture lot 2, 2026-12"
+ },
+ {
+  "at": "42-technik-mechanical-c.txt:113",
+  "dom": "technik",
+  "de": "ölfrei",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "42-technik-mechanical-c.txt:121",
+  "dom": "technik",
+  "de": "festgerostet",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "43-technik-computer_science-a.txt:98",
+  "dom": "technik",
+  "de": "der Dateipfad",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "43-technik-computer_science-a.txt:123",
+  "dom": "technik",
+  "de": "refaktorisieren",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "43-technik-computer_science-b.txt:14",
+  "dom": "technik",
+  "de": "der DNS-Server",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "43-technik-computer_science-b.txt:76",
+  "dom": "technik",
+  "de": "das ER-Modell",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "43-technik-computer_science-c.txt:10",
+  "dom": "technik",
+  "de": "die CSV-Datei",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "44-technik-physics-b.txt:56",
+  "dom": "technik",
+  "de": "das Candela",
+  "reason": "genre-incoherent",
+  "detail": "article das, sources : f"
+ },
+ {
+  "at": "44-technik-physics-b.txt:59",
+  "dom": "technik",
+  "de": "die Einheitenumrechnung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "44-technik-physics-b.txt:80",
+  "dom": "technik",
+  "de": "die Fehlerbetrachtung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "44-technik-physics-b.txt:83",
+  "dom": "technik",
+  "de": "die Bügelmessschraube",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "44-technik-physics-b.txt:110",
+  "dom": "technik",
+  "de": "die Momentangeschwindigkeit",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-a.txt:25",
+  "dom": "technik",
+  "de": "das Prozessabbild",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-a.txt:31",
+  "dom": "technik",
+  "de": "die Flankenauswertung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-a.txt:38",
+  "dom": "technik",
+  "de": "der Automatikbetrieb",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-a.txt:79",
+  "dom": "technik",
+  "de": "der Integralanteil",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-a.txt:80",
+  "dom": "technik",
+  "de": "der Differentialanteil",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-a.txt:81",
+  "dom": "technik",
+  "de": "die Nachstellzeit",
+  "reason": "rejet-relecture",
+  "detail": "terme FR « temps d'intégrale » non usuel (temps d'intégration / temps d'action intégrale), repris tel quel dans la phrase FR — relecture lot 2, 2026-12"
+ },
+ {
+  "at": "45-technik-automation-a.txt:114",
+  "dom": "technik",
+  "de": "der Klemmenblock",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-a.txt:140",
+  "dom": "technik",
+  "de": "verbindungsprogrammiert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-a.txt:143",
+  "dom": "technik",
+  "de": "einfachwirkend",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-b.txt:6",
+  "dom": "technik",
+  "de": "der Servoregler",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-b.txt:11",
+  "dom": "technik",
+  "de": "die Referenzfahrt",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-b.txt:37",
+  "dom": "technik",
+  "de": "der Busabschluss",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-b.txt:48",
+  "dom": "technik",
+  "de": "das Bedienpanel",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-b.txt:73",
+  "dom": "technik",
+  "de": "die Schaltmatte",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-b.txt:79",
+  "dom": "technik",
+  "de": "der Wiederanlauf",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-b.txt:90",
+  "dom": "technik",
+  "de": "die Signalleuchte",
+  "reason": "rejet-relecture",
+  "detail": "traduction de la phrase fausse : « colonne lumineuse » = Signalsäule ; Signalleuchte = voyant / lampe de signalisation — relecture lot 2, 2026-12"
+ },
+ {
+  "at": "45-technik-automation-b.txt:101",
+  "dom": "technik",
+  "de": "die Werkstückerkennung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-b.txt:113",
+  "dom": "technik",
+  "de": "in Betrieb nehmen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-b.txt:122",
+  "dom": "technik",
+  "de": "zweikanalig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-b.txt:135",
+  "dom": "technik",
+  "de": "in Echtzeit",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-c.txt:20",
+  "dom": "technik",
+  "de": "die Messumformerspeisung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-c.txt:21",
+  "dom": "technik",
+  "de": "die Zweileitertechnik",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-c.txt:46",
+  "dom": "technik",
+  "de": "der Anlagenfahrer",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "45-technik-automation-c.txt:48",
+  "dom": "technik",
+  "de": "entprellen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "46-technik-production-a.txt:26",
+  "dom": "technik",
+  "de": "der Schweißhelm",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "46-technik-production-a.txt:33",
+  "dom": "technik",
+  "de": "der Sandguss",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "46-technik-production-a.txt:49",
+  "dom": "technik",
+  "de": "das Lasersintern",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "46-technik-production-a.txt:132",
+  "dom": "technik",
+  "de": "die Wareneingangsprüfung",
+  "reason": "rejet-relecture",
+  "detail": "traduction de la phrase inexacte : « verbogene Bleche » = tôles tordues, pas « pliées » — relecture lot 2, 2026-12"
+ },
+ {
+  "at": "46-technik-production-b.txt:102",
+  "dom": "technik",
+  "de": "das Hochregallager",
+  "reason": "rejet-relecture",
+  "detail": "phrase allemande fautive : « fahrerlose Bediengeräte » n'est pas usuel, le terme attendu est Regalbediengeräte — relecture lot 2, 2026-12"
+ },
+ {
+  "at": "50-technik-electrical-a.txt:41",
+  "dom": "technik",
+  "de": "der Mauerschlitz",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-a.txt:46",
+  "dom": "technik",
+  "de": "die Kabelschelle",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-a.txt:48",
+  "dom": "technik",
+  "de": "der Hauptstromkreis",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-a.txt:60",
+  "dom": "technik",
+  "de": "der Hilfskontakt",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-a.txt:67",
+  "dom": "technik",
+  "de": "der Phasenausfall",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-a.txt:76",
+  "dom": "technik",
+  "de": "abmanteln",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-a.txt:100",
+  "dom": "technik",
+  "de": "mehrpolig",
+  "reason": "phrase-modele",
+  "detail": "Der Hauptschalter trennt die Anlage mehrpolig vom Netz."
+ },
+ {
+  "at": "50-technik-electrical-a.txt:109",
+  "dom": "technik",
+  "de": "freiliegend",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-a.txt:129",
+  "dom": "technik",
+  "de": "zweiadrig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-a.txt:130",
+  "dom": "technik",
+  "de": "dreiadrig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-a.txt:131",
+  "dom": "technik",
+  "de": "fünfadrig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-b.txt:57",
+  "dom": "technik",
+  "de": "die Zyklenfestigkeit",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-b.txt:70",
+  "dom": "technik",
+  "de": "der Reihenschlussmotor",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-c.txt:98",
+  "dom": "technik",
+  "de": "korrodiert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "50-technik-electrical-c.txt:106",
+  "dom": "technik",
+  "de": "flink",
+  "reason": "rejet-relecture",
+  "detail": "traduction de phrase : « fusible fin » est un calque de Feinsicherung, le français dit « fusible miniature » — relecture lot 3, 2026-12"
+ },
+ {
+  "at": "50-technik-electrical-c.txt:121",
+  "dom": "technik",
+  "de": "feuchtigkeitsempfindlich",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "51-technik-electronics-a.txt:35",
+  "dom": "technik",
+  "de": "die Antennenbuchse",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "51-technik-electronics-a.txt:108",
+  "dom": "technik",
+  "de": "der Flüssigkristall",
+  "reason": "genre-incoherent",
+  "detail": "article der, sources : n"
+ },
+ {
+  "at": "51-technik-electronics-b.txt:13",
+  "dom": "technik",
+  "de": "die Feinsicherung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "51-technik-electronics-b.txt:14",
+  "dom": "technik",
+  "de": "der Sicherungshalter",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "51-technik-electronics-b.txt:25",
+  "dom": "technik",
+  "de": "das Platinenlayout",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "51-technik-electronics-b.txt:38",
+  "dom": "technik",
+  "de": "die Strommesszange",
+  "reason": "phrase-modele",
+  "detail": "Mit der Strommesszange misst man den Strom, ohne die Leitung aufzutrennen."
+ },
+ {
+  "at": "51-technik-electronics-c.txt:13",
+  "dom": "technik",
+  "de": "knicken",
+  "reason": "rejet-relecture",
+  "detail": "traduction de la phrase fausse : « scharf knicken » = plier à angle vif, pas « plier brusquement » — relecture lot 3, 2026-12"
+ },
+ {
+  "at": "52-technik-mechanical-a.txt:83",
+  "dom": "technik",
+  "de": "verbrauchsarm",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "52-technik-mechanical-a.txt:97",
+  "dom": "technik",
+  "de": "einfedern",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "52-technik-mechanical-b.txt:127",
+  "dom": "technik",
+  "de": "selbstansaugend",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "52-technik-mechanical-c.txt:26",
+  "dom": "technik",
+  "de": "die Anforderungsliste",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "52-technik-mechanical-c.txt:28",
+  "dom": "technik",
+  "de": "das Funktionsmuster",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "52-technik-mechanical-c.txt:83",
+  "dom": "technik",
+  "de": "umkonstruieren",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "52-technik-mechanical-c.txt:95",
+  "dom": "technik",
+  "de": "entformen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "52-technik-mechanical-c.txt:103",
+  "dom": "technik",
+  "de": "statisch bestimmt",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "52-technik-mechanical-c.txt:104",
+  "dom": "technik",
+  "de": "statisch unbestimmt",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-a.txt:45",
+  "dom": "technik",
+  "de": "vorinstalliert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-a.txt:78",
+  "dom": "technik",
+  "de": "die Eskalationsstufe",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-a.txt:79",
+  "dom": "technik",
+  "de": "die Gruppenrichtlinie",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-a.txt:108",
+  "dom": "technik",
+  "de": "vordefiniert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-a.txt:121",
+  "dom": "technik",
+  "de": "die Kennwortrichtlinie",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-a.txt:125",
+  "dom": "technik",
+  "de": "neu starten",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-b.txt:24",
+  "dom": "technik",
+  "de": "das SSL-Zertifikat",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-b.txt:29",
+  "dom": "technik",
+  "de": "die Push-Benachrichtigung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-b.txt:44",
+  "dom": "technik",
+  "de": "die Responsivität",
+  "reason": "rejet-relecture",
+  "detail": "terme peu usuel en allemand dans ce sens (on dit « Responsive Design ») ; traduction « adaptabilité (responsive) » approximative — relecture lot 3, 2026-12"
+ },
+ {
+  "at": "53-technik-computer_science-b.txt:64",
+  "dom": "technik",
+  "de": "die Merkmalsextraktion",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-b.txt:69",
+  "dom": "technik",
+  "de": "die Datenvisualisierung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-c.txt:56",
+  "dom": "technik",
+  "de": "der Datenschutzbeauftragte",
+  "reason": "genre-incoherent",
+  "detail": "article der, sources : f"
+ },
+ {
+  "at": "53-technik-computer_science-c.txt:76",
+  "dom": "technik",
+  "de": "die Fernüberwachung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-c.txt:100",
+  "dom": "technik",
+  "de": "die Datenminimierung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "53-technik-computer_science-c.txt:120",
+  "dom": "technik",
+  "de": "polynomiell",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "54-technik-physics-a.txt:33",
+  "dom": "technik",
+  "de": "das Gefahrenpiktogramm",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "54-technik-physics-a.txt:143",
+  "dom": "technik",
+  "de": "umweltgefährdend",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "54-technik-physics-c.txt:25",
+  "dom": "technik",
+  "de": "der Strahlenschutzbeauftragte",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-a.txt:26",
+  "dom": "technik",
+  "de": "der Präsenzmelder",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-a.txt:36",
+  "dom": "technik",
+  "de": "das Drosselrückschlagventil",
+  "reason": "phrase-modele",
+  "detail": "Mit dem Drosselrückschlagventil wird die Ausfahrgeschwindigkeit des Zylinders eingestellt."
+ },
+ {
+  "at": "55-technik-automation-a.txt:40",
+  "dom": "technik",
+  "de": "der Vakuumerzeuger",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-a.txt:44",
+  "dom": "technik",
+  "de": "die Federrückstellung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-a.txt:55",
+  "dom": "technik",
+  "de": "vereinzeln",
+  "reason": "rejet-relecture",
+  "detail": "phrase allemande fautive : « einzeln vereinzelt » est un pléonasme non naturel — relecture lot 3, 2026-12"
+ },
+ {
+  "at": "55-technik-automation-a.txt:64",
+  "dom": "technik",
+  "de": "federbelastet",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-a.txt:93",
+  "dom": "technik",
+  "de": "zudosieren",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-a.txt:100",
+  "dom": "technik",
+  "de": "depalettieren",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:10",
+  "dom": "technik",
+  "de": "die Amplitudenreserve",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:11",
+  "dom": "technik",
+  "de": "die bleibende Regelabweichung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:13",
+  "dom": "technik",
+  "de": "der P-Regler",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:14",
+  "dom": "technik",
+  "de": "die Anregelzeit",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:21",
+  "dom": "technik",
+  "de": "das Totzeitglied",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:22",
+  "dom": "technik",
+  "de": "das Verzögerungsglied",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:25",
+  "dom": "technik",
+  "de": "die CNC-Steuerung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:33",
+  "dom": "technik",
+  "de": "das NC-Programm",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:42",
+  "dom": "technik",
+  "de": "die elektronische Kurvenscheibe",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:51",
+  "dom": "technik",
+  "de": "die Linientopologie",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:57",
+  "dom": "technik",
+  "de": "die Netzwerksegmentierung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:58",
+  "dom": "technik",
+  "de": "die Fernwirktechnik",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:72",
+  "dom": "technik",
+  "de": "die Schrifterkennung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:73",
+  "dom": "technik",
+  "de": "das Graustufenbild",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:108",
+  "dom": "technik",
+  "de": "ungedämpft",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:109",
+  "dom": "technik",
+  "de": "sprungförmig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:115",
+  "dom": "technik",
+  "de": "ruckfrei",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:119",
+  "dom": "technik",
+  "de": "unverzögert",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-b.txt:122",
+  "dom": "technik",
+  "de": "kollisionsfrei",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:6",
+  "dom": "technik",
+  "de": "der Sicherheitsintegritätslevel",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:10",
+  "dom": "technik",
+  "de": "die Risikominderung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:22",
+  "dom": "technik",
+  "de": "der Anlagenbetrieb",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:32",
+  "dom": "technik",
+  "de": "das Meldearchiv",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:33",
+  "dom": "technik",
+  "de": "die Alarmunterdrückung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:38",
+  "dom": "technik",
+  "de": "der Anlagenstillstand",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:44",
+  "dom": "technik",
+  "de": "die Anlagenverfügbarkeit",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:45",
+  "dom": "technik",
+  "de": "die Störungsbeseitigung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:51",
+  "dom": "technik",
+  "de": "der Leuchtmelder",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:87",
+  "dom": "technik",
+  "de": "fernüberwachen",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:88",
+  "dom": "technik",
+  "de": "fernwarten",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:97",
+  "dom": "technik",
+  "de": "sicherheitsgerichtet",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:104",
+  "dom": "technik",
+  "de": "quittierpflichtig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:108",
+  "dom": "technik",
+  "de": "mehrkanalig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:109",
+  "dom": "technik",
+  "de": "einkanalig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "55-technik-automation-c.txt:110",
+  "dom": "technik",
+  "de": "zwangsgeführt",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "56-technik-production-a.txt:5",
+  "dom": "technik",
+  "de": "einstempeln",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "56-technik-production-a.txt:6",
+  "dom": "technik",
+  "de": "ausstempeln",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "56-technik-production-a.txt:31",
+  "dom": "technik",
+  "de": "das Umreifungsband",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "56-technik-production-b.txt:11",
+  "dom": "technik",
+  "de": "die Kundenreklamation",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "56-technik-production-b.txt:13",
+  "dom": "technik",
+  "de": "die Vorbeugemaßnahme",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "56-technik-production-b.txt:27",
+  "dom": "technik",
+  "de": "prüfpflichtig",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "56-technik-production-b.txt:72",
+  "dom": "technik",
+  "de": "der Änderungsstand",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "56-technik-production-b.txt:88",
+  "dom": "technik",
+  "de": "explosionsgefährdet",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "56-technik-production-b.txt:98",
+  "dom": "technik",
+  "de": "die Evakuierungsübung",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "56-technik-production-b.txt:117",
+  "dom": "technik",
+  "de": "der Industriesauger",
+  "reason": "lemme-non-atteste",
+  "detail": "absent de Wiktionary DE et de Wikidata"
+ },
+ {
+  "at": "56-technik-production-c.txt:41",
+  "dom": "technik",
+  "de": "zurückfedern",
+  "reason": "rejet-relecture",
+  "detail": "traduction de la phrase incorrecte : « revenir plus élastiquement » n'est pas du français correct (attendu : présenter un retour élastique plus important) — relecture lot 3, 2026-12"
  }
 ]

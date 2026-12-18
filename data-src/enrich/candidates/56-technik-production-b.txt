@@ -1,0 +1,120 @@
+# Lot 3 — Technik · Produktion und Instandhaltung (Qualitätsmanagement, Arbeitsorganisation, Dokumentation, Arbeits- und Umweltschutz)
+@src lot3-technik-2026-12
+@dom technik
+@sub production
+n|das Qualitätsmanagement|management de la qualité|B2|p|Im Qualitätsmanagement arbeiten bei uns vier Ingenieure und zwei Prüfer.|Chez nous, quatre ingénieurs et deux contrôleurs travaillent au management de la qualité.
+n|das Qualitätsmanagementsystem|système de management de la qualité|C1|p|Unser Qualitätsmanagementsystem ist nach ISO 9001 zertifiziert.|Notre système de management de la qualité est certifié selon l'ISO 9001.
+n|die Zertifizierung|certification|B2|p|Für die Zertifizierung müssen alle Prozesse schriftlich beschrieben sein.|Pour la certification, tous les processus doivent être décrits par écrit.
+a|zertifiziert|certifié|B2|p|Wir kaufen Schweißzusätze nur bei zertifizierten Lieferanten ein.|Nous n'achetons les métaux d'apport que chez des fournisseurs certifiés.
+n|das Audit|audit|B2|p|Beim letzten Audit wurden zwei kleinere Abweichungen festgestellt.|Lors du dernier audit, deux écarts mineurs ont été constatés.
+n|der Auditor|auditeur|B2|p|Der Auditor wollte die Kalibrierscheine der Messschieber sehen.|L'auditeur voulait voir les certificats d'étalonnage des pieds à coulisse.
+n|die Kundenreklamation|réclamation client|B2|p|Jede Kundenreklamation muss innerhalb von 24 Stunden beantwortet werden.|Chaque réclamation client doit recevoir une réponse sous 24 heures.
+n|die Korrekturmaßnahme|action corrective|B2|p|Als Korrekturmaßnahme wurde eine zusätzliche Kamerakontrolle eingeführt.|Comme action corrective, un contrôle supplémentaire par caméra a été introduit.
+n|die Vorbeugemaßnahme|action préventive|C1|p|Die Vorbeugemaßnahme soll verhindern, dass der Fehler an anderen Linien auftritt.|L'action préventive doit empêcher que le défaut apparaisse sur d'autres lignes.
+n|das Ishikawa-Diagramm|diagramme d'Ishikawa; diagramme causes-effet|C1|a|Im Ishikawa-Diagramm sammeln wir mögliche Ursachen nach Mensch, Maschine und Material.|Dans le diagramme d'Ishikawa, nous classons les causes possibles par main-d'œuvre, machine et matière.
+n|der Qualitätsprüfer|contrôleur qualité|B1|b|Der Qualitätsprüfer nimmt jede Stunde fünf Teile aus der Linie.|Le contrôleur qualité prélève cinq pièces sur la ligne toutes les heures.
+n|die Prüfanweisung|instruction de contrôle|B2|p|Laut Prüfanweisung wird der Bohrungsdurchmesser mit dem Lehrdorn kontrolliert.|Selon l'instruction de contrôle, le diamètre de l'alésage est vérifié avec le tampon.
+n|die Chargennummer|numéro de lot|B2|p|Über die Chargennummer lässt sich jeder Stahlstab bis zum Werk zurückverfolgen.|Grâce au numéro de lot, chaque barre d'acier peut être tracée jusqu'à l'aciérie.
+n|die Qualitätspolitik|politique qualité|C1|p|Die Qualitätspolitik der Firma hängt in jeder Abteilung aus.|La politique qualité de l'entreprise est affichée dans chaque service.
+n|das Qualitätshandbuch|manuel qualité|B2|p|Im Qualitätshandbuch sind alle Zuständigkeiten und Abläufe beschrieben.|Le manuel qualité décrit toutes les responsabilités et tous les processus.
+n|die Verfahrensanweisung|procédure|C1|p|Die Verfahrensanweisung regelt, wie mit gesperrter Ware umzugehen ist.|La procédure règle la manière de traiter les marchandises bloquées.
+n|die Kundenzufriedenheit|satisfaction client|B2|b|Die Kundenzufriedenheit wird einmal im Jahr per Fragebogen gemessen.|La satisfaction client est mesurée une fois par an par questionnaire.
+n|die Kennzahl|indicateur; ratio|B2|p|Die wichtigsten Kennzahlen der Linie werden jeden Morgen am Board besprochen.|Les principaux indicateurs de la ligne sont discutés chaque matin au tableau.
+n|das Erstmuster|échantillon initial; premier article|B2|p|Das Erstmuster wird vollständig vermessen und dem Kunden geschickt.|L'échantillon initial est entièrement mesuré et envoyé au client.
+n|der Prüfbericht|rapport d'essai; rapport de contrôle|B2|p|Der Prüfbericht zeigt, dass alle Maße innerhalb der Toleranz liegen.|Le rapport de contrôle montre que toutes les cotes sont dans la tolérance.
+a|mangelhaft|défectueux; insuffisant|B1|b|Wegen mangelhafter Schweißnähte wurde die ganze Lieferung zurückgeschickt.|À cause de soudures défectueuses, toute la livraison a été renvoyée.
+a|normgerecht|conforme aux normes|B2|p|Alle Geländer der Bühne müssen normgerecht ausgeführt werden.|Tous les garde-corps de la passerelle doivent être réalisés conformément aux normes.
+a|prüfpflichtig|soumis à contrôle obligatoire|C1|p|Leitern und Tritte sind prüfpflichtig und tragen eine Prüfplakette.|Les échelles et marchepieds sont soumis à un contrôle obligatoire et portent une pastille de contrôle.
+a|qualitätsrelevant|important pour la qualité|C1|p|Qualitätsrelevante Merkmale sind in der Zeichnung besonders gekennzeichnet.|Les caractéristiques importantes pour la qualité sont spécialement marquées sur le plan.
+v|beanstanden|contester; réclamer|C1|b|Der Kunde hat die Oberflächengüte der Gehäuse beanstandet.|Le client a contesté l'état de surface des boîtiers.
+n|die Beanstandung|réclamation; objection|C1|p|Nach der Beanstandung wurden alle Teile im Lager nachgeprüft.|Après la réclamation, toutes les pièces en stock ont été revérifiées.
+v|nachprüfen|revérifier; contrôler à nouveau|B1|b|Kannst du die Maße an diesem Teil bitte noch einmal nachprüfen?|Peux-tu revérifier les cotes de cette pièce, s'il te plaît ?
+v|verschrotten|mettre au rebut; mettre à la ferraille|B2|b|Die Teile mit Rissen müssen leider verschrottet werden.|Les pièces fissurées doivent malheureusement être mises au rebut.
+n|die Maschinenfähigkeit|capabilité machine|C2|a|Für die neue Presse muss die Maschinenfähigkeit vor der Abnahme nachgewiesen werden.|Pour la nouvelle presse, la capabilité machine doit être démontrée avant la réception.
+n|die Messsystemanalyse|analyse du système de mesure|C2|a|Die Messsystemanalyse zeigte, dass das Messgerät zu stark streut.|L'analyse du système de mesure a montré que l'appareil présente une dispersion trop forte.
+n|die Kundenanforderung|exigence client|B2|p|Diese Kundenanforderung geht weit über die üblichen Normen hinaus.|Cette exigence client va bien au-delà des normes habituelles.
+a|rückverfolgbar|traçable|C1|p|Bei Sicherheitsteilen muss jedes einzelne Stück rückverfolgbar sein.|Pour les pièces de sécurité, chaque exemplaire doit être traçable.
+a|prozesssicher|fiable; maîtrisé (processus)|C2|a|Erst wenn das Verfahren prozesssicher läuft, geht es in die Serie.|Ce n'est que lorsque le procédé est maîtrisé qu'il passe en série.
+a|schadhaft|endommagé; défectueux|C1|b|Schadhafte Kabel dürfen nicht mit Isolierband geflickt werden.|Les câbles endommagés ne doivent pas être réparés avec du ruban isolant.
+a|unbrauchbar|inutilisable|B1|b|Durch den Wasserschaden sind viele Kartons im Lager unbrauchbar geworden.|À cause du dégât des eaux, beaucoup de cartons du stock sont devenus inutilisables.
+a|funktionstüchtig|en état de marche|B2|b|Vor jeder Schicht wird geprüft, ob der Not-Aus funktionstüchtig ist.|Avant chaque poste, on vérifie que l'arrêt d'urgence est en état de marche.
+n|die Zeitaufnahme|chronométrage|C1|p|Bei der Zeitaufnahme werden alle Handgriffe der Montage einzeln gemessen.|Lors du chronométrage, chaque geste du montage est mesuré séparément.
+n|die Zeitstudie|étude des temps|C1|p|Die Zeitstudie ergab, dass zu viel Zeit mit Suchen verloren geht.|L'étude des temps a montré que trop de temps est perdu à chercher.
+n|die Ergonomie|ergonomie|B2|b|Die Ergonomie am Montagetisch wurde durch eine höhenverstellbare Platte verbessert.|L'ergonomie du poste de montage a été améliorée grâce à un plateau réglable en hauteur.
+a|ergonomisch|ergonomique|B2|b|Die neuen Werkzeuggriffe sind ergonomisch geformt und schonen das Handgelenk.|Les nouvelles poignées d'outils ont une forme ergonomique et ménagent le poignet.
+n|der Engpass|goulot d'étranglement|B2|p|Die Lackieranlage ist der Engpass der gesamten Fertigung.|L'installation de peinture est le goulot d'étranglement de toute la production.
+n|die Standardisierung|standardisation|B2|p|Durch die Standardisierung der Schrauben sank die Zahl der Lagerartikel deutlich.|Grâce à la standardisation des vis, le nombre d'articles en stock a nettement baissé.
+n|die Arbeitsplatzgestaltung|aménagement du poste de travail|C1|p|Bei der Arbeitsplatzgestaltung werden auch kleinere Mitarbeiter berücksichtigt.|Lors de l'aménagement du poste de travail, on tient compte aussi des employés de petite taille.
+n|die Arbeitsteilung|division du travail|B2|b|Durch die Arbeitsteilung am Band braucht jeder nur wenige Handgriffe zu lernen.|Grâce à la division du travail sur la chaîne, chacun n'a que quelques gestes à apprendre.
+n|die Stückkosten|coût unitaire|B2|p|Mit dem neuen Werkzeug sinken die Stückkosten um fast zwanzig Prozent.|Avec le nouvel outil, le coût unitaire baisse de presque vingt pour cent.
+n|die Fertigungstiefe|degré d'intégration verticale; profondeur de fabrication|C2|a|Um Kosten zu sparen, will die Geschäftsleitung die Fertigungstiefe verringern.|Pour économiser des coûts, la direction veut réduire le degré d'intégration verticale.
+n|die Fertigungssteuerung|pilotage de la production; ordonnancement|C1|p|Die Fertigungssteuerung verschiebt den Eilauftrag an den Anfang der Woche.|Le pilotage de la production avance la commande urgente au début de la semaine.
+n|die Feinplanung|ordonnancement détaillé|C1|p|In der Feinplanung wird jedem Auftrag eine Maschine und eine Uhrzeit zugewiesen.|Dans l'ordonnancement détaillé, chaque commande se voit attribuer une machine et un horaire.
+n|der Puffer|tampon; stock tampon|B2|p|Zwischen Presse und Schweißroboter liegt ein Puffer von fünfzig Teilen.|Entre la presse et le robot de soudage, il y a un stock tampon de cinquante pièces.
+n|das Zwischenlager|stock intermédiaire|B2|p|Die halbfertigen Gehäuse kommen ins Zwischenlager, bis die Lackiererei frei ist.|Les boîtiers semi-finis vont au stock intermédiaire jusqu'à ce que l'atelier de peinture soit libre.
+v|rationalisieren|rationaliser|C1|p|Die Verpackung wurde rationalisiert und braucht jetzt nur noch einen Mitarbeiter.|L'emballage a été rationalisé et ne nécessite plus qu'un seul employé.
+a|ausgelastet|à pleine capacité; très occupé|B2|b|Die Schweißerei ist bis Ende März voll ausgelastet.|L'atelier de soudage est à pleine capacité jusqu'à fin mars.
+v|verlagern|délocaliser; transférer|C1|b|Die Montage der kleinen Pumpen soll in das Werk in Polen verlagert werden.|Le montage des petites pompes doit être transféré à l'usine de Pologne.
+v|terminieren|planifier; fixer une date|C1|p|Die Wartung der Presse ist für das zweite Novemberwochenende terminiert.|La maintenance de la presse est planifiée pour le deuxième week-end de novembre.
+v|hochrechnen|extrapoler|C1|b|Aus der Stückzahl bis Mittag lässt sich die Tagesleistung hochrechnen.|À partir du nombre de pièces à midi, on peut extrapoler la production journalière.
+v|rückmelden|déclarer (l'avancement); confirmer|C1|p|Der Werker muss jeden abgeschlossenen Arbeitsgang im System rückmelden.|L'opérateur doit déclarer chaque opération terminée dans le système.
+a|eintönig|monotone|B2|b|Die Arbeit am Band ist eintönig, deshalb wechseln die Leute alle zwei Stunden.|Le travail à la chaîne est monotone, c'est pourquoi les gens changent de poste toutes les deux heures.
+n|das Wartungsprotokoll|rapport de maintenance; registre de maintenance|B2|p|Im Wartungsprotokoll trägt der Techniker jeden Filterwechsel mit Datum ein.|Dans le rapport de maintenance, le technicien note chaque changement de filtre avec la date.
+n|das Maschinenbuch|carnet de machine|C1|p|Alle Reparaturen der letzten zehn Jahre stehen im Maschinenbuch.|Toutes les réparations des dix dernières années figurent dans le carnet de machine.
+n|die technische Dokumentation|documentation technique|B2|p|Die technische Dokumentation muss in der Landessprache des Kunden geliefert werden.|La documentation technique doit être livrée dans la langue du pays du client.
+n|die Konformitätserklärung|déclaration de conformité|C1|p|Mit der Konformitätserklärung bestätigt der Hersteller die Einhaltung aller Richtlinien.|Par la déclaration de conformité, le fabricant atteste le respect de toutes les directives.
+n|die CE-Kennzeichnung|marquage CE|C1|p|Ohne CE-Kennzeichnung darf die Maschine in der EU nicht verkauft werden.|Sans marquage CE, la machine ne peut pas être vendue dans l'UE.
+n|die Maschinenrichtlinie|directive machines|C1|a|Die Maschinenrichtlinie verlangt eine Risikobeurteilung für jede neue Anlage.|La directive machines exige une appréciation des risques pour chaque nouvelle installation.
+n|die Ersatzteilliste|liste des pièces de rechange|B2|p|In der Ersatzteilliste findest du die Bestellnummer der Dichtung.|Tu trouveras la référence de commande du joint dans la liste des pièces de rechange.
+n|der Störungsbericht|rapport d'incident; rapport de panne|B2|p|Im Störungsbericht steht, dass der Lüfter wegen Staub ausgefallen ist.|Le rapport d'incident indique que le ventilateur est tombé en panne à cause de la poussière.
+v|abzeichnen|parapher; viser|B2|b|Der Schichtleiter muss die Checkliste am Ende jeder Schicht abzeichnen.|Le chef d'équipe doit parapher la check-list à la fin de chaque poste.
+v|gegenzeichnen|contresigner|C1|b|Der Kunde muss das Abnahmeprotokoll noch gegenzeichnen.|Le client doit encore contresigner le procès-verbal de réception.
+n|der Änderungsstand|indice de révision|C1|p|Achte darauf, dass die Zeichnung den aktuellen Änderungsstand hat.|Veille à ce que le plan soit au dernier indice de révision.
+n|die Sachnummer|référence article; numéro d'article|C1|p|Jedes Bauteil hat eine eigene Sachnummer im Warenwirtschaftssystem.|Chaque composant a sa propre référence article dans le système de gestion des stocks.
+n|die Artikelnummer|référence; numéro d'article|B1|b|Bitte gib bei der Bestellung immer die Artikelnummer an.|Indique toujours la référence lors de la commande, s'il te plaît.
+n|der Stundenzettel|feuille d'heures|A2|b|Am Freitag gibt jeder Monteur seinen Stundenzettel im Büro ab.|Le vendredi, chaque monteur rend sa feuille d'heures au bureau.
+n|die Betriebsversammlung|assemblée du personnel|B1|b|Auf der Betriebsversammlung wurde der neue Schichtplan vorgestellt.|Le nouveau planning des équipes a été présenté lors de l'assemblée du personnel.
+n|das Schwarze Brett|tableau d'affichage|A2|b|Die Urlaubsliste hängt am Schwarzen Brett neben der Kantine.|La liste des congés est affichée au tableau d'affichage à côté de la cantine.
+n|der Sammelplatz|point de rassemblement|B1|b|Bei Feueralarm treffen sich alle Mitarbeiter am Sammelplatz vor Tor 3.|En cas d'alarme incendie, tous les employés se retrouvent au point de rassemblement devant le portail 3.
+n|die Unfallmeldung|déclaration d'accident|B2|p|Die Unfallmeldung muss innerhalb von drei Tagen bei der Versicherung sein.|La déclaration d'accident doit parvenir à l'assurance dans les trois jours.
+n|die Unfallverhütungsvorschrift|règlement de prévention des accidents|C1|p|Die Unfallverhütungsvorschrift schreibt Schutzhauben an allen Schleifmaschinen vor.|Le règlement de prévention des accidents impose des capots de protection sur toutes les meuleuses.
+n|die Berufsgenossenschaft|caisse d'assurance accidents du travail|C1|p|Nach dem Sturz von der Leiter hat die Berufsgenossenschaft die Behandlungskosten übernommen.|Après la chute de l'échelle, la caisse d'assurance accidents du travail a pris en charge les frais de traitement.
+n|die Betriebsanweisung|consigne de sécurité au poste; notice d'instructions|B2|p|Die Betriebsanweisung für den Umgang mit Säuren hängt direkt am Beizbecken.|La consigne de sécurité pour la manipulation des acides est affichée directement au bac de décapage.
+n|der Augenschutz|protection oculaire|B1|b|Beim Schleifen ist Augenschutz für jeden in der Nähe Pflicht.|Lors du meulage, la protection oculaire est obligatoire pour toute personne à proximité.
+n|die Absturzsicherung|protection antichute|B2|p|Auf dem Hallendach ist ohne Absturzsicherung jede Arbeit verboten.|Sur le toit du hall, tout travail sans protection antichute est interdit.
+n|das Warnschild|panneau d'avertissement|B1|b|Ein gelbes Warnschild weist auf die Gefahr durch Laserstrahlung hin.|Un panneau d'avertissement jaune signale le danger du rayonnement laser.
+n|die Absperrung|barrière; périmètre de sécurité|B1|b|Hinter die Absperrung dürfen während der Kranarbeiten keine Personen treten.|Personne ne doit franchir la barrière pendant les travaux de levage.
+a|unfallfrei|sans accident|B2|b|Unsere Abteilung arbeitet seit fünfhundert Tagen unfallfrei.|Notre service travaille sans accident depuis cinq cents jours.
+a|explosionsgefährdet|à risque d'explosion|C1|p|Im explosionsgefährdeten Bereich der Lackiererei sind Handys verboten.|Dans la zone à risque d'explosion de l'atelier de peinture, les téléphones portables sont interdits.
+a|kennzeichnungspflichtig|soumis à étiquetage obligatoire|C2|a|Die meisten Lösemittel sind kennzeichnungspflichtig und brauchen ein Gefahrensymbol.|La plupart des solvants sont soumis à étiquetage obligatoire et nécessitent un pictogramme de danger.
+a|meldepflichtig|à déclaration obligatoire|C1|p|Ein Arbeitsunfall mit mehr als drei Tagen Ausfall ist meldepflichtig.|Un accident du travail entraînant plus de trois jours d'arrêt est à déclaration obligatoire.
+a|unzulässig|non admissible; interdit|B2|b|Das Überbrücken von Sicherheitsschaltern ist unzulässig und gefährlich.|Le pontage des interrupteurs de sécurité est interdit et dangereux.
+v|ausrutschen|glisser|A2|b|Auf dem öligen Boden ist ein Kollege ausgerutscht und hingefallen.|Sur le sol huileux, un collègue a glissé et est tombé.
+v|stolpern|trébucher|B1|b|Über herumliegende Kabel kann man leicht stolpern.|On peut facilement trébucher sur des câbles qui traînent.
+v|einklemmen|coincer|B1|b|Bei der Montage hat er sich den Finger zwischen zwei Platten eingeklemmt.|Lors du montage, il s'est coincé le doigt entre deux plaques.
+v|quetschen|écraser; pincer|B2|b|An der Presse kann man sich die Hände quetschen, wenn die Lichtschranke fehlt.|À la presse, on peut se faire écraser les mains si la barrière immatérielle manque.
+n|die Stolperfalle|risque de trébuchement; obstacle dangereux|B2|b|Der lose Gummibelag am Eingang ist eine echte Stolperfalle.|Le revêtement en caoutchouc décollé à l'entrée est un vrai risque de trébuchement.
+v|evakuieren|évacuer|B2|b|Wegen des Gasgeruchs musste die Halle sofort evakuiert werden.|À cause de l'odeur de gaz, le hall a dû être évacué immédiatement.
+n|die Evakuierungsübung|exercice d'évacuation|B2|b|Bei der Evakuierungsübung war die Halle nach vier Minuten leer.|Lors de l'exercice d'évacuation, le hall était vide au bout de quatre minutes.
+n|die Notdusche|douche de sécurité|B2|p|Die Notdusche im Labor wird jeden Monat auf Funktion geprüft.|La douche de sécurité du laboratoire est testée chaque mois.
+v|unterweisen|instruire; former (sécurité)|B2|p|Der Meister muss alle Mitarbeiter mindestens einmal jährlich unterweisen.|Le contremaître doit former tous les employés à la sécurité au moins une fois par an.
+n|das Umweltmanagement|management environnemental|C1|p|Im Rahmen des Umweltmanagements werden alle Abfallmengen monatlich erfasst.|Dans le cadre du management environnemental, toutes les quantités de déchets sont relevées chaque mois.
+n|der Lastgang|courbe de charge|C2|a|Der Lastgang zeigt, dass morgens beim Anfahren aller Öfen die meiste Leistung gebraucht wird.|La courbe de charge montre que la plus grande puissance est nécessaire le matin au démarrage de tous les fours.
+a|energiesparend|économe en énergie|B1|b|Die alten Hallenleuchten werden durch energiesparende LED-Strahler ersetzt.|Les anciennes lampes du hall sont remplacées par des projecteurs LED économes en énergie.
+a|umweltschonend|respectueux de l'environnement|B2|b|Wir lackieren inzwischen umweltschonend mit wasserbasierten Lacken.|Nous peignons désormais de façon respectueuse de l'environnement avec des peintures à l'eau.
+a|ressourcenschonend|économe en ressources|C1|p|Durch ressourcenschonendes Verschachteln entsteht beim Laserschneiden kaum Verschnitt.|Grâce à une imbrication économe en ressources, il n'y a presque pas de chutes lors de la découpe laser.
+n|die Auffangwanne|bac de rétention|B2|p|Ölfässer dürfen nur in einer Auffangwanne gelagert werden.|Les fûts d'huile ne doivent être stockés que dans un bac de rétention.
+n|das Ölbindemittel|absorbant pour huile|C1|p|Ausgelaufenes Öl wird sofort mit Ölbindemittel abgestreut.|L'huile répandue est immédiatement recouverte d'absorbant.
+n|das Altöl|huile usagée|B2|b|Das Altöl wird in Kanistern gesammelt und von einer Fachfirma abgeholt.|L'huile usagée est collectée dans des bidons et enlevée par une entreprise spécialisée.
+v|verunreinigen|contaminer; polluer|B2|b|Schon wenige Tropfen Öl können das Abwasser verunreinigen.|Quelques gouttes d'huile suffisent à polluer les eaux usées.
+v|austreten|s'échapper; fuir|B2|b|Am Ventil kann Hydrauliköl austreten, wenn die Dichtung verschlissen ist.|De l'huile hydraulique peut fuir au niveau de la vanne si le joint est usé.
+v|auffangen|recueillir|B2|b|Das abtropfende Kühlmittel wird in einer Wanne aufgefangen.|Le liquide de refroidissement qui goutte est recueilli dans un bac.
+v|abhaken|cocher|B1|b|Jeder erledigte Prüfpunkt wird auf der Liste abgehakt.|Chaque point de contrôle effectué est coché sur la liste.
+v|abwischen|essuyer|A2|b|Bitte die Arbeitsfläche nach dem Kleben mit einem Tuch abwischen.|Merci d'essuyer le plan de travail avec un chiffon après le collage.
+n|der Putzlappen|chiffon; torchon|A2|b|Ölige Putzlappen gehören in den roten Metallbehälter.|Les chiffons huileux vont dans le conteneur métallique rouge.
+n|die Arbeitshose|pantalon de travail|A2|b|Die Arbeitshose hat viele Taschen für Zollstock und Stift.|Le pantalon de travail a beaucoup de poches pour le mètre pliant et le crayon.
+n|der Werkzeugwagen|servante d'atelier|B1|b|Im Werkzeugwagen hat jedes Werkzeug seinen festen Platz.|Dans la servante d'atelier, chaque outil a sa place attitrée.
+n|der Industriesauger|aspirateur industriel|B1|b|Die Späne unter der Maschine werden mit dem Industriesauger entfernt.|Les copeaux sous la machine sont enlevés avec l'aspirateur industriel.
+n|das Verlängerungskabel|rallonge|A2|b|Für die Bohrmaschine brauchen wir ein längeres Verlängerungskabel.|Pour la perceuse, nous avons besoin d'une rallonge plus longue.
+a|aufgeräumt|rangé|A2|b|Ein aufgeräumter Arbeitsplatz verhindert Unfälle und spart Suchzeit.|Un poste de travail rangé évite les accidents et économise du temps de recherche.
+a|übersichtlich|clair; bien organisé|B1|b|Die neue Bedienoberfläche ist viel übersichtlicher als die alte.|La nouvelle interface est beaucoup plus claire que l'ancienne.

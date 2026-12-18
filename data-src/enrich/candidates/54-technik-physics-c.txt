@@ -1,0 +1,105 @@
+# Lot 3 — Technik · Physik
+@src lot3-technik-2026-12
+@dom technik
+@sub physics
+n|der Lärmschutz|protection contre le bruit|B1|b|Für den Lärmschutz wurde die Säge in eine Kabine gestellt.|Pour la protection contre le bruit, la scie a été placée dans une cabine.
+n|die Lärmschutzwand|mur antibruit|B1|b|Die Lärmschutzwand entlang der Autobahn ist sechs Meter hoch.|Le mur antibruit le long de l'autoroute fait six mètres de haut.
+n|die Schallquelle|source sonore|B1|b|Je weiter man sich von der Schallquelle entfernt, desto leiser wird es.|Plus on s'éloigne de la source sonore, plus le son devient faible.
+n|die Lautstärke|volume sonore|A2|b|Die Lautstärke der Maschine wird in Dezibel gemessen.|Le volume sonore de la machine se mesure en décibels.
+n|der Nachhall|réverbération|B2|p|In der leeren Halle ist der Nachhall so stark, dass man kaum etwas versteht.|Dans le hall vide, la réverbération est si forte qu'on ne comprend presque rien.
+n|die Nachhallzeit|temps de réverbération|C1|a|Akustikplatten an der Decke verkürzen die Nachhallzeit im Besprechungsraum.|Des panneaux acoustiques au plafond réduisent le temps de réverbération dans la salle de réunion.
+n|der Schallpegelmesser|sonomètre|B2|p|Mit dem Schallpegelmesser wird der Lärm an jedem Arbeitsplatz erfasst.|Avec le sonomètre, on relève le bruit à chaque poste de travail.
+n|der Körperschall|bruit solidien|C1|a|Gummipuffer verhindern, dass sich der Körperschall auf das Gebäude überträgt.|Des tampons en caoutchouc empêchent le bruit solidien de se transmettre au bâtiment.
+n|der Knall|détonation; bang|A2|b|Mit einem lauten Knall platzte der Druckbehälter beim Test.|Le réservoir sous pression a éclaté lors du test avec une forte détonation.
+n|der Klang|son; sonorité|A2|b|Der Klang einer Stimmgabel ist fast ein reiner Sinuston.|Le son d'un diapason est presque un son sinusoïdal pur.
+n|die Schmerzgrenze|seuil de la douleur|B2|b|Ab etwa hundertzwanzig Dezibel ist die Schmerzgrenze erreicht.|À partir d'environ cent vingt décibels, le seuil de la douleur est atteint.
+n|die Lärmminderung|réduction du bruit|B2|p|Ein Programm zur Lärmminderung ist ab bestimmten Pegeln Pflicht.|Un programme de réduction du bruit est obligatoire à partir de certains niveaux.
+n|die Schallmauer|mur du son|B2|b|Beim Durchbrechen der Schallmauer entsteht ein Überschallknall.|En franchissant le mur du son, un bang supersonique se produit.
+n|der Hörbereich|domaine audible|B2|b|Der Hörbereich des Menschen reicht von etwa zwanzig Hertz bis zwanzig Kilohertz.|Le domaine audible de l'homme s'étend d'environ vingt hertz à vingt kilohertz.
+n|der Strahlenschutz|radioprotection|B2|p|Im Strahlenschutz gilt: Abstand halten, Aufenthaltszeit kurz halten, abschirmen.|En radioprotection, la règle est : garder ses distances, limiter le temps d'exposition, se protéger par un écran.
+n|das Sievert|sievert|C1|p|Die jährliche natürliche Strahlung beträgt in Deutschland etwa zwei Millisievert.|Le rayonnement naturel annuel est d'environ deux millisieverts en Allemagne.
+n|der radioaktive Zerfall|désintégration radioactive|B2|p|Der radioaktive Zerfall eines einzelnen Kerns ist rein zufällig.|La désintégration radioactive d'un noyau isolé est purement aléatoire.
+n|das Dosimeter|dosimètre|B2|p|Jeder Mitarbeiter im Kontrollbereich trägt ein persönliches Dosimeter.|Chaque employé en zone contrôlée porte un dosimètre personnel.
+n|der Geigerzähler|compteur Geiger|B1|b|Der Geigerzähler knackt schneller, wenn man ihn der Probe nähert.|Le compteur Geiger crépite plus vite quand on l'approche de l'échantillon.
+n|der Kontrollbereich|zone contrôlée|C1|p|Der Kontrollbereich darf nur mit Dosimeter betreten werden.|La zone contrôlée ne peut être pénétrée qu'avec un dosimètre.
+n|der Strahlenschutzbeauftragte|personne compétente en radioprotection|C2|a|Der Strahlenschutzbeauftragte prüft monatlich die Dosiswerte des Personals.|La personne compétente en radioprotection vérifie chaque mois les doses du personnel.
+n|das Endlager|site de stockage définitif|C1|p|Ein Endlager muss die Abfälle für hunderttausende Jahre sicher einschließen.|Un site de stockage définitif doit confiner les déchets en toute sécurité pendant des centaines de milliers d'années.
+n|die UV-Strahlung|rayonnement UV|B1|b|Beim Schweißen schützt das Visier die Augen vor UV-Strahlung.|Lors du soudage, la visière protège les yeux du rayonnement UV.
+n|die Strahlenquelle|source de rayonnement|B2|p|Die Strahlenquelle wird nach dem Versuch sofort in den Bleibehälter zurückgelegt.|Après l'expérience, la source de rayonnement est aussitôt remise dans le conteneur en plomb.
+n|das Radionuklid|radionucléide|C2|a|Das Radionuklid Cobalt-60 wird zur Durchstrahlungsprüfung verwendet.|Le radionucléide cobalt 60 est utilisé pour le contrôle par radiographie.
+n|die Dosisleistung|débit de dose|C1|a|Die Dosisleistung nimmt mit dem Quadrat des Abstands ab.|Le débit de dose diminue avec le carré de la distance.
+n|das Uran|uranium|B2|b|Uran ist ein schweres, schwach radioaktives Metall.|L'uranium est un métal lourd, faiblement radioactif.
+n|die Fragestellung|problématique; question de recherche|B2|b|Die Fragestellung des Versuchs steht ganz oben im Protokoll.|La question de recherche de l'expérience figure tout en haut du protocole.
+n|die Messwerttabelle|tableau de mesures|B1|b|Trag jeden Wert sofort in die Messwerttabelle ein.|Reporte chaque valeur immédiatement dans le tableau de mesures.
+n|die Achsenbeschriftung|légende des axes|B2|b|Eine Achsenbeschriftung ohne Einheit gibt in der Bewertung Punktabzug.|Une légende des axes sans unité entraîne une perte de points à l'évaluation.
+n|die Fehlerrechnung|calcul d'incertitude; calcul d'erreur|C1|p|Die Fehlerrechnung zeigt, wie genau das Endergebnis wirklich ist.|Le calcul d'incertitude montre à quel point le résultat final est réellement précis.
+n|die prozentuale Abweichung|écart relatif en pourcentage|B2|p|Die prozentuale Abweichung vom Literaturwert beträgt nur zwei Prozent.|L'écart relatif par rapport à la valeur de référence n'est que de deux pour cent.
+n|das Lineal|règle|A2|b|Die Länge des Drahtes wird mit dem Lineal gemessen.|La longueur du fil est mesurée avec la règle.
+n|der Versuchsbericht|compte rendu d'expérience|B1|b|Der Versuchsbericht muss bis nächste Woche abgegeben werden.|Le compte rendu d'expérience doit être rendu d'ici la semaine prochaine.
+n|der Kurvenverlauf|allure de la courbe|B2|p|Der Kurvenverlauf deutet auf einen exponentiellen Zusammenhang hin.|L'allure de la courbe indique une relation exponentielle.
+n|die Steigung|pente|B1|b|Die Steigung der Geraden entspricht der Geschwindigkeit des Wagens.|La pente de la droite correspond à la vitesse du chariot.
+n|die Versuchsreihe|série d'essais|B2|p|Die Versuchsreihe läuft über drei Wochen mit unterschiedlichen Temperaturen.|La série d'essais se déroule sur trois semaines à différentes températures.
+n|die Versuchsbedingung|condition expérimentale|B2|p|Alle Versuchsbedingungen werden im Protokoll genau festgehalten.|Toutes les conditions expérimentales sont consignées précisément dans le protocole.
+n|die Kalibrierkurve|courbe d'étalonnage|C1|p|Aus der Kalibrierkurve liest man die unbekannte Konzentration ab.|On lit la concentration inconnue sur la courbe d'étalonnage.
+n|der Ablesefehler|erreur de lecture|B2|b|Schräges Ablesen am Messzylinder führt zu einem Ablesefehler.|Lire de biais sur l'éprouvette graduée entraîne une erreur de lecture.
+n|der Rundungsfehler|erreur d'arrondi|B2|b|Durch zu frühes Runden summieren sich die Rundungsfehler.|En arrondissant trop tôt, les erreurs d'arrondi s'additionnent.
+n|das Histogramm|histogramme|B2|p|Das Histogramm zeigt, wie die Messwerte um den Mittelwert verteilt sind.|L'histogramme montre comment les valeurs mesurées sont réparties autour de la moyenne.
+n|der Datenlogger|enregistreur de données|B2|p|Der Datenlogger speichert die Temperatur jede Minute über das ganze Wochenende.|L'enregistreur de données enregistre la température chaque minute pendant tout le week-end.
+n|das Balkendiagramm|diagramme en barres; histogramme|A2|b|Das Balkendiagramm vergleicht den Stromverbrauch der einzelnen Maschinen.|Le diagramme en barres compare la consommation électrique des différentes machines.
+n|das Kreisdiagramm|diagramme circulaire|A2|b|Das Kreisdiagramm zeigt die Anteile der Energieträger am Verbrauch.|Le diagramme circulaire montre la part des sources d'énergie dans la consommation.
+n|das Liniendiagramm|graphique linéaire; courbe|B1|b|Im Liniendiagramm sieht man, wie die Temperatur im Laufe des Tages steigt.|Sur le graphique linéaire, on voit comment la température monte au cours de la journée.
+n|das Streudiagramm|nuage de points|B2|p|Im Streudiagramm erkennt man sofort die Ausreißer der Messreihe.|Dans le nuage de points, on repère immédiatement les valeurs aberrantes de la série.
+n|die Trendlinie|courbe de tendance|B2|b|Die Tabellenkalkulation legt eine Trendlinie durch die Messpunkte.|Le tableur trace une courbe de tendance à travers les points de mesure.
+n|der Schnittpunkt|point d'intersection|B1|b|Der Schnittpunkt der beiden Geraden gibt die gesuchte Temperatur an.|Le point d'intersection des deux droites indique la température cherchée.
+n|die Formel|formule|A2|b|Die Formel für die Dichte lautet Masse durch Volumen.|La formule de la masse volumique est la masse divisée par le volume.
+n|die Näherung|approximation|B2|p|Für kleine Winkel ist diese Näherung völlig ausreichend.|Pour de petits angles, cette approximation est tout à fait suffisante.
+n|die Überschlagsrechnung|calcul approximatif; estimation|B2|b|Eine schnelle Überschlagsrechnung zeigt, dass das Ergebnis nicht stimmen kann.|Un rapide calcul approximatif montre que le résultat ne peut pas être juste.
+n|der Liter|litre|A2|b|Der Tank fasst genau zwanzig Liter Kühlflüssigkeit.|Le réservoir contient exactement vingt litres de liquide de refroidissement.
+n|der Kubikmeter|mètre cube|A2|b|Ein Kubikmeter Wasser wiegt ungefähr eine Tonne.|Un mètre cube d'eau pèse environ une tonne.
+n|der Millimeter|millimètre|A2|b|Der Spalt zwischen den Platten beträgt genau einen Millimeter.|L'écart entre les plaques est d'exactement un millimètre.
+n|der Mikrometer|micromètre|B2|p|Die Schichtdicke des Lacks liegt bei etwa achtzig Mikrometern.|L'épaisseur de la couche de peinture est d'environ quatre-vingts micromètres.
+n|das Grad Celsius|degré Celsius|A2|b|Wasser siedet auf Meereshöhe bei hundert Grad Celsius.|Au niveau de la mer, l'eau bout à cent degrés Celsius.
+n|das Vorzeichen|signe|B1|b|Ein negatives Vorzeichen bedeutet hier, dass der Körper Wärme abgibt.|Ici, un signe négatif signifie que le corps cède de la chaleur.
+n|der Betrag|valeur absolue; norme|B2|p|Für die Kraft zählt nur der Betrag, nicht die Richtung.|Pour la force, seule la norme compte, pas la direction.
+n|der Umrechnungsfaktor|facteur de conversion|B2|b|Der Umrechnungsfaktor von Kilowattstunden in Megajoule ist 3,6.|Le facteur de conversion des kilowattheures en mégajoules est 3,6.
+n|die wissenschaftliche Schreibweise|notation scientifique|B2|b|In wissenschaftlicher Schreibweise schreibt man sehr große Zahlen mit Zehnerpotenzen.|En notation scientifique, on écrit les très grands nombres avec des puissances de dix.
+n|die Temperaturdifferenz|différence de température|B1|b|Die Temperaturdifferenz zwischen Vorlauf und Rücklauf beträgt zehn Kelvin.|La différence de température entre départ et retour est de dix kelvins.
+n|die Dimensionsanalyse|analyse dimensionnelle|C2|a|Mit der Dimensionsanalyse überprüft man, ob eine Formel überhaupt stimmen kann.|Avec l'analyse dimensionnelle, on vérifie si une formule peut seulement être juste.
+v|auftragen|porter (sur un axe)|B2|p|Die Geschwindigkeit wird gegen die Zeit aufgetragen.|La vitesse est portée en fonction du temps.
+v|interpolieren|interpoler|C1|p|Zwischen zwei Tabellenwerten muss man linear interpolieren.|Entre deux valeurs du tableau, il faut interpoler linéairement.
+v|schwanken|fluctuer; varier|B2|b|Die Netzspannung schwankt im Tagesverlauf um wenige Volt.|La tension du réseau fluctue de quelques volts au cours de la journée.
+v|eichen|étalonner (légalement)|C1|p|Die Waage an der Warenausgabe muss regelmäßig geeicht werden.|La balance de l'expédition doit être étalonnée régulièrement.
+v|annehmen|supposer|B1|b|Wir nehmen an, dass die Reibung vernachlässigbar klein ist.|Nous supposons que le frottement est négligeable.
+v|verdoppeln|doubler|B1|b|Wenn sich die Spannung verdoppelt, verdoppelt sich auch der Strom.|Si la tension double, le courant double aussi.
+v|halbieren|diviser par deux|B1|b|Nach einer Halbwertszeit hat sich die Aktivität halbiert.|Après une demi-vie, l'activité a été divisée par deux.
+v|multiplizieren|multiplier|A2|b|Man muss die Masse mit der Fallbeschleunigung multiplizieren.|Il faut multiplier la masse par l'accélération de la pesanteur.
+v|dividieren|diviser|A2|b|Den Weg dividiert man durch die Zeit und erhält die Geschwindigkeit.|On divise la distance par le temps et on obtient la vitesse.
+v|quadrieren|élever au carré|B2|b|In der Formel für die Bewegungsenergie wird die Geschwindigkeit quadriert.|Dans la formule de l'énergie cinétique, la vitesse est élevée au carré.
+v|addieren|additionner|A2|b|Die Teilwiderstände in Reihe kann man einfach addieren.|Les résistances partielles en série s'additionnent simplement.
+v|aufrunden|arrondir au supérieur|B1|b|Bei der Anzahl der Schrauben muss man immer aufrunden.|Pour le nombre de vis, il faut toujours arrondir au supérieur.
+v|abrunden|arrondir à l'inférieur|B1|b|Den Wert 2,43 kann man auf 2,4 abrunden.|On peut arrondir la valeur 2,43 à 2,4.
+v|potenzieren|élever à une puissance|C1|p|In diesem Term wird zuerst potenziert und danach multipliziert.|Dans ce terme, on élève d'abord à la puissance, puis on multiplie.
+v|normieren|normaliser|C1|p|Alle Messkurven werden auf ihren Maximalwert normiert.|Toutes les courbes de mesure sont normalisées par rapport à leur valeur maximale.
+v|approximieren|approximer|C1|a|Den Kurvenverlauf kann man im unteren Bereich durch eine Gerade approximieren.|Dans la zone inférieure, on peut approximer l'allure de la courbe par une droite.
+v|übertönen|couvrir (un son)|C1|b|Der Lärm der Fräse übertönt jedes Warnsignal in der Halle.|Le bruit de la fraiseuse couvre tout signal d'alarme dans le hall.
+v|hallen|résonner|B2|b|In der leeren Werkhalle hallen die Schritte laut.|Dans l'atelier vide, les pas résonnent fortement.
+v|abschwächen|atténuer|B2|p|Eine Bleiplatte kann die Gammastrahlung deutlich abschwächen.|Une plaque de plomb peut nettement atténuer le rayonnement gamma.
+v|bestrahlen|irradier|B2|p|Die Proben werden zwei Stunden mit UV-Licht bestrahlt.|Les échantillons sont irradiés pendant deux heures à la lumière UV.
+v|dekontaminieren|décontaminer|C1|p|Verunreinigte Werkzeuge müssen vor dem Verlassen des Bereichs dekontaminiert werden.|Les outils contaminés doivent être décontaminés avant de quitter la zone.
+v|abklingen|décroître; s'atténuer|C1|p|Die Strahlung des Präparats muss erst auf einen sicheren Wert abklingen.|Le rayonnement de la source doit d'abord décroître jusqu'à une valeur sûre.
+a|hörbar|audible|B1|b|Ab zwanzig Hertz ist der Ton für den Menschen hörbar.|À partir de vingt hertz, le son est audible pour l'homme.
+a|unhörbar|inaudible|B2|b|Ultraschall ist für das menschliche Ohr unhörbar.|Les ultrasons sont inaudibles pour l'oreille humaine.
+a|schalldämmend|insonorisant; isolant phonique|B2|p|Die schalldämmende Haube senkt den Pegel um fünfzehn Dezibel.|Le capot insonorisant abaisse le niveau de quinze décibels.
+a|ohrenbetäubend|assourdissant|C1|b|Beim Strahlen entsteht ein ohrenbetäubender Lärm.|Le sablage produit un bruit assourdissant.
+a|strahlungsarm|à faible rayonnement|B2|b|Moderne Röntgengeräte arbeiten deutlich strahlungsärmer als früher.|Les appareils de radiographie modernes émettent nettement moins de rayonnement qu'avant.
+a|kurzlebig|à courte durée de vie|B2|p|Kurzlebige Isotope werden in der Medizin für Untersuchungen genutzt.|Les isotopes à courte durée de vie sont utilisés en médecine pour les examens.
+a|ungenau|imprécis|A2|b|Mit dem Lineal ist die Messung des Drahtdurchmessers zu ungenau.|Avec la règle, la mesure du diamètre du fil est trop imprécise.
+a|quadratisch|quadratique; carré|B1|b|Der Bremsweg wächst quadratisch mit der Geschwindigkeit.|La distance de freinage augmente de façon quadratique avec la vitesse.
+a|exponentiell|exponentiel|B2|b|Die Aktivität einer radioaktiven Probe nimmt exponentiell ab.|L'activité d'un échantillon radioactif diminue de façon exponentielle.
+a|signifikant|significatif|C1|p|Zwischen den beiden Messreihen besteht kein signifikanter Unterschied.|Il n'y a pas de différence significative entre les deux séries de mesures.
+a|vernachlässigbar|négligeable|B2|b|Der Luftwiderstand ist bei dieser kleinen Geschwindigkeit vernachlässigbar.|À cette faible vitesse, la résistance de l'air est négligeable.
+a|metrisch|métrique|B1|b|In Europa verwendet man fast nur metrische Einheiten.|En Europe, on utilise presque uniquement des unités métriques.
+a|undurchsichtig|opaque|B1|b|Die undurchsichtige Abdeckung schützt die Probe vor Licht.|Le couvercle opaque protège l'échantillon de la lumière.
+a|annähernd|approximativement; presque|B2|b|Der Messwert stimmt annähernd mit der Berechnung überein.|La valeur mesurée correspond approximativement au calcul.
+v|abmessen|mesurer (une quantité); doser|B1|b|Mit dem Messzylinder kann man die Wassermenge genau abmessen.|Avec l'éprouvette graduée, on peut mesurer exactement la quantité d'eau.
+v|zerstrahlen|s'annihiler (en rayonnement)|C2|a|Ein Elektron und ein Positron zerstrahlen beim Zusammentreffen in zwei Photonen.|Un électron et un positon s'annihilent en deux photons lors de leur rencontre.

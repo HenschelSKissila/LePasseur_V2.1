@@ -1,0 +1,133 @@
+# Lot 2 — Technik · Elektrotechnik
+@src lot2-technik-2026-12
+@dom technik
+@sub electrical
+n|der Elektromotor|moteur électrique|B1|b|Der Elektromotor treibt das Förderband über ein Getriebe an.|Le moteur électrique entraîne le convoyeur par l'intermédiaire d'un réducteur.
+n|der Drehstrommotor|moteur triphasé|B2|p|Der Drehstrommotor wird über einen Motorschutzschalter angeschlossen.|Le moteur triphasé est raccordé via un disjoncteur-moteur.
+n|der Asynchronmotor|moteur asynchrone|C1|p|Der Asynchronmotor ist robust und in der Industrie weit verbreitet.|Le moteur asynchrone est robuste et très répandu dans l'industrie.
+n|der Synchronmotor|moteur synchrone|C1|p|Der Synchronmotor dreht sich genau mit der Frequenz des Drehfelds.|Le moteur synchrone tourne exactement à la fréquence du champ tournant.
+n|der Gleichstrommotor|moteur à courant continu|B2|p|Der kleine Gleichstrommotor wird über eine PWM-Steuerung geregelt.|Le petit moteur à courant continu est régulé par une commande MLI.
+n|der Schrittmotor|moteur pas à pas|B2|p|Im 3D-Drucker bewegt ein Schrittmotor den Druckkopf präzise.|Dans l'imprimante 3D, un moteur pas à pas déplace la tête d'impression avec précision.
+n|der Servomotor|servomoteur|B2|p|Der Servomotor positioniert die Achse auf einen Hundertstelmillimeter genau.|Le servomoteur positionne l'axe au centième de millimètre près.
+n|der Kurzschlussläufer|rotor à cage d'écureuil|C2|a|Der Kurzschlussläufer besteht aus Aluminiumstäben, die an den Enden verbunden sind.|Le rotor à cage d'écureuil se compose de barres d'aluminium reliées aux extrémités.
+n|der Stator|stator|B2|p|Im Stator sind die drei Wicklungen um 120 Grad versetzt angeordnet.|Dans le stator, les trois enroulements sont décalés de 120 degrés.
+n|der Läufer|rotor|C1|p|Der Läufer schleift am Gehäuse, weil das Lager ausgeschlagen ist.|Le rotor frotte contre le carter parce que le roulement est usé.
+n|das Drehfeld|champ tournant|C1|a|Die drei Phasen erzeugen im Stator ein Drehfeld.|Les trois phases créent un champ tournant dans le stator.
+n|die Drehrichtung|sens de rotation|B2|b|Um die Drehrichtung zu ändern, tauscht man zwei Außenleiter.|Pour inverser le sens de rotation, on permute deux phases.
+n|das Drehmoment|couple|B2|b|Beim Anlauf entwickelt der Motor ein hohes Drehmoment.|Au démarrage, le moteur développe un couple élevé.
+n|der Schlupf|glissement|C1|a|Der Schlupf des Asynchronmotors steigt mit der Belastung.|Le glissement du moteur asynchrone augmente avec la charge.
+n|der Anlaufstrom|courant de démarrage|B2|p|Der hohe Anlaufstrom lässt die Sicherung beim Einschalten auslösen.|Le fort courant de démarrage fait déclencher le fusible à la mise en marche.
+n|die Stern-Dreieck-Schaltung|démarrage étoile-triangle|C1|p|Mit der Stern-Dreieck-Schaltung wird der Anlaufstrom deutlich reduziert.|Le démarrage étoile-triangle réduit nettement le courant de démarrage.
+n|der Sanftanlauf|démarreur progressif|C1|p|Ein Sanftanlauf schont die Mechanik der Pumpe beim Start.|Un démarreur progressif ménage la mécanique de la pompe au démarrage.
+n|der Frequenzumrichter|variateur de fréquence|B2|p|Der Frequenzumrichter regelt die Drehzahl des Lüftermotors stufenlos.|Le variateur de fréquence règle en continu la vitesse du moteur du ventilateur.
+n|der Zwischenkreis|circuit intermédiaire; bus continu|C2|a|Die Kondensatoren im Zwischenkreis bleiben nach dem Abschalten noch geladen.|Les condensateurs du circuit intermédiaire restent chargés après la coupure.
+n|der Antrieb|entraînement|B2|b|Der Antrieb der Presse wurde auf einen sparsameren Motor umgerüstet.|L'entraînement de la presse a été équipé d'un moteur plus économe.
+n|die Wicklung|enroulement; bobinage|B2|p|Die Wicklung des Motors ist durch Überhitzung durchgebrannt.|Le bobinage du moteur a grillé à cause d'une surchauffe.
+n|der Kommutator|collecteur|C1|a|Der Kommutator des Gleichstrommotors zeigt starke Abnutzungsspuren.|Le collecteur du moteur à courant continu présente de fortes traces d'usure.
+n|die Kohlebürste|balai de charbon|B2|p|Die Kohlebürsten der Bohrmaschine müssen ausgetauscht werden.|Les balais de charbon de la perceuse doivent être remplacés.
+n|die Lichtmaschine|alternateur|B2|b|Die Lichtmaschine lädt während der Fahrt die Autobatterie.|L'alternateur recharge la batterie de la voiture pendant la conduite.
+n|das Notstromaggregat|groupe électrogène de secours|C1|p|Bei Netzausfall startet das Notstromaggregat innerhalb von 15 Sekunden.|En cas de panne réseau, le groupe électrogène de secours démarre en 15 secondes.
+n|der Motorschutzschalter|disjoncteur-moteur|B2|p|Der Motorschutzschalter wird auf den Nennstrom des Motors eingestellt.|Le disjoncteur-moteur est réglé sur le courant nominal du moteur.
+n|die Sicherung|fusible|A2|b|Im Keller ist schon wieder die Sicherung herausgeflogen.|À la cave, le fusible a encore sauté.
+n|die Schmelzsicherung|fusible à fusion|B2|p|Die Schmelzsicherung muss nach dem Auslösen ersetzt werden.|Le fusible à fusion doit être remplacé après avoir fondu.
+n|der Leitungsschutzschalter|disjoncteur divisionnaire; disjoncteur|B2|p|Jeder Raum hat im Verteiler einen eigenen Leitungsschutzschalter.|Chaque pièce dispose de son propre disjoncteur divisionnaire dans le tableau.
+n|der Sicherungsautomat|disjoncteur|B2|b|Der Sicherungsautomat lässt sich nach dem Auslösen einfach wieder einschalten.|Le disjoncteur se réarme simplement après déclenchement.
+n|der Leistungsschalter|disjoncteur de puissance|C1|p|Der Leistungsschalter trennt die Einspeisung bei einem Kurzschluss sofort ab.|Le disjoncteur de puissance coupe immédiatement l'arrivée en cas de court-circuit.
+n|der Fehlerstrom-Schutzschalter|disjoncteur différentiel; interrupteur différentiel|C1|p|Der Fehlerstrom-Schutzschalter löst schon bei 30 Milliampere Fehlerstrom aus.|L'interrupteur différentiel déclenche dès 30 milliampères de courant de défaut.
+n|der Fehlerstrom|courant de défaut|B2|p|Ein Fehlerstrom fließt über das Gehäuse zur Erde ab.|Un courant de défaut s'écoule par le boîtier vers la terre.
+n|die Auslösecharakteristik|courbe de déclenchement|C1|a|Für Motoren wählt man meist die Auslösecharakteristik C.|Pour les moteurs, on choisit généralement la courbe de déclenchement C.
+n|der Hauptschalter|interrupteur général|B2|b|Vor der Reparatur wird der Hauptschalter ausgeschaltet und abgeschlossen.|Avant la réparation, l'interrupteur général est coupé et cadenassé.
+n|der Not-Aus-Schalter|bouton d'arrêt d'urgence|B2|b|Mit dem Not-Aus-Schalter wird die gesamte Anlage sofort stillgesetzt.|Le bouton d'arrêt d'urgence arrête immédiatement toute l'installation.
+n|die Schutzerdung|mise à la terre de protection|C1|p|Die Schutzerdung leitet Fehlerströme sicher ins Erdreich ab.|La mise à la terre de protection évacue les courants de défaut en toute sécurité vers le sol.
+n|die Erdung|mise à la terre|B2|b|Ohne ordnungsgemäße Erdung darf das Gerät nicht betrieben werden.|Sans mise à la terre réglementaire, l'appareil ne doit pas être utilisé.
+n|der Potentialausgleich|liaison équipotentielle|C1|p|Im Badezimmer müssen alle Metallrohre in den Potentialausgleich einbezogen werden.|Dans la salle de bains, tous les tuyaux métalliques doivent être reliés à la liaison équipotentielle.
+n|der Fundamenterder|prise de terre en fond de fouille|C1|a|Der Fundamenterder wird schon beim Betonieren in das Fundament eingelegt.|La prise de terre en fond de fouille est posée dans les fondations dès le bétonnage.
+n|der Erdungswiderstand|résistance de terre|C1|a|Der gemessene Erdungswiderstand liegt deutlich unter dem Grenzwert.|La résistance de terre mesurée est nettement inférieure à la valeur limite.
+n|der Überspannungsschutz|protection contre les surtensions; parafoudre|C1|p|Der Überspannungsschutz im Zählerschrank schützt die Geräte bei Gewitter.|Le parafoudre du tableau de comptage protège les appareils en cas d'orage.
+n|der Blitzschutz|protection contre la foudre|B2|p|Das Lagergebäude erhält einen äußeren Blitzschutz mit Fangstangen.|L'entrepôt reçoit une protection extérieure contre la foudre avec des pointes captrices.
+n|der Blitzableiter|paratonnerre|B1|b|Der Blitzableiter auf dem Dach ist mit dem Erder verbunden.|Le paratonnerre sur le toit est relié à la prise de terre.
+n|die Überspannung|surtension|B2|p|Eine Überspannung durch Blitzeinschlag hat die Steuerung zerstört.|Une surtension due à un coup de foudre a détruit la commande.
+n|die Berührungsspannung|tension de contact|C1|a|Die zulässige Berührungsspannung beträgt in der Regel 50 Volt.|La tension de contact admissible est en général de 50 volts.
+n|der Körperschluss|défaut à la masse|C1|a|Durch einen Körperschluss stand das Gehäuse der Maschine unter Spannung.|À cause d'un défaut à la masse, le bâti de la machine était sous tension.
+n|der Erdschluss|défaut à la terre|B2|a|Der Isolationswächter meldet einen Erdschluss im IT-Netz.|Le contrôleur d'isolement signale un défaut à la terre dans le réseau IT.
+n|die Schutzklasse|classe de protection|B2|p|Geräte der Schutzklasse II besitzen eine doppelte Isolierung.|Les appareils de classe de protection II possèdent une double isolation.
+n|die Schutzart|indice de protection|B2|p|Für den Außenbereich ist mindestens die Schutzart IP44 vorgeschrieben.|Pour l'extérieur, l'indice de protection IP44 est au minimum obligatoire.
+n|der Lichtbogen|arc électrique|B2|p|Beim Trennen unter Last kann ein gefährlicher Lichtbogen entstehen.|En coupant sous charge, un arc électrique dangereux peut se former.
+n|die Elektrosicherheit|sécurité électrique|B2|p|Jeder neue Mitarbeiter erhält eine Unterweisung zur Elektrosicherheit.|Chaque nouvel employé reçoit une formation à la sécurité électrique.
+n|die Sicherheitsregel|règle de sécurité|B2|b|Die fünf Sicherheitsregeln hängen gut sichtbar an der Schaltschranktür.|Les cinq règles de sécurité sont affichées bien en vue sur la porte de l'armoire.
+v|freischalten|consigner; mettre hors tension|C1|p|Vor Arbeitsbeginn muss man den Stromkreis allpolig freischalten.|Avant de commencer, il faut consigner le circuit sur tous les pôles.
+v|gegen Wiedereinschalten sichern|condamner contre la remise sous tension|C1|p|Der Schalter wird mit einem Vorhängeschloss gegen Wiedereinschalten gesichert.|L'interrupteur est condamné par un cadenas contre la remise sous tension.
+n|die Spannungsfreiheit|absence de tension|B2|p|Die Spannungsfreiheit wird mit einem zweipoligen Spannungsprüfer festgestellt.|L'absence de tension est vérifiée avec un vérificateur d'absence de tension bipolaire.
+v|erden|mettre à la terre|B2|p|Nach dem Freischalten wird die Anlage geerdet und kurzgeschlossen.|Après la consignation, l'installation est mise à la terre et en court-circuit.
+v|kurzschließen|court-circuiter|C1|p|Nach dem Erden muss die Elektrofachkraft alle Leiter kurzschließen.|Après la mise à la terre, l'électricien qualifié doit court-circuiter tous les conducteurs.
+v|abschranken|baliser; délimiter|C1|a|Der Arbeitsbereich wird mit Ketten abgeschrankt.|La zone de travail est balisée avec des chaînes.
+v|absichern|protéger (par fusible)|B2|b|Die Steckdosen in der Garage sind mit 16 Ampere abgesichert.|Les prises du garage sont protégées par un disjoncteur de 16 ampères.
+v|durchbrennen|griller; fondre|B1|b|Bei einem Kurzschluss kann die Feinsicherung im Gerät durchbrennen.|Lors d'un court-circuit, le fusible miniature de l'appareil peut griller.
+n|das Multimeter|multimètre|B1|b|Mit dem Multimeter misst der Azubi Spannung, Strom und Widerstand.|Avec le multimètre, l'apprenti mesure la tension, le courant et la résistance.
+n|der Spannungsprüfer|vérificateur d'absence de tension; détecteur de tension|B2|b|Mit dem zweipoligen Spannungsprüfer wird die Spannungsfreiheit festgestellt.|Avec le vérificateur bipolaire, on constate l'absence de tension.
+n|der Phasenprüfer|tournevis testeur|B1|b|Ein Phasenprüfer reicht nicht aus, um die Spannungsfreiheit sicher festzustellen.|Un tournevis testeur ne suffit pas pour constater de façon sûre l'absence de tension.
+n|die Stromzange|pince ampèremétrique|B2|p|Mit der Stromzange misst man den Strom, ohne die Leitung aufzutrennen.|Avec la pince ampèremétrique, on mesure le courant sans ouvrir le circuit.
+n|das Amperemeter|ampèremètre|B2|b|Das Amperemeter wird immer in Reihe zum Verbraucher geschaltet.|L'ampèremètre est toujours branché en série avec le récepteur.
+n|das Voltmeter|voltmètre|B2|b|Das Voltmeter liegt parallel zu dem Bauteil, dessen Spannung man misst.|Le voltmètre est branché en parallèle avec le composant dont on mesure la tension.
+n|die Isolationsmessung|mesure d'isolement|B2|p|Bei der Isolationsmessung wird mit 500 Volt Prüfspannung gearbeitet.|Lors de la mesure d'isolement, on travaille avec une tension d'essai de 500 volts.
+n|der Isolationswiderstand|résistance d'isolement|C1|a|Der Isolationswiderstand der Motorwicklung ist auf wenige Kiloohm gesunken.|La résistance d'isolement du bobinage moteur est tombée à quelques kiloohms.
+n|die Schleifenimpedanz|impédance de boucle|C2|a|Die Schleifenimpedanz zeigt, ob die Sicherung im Fehlerfall rechtzeitig auslöst.|L'impédance de boucle indique si le fusible déclenche à temps en cas de défaut.
+n|die Erstprüfung|vérification initiale|B2|p|Vor der Übergabe an den Kunden ist eine Erstprüfung der Anlage durchzuführen.|Avant la remise au client, une vérification initiale de l'installation doit être effectuée.
+n|die Wiederholungsprüfung|vérification périodique|B2|p|Ortsveränderliche Geräte unterliegen einer jährlichen Wiederholungsprüfung.|Les appareils mobiles font l'objet d'une vérification périodique annuelle.
+n|das Prüfprotokoll|procès-verbal d'essai; rapport de contrôle|B2|p|Alle Messwerte werden im Prüfprotokoll dokumentiert.|Toutes les valeurs mesurées sont consignées dans le procès-verbal d'essai.
+n|die Messspitze|pointe de touche|B2|p|Die Messspitze muss fest auf der Klemme aufliegen.|La pointe de touche doit être bien en appui sur la borne.
+n|die Messleitung|cordon de mesure|B2|p|Die rote Messleitung wird in die Buchse für Spannung gesteckt.|Le cordon de mesure rouge est branché dans la douille de tension.
+n|die Messkategorie|catégorie de mesure|C1|a|Für Messungen am Hausanschluss braucht man ein Gerät der Messkategorie IV.|Pour les mesures sur le branchement, il faut un appareil de catégorie de mesure IV.
+n|der Durchgangsprüfer|testeur de continuité|B2|p|Mit dem Durchgangsprüfer wird geprüft, ob die Ader durchgängig ist.|Avec le testeur de continuité, on vérifie que le conducteur n'est pas interrompu.
+n|der Messfehler|erreur de mesure|B2|p|Eine schwache Batterie im Messgerät kann zu Messfehlern führen.|Une pile faible dans l'appareil de mesure peut entraîner des erreurs de mesure.
+n|das Drehfeldmessgerät|indicateur d'ordre des phases|C1|a|Mit dem Drehfeldmessgerät wird vor dem Anschluss die Phasenfolge geprüft.|Avec l'indicateur d'ordre des phases, on vérifie la succession des phases avant le raccordement.
+n|die Wärmebildkamera|caméra thermique|B2|p|Die Wärmebildkamera zeigt eine überhitzte Klemme im Verteiler.|La caméra thermique révèle une borne surchauffée dans le tableau.
+n|der Netzanalysator|analyseur de réseau|C1|a|Der Netzanalysator zeichnet eine Woche lang Spannung und Oberschwingungen auf.|L'analyseur de réseau enregistre la tension et les harmoniques pendant une semaine.
+n|der Funktionsgenerator|générateur de fonctions|C1|p|Der Funktionsgenerator liefert ein Rechtecksignal für den Versuch.|Le générateur de fonctions fournit un signal carré pour l'essai.
+v|nachmessen|remesurer; contrôler par mesure|B2|p|Nach der Reparatur sollte man die Spannung noch einmal nachmessen.|Après la réparation, il faudrait remesurer la tension.
+v|ablesen|relever; lire|B1|b|Der Zählerstand wird einmal im Jahr abgelesen.|L'index du compteur est relevé une fois par an.
+v|anklemmen|brancher (sur une borne)|B2|p|Die Prüfleitungen werden an die Messpunkte angeklemmt.|Les cordons d'essai sont branchés sur les points de mesure.
+v|anlaufen|démarrer|B2|p|Der Motor läuft nur schwer an, weil ein Kondensator defekt ist.|Le moteur démarre difficilement parce qu'un condensateur est défectueux.
+v|umpolen|inverser la polarité|C1|p|Wenn man den Gleichstrommotor umpolt, dreht er in die andere Richtung.|Si l'on inverse la polarité du moteur à courant continu, il tourne dans l'autre sens.
+v|parametrieren|paramétrer|C1|p|Den Frequenzumrichter parametrieren wir über das Bedienpanel an der Front.|Nous paramétrons le variateur de fréquence via le panneau de commande en façade.
+v|überhitzen|surchauffer|B2|b|Bei dauernder Überlast kann die Motorwicklung überhitzen.|En cas de surcharge permanente, le bobinage du moteur peut surchauffer.
+v|stillsetzen|arrêter; immobiliser|B2|p|Bei Gefahr muss der Bediener die Maschine sofort stillsetzen.|En cas de danger, l'opérateur doit arrêter immédiatement la machine.
+a|geerdet|mis à la terre|B2|p|Das Metallgehäuse ist ordnungsgemäß geerdet.|Le boîtier métallique est correctement mis à la terre.
+a|spannungsfrei|hors tension; sans tension|B2|b|Erst wenn die Anlage spannungsfrei ist, darf gearbeitet werden.|Ce n'est que lorsque l'installation est hors tension qu'on peut y travailler.
+a|allpolig|omnipolaire|C2|a|Der Hauptschalter trennt die Anlage allpolig vom Netz.|L'interrupteur général sépare l'installation du réseau de façon omnipolaire.
+a|berührungssicher|protégé contre le contact|B2|p|Die Klemmen im Verteiler sind berührungssicher ausgeführt.|Les bornes du tableau sont protégées contre le contact direct.
+a|kurzschlussfest|résistant aux courts-circuits|C1|a|Das Netzteil ist dauerhaft kurzschlussfest.|Le bloc d'alimentation résiste durablement aux courts-circuits.
+a|schutzisoliert|à double isolation|B2|p|Der Föhn ist schutzisoliert und hat deshalb keinen Schutzleiter.|Le sèche-cheveux est à double isolation et n'a donc pas de conducteur de protection.
+a|bürstenlos|sans balais|B2|p|Der bürstenlose Motor ist nahezu wartungsfrei.|Le moteur sans balais ne demande presque aucun entretien.
+a|drehzahlgeregelt|à vitesse régulée|B2|p|Die Heizungspumpe ist drehzahlgeregelt und spart viel Strom.|La pompe de chauffage est à vitesse régulée et économise beaucoup d'électricité.
+a|ortsveränderlich|mobile; portatif|C1|p|Ortsveränderliche Geräte wie Bohrmaschinen werden regelmäßig geprüft.|Les appareils mobiles comme les perceuses sont contrôlés régulièrement.
+n|die Elektrofachkraft für festgelegte Tätigkeiten|électricien habilité pour des tâches définies|C2|a|Als Elektrofachkraft für festgelegte Tätigkeiten darf er nur Geräte tauschen.|En tant qu'électricien habilité pour des tâches définies, il ne peut que remplacer des appareils.
+n|die elektrotechnisch unterwiesene Person|personne avertie en électricité|C2|a|Eine elektrotechnisch unterwiesene Person darf unter Aufsicht einfache Arbeiten ausführen.|Une personne avertie en électricité peut effectuer des tâches simples sous surveillance.
+n|der Motorschutz|protection moteur|B2|p|Der Motorschutz hat wegen Überlast ausgelöst.|La protection moteur a déclenché en raison d'une surcharge.
+n|das Bimetall|bilame|B2|p|Im Motorschutzschalter biegt sich ein Bimetall bei Überstrom.|Dans le disjoncteur-moteur, un bilame se courbe en cas de surintensité.
+n|der Überstrom|surintensité|B2|p|Der Leitungsschutzschalter schützt die Leitung vor Überstrom.|Le disjoncteur protège la ligne contre les surintensités.
+n|der Kaltleiter|thermistance CTP|C1|a|Ein Kaltleiter in der Wicklung überwacht die Motortemperatur.|Une thermistance CTP dans le bobinage surveille la température du moteur.
+n|der Heißleiter|thermistance CTN|C1|a|Der Heißleiter begrenzt den Einschaltstrom des Netzteils.|La thermistance CTN limite le courant d'appel du bloc d'alimentation.
+n|der Einschaltstrom|courant d'appel|B2|p|Der Einschaltstrom von LED-Treibern kann Sicherungsautomaten auslösen.|Le courant d'appel des drivers LED peut faire déclencher des disjoncteurs.
+n|die Kühlung|refroidissement|B1|b|Ohne ausreichende Kühlung überhitzt der Umrichter schnell.|Sans refroidissement suffisant, le variateur surchauffe rapidement.
+n|der Lüfter|ventilateur|B1|b|Der Lüfter im Schaltschrank läuft nur bei hohen Temperaturen an.|Le ventilateur de l'armoire ne démarre qu'à température élevée.
+n|der Klemmenkasten|boîte à bornes|B2|p|Im Klemmenkasten werden die Brücken für Stern oder Dreieck gesetzt.|Dans la boîte à bornes, on place les barrettes pour l'étoile ou le triangle.
+n|die Sternschaltung|couplage en étoile|B2|p|In der Sternschaltung liegt an jeder Wicklung nur 230 Volt an.|En couplage étoile, chaque enroulement n'est soumis qu'à 230 volts.
+n|die Dreieckschaltung|couplage en triangle|B2|p|Nach dem Hochlauf wird der Motor auf Dreieckschaltung umgeschaltet.|Après la montée en vitesse, le moteur est commuté en couplage triangle.
+v|einstecken|brancher|A2|b|Den Stecker erst einstecken, wenn das Gerät ausgeschaltet ist.|Ne branchez la fiche que lorsque l'appareil est éteint.
+v|abklemmen|débrancher (d'une borne)|B2|p|Vor dem Ausbau muss man den Motor im Klemmenkasten abklemmen.|Avant la dépose, il faut débrancher le moteur dans la boîte à bornes.
+v|abfließen|s'écouler|B2|p|Der Fehlerstrom soll über den Schutzleiter zur Erde abfließen.|Le courant de défaut doit s'écouler vers la terre par le conducteur de protection.
+v|hochlaufen|monter en vitesse|C1|p|Ein großer Ventilator kann nur langsam hochlaufen.|Un grand ventilateur ne peut monter en vitesse que lentement.
+v|außer Betrieb nehmen|mettre hors service|B2|b|Die beschädigte Leuchte wurde sofort außer Betrieb genommen.|Le luminaire endommagé a été immédiatement mis hors service.
+v|verkabeln|câbler|B2|p|Am Nachmittag wollen wir den zweiten Schaltschrank verkabeln.|Cet après-midi, nous voulons câbler la deuxième armoire.
+v|ausmessen|mesurer; relever les mesures|B2|p|Vor der Abnahme muss der Prüfer jeden Stromkreis ausmessen.|Avant la réception, le vérificateur doit mesurer chaque circuit.
+v|nachladen|recharger|B1|b|Der Akku des Messgeräts muss über Nacht nachgeladen werden.|La batterie de l'appareil de mesure doit être rechargée pendant la nuit.
+v|ausstecken|débrancher|B1|b|Vor dem Lampenwechsel sollte man die Stehlampe ausstecken.|Avant de changer l'ampoule, il faut débrancher le lampadaire.
+v|spannungsfrei schalten|mettre hors tension|C1|p|Die Verteilung muss vor dem Umbau spannungsfrei geschaltet werden.|Le tableau doit être mis hors tension avant la transformation.
+a|zweipolig|bipolaire|B2|p|Spannungsprüfer für Elektriker müssen zweipolig sein.|Les vérificateurs de tension pour électriciens doivent être bipolaires.
+a|dreipolig|tripolaire|B2|p|Der Leistungsschalter ist dreipolig ausgeführt.|Le disjoncteur de puissance est de type tripolaire.
+a|verschmort|brûlé; carbonisé|B2|b|Die Klemme in der Steckdose war völlig verschmort.|La borne de la prise était complètement carbonisée.
+a|batteriebetrieben|à piles; fonctionnant sur batterie|B1|b|Der batteriebetriebene Rauchmelder piept, wenn die Batterie schwach ist.|Le détecteur de fumée à pile émet un bip quand la pile est faible.
+a|netzbetrieben|alimenté sur secteur|B2|p|Netzbetriebene Geräte müssen regelmäßig geprüft werden.|Les appareils alimentés sur secteur doivent être contrôlés régulièrement.
+a|witterungsbeständig|résistant aux intempéries|C1|p|Für die Außenbeleuchtung verwendet man witterungsbeständige Kabel.|Pour l'éclairage extérieur, on utilise des câbles résistants aux intempéries.
+a|einschaltbereit|prêt à être mis en marche|C1|p|Nach der Reparatur ist die Anlage wieder einschaltbereit.|Après la réparation, l'installation est de nouveau prête à être mise en marche.

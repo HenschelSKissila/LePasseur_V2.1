@@ -1,0 +1,871 @@
+{
+ "medizin|die Bauchschmerzen": {
+  "decision": "ok"
+ },
+ "medizin|das Taubheitsgefühl": {
+  "decision": "ok"
+ },
+ "medizin|der Gewichtsanstieg": {
+  "decision": "ok"
+ },
+ "medizin|der Kältereiz": {
+  "decision": "ok"
+ },
+ "medizin|die Herzklappenerkrankung": {
+  "decision": "ok"
+ },
+ "medizin|der Ruhepuls": {
+  "decision": "ok"
+ },
+ "medizin|der Herzultraschall": {
+  "decision": "ok"
+ },
+ "medizin|die Herzleistung": {
+  "decision": "ok"
+ },
+ "medizin|der Entzündungswert": {
+  "decision": "ok"
+ },
+ "medizin|der Hämoglobinwert": {
+  "decision": "ok"
+ },
+ "medizin|die Schlüssellochoperation": {
+  "decision": "ok"
+ },
+ "medizin|der Operationstermin": {
+  "decision": "ok"
+ },
+ "medizin|die Wundheilungsstörung": {
+  "decision": "ok"
+ },
+ "medizin|die Kreislaufüberwachung": {
+  "decision": "ok"
+ },
+ "medizin|das Schmerzpflaster": {
+  "decision": "ok"
+ },
+ "medizin|der Herzschrittmacher-Ausweis": {
+  "decision": "ok"
+ },
+ "medizin|die Ernährungspumpe": {
+  "decision": "ok"
+ },
+ "medizin|das Einmalprodukt": {
+  "decision": "ok"
+ },
+ "medizin|der Herzmonitor": {
+  "decision": "ok"
+ },
+ "medizin|die Chefarztvisite": {
+  "decision": "ok"
+ },
+ "medizin|der Aufklärungsbogen": {
+  "decision": "ok"
+ },
+ "medizin|die Diagnoseverschlüsselung": {
+  "decision": "ok"
+ },
+ "medizin|die Lungenembolie-Gefahr": {
+  "decision": "ok"
+ },
+ "medizin|die Wirbelfraktur": {
+  "decision": "ok"
+ },
+ "medizin|der Bluthochdruckpatient": {
+  "decision": "ok"
+ },
+ "medizin|das Operationsrisiko": {
+  "decision": "ok"
+ },
+ "medizin|das Abnehmmittel": {
+  "decision": "fix",
+  "fr": "médicament amaigrissant;produit amaigrissant;coupe-faim",
+  "note": "« coupe-faim » trop étroit (anorexigène) : sens général = médicament amaigrissant"
+ },
+ "medizin|das Abführzäpfchen": {
+  "decision": "ok"
+ },
+ "medizin|das Fieberzäpfchen": {
+  "decision": "ok"
+ },
+ "medizin|die Aufnahmeuntersuchung": {
+  "decision": "ok"
+ },
+ "pflege|der Schutzkittel": {
+  "decision": "ok"
+ },
+ "pflege|die Flächendesinfektion": {
+  "decision": "ok"
+ },
+ "pflege|der Hautschutz": {
+  "decision": "ok"
+ },
+ "pflege|die Frühmobilisation": {
+  "decision": "ok"
+ },
+ "pflege|die Gehübung": {
+  "decision": "ok"
+ },
+ "pflege|das Rutschbrett": {
+  "decision": "ok"
+ },
+ "pflege|das Lagerungskissen": {
+  "decision": "ok"
+ },
+ "pflege|der Lagerungsplan": {
+  "decision": "ok"
+ },
+ "pflege|das Sturzrisiko": {
+  "decision": "ok"
+ },
+ "pflege|die Hüftschutzhose": {
+  "decision": "fix",
+  "fr": "protecteur de hanche;culotte de protection de hanche",
+  "note": "terme usuel : protecteur de hanche"
+ },
+ "pflege|die Trinkmenge": {
+  "decision": "ok"
+ },
+ "pflege|das Trinkprotokoll": {
+  "decision": "ok"
+ },
+ "pflege|die Trinknahrung": {
+  "decision": "ok"
+ },
+ "pflege|die Ernährungssonde": {
+  "decision": "ok"
+ },
+ "pflege|die Nahrungskarenz": {
+  "decision": "ok"
+ },
+ "pflege|die Essenshilfe": {
+  "decision": "ok"
+ },
+ "pflege|die Urinausscheidung": {
+  "decision": "ok"
+ },
+ "pflege|die Inkontinenzvorlage": {
+  "decision": "ok"
+ },
+ "pflege|das Toilettentraining": {
+  "decision": "ok"
+ },
+ "pflege|die Stomaversorgung": {
+  "decision": "ok"
+ },
+ "pflege|der Restharn": {
+  "decision": "ok"
+ },
+ "pflege|die Krankenbeobachtung": {
+  "decision": "ok"
+ },
+ "pflege|die Schmerzskala": {
+  "decision": "ok"
+ },
+ "pflege|der Hautzustand": {
+  "decision": "ok"
+ },
+ "pflege|die Ganzkörperwäsche": {
+  "decision": "ok"
+ },
+ "pflege|die Teilwäsche": {
+  "decision": "ok"
+ },
+ "pflege|der Duschstuhl": {
+  "decision": "ok"
+ },
+ "pflege|der Bettwäschewechsel": {
+  "decision": "ok"
+ },
+ "pflege|die Wundauflage": {
+  "decision": "ok"
+ },
+ "pflege|die Wunddokumentation": {
+  "decision": "ok"
+ },
+ "pflege|die Medikamentengabe": {
+  "decision": "ok"
+ },
+ "pflege|der Medikamentenwagen": {
+  "decision": "ok"
+ },
+ "pflege|die Thrombosespritze": {
+  "decision": "ok"
+ },
+ "pflege|die Infusionsflasche": {
+  "decision": "ok"
+ },
+ "pflege|die Tropfgeschwindigkeit": {
+  "decision": "ok"
+ },
+ "pflege|der Pflegebericht": {
+  "decision": "ok"
+ },
+ "pflege|die Pflegeanamnese": {
+  "decision": "ok"
+ },
+ "pflege|das Pflegeziel": {
+  "decision": "ok"
+ },
+ "pflege|der Bilanzbogen": {
+  "decision": "ok"
+ },
+ "pflege|das Sturzprotokoll": {
+  "decision": "ok"
+ },
+ "pflege|die Schichtübergabe": {
+  "decision": "ok"
+ },
+ "pflege|das Angehörigengespräch": {
+  "decision": "ok"
+ },
+ "pflege|die Praxisanleitung": {
+  "decision": "ok"
+ },
+ "pflege|das Stationszimmer": {
+  "decision": "ok"
+ },
+ "pflege|die Teambesprechung": {
+  "decision": "ok"
+ },
+ "pflege|der Pflegestandard": {
+  "decision": "ok"
+ },
+ "pflege|die Schmerzpumpe": {
+  "decision": "ok"
+ },
+ "pflege|die Biografiearbeit": {
+  "decision": "ok"
+ },
+ "pflege|die Tagesstruktur": {
+  "decision": "ok"
+ },
+ "pflege|die Gedächtnisübung": {
+  "decision": "ok"
+ },
+ "pflege|die Betreuungskraft": {
+  "decision": "ok"
+ },
+ "pflege|das Inkontinenzmaterial": {
+  "decision": "ok"
+ },
+ "pflege|die Retardtablette": {
+  "decision": "ok"
+ },
+ "pflege|der Betäubungsmittelschrank": {
+  "decision": "fix",
+  "fr": "armoire à stupéfiants;coffre à stupéfiants",
+  "note": "terme usuel en milieu hospitalier : armoire à stupéfiants"
+ },
+ "technik|die Netzspannung": {
+  "decision": "ok"
+ },
+ "technik|das ohmsche Gesetz": {
+  "decision": "ok"
+ },
+ "technik|die Reihenschaltung": {
+  "decision": "ok"
+ },
+ "technik|die Parallelschaltung": {
+  "decision": "ok"
+ },
+ "technik|der Schutzleiter": {
+  "decision": "ok"
+ },
+ "technik|die Stromdichte": {
+  "decision": "ok"
+ },
+ "technik|der Scheitelwert": {
+  "decision": "ok"
+ },
+ "technik|die Überlast": {
+  "decision": "ok"
+ },
+ "technik|der Spannungsabfall": {
+  "decision": "ok"
+ },
+ "technik|der Stromlaufplan": {
+  "decision": "ok"
+ },
+ "technik|der Knotenpunkt": {
+  "decision": "ok"
+ },
+ "technik|das Netzteil": {
+  "decision": "ok"
+ },
+ "technik|der Netzbetreiber": {
+  "decision": "ok"
+ },
+ "technik|das Erdkabel": {
+  "decision": "ok"
+ },
+ "technik|das Verteilnetz": {
+  "decision": "ok"
+ },
+ "technik|der Blackout": {
+  "decision": "ok"
+ },
+ "technik|die Einspeisung": {
+  "decision": "ok"
+ },
+ "technik|das intelligente Messsystem": {
+  "decision": "ok"
+ },
+ "technik|die Netzfrequenz": {
+  "decision": "ok"
+ },
+ "technik|die Primärwicklung": {
+  "decision": "ok"
+ },
+ "technik|die Sekundärwicklung": {
+  "decision": "ok"
+ },
+ "technik|das Übersetzungsverhältnis": {
+  "decision": "ok"
+ },
+ "technik|die Windung": {
+  "decision": "ok"
+ },
+ "technik|der Eisenkern": {
+  "decision": "ok"
+ },
+ "technik|der Trenntransformator": {
+  "decision": "ok"
+ },
+ "technik|die Kurzschlussspannung": {
+  "decision": "ok"
+ },
+ "technik|die galvanische Trennung": {
+  "decision": "ok"
+ },
+ "technik|die Gegeninduktion": {
+  "decision": "ok"
+ },
+ "technik|der Nennstrom": {
+  "decision": "ok"
+ },
+ "technik|das Typenschild": {
+  "decision": "ok"
+ },
+ "technik|der Wechselstromkreis": {
+  "decision": "ok"
+ },
+ "technik|die Elektrofachkraft": {
+  "decision": "ok"
+ },
+ "technik|gleichrichten": {
+  "decision": "ok"
+ },
+ "technik|überbrücken": {
+  "decision": "ok"
+ },
+ "technik|kompensieren": {
+  "decision": "ok"
+ },
+ "technik|stromlos": {
+  "decision": "ok"
+ },
+ "technik|spannungsführend": {
+  "decision": "ok"
+ },
+ "technik|einphasig": {
+  "decision": "ok"
+ },
+ "technik|ohmsch": {
+  "decision": "ok"
+ },
+ "technik|verlustarm": {
+  "decision": "ok"
+ },
+ "technik|die Stromrechnung": {
+  "decision": "ok"
+ },
+ "technik|die Stromversorgung": {
+  "decision": "ok"
+ },
+ "technik|der Baustromverteiler": {
+  "decision": "ok"
+ },
+ "technik|die Leistungsaufnahme": {
+  "decision": "ok"
+ },
+ "technik|der Pluspol": {
+  "decision": "ok"
+ },
+ "technik|der Minuspol": {
+  "decision": "ok"
+ },
+ "technik|die Hochspannungsleitung": {
+  "decision": "ok"
+ },
+ "technik|das Stromkabel": {
+  "decision": "ok"
+ },
+ "technik|der Netzstecker": {
+  "decision": "ok"
+ },
+ "technik|der Schutzkontaktstecker": {
+  "decision": "ok"
+ },
+ "technik|die Leerlaufspannung": {
+  "decision": "ok"
+ },
+ "technik|die Klemmenspannung": {
+  "decision": "ok"
+ },
+ "technik|der Innenwiderstand": {
+  "decision": "ok"
+ },
+ "technik|der Elektrounfall": {
+  "decision": "ok"
+ },
+ "technik|die Halbwelle": {
+  "decision": "ok"
+ },
+ "technik|der Schwachstrom": {
+  "decision": "ok"
+ },
+ "technik|der Heizstab": {
+  "decision": "ok"
+ },
+ "technik|der Stromfluss": {
+  "decision": "ok"
+ },
+ "technik|die Stromrichtung": {
+  "decision": "ok"
+ },
+ "technik|die Spannungsebene": {
+  "decision": "ok"
+ },
+ "technik|die Netzstabilität": {
+  "decision": "ok"
+ },
+ "technik|umschalten": {
+  "decision": "ok"
+ },
+ "technik|zuschalten": {
+  "decision": "ok"
+ },
+ "technik|verdrillen": {
+  "decision": "ok"
+ },
+ "technik|auftrennen": {
+  "decision": "ok"
+ },
+ "technik|umrüsten": {
+  "decision": "ok"
+ },
+ "technik|stromführend": {
+  "decision": "ok"
+ },
+ "technik|überlastet": {
+  "decision": "ok"
+ },
+ "technik|explosionsgeschützt": {
+  "decision": "ok"
+ },
+ "technik|netzseitig": {
+  "decision": "ok"
+ },
+ "technik|der Drehstrommotor": {
+  "decision": "ok"
+ },
+ "technik|der Asynchronmotor": {
+  "decision": "ok"
+ },
+ "technik|der Kurzschlussläufer": {
+  "decision": "ok"
+ },
+ "technik|das Drehfeld": {
+  "decision": "ok"
+ },
+ "technik|der Anlaufstrom": {
+  "decision": "ok"
+ },
+ "technik|die Stern-Dreieck-Schaltung": {
+  "decision": "fix",
+  "fr": "couplage étoile-triangle;démarrage étoile-triangle",
+  "note": "Schaltung = couplage/montage ; démarrage = Stern-Dreieck-Anlauf"
+ },
+ "technik|der Sanftanlauf": {
+  "decision": "fix",
+  "fr": "démarrage progressif;démarreur progressif",
+  "note": "Sanftanlauf = la fonction (démarrage) ; le démarreur = Sanftanlasser"
+ },
+ "technik|der Frequenzumrichter": {
+  "decision": "ok"
+ },
+ "technik|der Zwischenkreis": {
+  "decision": "ok"
+ },
+ "technik|der Antrieb": {
+  "decision": "ok"
+ },
+ "technik|der Motorschutzschalter": {
+  "decision": "ok"
+ },
+ "technik|der Leistungsschalter": {
+  "decision": "ok"
+ },
+ "technik|der Fehlerstrom": {
+  "decision": "ok"
+ },
+ "technik|der Hauptschalter": {
+  "decision": "ok"
+ },
+ "technik|die Schutzerdung": {
+  "decision": "ok"
+ },
+ "technik|der Fundamenterder": {
+  "decision": "ok"
+ },
+ "technik|der Erdungswiderstand": {
+  "decision": "ok"
+ },
+ "technik|die Berührungsspannung": {
+  "decision": "ok"
+ },
+ "technik|der Körperschluss": {
+  "decision": "ok"
+ },
+ "technik|der Erdschluss": {
+  "decision": "ok"
+ },
+ "technik|die Sicherheitsregel": {
+  "decision": "ok"
+ },
+ "technik|freischalten": {
+  "decision": "ok"
+ },
+ "technik|die Spannungsfreiheit": {
+  "decision": "ok"
+ },
+ "technik|erden": {
+  "decision": "ok"
+ },
+ "technik|abschranken": {
+  "decision": "ok"
+ },
+ "technik|absichern": {
+  "decision": "ok"
+ },
+ "technik|der Phasenprüfer": {
+  "decision": "ok"
+ },
+ "technik|die Stromzange": {
+  "decision": "ok"
+ },
+ "technik|die Isolationsmessung": {
+  "decision": "ok"
+ },
+ "technik|die Schleifenimpedanz": {
+  "decision": "ok"
+ },
+ "technik|die Erstprüfung": {
+  "decision": "ok"
+ },
+ "technik|die Wiederholungsprüfung": {
+  "decision": "ok"
+ },
+ "technik|das Prüfprotokoll": {
+  "decision": "ok"
+ },
+ "technik|die Messspitze": {
+  "decision": "ok"
+ },
+ "technik|die Messleitung": {
+  "decision": "ok"
+ },
+ "technik|die Messkategorie": {
+  "decision": "ok"
+ },
+ "technik|das Drehfeldmessgerät": {
+  "decision": "ok"
+ },
+ "technik|der Funktionsgenerator": {
+  "decision": "ok"
+ },
+ "technik|nachmessen": {
+  "decision": "ok"
+ },
+ "technik|ablesen": {
+  "decision": "ok"
+ },
+ "technik|anklemmen": {
+  "decision": "ok"
+ },
+ "technik|anlaufen": {
+  "decision": "ok"
+ },
+ "technik|umpolen": {
+  "decision": "ok"
+ },
+ "technik|parametrieren": {
+  "decision": "ok"
+ },
+ "technik|stillsetzen": {
+  "decision": "ok"
+ },
+ "technik|geerdet": {
+  "decision": "ok"
+ },
+ "technik|spannungsfrei": {
+  "decision": "ok"
+ },
+ "technik|berührungssicher": {
+  "decision": "ok"
+ },
+ "technik|kurzschlussfest": {
+  "decision": "ok"
+ },
+ "technik|schutzisoliert": {
+  "decision": "ok"
+ },
+ "technik|drehzahlgeregelt": {
+  "decision": "ok"
+ },
+ "technik|ortsveränderlich": {
+  "decision": "ok"
+ },
+ "technik|die Elektrofachkraft für festgelegte Tätigkeiten": {
+  "decision": "ok"
+ },
+ "technik|die elektrotechnisch unterwiesene Person": {
+  "decision": "ok"
+ },
+ "technik|der Motorschutz": {
+  "decision": "ok"
+ },
+ "technik|der Überstrom": {
+  "decision": "ok"
+ },
+ "technik|der Kaltleiter": {
+  "decision": "ok"
+ },
+ "technik|der Heißleiter": {
+  "decision": "ok"
+ },
+ "technik|der Einschaltstrom": {
+  "decision": "ok"
+ },
+ "technik|der Klemmenkasten": {
+  "decision": "ok"
+ },
+ "technik|abklemmen": {
+  "decision": "ok"
+ },
+ "technik|abfließen": {
+  "decision": "ok"
+ },
+ "technik|verkabeln": {
+  "decision": "ok"
+ },
+ "technik|ausmessen": {
+  "decision": "ok"
+ },
+ "technik|ausstecken": {
+  "decision": "reject",
+  "note": "régionalisme (süddt./österr./schweiz.) pour « den Stecker ziehen / ausstöpseln » : pas l'usage standard pour un niveau B1"
+ },
+ "technik|zweipolig": {
+  "decision": "ok"
+ },
+ "technik|verschmort": {
+  "decision": "ok"
+ },
+ "technik|batteriebetrieben": {
+  "decision": "ok"
+ },
+ "technik|netzbetrieben": {
+  "decision": "ok"
+ },
+ "technik|witterungsbeständig": {
+  "decision": "ok"
+ },
+ "technik|einschaltbereit": {
+  "decision": "ok"
+ },
+ "technik|der Leiterquerschnitt": {
+  "decision": "ok"
+ },
+ "technik|die Ader": {
+  "decision": "ok"
+ },
+ "technik|die Aderendhülse": {
+  "decision": "ok"
+ },
+ "technik|die Crimpzange": {
+  "decision": "ok"
+ },
+ "technik|der Kabelschuh": {
+  "decision": "ok"
+ },
+ "technik|die Klemme": {
+  "decision": "ok"
+ },
+ "technik|die Reihenklemme": {
+  "decision": "fix",
+  "fr": "borne sur rail;bornier",
+  "note": "Reihenklemme = une borne sur rail ; bornier = l'ensemble"
+ },
+ "technik|die Verbindungsklemme": {
+  "decision": "ok"
+ },
+ "technik|die Unterputzdose": {
+  "decision": "ok"
+ },
+ "technik|das Leerrohr": {
+  "decision": "fix",
+  "fr": "gaine;fourreau",
+  "note": "« conduit vide » non usuel"
+ },
+ "technik|der Kabelkanal": {
+  "decision": "ok"
+ },
+ "technik|die Kabeltrommel": {
+  "decision": "ok"
+ },
+ "technik|der Schutzkontakt": {
+  "decision": "ok"
+ },
+ "technik|die Unterverteilung": {
+  "decision": "ok"
+ },
+ "technik|der Zählerschrank": {
+  "decision": "ok"
+ },
+ "technik|die Stromschiene": {
+  "decision": "ok"
+ },
+ "technik|die Mantelleitung": {
+  "decision": "ok"
+ },
+ "technik|die Wechselschaltung": {
+  "decision": "ok"
+ },
+ "technik|die Leitungsverlegung": {
+  "decision": "ok"
+ },
+ "technik|die Installationszone": {
+  "decision": "ok"
+ },
+ "technik|die Netzqualität": {
+  "decision": "ok"
+ },
+ "technik|die Spannungsschwankung": {
+  "decision": "ok"
+ },
+ "technik|die Blindleistungskompensation": {
+  "decision": "ok"
+ },
+ "technik|das Netzfilter": {
+  "decision": "ok"
+ },
+ "technik|die Schirmung": {
+  "decision": "ok"
+ },
+ "technik|der Modulstrang": {
+  "decision": "ok"
+ },
+ "technik|der Batteriespeicher": {
+  "decision": "ok"
+ },
+ "technik|der Stromspeicher": {
+  "decision": "ok"
+ },
+ "technik|der Lithium-Ionen-Akku": {
+  "decision": "ok"
+ },
+ "technik|die Ladestation": {
+  "decision": "ok"
+ },
+ "technik|der Ladezustand": {
+  "decision": "ok"
+ },
+ "technik|der Netzausbau": {
+  "decision": "ok"
+ },
+ "technik|das Leuchtmittel": {
+  "decision": "ok"
+ },
+ "technik|die Lichtfarbe": {
+  "decision": "fix",
+  "fr": "couleur de lumière;teinte de lumière;température de couleur",
+  "note": "Lichtfarbe ≠ Farbtemperatur ; principal = couleur/teinte de lumière"
+ },
+ "technik|die Steckverbindung": {
+  "decision": "ok"
+ },
+ "technik|der Wackelkontakt": {
+  "decision": "ok"
+ },
+ "technik|der Kabelbrand": {
+  "decision": "ok"
+ },
+ "technik|dimmen": {
+  "decision": "ok"
+ },
+ "technik|flackern": {
+  "decision": "ok"
+ },
+ "technik|tiefentladen": {
+  "decision": "ok"
+ },
+ "technik|abregeln": {
+  "decision": "ok"
+ },
+ "technik|verschatten": {
+  "decision": "ok"
+ },
+ "technik|zurückspeisen": {
+  "decision": "ok"
+ },
+ "technik|eindrähtig": {
+  "decision": "ok"
+ },
+ "technik|netzgebunden": {
+  "decision": "ok"
+ },
+ "technik|netzunabhängig": {
+  "decision": "ok"
+ },
+ "technik|blendfrei": {
+  "decision": "ok"
+ },
+ "technik|dimmbar": {
+  "decision": "ok"
+ },
+ "technik|stromsparend": {
+  "decision": "ok"
+ },
+ "technik|leitend": {
+  "decision": "ok"
+ },
+ "technik|die Erdungsschiene": {
+  "decision": "ok"
+ },
+ "technik|der Festwiderstand": {
+  "decision": "ok"
+ },
+ "technik|der Vorwiderstand": {
+  "decision": "ok"
+ },
+ "technik|der Farbcode": {
+  "decision": "ok"
+ },
+ "technik|die Verlustleistung": {
+  "decision": "ok"
+ },
+ "technik|der Keramikkondensator": {
+  "decision": "ok"
+ },
+ "technik|der Folienkondensator": {
+  "decision": "ok"
+ },
+ "technik|der Glättungskondensator": {
+  "decision": "ok"
+ },
+ "technik|der Schwingkreis": {
+  "decision": "ok"
+ }
+}

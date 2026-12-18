@@ -40,6 +40,38 @@ const accepted = [], rejected = [], todo = [];
 const seen = new Map();
 const reject = (c, reason, detail = '') => rejected.push({ at: c.at, dom: c.dom, de: c.de, reason, detail });
 
+// --- lexique de référence pour la décomposition des composés : mots de la base + pages Wiktionary DE attestées
+const known = new Set();
+const baseLemmas = new Set();
+for (const w of base) { const l = w.de.replace(/^(der|die|das)\s+/, '').toLowerCase(); known.add(l); baseLemmas.add(l); }
+for (const [t, p] of Object.entries(wikt)) if (p && !p.missing && p.german) known.add(t.toLowerCase());
+for (const [t, e] of Object.entries(wd)) if (e.lexemes?.length) known.add(t.toLowerCase());
+const STEM = (x) => [x, x.replace(/(s|es|n|en|e)$/, ''), x + 'en', x + 'n', x + 'e'];
+const TAIL_ADJ = ['los', 'frei', 'fest', 'sicher', 'seitig', 'polig', 'phasig', 'drähtig', 'bar', 'fähig', 'gerecht', 'geregelt', 'gesteuert', 'betrieben', 'gebunden', 'isoliert', 'arm', 'reich', 'dicht'];
+/** Décompose un mot composé en parties attestées (2 ou 3 parties de 3 lettres au moins), sinon null. */
+function splitCompound(word, kind) {
+  const w = word.toLowerCase().replace(/-/g, '');
+  const isKnown = (x) => x.length >= 3 && STEM(x).some((v) => known.has(v));
+  const tails = kind === 'noun' ? null : TAIL_ADJ;
+  for (let i = w.length - 3; i >= 3; i--) {
+    const left = w.slice(0, i), right = w.slice(i);
+    const rightOk = kind === 'noun' ? known.has(right) : (tails.includes(right) || known.has(right));
+    if (!rightOk) continue;
+    if (isKnown(left)) return [left, right];
+    for (let j = left.length - 3; j >= 3; j--) if (isKnown(left.slice(0, j)) && isKnown(left.slice(j))) return [left.slice(0, j), left.slice(j), right];
+  }
+  return null;
+}
+/** Source qui atteste une partie de composé : page Wiktionary DE, sinon lexème Wikidata, sinon mot déjà dans la base */
+function partSource(part) {
+  for (const v of STEM(part)) for (const t of [v, v[0].toUpperCase() + v.slice(1)]) {
+    const p = wikt[t];
+    if (p && !p.missing && p.german) return VERIF.wiktionary(p.title, p.revid);
+    if (wd[t]?.lexemes?.length) return VERIF.wikidata(wd[t].lexemes[0].id);
+  }
+  for (const v of STEM(part)) if (baseLemmas.has(v)) return { name: 'LE PASSEUR — mot déjà présent dans la base V3', url: '', license: 'Contenu du projet', word: v };
+  return null;
+}
 const germanPage = (t) => { const p = wikt[t]; return p && !p.missing && p.german ? p : null; };
 const posOk = (p, kind) => p && p.pos.some((x) => WIKT_POS[kind].includes(x));
 
@@ -79,6 +111,17 @@ for (const c of cands) {
   if (!attest && multi && (posOk(pHead, 'noun') || lexHead.length)) {
     attest = 'composition';
     if (pHead) verif.push(VERIF.wiktionary(pHead.title, pHead.revid));
+    else verif.push(VERIF.wikidata(lexHead[0].id));
+  }
+  // terme d'un seul mot : élément Wikidata dont le libellé ou l'alias allemand est exactement ce terme (concept attesté)
+  if (!attest && !multi && itemsFull.length) { attest = 'wikidata-item'; verif.push(VERIF.wikidata(itemsFull[0][0])); }
+  // composé transparent (Messleitung = Mess + Leitung) : toutes les parties sont des mots allemands attestés
+  if (!attest && !multi) {
+    const parts = splitCompound(c.base, c.kind);
+    if (parts) {
+      attest = 'composition-transparente'; c.parts = parts;
+      for (const part of parts) { const src = partSource(part); if (src) verif.push(src); }
+    }
   }
   if (!attest) { reject(c, 'lemme-non-atteste', 'absent de Wiktionary DE et de Wikidata'); continue; }
 
@@ -122,7 +165,7 @@ for (const c of cands) {
   // ---------------------------------------------------------------- acceptation
   let id = ids[key];
   if (id === undefined) {
-    const start = c.dom === 'medizin' ? 50000 : 35000;
+    const start = { medizin: 50000, technik: 60000 }[c.dom] ?? 35000;
     const used = new Set(Object.values(ids));
     id = start; while (used.has(id)) id++;
     ids[key] = id;
@@ -136,6 +179,7 @@ for (const c of cands) {
     },
     reg: {
       id, de: c.de, dom: c.dom, subdomain: c.sub, batch: c.batch, reviewStatus: status, attestation: attest,
+      ...(c.parts ? { compoundParts: c.parts } : {}),
       ...(c.flagGender ? { note: 'genre non fourni par les sources ; article relu' } : {}),
       source: { name: 'LE PASSEUR — rédaction éditoriale (mot, traduction, phrases)', license: 'Contenu original du projet' },
       ...(c.batch === 'lot1-wikidata-mesh' ? { selectedFrom: { name: 'Wikidata — libellés DE/FR des éléments liés au MeSH (P486, P672)', license: 'CC0 1.0', file: 'data-src/enrich/raw/wikidata-mesh-de-fr.json' } } : {}),

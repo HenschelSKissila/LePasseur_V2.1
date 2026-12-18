@@ -1,0 +1,54 @@
+# Lot 2 — Technik · Automatisierungstechnik
+@src lot2-technik-2026-12
+@dom technik
+@sub automation
+n|das Feldgerät|appareil de terrain|C1|p|Jedes Feldgerät meldet seinen Diagnosezustand über den Bus an die Leitwarte.|Chaque appareil de terrain signale son état de diagnostic à la salle de contrôle par le bus.
+n|die Feldebene|niveau terrain|C1|a|Auf der Feldebene befinden sich Sensoren, Aktoren und Ventilinseln.|Au niveau terrain se trouvent les capteurs, les actionneurs et les îlots de distributeurs.
+n|die Automatisierungspyramide|pyramide de l'automatisation; pyramide CIM|C1|a|Die Automatisierungspyramide reicht von der Feldebene bis zur Unternehmensleitebene.|La pyramide de l'automatisation va du niveau terrain jusqu'au niveau gestion de l'entreprise.
+n|die Steuerungsebene|niveau commande|C1|a|Auf der Steuerungsebene arbeiten die speicherprogrammierbaren Steuerungen der Linie.|Au niveau commande travaillent les automates programmables de la ligne.
+n|die Prozessleittechnik|contrôle-commande de procédés|C1|a|In der Raffinerie ist die Prozessleittechnik das Herz der ganzen Anlage.|Dans la raffinerie, le contrôle-commande de procédés est le cœur de toute l'installation.
+n|der Grenzwertschalter|détecteur de seuil; contact de seuil|C1|p|Ein Grenzwertschalter schaltet die Heizung ab, wenn das Öl zu heiß wird.|Un contact de seuil coupe le chauffage quand l'huile devient trop chaude.
+n|der Druckschalter|pressostat|B2|p|Der Druckschalter startet den Kompressor bei sechs bar.|Le pressostat démarre le compresseur à six bars.
+n|der Schwimmerschalter|interrupteur à flotteur; contacteur à flotteur|B2|p|Der Schwimmerschalter verhindert, dass die Pumpe trocken läuft.|L'interrupteur à flotteur empêche la pompe de fonctionner à sec.
+n|der Kraftsensor|capteur de force|B2|p|Ein Kraftsensor im Greifer misst, wie fest das Teil gehalten wird.|Un capteur de force dans le préhenseur mesure avec quelle force la pièce est tenue.
+n|die Wägezelle|cellule de pesage; capteur de pesage|C1|p|Vier Wägezellen unter dem Behälter bestimmen das Gewicht der Mischung.|Quatre cellules de pesage sous le réservoir déterminent le poids du mélange.
+n|der Dehnungsmessstreifen|jauge de contrainte; jauge extensométrique|C1|a|Der Dehnungsmessstreifen ist auf den Biegebalken der Wägezelle geklebt.|La jauge de contrainte est collée sur la poutre de flexion de la cellule de pesage.
+n|der Farbsensor|capteur de couleur|B2|p|Ein Farbsensor sortiert die roten Deckel aus.|Un capteur de couleur écarte les couvercles rouges.
+n|der Lichtleiter|fibre optique; guide de lumière|C1|p|Wegen des engen Bauraums wird das Licht über einen Lichtleiter zum Sensor geführt.|En raison de l'espace restreint, la lumière est guidée jusqu'au capteur par une fibre optique.
+n|der Barcodeleser|lecteur de codes-barres|B2|b|Der Barcodeleser identifiziert jede Kiste, bevor sie ins Regal fährt.|Le lecteur de codes-barres identifie chaque caisse avant qu'elle n'entre dans le rayonnage.
+n|der Sensorkopf|tête de capteur|C1|p|Der Sensorkopf muss regelmäßig von Kühlschmierstoff gereinigt werden.|La tête de capteur doit être régulièrement nettoyée du lubrifiant de coupe.
+n|die Messumformerspeisung|alimentation de transmetteur|C2|a|Die Analogbaugruppe stellt die Messumformerspeisung für Zweileitergeräte bereit.|Le module analogique fournit l'alimentation des transmetteurs deux fils.
+n|die Zweileitertechnik|technique deux fils|C2|a|In Zweileitertechnik werden Energie und Messsignal über dasselbe Adernpaar übertragen.|En technique deux fils, l'énergie et le signal de mesure passent par la même paire de conducteurs.
+n|die Messabweichung|écart de mesure; erreur de mesure|C1|p|Die Messabweichung des Thermometers liegt unter einem halben Grad.|L'erreur de mesure du thermomètre est inférieure à un demi-degré.
+n|der Messbereichsendwert|valeur de fin d'échelle|C2|a|Der Messbereichsendwert des Drucksensors beträgt sechzehn bar.|La valeur de fin d'échelle du capteur de pression est de seize bars.
+n|die Skalierung|mise à l'échelle|C1|p|Durch die Skalierung wird der Rohwert in Grad Celsius umgerechnet.|Par la mise à l'échelle, la valeur brute est convertie en degrés Celsius.
+n|der Rohwert|valeur brute|C1|a|Der Rohwert der Analogbaugruppe liegt zwischen null und siebenundzwanzigtausend.|La valeur brute du module analogique est comprise entre zéro et vingt-sept mille.
+n|die Glättung|lissage; filtrage|C1|a|Eine leichte Glättung des Messwerts beruhigt die Anzeige am Panel.|Un léger lissage de la valeur mesurée stabilise l'affichage sur le pupitre.
+n|die Regelgüte|qualité de régulation|C1|a|Mit dem neuen Sensor hat sich die Regelgüte deutlich verbessert.|Avec le nouveau capteur, la qualité de régulation s'est nettement améliorée.
+n|die Reglereinstellung|réglage du régulateur|C1|p|Die Reglereinstellung wurde nach der Methode von Ziegler und Nichols ermittelt.|Le réglage du régulateur a été déterminé selon la méthode de Ziegler et Nichols.
+n|die Vorsteuerung|anticipation; commande anticipatrice|C1|a|Eine Vorsteuerung reduziert den Schleppfehler bei schnellen Bewegungen.|Une commande anticipatrice réduit l'erreur de poursuite lors des mouvements rapides.
+n|der Begrenzer|limiteur|C1|p|Ein Begrenzer verhindert, dass die Stellgröße über hundert Prozent steigt.|Un limiteur empêche la grandeur de réglage de dépasser cent pour cent.
+n|das Blockschaltbild|schéma fonctionnel; schéma-bloc|B2|p|Im Blockschaltbild ist der Regelkreis mit allen Größen eingezeichnet.|Le schéma-bloc représente la boucle de régulation avec toutes ses grandeurs.
+n|die Ablaufkette|séquence|C1|a|Die Ablaufkette der Bohrstation besteht aus acht Schritten.|La séquence du poste de perçage comporte huit étapes.
+n|die Weiterschaltbedingung|condition de transition; réceptivité|C2|a|Die Weiterschaltbedingung ist erfüllt, sobald der Sensor das Teil erkennt.|La condition de transition est remplie dès que le capteur détecte la pièce.
+n|der Programmbaustein|bloc de programme|C1|p|Jeder Programmbaustein sollte einen kurzen Kommentar erhalten.|Chaque bloc de programme devrait recevoir un court commentaire.
+n|der Datenbaustein|bloc de données|C1|a|Die Rezepturen sind in einem eigenen Datenbaustein abgelegt.|Les recettes sont stockées dans un bloc de données dédié.
+n|der strukturierte Text|texte structuré|C1|a|Berechnungen lassen sich im strukturierten Text einfacher schreiben als im Kontaktplan.|Les calculs s'écrivent plus facilement en texte structuré qu'en schéma à contacts.
+n|die Programmänderung|modification de programme|B2|p|Jede Programmänderung muss im Änderungsprotokoll dokumentiert werden.|Toute modification de programme doit être documentée dans le journal des modifications.
+n|die Datensicherung|sauvegarde des données|B1|b|Vor dem Update wird eine Datensicherung des Steuerungsprogramms erstellt.|Avant la mise à jour, on effectue une sauvegarde du programme automate.
+n|der Servicetechniker|technicien de service; technicien SAV|B1|b|Der Servicetechniker des Herstellers kommt morgen früh zur Abnahme.|Le technicien de service du fabricant vient demain matin pour la réception.
+n|der Störungsfall|cas de panne; en cas de défaut|B2|b|Im Störungsfall wird automatisch eine SMS an den Bereitschaftsdienst geschickt.|En cas de défaut, un SMS est envoyé automatiquement au service d'astreinte.
+n|die Ausfallzeit|temps d'indisponibilité; temps de panne|B2|p|Die Ausfallzeit der Presse betrug letzte Woche sechs Stunden.|Le temps d'indisponibilité de la presse a été de six heures la semaine dernière.
+n|die Fehlerquelle|source d'erreur; source de défaut|B1|b|Lockere Klemmen sind eine häufige Fehlerquelle im Schaltschrank.|Les bornes desserrées sont une source fréquente de défauts dans l'armoire électrique.
+n|die Betriebsart|mode de fonctionnement|B2|p|Die Betriebsart wird über einen Schlüsselschalter am Pult gewählt.|Le mode de fonctionnement est choisi par un commutateur à clé sur le pupitre.
+n|der Schlüsselschalter|commutateur à clé|B2|p|Nur der Einrichter hat den Schlüssel für den Schlüsselschalter.|Seul le régleur a la clé du commutateur à clé.
+n|der Einrichter|régleur|B2|p|Der Einrichter stellt die Maschine auf das neue Produkt um.|Le régleur adapte la machine au nouveau produit.
+n|der Anlagenfahrer|conducteur d'installation|B2|b|Der Anlagenfahrer überwacht die Abfüllung und behebt kleine Störungen selbst.|Le conducteur d'installation surveille le remplissage et élimine lui-même les petits défauts.
+v|skalieren|mettre à l'échelle|C1|p|Das Analogsignal muss vor der Anzeige in bar skaliert werden.|Le signal analogique doit être mis à l'échelle en bars avant l'affichage.
+v|entprellen|anti-rebondir; filtrer les rebonds|C2|a|Mechanische Kontakte müssen im Programm entprellt werden.|Les contacts mécaniques doivent être filtrés contre les rebonds dans le programme.
+v|ausgeben|émettre; délivrer|B1|b|Die Baugruppe kann ein Signal zwischen null und zehn Volt ausgeben.|Le module peut délivrer un signal entre zéro et dix volts.
+v|nachstellen|réajuster|B2|p|Der Endschalter muss etwas nachgestellt werden, weil er zu spät schaltet.|L'interrupteur de fin de course doit être légèrement réajusté parce qu'il commute trop tard.
+a|sporadisch|sporadique|C1|p|Sporadische Fehler sind bei der Diagnose am schwierigsten zu finden.|Les défauts sporadiques sont les plus difficiles à trouver lors du diagnostic.
+a|verschmutzt|encrassé; sale|A2|b|Die verschmutzte Linse des Sensors führte zu Fehlschaltungen.|La lentille encrassée du capteur a provoqué des commutations intempestives.
+a|potenzialfrei|libre de potentiel; sec (contact)|C1|a|Für die Störmeldung an die Leitwarte wird ein potenzialfreier Kontakt verwendet.|Pour le report de défaut vers la salle de contrôle, on utilise un contact sec.
+a|eigensicher|à sécurité intrinsèque|C1|a|Im explosionsgefährdeten Bereich dürfen nur eigensichere Sensoren eingesetzt werden.|En zone explosive, seuls des capteurs à sécurité intrinsèque peuvent être utilisés.

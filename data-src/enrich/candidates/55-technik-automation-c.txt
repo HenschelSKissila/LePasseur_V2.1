@@ -1,0 +1,115 @@
+# Lot 3 — Technik · Automatisierungstechnik
+@src lot3-technik-2026-12
+@dom technik
+@sub automation
+n|die funktionale Sicherheit|sécurité fonctionnelle|C1|a|Die funktionale Sicherheit verlangt, dass jede Schutzfunktion auch bei einem Bauteilfehler wirkt.|La sécurité fonctionnelle exige que chaque fonction de protection agisse même en cas de défaut d'un composant.
+n|der Sicherheitsintegritätslevel|niveau d'intégrité de sécurité; SIL|C2|a|Für die Überfüllsicherung des Tanks wird ein Sicherheitsintegritätslevel von zwei gefordert.|Pour la protection antidébordement du réservoir, on exige un niveau d'intégrité de sécurité de deux.
+n|die Gefahrstelle|point dangereux; zone dangereuse|B2|p|Jede Gefahrstelle an der Presse muss durch eine Schutzeinrichtung gesichert sein.|Chaque point dangereux de la presse doit être sécurisé par un dispositif de protection.
+n|der Gefahrenbereich|zone de danger|A2|b|Niemand darf den Gefahrenbereich des Roboters während des Betriebs betreten.|Personne ne doit pénétrer dans la zone de danger du robot pendant le fonctionnement.
+n|das Restrisiko|risque résiduel|B2|p|Das verbleibende Restrisiko wird in der Betriebsanleitung beschrieben.|Le risque résiduel restant est décrit dans la notice d'utilisation.
+n|die Risikominderung|réduction du risque|B2|p|Zur Risikominderung wird zuerst die Konstruktion geändert, dann eine Schutzeinrichtung ergänzt.|Pour la réduction du risque, on modifie d'abord la conception, puis on ajoute un dispositif de protection.
+n|die Schutzmaßnahme|mesure de protection|B1|b|Als zusätzliche Schutzmaßnahme wurde ein Lichtgitter vor der Presse montiert.|Comme mesure de protection supplémentaire, une barrière immatérielle a été montée devant la presse.
+n|die Ausfallwahrscheinlichkeit|probabilité de défaillance|C1|a|Durch zwei redundante Sensoren sinkt die Ausfallwahrscheinlichkeit der Abschaltung deutlich.|Grâce à deux capteurs redondants, la probabilité de défaillance de la coupure diminue nettement.
+n|der Sicherheitsabstand|distance de sécurité|A2|b|Der Sicherheitsabstand zwischen Lichtvorhang und Werkzeug beträgt fünfzig Zentimeter.|La distance de sécurité entre le rideau lumineux et l'outil est de cinquante centimètres.
+n|die Sicherheitsabschaltung|coupure de sécurité|B2|p|Die Sicherheitsabschaltung löst aus, sobald der Druck im Kessel zu hoch wird.|La coupure de sécurité se déclenche dès que la pression dans la chaudière devient trop élevée.
+n|die Abschaltung|coupure; mise à l'arrêt|B1|b|Nach der Abschaltung der Anlage dürfen die Wartungsarbeiten beginnen.|Après la mise à l'arrêt de l'installation, les travaux d'entretien peuvent commencer.
+n|die Notabschaltung|arrêt d'urgence (installation)|B1|p|Bei einem Gasalarm erfolgt eine Notabschaltung der gesamten Produktion.|En cas d'alarme gaz, toute la production fait l'objet d'un arrêt d'urgence.
+n|der Fehlerausschluss|exclusion de défaut|C2|a|Für die mechanische Verbindung darf ein Fehlerausschluss angenommen werden.|Pour la liaison mécanique, on peut admettre une exclusion de défaut.
+n|die Diagnosedeckung|couverture de diagnostic|C2|a|Eine hohe Diagnosedeckung erreicht man durch den Vergleich beider Kanäle.|On obtient une couverture de diagnostic élevée en comparant les deux canaux.
+n|der Sicherheitslaserscanner|scrutateur laser de sécurité|B2|p|Der Sicherheitslaserscanner überwacht den Fahrweg des Transportfahrzeugs.|Le scrutateur laser de sécurité surveille le trajet du véhicule de transport.
+n|das Schutzfeld|champ de protection|B2|p|Betritt jemand das Schutzfeld, hält der Roboter sofort an.|Si quelqu'un entre dans le champ de protection, le robot s'arrête immédiatement.
+n|das Warnfeld|champ d'avertissement|B2|p|Im Warnfeld fährt der Roboter nur noch mit reduzierter Geschwindigkeit.|Dans le champ d'avertissement, le robot ne se déplace plus qu'à vitesse réduite.
+n|der Anlagenbetrieb|exploitation de l'installation|B2|p|Für den Anlagenbetrieb im Dreischichtsystem werden zwölf Mitarbeiter benötigt.|Pour l'exploitation de l'installation en trois-huit, il faut douze employés.
+n|die Außerbetriebnahme|mise hors service|B2|p|Vor der Außerbetriebnahme des Kessels muss das Wasser vollständig abgelassen werden.|Avant la mise hors service de la chaudière, l'eau doit être entièrement vidangée.
+n|das Schichtbuch|cahier de quart; main courante|B2|p|Jede Störung wird mit Uhrzeit und Ursache ins Schichtbuch eingetragen.|Chaque défaut est consigné avec l'heure et la cause dans le cahier de quart.
+n|der Bediener|opérateur|A2|b|Der Bediener startet die Anlage über den grünen Taster am Pult.|L'opérateur démarre l'installation avec le bouton vert du pupitre.
+n|das Alarmmanagement|gestion des alarmes|C1|p|Ein gutes Alarmmanagement zeigt dem Bediener nur wirklich wichtige Meldungen.|Une bonne gestion des alarmes ne montre à l'opérateur que les messages vraiment importants.
+n|die Alarmflut|avalanche d'alarmes|B2|p|Nach dem Stromausfall erschien eine Alarmflut mit über dreihundert Meldungen.|Après la panne de courant, une avalanche de plus de trois cents alarmes est apparue.
+n|die Alarmpriorität|priorité d'alarme|B2|p|Die Alarmpriorität entscheidet, ob eine Meldung rot oder gelb angezeigt wird.|La priorité d'alarme détermine si un message s'affiche en rouge ou en jaune.
+n|die Alarmliste|liste des alarmes|B1|p|In der Alarmliste stehen die neuesten Meldungen immer ganz oben.|Dans la liste des alarmes, les messages les plus récents sont toujours en haut.
+n|die Alarmgrenze|seuil d'alarme|B2|p|Die obere Alarmgrenze für die Lagertemperatur liegt bei achtzig Grad.|Le seuil d'alarme supérieur pour la température des paliers est de quatre-vingts degrés.
+n|die Warnmeldung|message d'avertissement|A2|b|Eine gelbe Warnmeldung erscheint, wenn der Filter bald gewechselt werden muss.|Un message d'avertissement jaune apparaît quand le filtre doit bientôt être changé.
+n|das Meldearchiv|archive des messages|B2|p|Im Meldearchiv lässt sich nachlesen, wann die Pumpe zuletzt ausgefallen ist.|Dans l'archive des messages, on peut voir quand la pompe est tombée en panne pour la dernière fois.
+n|die Alarmunterdrückung|suppression d'alarmes|C1|a|Während der Wartung ist die Alarmunterdrückung für diesen Anlagenteil aktiv.|Pendant l'entretien, la suppression d'alarmes est active pour cette partie de l'installation.
+n|der Betriebszustand|état de fonctionnement|B1|p|Die Farbe des Symbols zeigt den Betriebszustand der Pumpe an.|La couleur du symbole indique l'état de fonctionnement de la pompe.
+n|der Normalbetrieb|fonctionnement normal|A2|b|Im Normalbetrieb läuft nur eine der beiden Pumpen.|En fonctionnement normal, une seule des deux pompes tourne.
+n|der Notbetrieb|fonctionnement de secours; mode dégradé|A2|b|Bei Ausfall der Steuerung läuft die Lüftung im Notbetrieb mit fester Drehzahl.|En cas de panne de l'automate, la ventilation fonctionne en mode dégradé à vitesse fixe.
+n|der Teillastbetrieb|fonctionnement à charge partielle|C1|p|Im Teillastbetrieb arbeitet der Brenner mit nur dreißig Prozent Leistung.|En fonctionnement à charge partielle, le brûleur ne fonctionne qu'à trente pour cent de sa puissance.
+n|der Anlagenstillstand|arrêt de l'installation|B1|p|Jeder ungeplante Anlagenstillstand kostet das Werk mehrere tausend Euro pro Stunde.|Chaque arrêt imprévu de l'installation coûte à l'usine plusieurs milliers d'euros par heure.
+n|das Betriebshandbuch|manuel d'exploitation|B1|p|Im Betriebshandbuch ist beschrieben, wie die Anlage nach einem Stromausfall gestartet wird.|Le manuel d'exploitation décrit comment redémarrer l'installation après une panne de courant.
+n|der Schichtführer|chef de quart; chef d'équipe|B1|b|Der Schichtführer entscheidet, ob die Linie für die Reparatur angehalten wird.|Le chef d'équipe décide si la ligne est arrêtée pour la réparation.
+n|die Prozessführung|conduite du procédé|C1|p|Eine stabile Prozessführung verringert den Ausschuss deutlich.|Une conduite du procédé stable réduit nettement les rebuts.
+n|die Handeingabe|saisie manuelle|B1|p|Fällt der Sensor aus, kann der Wert per Handeingabe ersetzt werden.|Si le capteur tombe en panne, la valeur peut être remplacée par une saisie manuelle.
+n|die Sollwertvorgabe|consigne prescrite; prescription de consigne|C1|p|Die Sollwertvorgabe kommt im Automatikbetrieb direkt vom Leitsystem.|En mode automatique, la consigne est fournie directement par le système de conduite.
+n|die Anlagenverfügbarkeit|disponibilité de l'installation|C1|p|Durch vorbeugende Wartung stieg die Anlagenverfügbarkeit auf achtundneunzig Prozent.|Grâce à la maintenance préventive, la disponibilité de l'installation est passée à quatre-vingt-dix-huit pour cent.
+n|die Störungsbeseitigung|dépannage; élimination des défauts|B2|p|Für die Störungsbeseitigung hat der Elektriker eine Stunde gebraucht.|L'électricien a mis une heure pour le dépannage.
+n|die Wiederinbetriebnahme|remise en service|C1|p|Vor der Wiederinbetriebnahme müssen alle Schutzeinrichtungen geprüft werden.|Avant la remise en service, tous les dispositifs de protection doivent être contrôlés.
+n|die Funktionsprüfung|essai de fonctionnement|B1|p|Bei der Funktionsprüfung wird jeder Not-Halt-Taster einzeln gedrückt.|Lors de l'essai de fonctionnement, chaque bouton d'arrêt d'urgence est actionné individuellement.
+n|die Hupe|klaxon; avertisseur sonore|A2|b|Bevor das Tor schließt, ertönt eine laute Hupe.|Avant que le portail ne se ferme, un avertisseur sonore retentit.
+n|die Sirene|sirène|A2|b|Bei Gasalarm heult die Sirene in der ganzen Halle.|En cas d'alarme gaz, la sirène hurle dans tout le hall.
+n|das Bedienpult|pupitre de commande|A2|b|Am Bedienpult befinden sich Bildschirm, Taster und der Not-Halt.|Sur le pupitre de commande se trouvent l'écran, les boutons et l'arrêt d'urgence.
+n|der Leuchtmelder|voyant lumineux|B1|b|Ein grüner Leuchtmelder zeigt an, dass die Anlage betriebsbereit ist.|Un voyant lumineux vert indique que l'installation est prête à fonctionner.
+n|die Signalsäule|colonne lumineuse|B1|b|An der roten Signalsäule erkennt man schon von Weitem eine Störung.|À la colonne lumineuse rouge, on voit un défaut de loin.
+n|die Funkfernsteuerung|radiocommande|B1|b|Der Hallenkran wird mit einer Funkfernsteuerung bedient.|Le pont roulant est commandé par une radiocommande.
+n|die UND-Verknüpfung|fonction ET; combinaison ET|B2|p|Die Presse startet nur über eine UND-Verknüpfung beider Taster.|La presse ne démarre que par une fonction ET des deux boutons.
+n|die ODER-Verknüpfung|fonction OU; combinaison OU|B2|p|Über eine ODER-Verknüpfung kann der Motor von zwei Stellen aus gestartet werden.|Grâce à une fonction OU, le moteur peut être démarré depuis deux endroits.
+n|der Vorwahlwert|valeur de présélection|B2|p|Erreicht der Zähler den Vorwahlwert, wird der Karton gewechselt.|Quand le compteur atteint la valeur de présélection, le carton est changé.
+n|der Zählerstand|valeur du compteur; relevé du compteur|A2|b|Der Zählerstand zeigt, wie viele Teile heute produziert wurden.|La valeur du compteur indique combien de pièces ont été produites aujourd'hui.
+n|die Einschaltverzögerung|temporisation à l'enclenchement|B2|p|Eine Einschaltverzögerung von zwei Sekunden verhindert Fehlschaltungen durch kurze Störungen.|Une temporisation à l'enclenchement de deux secondes empêche les commutations intempestives dues à de brèves perturbations.
+n|die Ausschaltverzögerung|temporisation au déclenchement|B2|p|Dank der Ausschaltverzögerung läuft der Lüfter nach dem Stopp noch eine Minute.|Grâce à la temporisation au déclenchement, le ventilateur tourne encore une minute après l'arrêt.
+v|priorisieren|prioriser|B2|p|Das System priorisiert Sicherheitsalarme vor allen anderen Meldungen.|Le système donne la priorité aux alarmes de sécurité sur tous les autres messages.
+v|unterdrücken|supprimer; masquer|B2|p|Folgealarme werden unterdrückt, damit der Bediener die eigentliche Ursache sieht.|Les alarmes consécutives sont masquées pour que l'opérateur voie la véritable cause.
+v|eingreifen|intervenir|B1|b|Der Bediener muss nur eingreifen, wenn ein Alarm ansteht.|L'opérateur n'a besoin d'intervenir que lorsqu'une alarme est active.
+v|instandsetzen|remettre en état; réparer|B2|p|Das defekte Ventil lässt sich in der eigenen Werkstatt instandsetzen.|La vanne défectueuse peut être remise en état dans notre propre atelier.
+v|mindern|réduire; atténuer|B2|p|Eine Verkleidung soll das Risiko durch herausfliegende Späne mindern.|Un carter doit réduire le risque lié aux copeaux projetés.
+v|aufleuchten|s'allumer|A2|b|Bei einer Störung leuchtet die rote Lampe auf der Säule auf.|En cas de défaut, la lampe rouge de la colonne s'allume.
+v|erlöschen|s'éteindre|B2|p|Nach dem Quittieren muss die rote Störmeldeleuchte erlöschen.|Après l'acquittement, le voyant rouge de défaut doit s'éteindre.
+v|sich verklemmen|se coincer|B1|b|Im Zuführband hat sich eine Flasche verklemmt.|Une bouteille s'est coincée dans le convoyeur d'alimentation.
+v|zurückmelden|renvoyer (un état); signaler en retour|B2|p|Jeder Antrieb soll seine Ist-Position zyklisch an die Steuerung zurückmelden.|Chaque entraînement doit renvoyer cycliquement sa position réelle à l'automate.
+v|weiterschalten|passer à l'étape suivante|B2|p|Die Schrittkette darf erst weiterschalten, wenn der Zylinder eingefahren ist.|La séquence ne peut passer à l'étape suivante que lorsque le vérin est rentré.
+v|überschreiten|dépasser|B1|b|Überschreitet die Temperatur neunzig Grad, wird ein Alarm ausgelöst.|Si la température dépasse quatre-vingt-dix degrés, une alarme est déclenchée.
+v|plausibilisieren|vérifier la plausibilité|C2|a|Die Messwerte der beiden Sensoren werden in der Sicherheitssteuerung gegenseitig plausibilisiert.|Les mesures des deux capteurs font l'objet d'une vérification de plausibilité croisée dans l'automate de sécurité.
+v|entriegeln|déverrouiller|B1|p|Die Schutztür lässt sich erst entriegeln, wenn alle Achsen stillstehen.|La porte de protection ne peut être déverrouillée que lorsque tous les axes sont à l'arrêt.
+v|zuhalten|maintenir fermé|C1|p|Die Schutztür wird so lange zugehalten, bis die Spindel steht.|La porte de protection est maintenue fermée jusqu'à l'arrêt de la broche.
+v|umzäunen|clôturer|B1|b|Die Roboterzelle wird mit einem zwei Meter hohen Gitter umzäunt.|La cellule robotisée est clôturée par une grille de deux mètres de haut.
+v|hochzählen|incrémenter; compter|A2|b|Die Steuerung soll bei jedem Teil an der Lichtschranke den Zähler hochzählen.|L'automate doit incrémenter le compteur à chaque pièce passant devant la barrière lumineuse.
+v|herunterzählen|décompter|B1|b|Nach dem Start soll der Timer von sechzig Sekunden auf null herunterzählen.|Après le démarrage, la minuterie doit décompter de soixante secondes à zéro.
+v|dekrementieren|décrémenter|C1|a|Bei jeder Entnahme wird der Lagerbestand um eins dekrementiert.|À chaque prélèvement, le stock est décrémenté de un.
+v|negieren|inverser; complémenter (logique)|C1|a|Das Signal des Öffners wird im Programm negiert.|Le signal du contact à ouverture est inversé dans le programme.
+v|verknüpfen|combiner; relier (logiquement)|B2|p|Die beiden Eingänge werden im Programm mit UND verknüpft.|Les deux entrées sont combinées par un ET dans le programme.
+v|zusammenschalten|interconnecter|B2|p|Die beiden Steuerungen werden über einen Koppler zusammengeschaltet.|Les deux automates sont interconnectés par un coupleur.
+v|auflegen|raccorder (un fil sur une borne)|C1|p|Die Adern werden nach Klemmenplan auf die Reihenklemmen aufgelegt.|Les conducteurs sont raccordés sur les borniers selon le plan de bornes.
+v|nachvollziehen|retracer; reconstituer|B2|b|Mit dem Meldearchiv lässt sich der Ablauf der Störung genau nachvollziehen.|Avec l'archive des messages, on peut retracer précisément le déroulement du défaut.
+v|reproduzieren|reproduire|C1|p|Der Fehler lässt sich nur bei kalter Maschine reproduzieren.|Le défaut ne peut être reproduit que lorsque la machine est froide.
+v|zurückstellen|remettre (à zéro); réarmer|B1|p|Nach dem Auslösen muss man den Motorschutzschalter von Hand zurückstellen.|Après déclenchement, il faut réarmer le disjoncteur-moteur à la main.
+v|anstehen|être actif; être en attente (alarme)|B2|p|Solange ein Alarm ansteht, kann die Anlage nicht gestartet werden.|Tant qu'une alarme est active, l'installation ne peut pas être démarrée.
+v|abschotten|isoler; cloisonner|C1|p|Das Maschinennetz wird durch eine Firewall vom Internet abgeschottet.|Le réseau machines est isolé d'Internet par un pare-feu.
+v|fernüberwachen|télésurveiller|B2|p|Die Pumpstationen werden rund um die Uhr von der Zentrale fernüberwacht.|Les stations de pompage sont télésurveillées jour et nuit depuis la centrale.
+v|fernwarten|télémaintenir; dépanner à distance|B2|p|Der Hersteller kann die Anlage über eine gesicherte Verbindung fernwarten.|Le constructeur peut dépanner l'installation à distance via une connexion sécurisée.
+v|einlegen|insérer; placer|A2|b|Der Werker legt das Rohteil in die Vorrichtung ein und drückt beide Taster.|L'opérateur place la pièce brute dans le montage et appuie sur les deux boutons.
+v|entnehmen|retirer; prélever|B1|b|Fertige Teile darf man erst nach dem Öffnen der Tür entnehmen.|On ne peut retirer les pièces finies qu'après l'ouverture de la porte.
+v|sich aufschaukeln|s'amplifier (oscillation)|C1|a|Die Schwingungen schaukeln sich auf, bis die Anlage abschaltet.|Les oscillations s'amplifient jusqu'à ce que l'installation se coupe.
+v|sich einpendeln|se stabiliser|B1|b|Nach einigen Minuten pendelt sich der Druck bei vier bar ein.|Au bout de quelques minutes, la pression se stabilise à quatre bars.
+v|nachkalibrieren|réétalonner|B2|p|Der Durchflussmesser muss jedes Jahr nachkalibriert werden.|Le débitmètre doit être réétalonné chaque année.
+v|aussetzen|avoir des ratés; s'interrompre|B2|b|Das Signal setzt sporadisch aus, wenn sich der Roboterarm dreht.|Le signal s'interrompt sporadiquement quand le bras du robot tourne.
+v|stocken|s'arrêter par moments; se bloquer|B1|b|Der Materialfluss stockt, weil sich vor der Waage Kartons stauen.|Le flux de matière se bloque parce que des cartons s'accumulent devant la balance.
+v|abbilden|représenter; modéliser|B2|p|Im Bedienbild wird die gesamte Anlage mit allen Ventilen abgebildet.|Dans la vue opérateur, toute l'installation est représentée avec toutes ses vannes.
+a|sicherheitsgerichtet|orienté sécurité; de sécurité|C2|a|Sicherheitsgerichtete Signale werden zweikanalig zur Steuerung geführt.|Les signaux de sécurité sont amenés à l'automate sur deux canaux.
+a|einfehlersicher|à sécurité monodéfaut|C2|a|Die Schaltung ist einfehlersicher, ein einzelner Fehler führt nicht zum Verlust der Sicherheitsfunktion.|Le circuit est à sécurité monodéfaut : un seul défaut n'entraîne pas la perte de la fonction de sécurité.
+a|manipulationssicher|inviolable; protégé contre la fraude|C1|p|Der Sicherheitsschalter ist codiert und dadurch manipulationssicher.|L'interrupteur de sécurité est codé et donc protégé contre la fraude.
+a|verschleißfrei|sans usure|B1|p|Berührungslose Sensoren arbeiten nahezu verschleißfrei.|Les capteurs sans contact fonctionnent pratiquement sans usure.
+a|ausgefallen|en panne; défaillant|A2|b|Die ausgefallene Pumpe wird sofort durch die Reservepumpe ersetzt.|La pompe en panne est immédiatement remplacée par la pompe de secours.
+a|ferngesteuert|télécommandé|A2|b|Das Tor zur Anlieferung wird ferngesteuert geöffnet.|Le portail de livraison est ouvert par télécommande.
+a|bedienerfreundlich|convivial; facile à utiliser|B1|b|Das neue Bedienpanel ist deutlich bedienerfreundlicher als das alte.|Le nouveau panneau de commande est bien plus facile à utiliser que l'ancien.
+a|quittierpflichtig|à acquitter obligatoirement|C1|a|Alle sicherheitsrelevanten Alarme sind quittierpflichtig.|Toutes les alarmes liées à la sécurité doivent obligatoirement être acquittées.
+a|gestört|en défaut; perturbé|B1|b|Ist ein Antrieb gestört, blinkt sein Symbol im Bedienbild rot.|Quand un entraînement est en défaut, son symbole clignote en rouge sur la vue opérateur.
+a|überwacht|surveillé|B1|b|Alle überwachten Antriebe erscheinen im Bedienbild mit einem grünen Rahmen.|Tous les entraînements surveillés apparaissent avec un cadre vert sur la vue opérateur.
+a|unbeaufsichtigt|sans surveillance|B1|b|Nachts läuft die Fertigung drei Stunden lang unbeaufsichtigt.|La nuit, la production tourne trois heures sans surveillance.
+a|mehrkanalig|multicanal|C1|p|Ein mehrkanaliges Messsystem erfasst Temperatur und Druck gleichzeitig.|Un système de mesure multicanal enregistre simultanément la température et la pression.
+a|einkanalig|monocanal|C1|p|Ein einkanaliger Not-Halt reicht für diese Maschine nicht mehr aus.|Un arrêt d'urgence monocanal ne suffit plus pour cette machine.
+a|zwangsgeführt|à contacts liés; à guidage forcé|C2|a|Sicherheitsrelais besitzen zwangsgeführte Kontakte, damit ein verschweißter Kontakt erkannt wird.|Les relais de sécurité possèdent des contacts liés afin qu'un contact soudé soit détecté.
+a|autark|autonome|C1|p|Die Messstation arbeitet mit Solarmodul und Akku völlig autark.|La station de mesure fonctionne de façon totalement autonome grâce à un panneau solaire et une batterie.
+a|gleichbleibend|constant|B1|b|Die Regelung sorgt für eine gleichbleibende Qualität der Schweißnaht.|La régulation assure une qualité constante du cordon de soudure.
+a|kurzzeitig|bref; momentané|B1|b|Ein kurzzeitiger Spannungseinbruch hat die Steuerung neu starten lassen.|Une brève chute de tension a fait redémarrer l'automate.
+a|schaltbar|commutable|B2|p|Die Heizung ist in drei Stufen schaltbar.|Le chauffage est commutable sur trois allures.
+a|parametrierbar|paramétrable|B2|p|Die Filterzeit des Eingangs ist frei parametrierbar.|Le temps de filtrage de l'entrée est librement paramétrable.

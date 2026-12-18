@@ -1,0 +1,363 @@
+B1	die Chemie	chimie
+B2	das Atom	atome
+B2	das Molekül	molécule
+B2	die Verbindung	composé
+B2	die Synthese	synthèse
+B2	die Zerlegung	décomposition
+B2	die Reaktionsgleichung	équation de réaction
+B2	der Ausgangsstoff	réactif
+B2	das Reaktionsprodukt	produit
+B2	der Reaktionspfeil	flèche
+B2	der Doppelpfeil	double flèche
+B2	die Säure	acide
+B2	die Base	base
+B2	die Lauge	alcali
+B2	das Salz	sel
+B2	der pH-Wert	pH
+B2	das Nichtmetall	non-métal
+B2	das Periodensystem	tableau périodique
+B2	die Ordnungszahl	numéro atomique
+B2	die Massenzahl	nombre de masse
+B2	die Periode	période
+B2	die Hauptgruppe	groupe principal
+B2	die Nebengruppe	groupe secondaire
+B1	der Aggregatzustand	état
+B2	die Schmelztemperatur	point de fusion
+B2	der Siedepunkt	ébullition
+B2	die Dichte	densité
+B2	die Ionenbindung	liaison ionique
+B2	die kovalente Bindung	liaison covalente
+B2	die metallische Bindung	liaison métallique
+B2	die Oxidation	oxydation
+B2	die Reduktion	réduction
+B2	der Katalysator	catalyseur
+B2	die Lösung	solution
+B2	das Lösungsmittel	solvant
+B2	die Konzentration	concentration
+B2	die Verdünnung	dilution
+C1	die Nanotechnologie	nanotechnologie
+B2	das Versuchsprotokoll	rapport
+B2	die Energie	énergie
+B2	die mechanische Energie	énergie mécanique
+B2	die kinetische Energie	énergie cinétique
+B2	die potenzielle Energie	énergie potentielle
+B2	die thermische Energie	énergie thermique
+B2	die elektromagnetische Energie	énergie électromagnétique
+B2	die Bindungsenergie	énergie de liaison
+B2	die chemische Energie	énergie chimique
+B2	der Brennwert	pouvoir calorifique
+B2	das Joule	joule
+B1	die Leistung	puissance
+B2	die Erhaltungsgröße	grandeur conservée
+B2	das Photon	photon
+B2	die Geothermie	géothermie
+B2	der Lotus-Effekt	effet lotus
+C1	das Nanopartikel	nanoparticule
+B2	das Formelzeichen	symbole
+B2	die Maßeinheit	unité
+B2	erwärmen	chauffer
+B2	freisetzen	libérer
+B2	reagieren	réagir
+B2	unterscheiden	distinguer
+B2	untersuchen	analyser
+B2	verändern	modifier
+B2	verrichten	accomplir
+B2	vorkommen	apparaître
+B2	wachsen	croître
+B2	amorph	amorphe
+B2	anorganisch	inorganique
+B2	atomar	atomique
+B2	chemisch	chimique
+B2	dicht	dense
+B2	durchlässig	perméable
+B2	experimentell	expérimental
+B2	fest	solide
+B2	flüssig	liquide
+B2	frei	libre
+B2	gasförmig	gazeux
+B2	homogen	homogène
+B2	kausal	causal
+B2	kinetisch	cinétique
+B2	kristallin	cristallin
+B2	molekular	moléculaire
+B2	nuklear	nucléaire
+B2	optisch	optique
+B2	organisch	organique
+B2	periodisch	périodique
+B2	physikalisch	physique
+B2	polar	polaire
+B2	potenziell	potentiel
+B2	reaktionsfähig	réactif
+B2	reaktionsträge	inerte
+B2	reversibel	réversible
+B2	spezifisch	spécifique
+B2	theoretisch	théorique
+B2	thermisch	thermique
+B2	trennbar	séparable
+B2	wissenschaftlich	scientifique
+B1	die Mechanik	mécanique
+B2	die Gewichtskraft	poids
+B1	die Beschleunigung	accélération
+B2	die Fallbeschleunigung	accélération de la pesanteur
+B2	der freie Fall	chute libre
+B2	die Trägheit	inertie
+C1	das Trägheitsmoment	moment d'inertie
+C1	die Impulserhaltung	conservation de la quantité de mouvement
+C1	der Drehimpuls	moment cinétique
+B1	der Stoß	choc
+B2	die Lageenergie	énergie potentielle de pesanteur
+B1	die Bewegungsenergie	énergie cinétique
+B2	die Energieerhaltung	conservation de l'énergie
+B1	die Reibung	frottement
+B2	die Reibungszahl	coefficient de frottement
+B2	die Haftreibung	frottement statique
+B2	die Gleitreibung	frottement de glissement
+B1	der Luftwiderstand	résistance de l'air
+B1	die Schwerkraft	gravité
+B2	die Gravitation	gravitation
+C1	die Zentripetalkraft	force centripète
+B2	die Fliehkraft	force centrifuge
+B2	die Winkelgeschwindigkeit	vitesse angulaire
+B2	die Kreisbewegung	mouvement circulaire
+B1	der Hebel	levier
+B2	das Hebelgesetz	loi du levier
+B2	die schiefe Ebene	plan incliné
+B2	der Flaschenzug	palan
+B2	der Vektor	vecteur
+C1	die Kräftezerlegung	décomposition des forces
+C1	das Kräfteparallelogramm	parallélogramme des forces
+C1	die Resultierende	résultante
+B2	die Gegenkraft	réaction
+C1	die Bahnkurve	trajectoire
+B1	der Wurf	lancer
+B2	die Schwingung	oscillation
+B1	das Pendel	pendule
+B2	die Schwingungsdauer	période (d'oscillation)
+B2	die Dämpfung	amortissement
+B2	die Resonanz	résonance
+C1	die Eigenfrequenz	fréquence propre
+B2	die Federkonstante	constante de raideur
+C1	das hookesche Gesetz	loi de Hooke
+C1	der Schweredruck	pression hydrostatique
+C1	die Viskosität	viscosité
+B1	die Strömung	écoulement
+C1	die laminare Strömung	écoulement laminaire
+B2	die Turbulenz	turbulence
+B2	die Thermodynamik	thermodynamique
+C1	der Hauptsatz	principe (de la thermodynamique)
+A2	die Wärme	chaleur
+B2	die Wärmemenge	quantité de chaleur
+B2	die Wärmekapazität	capacité thermique
+C1	die Wärmeleitfähigkeit	conductivité thermique
+B1	die Wärmeleitung	conduction thermique
+B2	die Wärmestrahlung	rayonnement thermique
+B2	die Konvektion	convection
+B2	die Wärmeübertragung	transfert thermique
+C1	der Wärmeübergang	transfert de chaleur (par convection)
+C1	die absolute Temperatur	température absolue
+B2	der absolute Nullpunkt	zéro absolu
+B2	das Kelvin	kelvin
+B1	der Schmelzpunkt	point de fusion
+B2	die Verdampfung	vaporisation
+B2	die Kondensation	condensation
+C2	die Verdampfungswärme	chaleur latente de vaporisation
+B1	die Wärmeausdehnung	dilatation thermique
+C1	der Ausdehnungskoeffizient	coefficient de dilatation
+C1	das ideale Gas	gaz parfait
+C1	die Zustandsgleichung	équation d'état
+C2	die Entropie	entropie
+C2	die Enthalpie	enthalpie
+C1	der Kreisprozess	cycle thermodynamique
+C2	die isotherme Zustandsänderung	transformation isotherme
+B2	die Optik	optique
+B1	der Lichtstrahl	rayon lumineux
+B2	die Brechung	réfraction
+B2	der Brechungsindex	indice de réfraction
+B2	der Einfallswinkel	angle d'incidence
+B2	die Totalreflexion	réflexion totale
+B1	die Linse	lentille
+B2	die Sammellinse	lentille convergente
+B2	die Zerstreuungslinse	lentille divergente
+B2	die Brennweite	distance focale
+B2	der Brennpunkt	foyer
+C1	die optische Achse	axe optique
+C1	die optische Bank	banc d'optique
+B2	die Blende	diaphragme
+B2	die Wellenlänge	longueur d'onde
+B2	die Beugung	diffraction
+B2	die Interferenz	interférence
+C1	der Doppelspalt	fentes de Young
+C1	das Beugungsgitter	réseau de diffraction
+B2	die Polarisation	polarisation
+B1	die Lichtgeschwindigkeit	vitesse de la lumière
+B2	die Beleuchtungsstärke	éclairement
+C1	der Lichtstrom	flux lumineux
+B1	die Welle	onde
+C1	die Longitudinalwelle	onde longitudinale
+C1	die Transversalwelle	onde transversale
+B2	die stehende Welle	onde stationnaire
+B2	die Ausbreitungsgeschwindigkeit	vitesse de propagation
+B2	die Akustik	acoustique
+B1	der Schall	son
+B1	die Schallgeschwindigkeit	vitesse du son
+B2	der Schalldruckpegel	niveau de pression acoustique
+B1	das Dezibel	décibel
+B2	der Infraschall	infrasons
+B2	der Dopplereffekt	effet Doppler
+B1	das Echo	écho
+B2	die Schalldämmung	isolation acoustique
+B2	die Stimmgabel	diapason
+C2	die Schwebung	battement
+B1	beschleunigen	accélérer
+B2	bündeln	concentrer
+B2	sich ausbreiten	se propager
+B2	dämpfen	amortir
+B1	sich ausdehnen	se dilater
+B1	verdampfen	s'évaporer
+B2	kondensieren	condenser
+B2	erstarren	se solidifier
+B2	sieden	bouillir
+B2	ablenken	dévier
+C1	abstrahlen	rayonner
+B2	absorbieren	absorber
+C1	auslenken	écarter (de la position d'équilibre)
+B2	gleichförmig	uniforme
+B2	reibungsfrei	sans frottement
+B2	lichtdurchlässig	translucide
+B2	akustisch	acoustique
+C2	adiabatisch	adiabatique
+C1	monochromatisch	monochromatique
+C1	der Elektromagnetismus	électromagnétisme
+B2	die Elementarladung	charge élémentaire
+B2	das elektrische Feld	champ électrique
+B2	die Feldstärke	intensité du champ
+B2	die Feldlinie	ligne de champ
+C1	die magnetische Flussdichte	induction magnétique
+C1	das Tesla	tesla
+B1	der Dauermagnet	aimant permanent
+B1	der Elektromagnet	électroaimant
+C1	die Lorentzkraft	force de Lorentz
+C1	die Induktionsspannung	tension induite
+B2	die elektromagnetische Welle	onde électromagnétique
+C1	das Coulombsche Gesetz	loi de Coulomb
+C2	die Influenz	influence électrostatique
+B2	die Atomphysik	physique atomique
+B2	die Kernphysik	physique nucléaire
+B2	das Proton	proton
+B2	das Neutron	neutron
+C1	die Elektronenhülle	cortège électronique
+B2	das Isotop	isotope
+B2	die Alphastrahlung	rayonnement alpha
+B2	die Gammastrahlung	rayonnement gamma
+C1	die ionisierende Strahlung	rayonnement ionisant
+C1	das Zählrohr	compteur Geiger
+B1	die Kernspaltung	fission nucléaire
+B2	die Kernfusion	fusion nucléaire
+B2	die Abschirmung	blindage
+C1	der Fotoeffekt	effet photoélectrique
+C1	die Quantenphysik	physique quantique
+C1	die Spektrallinie	raie spectrale
+C1	die Festkörperphysik	physique du solide
+B2	das Kristallgitter	réseau cristallin
+C2	die Gitterkonstante	paramètre de maille
+C1	der Supraleiter	supraconducteur
+C1	die Supraleitung	supraconductivité
+B2	die Elastizität	élasticité
+B2	der Elastizitätsmodul	module d'élasticité
+B2	die Verformung	déformation
+B2	die Dehnung	allongement
+B2	die Zugfestigkeit	résistance à la traction
+C2	der Ferromagnetismus	ferromagnétisme
+B2	die Oberflächenspannung	tension superficielle
+C1	die Kapillarwirkung	capillarité
+B2	die Basiseinheit	unité de base
+C1	die abgeleitete Einheit	unité dérivée
+B2	das Einheitensystem	système d'unités
+B1	das Newton	newton
+B2	das Pascal	pascal
+A2	das Kilogramm	kilogramme
+A2	die Sekunde	seconde
+C1	das Mol	mole
+C1	die Naturkonstante	constante fondamentale
+C1	die Größengleichung	équation aux grandeurs
+B2	der Zahlenwert	valeur numérique
+C1	die Messunsicherheit	incertitude de mesure
+B2	die Messgröße	grandeur mesurée
+B2	das Messergebnis	résultat de mesure
+B2	die Messreihe	série de mesures
+C1	der systematische Fehler	erreur systématique
+C1	der zufällige Fehler	erreur aléatoire
+B1	der Mittelwert	moyenne
+B2	die Standardabweichung	écart-type
+C2	die Fehlerfortpflanzung	propagation des erreurs
+B2	die Ablesegenauigkeit	précision de lecture
+C1	die signifikante Stelle	chiffre significatif
+B2	der Ausreißer	valeur aberrante
+C1	die Ausgleichsgerade	droite de régression
+B1	der Messpunkt	point de mesure
+C1	der Fehlerbalken	barre d'erreur
+B2	die Proportionalität	proportionnalité
+B2	die Größenordnung	ordre de grandeur
+B2	der Versuchsaufbau	montage expérimental
+B2	die Versuchsdurchführung	déroulement de l'expérience
+B1	der Kraftmesser	dynamomètre
+B2	der Messschieber	pied à coulisse
+B2	das Kalorimeter	calorimètre
+B1	der Messzylinder	éprouvette graduée
+B1	die Laborordnung	règlement du laboratoire
+B1	runden	arrondir
+B1	umrechnen	convertir
+B2	abschätzen	estimer
+C1	streuen	être dispersé
+C1	herleiten	démontrer
+C1	magnetisieren	aimanter
+C1	abschirmen	blinder
+B2	zerfallen	se désintégrer
+B2	abstoßen	repousser
+C2	ionisieren	ioniser
+B2	sich verformen	se déformer
+B2	radioaktiv	radioactif
+B2	proportional	proportionnel
+C1	umgekehrt proportional	inversement proportionnel
+B2	systematisch	systématique
+B2	instabil	instable
+B2	messbar	mesurable
+C1	empirisch	empirique
+C1	näherungsweise	approximativement
+B2	die Normalkraft	force normale
+C1	die Hangabtriebskraft	composante du poids parallèle à la pente
+C1	die Bewegungsgleichung	équation du mouvement
+B1	die Durchschnittsgeschwindigkeit	vitesse moyenne
+B2	der Hohlspiegel	miroir concave
+C1	die Lichtstärke	intensité lumineuse
+B2	die Hörschwelle	seuil d'audition
+B1	die Schallwelle	onde sonore
+C1	die spezifische Wärmekapazität	capacité thermique massique
+C2	die Schmelzwärme	chaleur latente de fusion
+C1	der Wärmestrom	flux thermique
+C2	der Tripelpunkt	point triple
+C2	die Sprungtemperatur	température critique (de supraconduction)
+B2	die Röntgenstrahlung	rayons X
+B2	die Betastrahlung	rayonnement bêta
+C1	das Elektronvolt	électronvolt
+B2	der Literaturwert	valeur de référence
+B2	die Einzelmessung	mesure individuelle
+C1	die Parallaxe	parallaxe
+C1	der Nullpunktfehler	erreur de zéro
+B2	das Weg-Zeit-Diagramm	diagramme distance-temps
+B1	verdunsten	s'évaporer
+C1	tarieren	tarer
+C1	extrapolieren	extrapoler
+C1	ferromagnetisch	ferromagnétique
+B1	erhitzen	chauffer
+B2	rotieren	tourner
+C1	mitschwingen	vibrer par résonance
+B2	aussenden	émettre
+C1	emittieren	émettre
+B2	auftreffen	frapper
+C1	mitteln	faire la moyenne
+C1	polarisieren	polariser
+B2	gedämpft	amorti
+C1	dimensionslos	sans dimension
+B2	lichtundurchlässig	opaque
+B2	schalldicht	insonorisé

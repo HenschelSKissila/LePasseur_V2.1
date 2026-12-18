@@ -1,0 +1,155 @@
+# Lot 3 — Technik · Elektronik (radio, affichage, audio-vidéo, capteurs, alimentation, fabrication, microélectronique, dépannage, mesure)
+@src lot3-technik-2026-12
+@dom technik
+@sub electronics
+
+n|der Taschenrechner|calculatrice|A2|b|Mit dem Taschenrechner bestimmen die Azubis den passenden Vorwiderstand.|Avec la calculatrice, les apprentis déterminent la résistance série adaptée.
+n|das Fernsehgerät|téléviseur|A2|b|Das Fernsehgerät schaltet sich nach wenigen Sekunden ohne Bild wieder ab.|Le téléviseur s'éteint de nouveau au bout de quelques secondes sans image.
+n|die Schallplatte|disque vinyle|A2|b|Die Nadel tastet die Rillen der Schallplatte mechanisch ab.|L'aiguille suit mécaniquement les sillons du disque vinyle.
+n|das Lämpchen|petite lampe; témoin lumineux|A2|b|Ein rotes Lämpchen an der Frontplatte zeigt die Überlast an.|Une petite lampe rouge sur la face avant signale la surcharge.
+n|das Autoradio|autoradio|A2|b|Beim Starten des Motors hört man im Autoradio ein kurzes Knacken.|Au démarrage du moteur, on entend un bref craquement dans l'autoradio.
+n|die Stereoanlage|chaîne stéréo|A2|b|Die alte Stereoanlage hat noch einen Eingang für den Plattenspieler.|La vieille chaîne stéréo a encore une entrée pour la platine vinyle.
+n|der Plattenspieler|platine vinyle; tourne-disque|A2|b|Der Plattenspieler braucht einen Vorverstärker mit eigener Entzerrung.|La platine vinyle a besoin d'un préamplificateur avec sa propre correction.
+n|das Batteriefach|compartiment à piles|A2|b|Im Batteriefach der Fernbedienung haben die Kontakte Grünspan angesetzt.|Dans le compartiment à piles de la télécommande, les contacts se sont couverts de vert-de-gris.
+n|die Lupe|loupe|A2|b|Unter der Lupe erkennt man den feinen Riss in der Lötstelle.|À la loupe, on distingue la fine fissure dans la soudure.
+n|die Antenne|antenne|A2|b|Die Antenne des Routers muss senkrecht stehen, damit der Empfang gut bleibt.|L'antenne du routeur doit être verticale pour que la réception reste bonne.
+n|der Kassettenrekorder|magnétocassette|A2|b|Im Kassettenrekorder läuft das Band zu langsam, weil der Riemen ausgeleiert ist.|Dans le magnétocassette, la bande défile trop lentement parce que la courroie est détendue.
+n|der Videorekorder|magnétoscope|A2|b|Im Videorekorder hat sich das Band um die Kopftrommel gewickelt.|Dans le magnétoscope, la bande s'est enroulée autour du tambour.
+n|die Krokodilklemme|pince crocodile|A2|b|Die Messleitung wird mit einer Krokodilklemme an der Masse befestigt.|Le cordon de mesure est fixé à la masse avec une pince crocodile.
+n|die Helligkeit|luminosité|B1|b|Die Helligkeit des Displays passt sich automatisch dem Umgebungslicht an.|La luminosité de l'écran s'adapte automatiquement à la lumière ambiante.
+n|der Kontrast|contraste|B1|b|Bei direkter Sonne reicht der Kontrast des Bildschirms nicht mehr aus.|En plein soleil, le contraste de l'écran ne suffit plus.
+n|die Bildqualität|qualité d'image|B1|b|Ein besseres Kabel hat die Bildqualität am Projektor kaum verändert.|Un meilleur câble n'a guère changé la qualité d'image sur le projecteur.
+n|das Rauschen|bruit; souffle|B1|b|Im Kopfhörer hört man bei offenem Eingang ein leises Rauschen.|Dans le casque, on entend un léger souffle quand l'entrée est ouverte.
+n|das Funkgerät|émetteur-récepteur radio; talkie-walkie|B1|b|Auf der Baustelle verständigen sich die Monteure über Funkgeräte.|Sur le chantier, les monteurs communiquent par talkies-walkies.
+n|das Navigationsgerät|GPS (appareil de navigation)|B1|b|Das Navigationsgerät verliert im Tunnel kurz das Satellitensignal.|Le GPS perd brièvement le signal satellite dans le tunnel.
+n|die Satellitenschüssel|antenne parabolique (satellite)|B1|b|Nach dem Sturm musste die Satellitenschüssel neu ausgerichtet werden.|Après la tempête, il a fallu réorienter l'antenne parabolique.
+n|der Beamer|vidéoprojecteur|B1|b|Der Beamer im Schulungsraum zeigt das Schaltbild leider nur verschwommen.|Le vidéoprojecteur de la salle de formation n'affiche malheureusement le schéma que flou.
+n|der Projektor|projecteur|B1|b|Der Projektor wird über ein HDMI-Kabel mit dem Laptop verbunden.|Le projecteur est relié à l'ordinateur portable par un câble HDMI.
+n|die Lautsprecherbox|enceinte (acoustique)|B1|b|In jeder Lautsprecherbox sitzen ein Tieftöner und ein Hochtöner.|Chaque enceinte contient un haut-parleur de graves et un tweeter.
+n|der Funk|radio (transmission sans fil)|B1|b|Die Messwerte werden per Funk an die Zentrale übertragen.|Les valeurs mesurées sont transmises par radio à la centrale.
+n|der Rundfunk|radiodiffusion|B1|p|Der Rundfunk nutzt seit Jahrzehnten die Ultrakurzwelle für Musiksender.|La radiodiffusion utilise depuis des décennies les ondes ultracourtes pour les stations musicales.
+n|die Funkuhr|horloge radio-pilotée|B1|b|Die Funkuhr stellt sich nachts automatisch nach dem Zeitsignal.|L'horloge radio-pilotée se règle automatiquement la nuit sur le signal horaire.
+n|die Fernsteuerung|télécommande; commande à distance|B1|b|Das Modellauto reagiert nicht mehr auf die Fernsteuerung.|La voiture miniature ne réagit plus à la télécommande.
+n|die Ladeanzeige|indicateur de charge|B1|b|Die Ladeanzeige springt nach wenigen Minuten von voll auf halb.|L'indicateur de charge passe en quelques minutes de plein à moitié.
+n|das Antennenkabel|câble d'antenne|B1|b|Ein geknicktes Antennenkabel kann den Empfang stark verschlechtern.|Un câble d'antenne plié peut fortement dégrader la réception.
+n|die Antennenbuchse|prise d'antenne|B1|b|Die Antennenbuchse am Fernseher ist für Koaxialstecker ausgelegt.|La prise d'antenne du téléviseur est conçue pour des fiches coaxiales.
+n|die Fernsehantenne|antenne de télévision|B1|b|Die Fernsehantenne auf dem Dach wird über eine Erdungsleitung geschützt.|L'antenne de télévision sur le toit est protégée par un conducteur de mise à la terre.
+n|der Mobilfunk|téléphonie mobile; radiocommunication mobile|B1|p|Für den Mobilfunk werden Frequenzen von den Behörden versteigert.|Pour la téléphonie mobile, les fréquences sont mises aux enchères par les autorités.
+n|das Mobilfunknetz|réseau mobile|B1|b|Der Wärmezähler sendet seine Daten über das Mobilfunknetz.|Le compteur de chaleur envoie ses données via le réseau mobile.
+n|der Sendemast|pylône émetteur|B1|b|Der neue Sendemast versorgt das ganze Tal mit Mobilfunk.|Le nouveau pylône émetteur couvre toute la vallée en téléphonie mobile.
+n|das Testbild|mire (de test)|B1|p|Mit einem Testbild prüft man Schärfe und Farben des Bildschirms.|Avec une mire, on contrôle la netteté et les couleurs de l'écran.
+n|die Bildstörung|perturbation de l'image|B1|b|Die Bildstörung tritt nur auf, wenn der Staubsauger läuft.|La perturbation de l'image n'apparaît que lorsque l'aspirateur fonctionne.
+n|der Blickwinkel|angle de vision|B1|b|Bei flachem Blickwinkel verliert das billige Display deutlich an Farbe.|Sous un angle de vision rasant, l'écran bon marché perd nettement ses couleurs.
+n|der Lautsprecheranschluss|borne de haut-parleur|B1|b|Am Lautsprecheranschluss des Verstärkers ist die Polarität farbig markiert.|Sur la borne de haut-parleur de l'amplificateur, la polarité est repérée par des couleurs.
+n|das Digitalradio|radio numérique|B1|b|Das Digitalradio bietet mehr Sender und rauscht nicht.|La radio numérique offre davantage de stations et ne grésille pas.
+n|der Laser|laser|B1|b|Der Laser im Entfernungsmesser darf nie direkt ins Auge gerichtet werden.|Le laser du télémètre ne doit jamais être dirigé directement vers l'œil.
+n|das Mischpult|table de mixage|B1|b|Alle Mikrofone der Bühne laufen auf dem Mischpult zusammen.|Tous les micros de la scène aboutissent à la table de mixage.
+n|der Klinkenstecker|fiche jack|B1|b|Der Klinkenstecker sitzt locker und der Ton setzt immer wieder aus.|La fiche jack a du jeu et le son se coupe régulièrement.
+n|die Buchse|prise femelle; embase|B1|b|Die Buchse für den Kopfhörer ist von innen an die Platine gelötet.|La prise pour le casque est soudée de l'intérieur sur la carte.
+n|der Camcorder|caméscope|B1|b|Der alte Camcorder speichert die Aufnahmen noch auf Band.|L'ancien caméscope enregistre encore sur bande.
+n|das Standbild|image figée; arrêt sur image|B1|b|Bei schwachem Signal bleibt auf dem Fernseher nur ein Standbild stehen.|Quand le signal est faible, seule une image figée reste sur le téléviseur.
+n|die Reaktionszeit|temps de réponse|B2|p|Für schnelle Spiele sollte der Monitor eine kurze Reaktionszeit haben.|Pour les jeux rapides, le moniteur devrait avoir un temps de réponse court.
+n|die Funkwelle|onde radio|B2|b|Funkwellen durchdringen Holz leichter als Stahlbeton.|Les ondes radio traversent le bois plus facilement que le béton armé.
+n|der Funkempfänger|récepteur radio|B2|p|Der Funkempfänger im Garagentor wertet nur Signale mit dem richtigen Code aus.|Le récepteur radio de la porte de garage n'exploite que les signaux portant le bon code.
+n|das Funknetz|réseau radio|B2|p|Die Rettungsdienste nutzen ein eigenes digitales Funknetz.|Les services de secours utilisent leur propre réseau radio numérique.
+n|die Basisstation|station de base|B2|p|Jede Basisstation versorgt mehrere Funkzellen mit unterschiedlichen Frequenzen.|Chaque station de base dessert plusieurs cellules radio avec des fréquences différentes.
+n|die Funkzelle|cellule radio|B2|p|Beim Bahnfahren wechselt das Handy ständig die Funkzelle.|En train, le portable change constamment de cellule radio.
+n|die Sendeleistung|puissance d'émission|B2|p|Die Sendeleistung des Moduls ist gesetzlich auf zehn Milliwatt begrenzt.|La puissance d'émission du module est limitée par la loi à dix milliwatts.
+n|das Frequenzband|bande de fréquences|B2|p|Viele Funkthermometer senden im Frequenzband um 433 Megahertz.|De nombreux thermomètres sans fil émettent dans la bande de fréquences autour de 433 mégahertz.
+n|die Kurzwelle|ondes courtes|B2|p|Auf Kurzwelle lassen sich Sender aus anderen Kontinenten empfangen.|En ondes courtes, on peut capter des stations d'autres continents.
+n|die Mittelwelle|ondes moyennes|B2|p|Die Mittelwelle wird heute kaum noch für den Rundfunk genutzt.|Les ondes moyennes ne sont presque plus utilisées aujourd'hui pour la radiodiffusion.
+n|die Langwelle|grandes ondes|B2|p|Das Zeitsignal für Funkuhren wird auf Langwelle ausgestrahlt.|Le signal horaire des horloges radio-pilotées est diffusé en grandes ondes.
+n|die Ultrakurzwelle|ondes ultracourtes; bande FM|B2|p|Auf Ultrakurzwelle ist der Empfang klar, aber die Reichweite begrenzt.|En ondes ultracourtes, la réception est claire mais la portée limitée.
+n|die Amplitudenmodulation|modulation d'amplitude|B2|p|Bei der Amplitudenmodulation ändert sich die Stärke der Trägerwelle.|Dans la modulation d'amplitude, l'intensité de l'onde porteuse varie.
+n|die Frequenzmodulation|modulation de fréquence|B2|p|Die Frequenzmodulation ist weniger anfällig für Störungen durch Gewitter.|La modulation de fréquence est moins sensible aux perturbations dues aux orages.
+n|die Stabantenne|antenne fouet|B2|p|Das Handfunkgerät hat eine kurze, flexible Stabantenne.|Le talkie-walkie possède une antenne fouet courte et flexible.
+n|die Richtantenne|antenne directive|B2|p|Mit einer Richtantenne lässt sich die Funkstrecke zum Nachbargebäude überbrücken.|Avec une antenne directive, on peut établir la liaison radio vers le bâtiment voisin.
+n|die Parabolantenne|antenne parabolique|B2|p|Der Empfangskopf sitzt im Brennpunkt der Parabolantenne.|La tête de réception se trouve au foyer de l'antenne parabolique.
+n|die Sendeantenne|antenne d'émission|B2|p|Die Sendeantenne steht möglichst hoch, damit die Reichweite groß ist.|L'antenne d'émission est placée le plus haut possible pour que la portée soit grande.
+n|die Empfangsantenne|antenne de réception|B2|p|Die Empfangsantenne muss auf die Polarisation des Senders abgestimmt sein.|L'antenne de réception doit être accordée à la polarisation de l'émetteur.
+n|der Antennenverstärker|amplificateur d'antenne|B2|p|Ein Antennenverstärker gleicht die Dämpfung des langen Kabels aus.|Un amplificateur d'antenne compense l'atténuation du long câble.
+n|der Dipol|dipôle|B2|p|Ein einfacher Dipol besteht aus zwei gleich langen Drahtstücken.|Un dipôle simple se compose de deux morceaux de fil de même longueur.
+n|der Transponder|transpondeur|B2|p|Im Autoschlüssel sitzt ein Transponder, der die Wegfahrsperre freigibt.|Dans la clé de voiture se trouve un transpondeur qui débloque l'antidémarrage.
+n|das Radar|radar|B2|b|Das Radar im Auto misst den Abstand zum vorausfahrenden Fahrzeug.|Le radar de la voiture mesure la distance avec le véhicule qui précède.
+n|der Sendersuchlauf|recherche automatique des stations|B2|b|Nach dem Umzug muss am Fernseher ein neuer Sendersuchlauf gestartet werden.|Après le déménagement, il faut lancer une nouvelle recherche des chaînes sur le téléviseur.
+n|der Rundfunkempfänger|récepteur de radiodiffusion|B2|p|Der Rundfunkempfänger im Labor stammt noch aus den Fünfzigerjahren.|Le récepteur de radiodiffusion du labo date encore des années cinquante.
+n|der Funkverkehr|trafic radio|B2|p|Am Flughafen wird der Funkverkehr mit den Piloten aufgezeichnet.|À l'aéroport, le trafic radio avec les pilotes est enregistré.
+n|der Amateurfunk|radioamateurisme|B2|p|Für den Amateurfunk braucht man in Deutschland eine Lizenz.|Pour le radioamateurisme, il faut une licence en Allemagne.
+n|der Funkamateur|radioamateur|B2|b|Der Funkamateur hat seine Antenne selbst berechnet und gebaut.|Le radioamateur a calculé et construit lui-même son antenne.
+n|die Bildröhre|tube cathodique|B2|p|In der alten Bildröhre liegen noch gefährlich hohe Spannungen an.|Dans l'ancien tube cathodique, des tensions dangereusement élevées sont encore présentes.
+n|der Plasmabildschirm|écran plasma|B2|b|Der Plasmabildschirm verbraucht deutlich mehr Strom als ein LED-Fernseher.|L'écran plasma consomme nettement plus d'électricité qu'un téléviseur LED.
+n|die Hintergrundbeleuchtung|rétroéclairage|B2|p|Wenn die Hintergrundbeleuchtung ausfällt, ist das Bild nur noch schwach zu sehen.|Lorsque le rétroéclairage tombe en panne, l'image n'est plus que faiblement visible.
+n|die Bilddiagonale|diagonale d'écran|B2|b|Die Bilddiagonale wird bei Fernsehern meist in Zoll angegeben.|La diagonale d'écran des téléviseurs est généralement indiquée en pouces.
+n|der Bildpunkt|point d'image; pixel|B2|p|Jeder Bildpunkt besteht aus einem roten, grünen und blauen Subpixel.|Chaque point d'image se compose d'un sous-pixel rouge, vert et bleu.
+n|die Laserdiode|diode laser|B2|p|Die Laserdiode im Lesekopf wird mit einem konstanten Strom betrieben.|La diode laser de la tête de lecture est alimentée par un courant constant.
+n|die Infrarotdiode|diode infrarouge|B2|p|Die Infrarotdiode der Fernbedienung sendet Licht, das für das Auge unsichtbar ist.|La diode infrarouge de la télécommande émet une lumière invisible à l'œil.
+n|die Glimmlampe|lampe au néon (témoin)|B2|p|Im Phasenprüfer leuchtet eine kleine Glimmlampe auf.|Dans le tournevis testeur, une petite lampe au néon s'allume.
+n|die Tontechnik|technique du son|B2|p|In der Tontechnik werden symmetrische Kabel gegen Brummen eingesetzt.|En technique du son, on utilise des câbles symétriques contre le ronflement.
+n|die Videotechnik|technique vidéo|B2|p|In der Videotechnik spielt die Synchronisation von Bild und Ton eine große Rolle.|En technique vidéo, la synchronisation de l'image et du son joue un grand rôle.
+n|der Frequenzbereich|gamme de fréquences|B2|p|Der Kopfhörer deckt einen Frequenzbereich von 20 Hertz bis 20 Kilohertz ab.|Le casque couvre une gamme de fréquences de 20 hertz à 20 kilohertz.
+n|der Hochtöner|tweeter|B2|p|Der Hochtöner ist durch einen Kondensator vor tiefen Frequenzen geschützt.|Le tweeter est protégé des basses fréquences par un condensateur.
+n|der Tieftöner|haut-parleur de graves; woofer|B2|p|Der Tieftöner braucht ein großes Gehäuse, um sauber zu spielen.|Le haut-parleur de graves a besoin d'un grand caisson pour sonner proprement.
+n|die Membran|membrane|B2|b|Die Membran des Lautsprechers ist am Rand eingerissen.|La membrane du haut-parleur est déchirée sur le bord.
+n|der Hall|réverbération|B2|p|Im leeren Saal ist der Hall so stark, dass die Sprache schwer verständlich ist.|Dans la salle vide, la réverbération est si forte que la parole est difficile à comprendre.
+n|die Tonspur|piste audio|B2|b|Beim Schnitt ist die Tonspur gegenüber dem Bild verrutscht.|Au montage, la piste audio s'est décalée par rapport à l'image.
+n|der Röhrenverstärker|amplificateur à lampes|B2|p|Viele Gitarristen schwören auf den warmen Klang ihres Röhrenverstärkers.|Beaucoup de guitaristes ne jurent que par le son chaud de leur amplificateur à lampes.
+n|die Klinke|jack|B2|p|Das Mikrofon wird über eine Klinke mit 3,5 Millimetern angeschlossen.|Le microphone se branche par un jack de 3,5 millimètres.
+n|der Tonkopf|tête magnétique|B2|p|Ein verschmutzter Tonkopf macht die Wiedergabe dumpf.|Une tête magnétique encrassée rend la restitution sourde.
+n|der Tonarm|bras de lecture|B2|p|Der Tonarm muss mit dem Gegengewicht genau austariert werden.|Le bras de lecture doit être équilibré exactement avec le contrepoids.
+n|der Wellenwiderstand|impédance caractéristique|C1|a|Das Antennenkabel hat einen Wellenwiderstand von fünfundsiebzig Ohm.|Le câble d'antenne a une impédance caractéristique de soixante-quinze ohms.
+n|der Störsender|brouilleur|C1|p|Der Betrieb eines Störsenders ist in Deutschland verboten.|L'utilisation d'un brouilleur est interdite en Allemagne.
+n|der Richtfunk|faisceau hertzien|C1|p|Zwischen den beiden Sendemasten werden die Daten per Richtfunk übertragen.|Entre les deux pylônes, les données sont transmises par faisceau hertzien.
+n|der Lichtwellenleiter|guide d'ondes optique; fibre optique|C1|p|Der Lichtwellenleiter darf beim Verlegen nicht zu stark gebogen werden.|Le guide d'ondes optique ne doit pas être trop courbé lors de la pose.
+n|die Zwischenfrequenz|fréquence intermédiaire|C1|a|Im Empfänger wird jedes Signal zuerst auf die Zwischenfrequenz umgesetzt.|Dans le récepteur, chaque signal est d'abord converti à la fréquence intermédiaire.
+n|der Demodulator|démodulateur|C1|a|Der Demodulator gewinnt das Tonsignal aus der Trägerwelle zurück.|Le démodulateur récupère le signal audio à partir de l'onde porteuse.
+n|der Modulator|modulateur|C1|a|Der Modulator prägt das Datensignal der Trägerfrequenz auf.|Le modulateur imprime le signal de données sur la fréquence porteuse.
+n|die Peilung|radiogoniométrie; relèvement|C1|p|Durch Peilung konnte die Quelle der Funkstörung gefunden werden.|Grâce à la radiogoniométrie, la source de la perturbation radio a pu être trouvée.
+n|die Elektronenkanone|canon à électrons|C1|a|Die Elektronenkanone schießt Elektronen auf die Leuchtschicht der Röhre.|Le canon à électrons projette des électrons sur la couche luminescente du tube.
+n|der Flüssigkristall|cristal liquide|C1|p|Die Flüssigkristalle drehen das Licht je nach angelegter Spannung.|Les cristaux liquides font tourner la lumière selon la tension appliquée.
+n|die Bildwiederholfrequenz|fréquence de rafraîchissement|C1|p|Eine höhere Bildwiederholfrequenz lässt Bewegungen flüssiger erscheinen.|Une fréquence de rafraîchissement plus élevée rend les mouvements plus fluides.
+n|die Optoelektronik|optoélectronique|C1|p|Die Optoelektronik verbindet Lichttechnik und Halbleitertechnik.|L'optoélectronique associe la technique de l'éclairage et celle des semi-conducteurs.
+n|der Fototransistor|phototransistor|C1|p|Ein Fototransistor schaltet durch, sobald genug Licht auf ihn fällt.|Un phototransistor devient passant dès qu'assez de lumière tombe sur lui.
+n|die Frequenzweiche|filtre de séparation (de haut-parleur)|C1|p|Die Frequenzweiche verteilt das Signal auf Hochtöner und Tieftöner.|Le filtre de séparation répartit le signal entre le tweeter et le woofer.
+n|die Schwingspule|bobine mobile|C1|p|Die Schwingspule bewegt sich im Feld des Dauermagneten.|La bobine mobile se déplace dans le champ de l'aimant permanent.
+n|die Phantomspeisung|alimentation fantôme|C1|a|Das Kondensatormikrofon funktioniert nur mit eingeschalteter Phantomspeisung.|Le microphone électrostatique ne fonctionne qu'avec l'alimentation fantôme activée.
+n|das Kondensatormikrofon|microphone électrostatique|C1|p|Im Studio wird der Gesang mit einem Kondensatormikrofon aufgenommen.|Au studio, le chant est enregistré avec un microphone électrostatique.
+n|der Hohlleiter|guide d'ondes|C2|a|Im Radargerät führt ein Hohlleiter die Mikrowellen zur Antenne.|Dans le radar, un guide d'ondes conduit les micro-ondes jusqu'à l'antenne.
+n|der Überlagerungsempfänger|récepteur superhétérodyne|C2|a|Fast jedes moderne Radio arbeitet als Überlagerungsempfänger.|Presque toute radio moderne fonctionne comme récepteur superhétérodyne.
+n|der Detektorempfänger|poste à galène|C2|a|Ein Detektorempfänger kommt ganz ohne Batterie aus.|Un poste à galène fonctionne entièrement sans pile.
+n|die Lochmaske|masque perforé; masque d'ombre|C2|a|Die Lochmaske sorgt dafür, dass jeder Strahl nur seine Farbe trifft.|Le masque perforé fait en sorte que chaque faisceau n'atteigne que sa couleur.
+v|wischen|balayer (du doigt); essuyer|A2|b|Um das Menü zu öffnen, muss man auf dem Display nach unten wischen.|Pour ouvrir le menu, il faut balayer l'écran vers le bas.
+v|piepsen|biper|A2|b|Der Rauchmelder piepst, weil seine Batterie fast leer ist.|Le détecteur de fumée bipe parce que sa pile est presque vide.
+v|wiedergeben|restituer; reproduire|B1|b|Kleine Lautsprecher können tiefe Bässe kaum wiedergeben.|Les petits haut-parleurs peuvent à peine restituer les basses profondes.
+v|scharfstellen|faire la mise au point|B1|b|Vor der Aufnahme muss man das Objektiv auf die Platine scharfstellen.|Avant la prise de vue, il faut faire la mise au point de l'objectif sur la carte.
+v|aussteuern|régler le niveau (d'enregistrement)|C1|p|Vor der Aufnahme muss jedes Mikrofon richtig ausgesteuert werden.|Avant l'enregistrement, chaque microphone doit être correctement réglé en niveau.
+v|einpegeln|régler le niveau|C1|p|Der Tontechniker muss die Kanäle vor dem Konzert einpegeln.|Le technicien du son doit régler le niveau des voies avant le concert.
+v|entzerren|égaliser; corriger (la réponse)|C1|a|Das Signal des Tonabnehmers muss im Vorverstärker entzerrt werden.|Le signal de la cellule doit être corrigé dans le préamplificateur.
+v|peilen|relever (la direction); goniométrer|C1|p|Mit der Richtantenne lässt sich der Sender genau peilen.|Avec l'antenne directive, on peut relever précisément la direction de l'émetteur.
+v|entspiegeln|traiter antireflet|C1|p|Die Displays werden entspiegelt, damit man sie auch im Freien ablesen kann.|Les écrans sont traités antireflet pour qu'on puisse aussi les lire en extérieur.
+v|rückkoppeln|réinjecter (par rétroaction)|C1|a|Man muss einen Teil des Ausgangssignals auf den Eingang rückkoppeln.|Il faut réinjecter une partie du signal de sortie sur l'entrée.
+a|blinkend|clignotant|A2|b|Eine blinkende Leuchtdiode zeigt an, dass das Gerät Daten sendet.|Une LED clignotante indique que l'appareil envoie des données.
+a|leuchtend|lumineux|A2|b|Die leuchtenden Ziffern sind auch im Dunkeln gut lesbar.|Les chiffres lumineux sont bien lisibles même dans le noir.
+a|schnurlos|sans fil (téléphone)|B1|b|Das schnurlose Telefon stört manchmal das Babyfon.|Le téléphone sans fil perturbe parfois le babyphone.
+a|portabel|portable; transportable|B2|b|Das Messgerät ist portabel und passt in jede Werkzeugtasche.|L'appareil de mesure est portable et tient dans n'importe quelle sacoche à outils.
+a|hochauflösend|haute résolution|B2|p|Der hochauflösende Bildschirm zeigt selbst feine Leiterbahnen gestochen scharf.|L'écran haute résolution affiche même les pistes fines avec une grande netteté.
+a|gedimmt|tamisé; atténué|B2|b|Im Nachtmodus läuft das Display mit gedimmter Helligkeit.|En mode nuit, l'écran fonctionne avec une luminosité atténuée.
+a|reflektierend|réfléchissant|B2|p|Die reflektierende Folie hinter dem Display verstärkt die Hintergrundbeleuchtung.|Le film réfléchissant derrière l'écran renforce le rétroéclairage.
+a|übersteuert|saturé|B2|p|Die Aufnahme klingt übersteuert, weil der Pegel zu hoch war.|L'enregistrement sonne saturé parce que le niveau était trop élevé.
+a|funkgesteuert|radiocommandé|B2|b|Die funkgesteuerte Steckdose lässt sich vom Sofa aus schalten.|La prise radiocommandée peut être commutée depuis le canapé.
+a|monochrom|monochrome|C1|p|Viele Messgeräte haben ein monochromes Display, das wenig Strom braucht.|Beaucoup d'appareils de mesure ont un écran monochrome qui consomme peu.
+a|polarisiert|polarisé|C1|p|Das Display sendet polarisiertes Licht aus, das man durch manche Sonnenbrillen kaum sieht.|L'écran émet une lumière polarisée qu'on voit à peine à travers certaines lunettes de soleil.
+a|verzerrungsfrei|sans distorsion|C1|p|Bis zehn Watt arbeitet die Endstufe nahezu verzerrungsfrei.|Jusqu'à dix watts, l'étage de sortie fonctionne presque sans distorsion.
+n|die Monozelle|pile R20; pile D|B1|b|Die große Taschenlampe braucht zwei Monozellen.|La grosse lampe de poche a besoin de deux piles R20.
+n|die Mignonzelle|pile AA; pile LR6|B1|b|Für die Funkmaus genügt eine einzige Mignonzelle.|Pour la souris sans fil, une seule pile AA suffit.
+n|das Steckernetzteil|adaptateur secteur; bloc secteur|B1|b|Das Steckernetzteil liefert zwölf Volt Gleichspannung für den Router.|L'adaptateur secteur fournit douze volts de tension continue pour le routeur.
+n|das Netzgerät|bloc d'alimentation|B1|b|Das Netzgerät liefert eine einstellbare Spannung bis dreißig Volt.|Le bloc d'alimentation fournit une tension réglable jusqu'à trente volts.
+n|der Netzschalter|interrupteur secteur|B1|b|Der Netzschalter trennt das Gerät zweipolig vom Stromnetz.|L'interrupteur secteur sépare l'appareil du réseau sur les deux pôles.
+n|die Betriebsanzeige|voyant de fonctionnement|B1|b|Die Betriebsanzeige bleibt dunkel, obwohl Spannung anliegt.|Le voyant de fonctionnement reste éteint bien que la tension soit présente.
+n|der Lichtsensor|capteur de lumière|B1|b|Der Lichtsensor regelt die Helligkeit des Displays automatisch nach.|Le capteur de lumière réajuste automatiquement la luminosité de l'écran.
+n|das Flachbandkabel|câble plat; nappe|B1|b|Das Flachbandkabel verbindet die Bedieneinheit mit der Hauptplatine.|Le câble plat relie l'unité de commande à la carte mère.
+n|der Lötrauch|fumée de soudage|B1|b|Eine Absaugung entfernt den Lötrauch direkt am Arbeitsplatz.|Une aspiration élimine la fumée de soudage directement au poste de travail.
+n|der Anschlussdraht|fil de connexion; patte|B1|b|Nach dem Einlöten werden die Anschlussdrähte mit dem Seitenschneider gekürzt.|Après la soudure, les fils de connexion sont raccourcis à la pince coupante.
+n|das Schaltsymbol|symbole de schéma|B1|b|Das Schaltsymbol einer Diode zeigt ein Dreieck mit einem Strich.|Le symbole de schéma d'une diode montre un triangle avec un trait.
+n|der Mikrochip|puce électronique|B1|b|In jeder Bankkarte steckt ein winziger Mikrochip.|Dans chaque carte bancaire se trouve une minuscule puce électronique.
+n|das Ohmmeter|ohmmètre|B1|b|Mit dem Ohmmeter darf man nur an spannungsfreien Schaltungen messen.|Avec l'ohmmètre, on ne doit mesurer que sur des circuits hors tension.
+n|der Abstandssensor|capteur de distance|B2|p|Der Abstandssensor am Roboter misst mit Ultraschall bis zu zwei Meter.|Le capteur de distance du robot mesure par ultrasons jusqu'à deux mètres.

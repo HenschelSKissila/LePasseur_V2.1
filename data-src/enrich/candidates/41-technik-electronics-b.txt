@@ -1,0 +1,112 @@
+# Lot 2 — Technik · Elektronik (microcontrôleurs, logique numérique, traitement du signal, oscillateurs, mesure, CEM)
+@src lot2-technik-2026-12
+@dom technik
+@sub electronics
+n|der Mikroprozessor|microprocesseur|B2|b|Anders als ein Mikrocontroller braucht ein Mikroprozessor externen Speicher.|Contrairement à un microcontrôleur, un microprocesseur a besoin d'une mémoire externe.
+n|das eingebettete System|système embarqué|B2|p|In jeder Waschmaschine steckt heute ein eingebettetes System.|Aujourd'hui, chaque lave-linge contient un système embarqué.
+n|der Digital-Analog-Wandler|convertisseur numérique-analogique|B2|p|Über einen Digital-Analog-Wandler gibt der Controller eine einstellbare Spannung aus.|Par l'intermédiaire d'un convertisseur numérique-analogique, le contrôleur délivre une tension réglable.
+n|die serielle Schnittstelle|interface série; port série|B2|p|Über die serielle Schnittstelle schickt die Platine Messwerte an den Laptop.|Par l'interface série, la carte envoie des valeurs mesurées à l'ordinateur portable.
+n|der Schwingquarz|quartz (oscillateur)|B2|p|Ein Schwingquarz mit sechzehn Megahertz liefert den Takt für den Controller.|Un quartz de seize mégahertz fournit l'horloge du contrôleur.
+n|der Quarzoszillator|oscillateur à quartz|B2|p|Der Quarzoszillator ist auf wenige ppm genau und kaum temperaturabhängig.|L'oscillateur à quartz est précis à quelques ppm près et dépend à peine de la température.
+n|das Taktsignal|signal d'horloge|B2|p|Alle Flipflops übernehmen die Daten mit der Flanke des Taktsignals.|Toutes les bascules prennent en compte les données sur le front du signal d'horloge.
+n|der Stromsparmodus|mode économie d'énergie|B1|b|Im Stromsparmodus hält die Batterie des Funksensors mehrere Jahre.|En mode économie d'énergie, la pile du capteur radio dure plusieurs années.
+n|der Ruhestrom|courant de repos|B2|p|Der Ruhestrom der gesamten Schaltung liegt unter zehn Mikroampere.|Le courant de repos de l'ensemble du circuit est inférieur à dix microampères.
+n|die Echtzeituhr|horloge temps réel|B1|p|Die Echtzeituhr läuft dank einer Knopfzelle auch bei ausgeschaltetem Gerät weiter.|Grâce à une pile bouton, l'horloge temps réel continue de tourner même quand l'appareil est éteint.
+n|der Logikpegel|niveau logique|B2|p|Der Sensor arbeitet mit 3,3-Volt-Logikpegeln und verträgt keine fünf Volt.|Le capteur fonctionne avec des niveaux logiques de 3,3 volts et ne supporte pas cinq volts.
+n|der Pegelwandler|convertisseur de niveau; adaptateur de niveau|C1|a|Zwischen dem Fünf-Volt-Display und dem Controller sitzt ein Pegelwandler.|Un convertisseur de niveau est placé entre l'afficheur cinq volts et le contrôleur.
+n|der Signalpegel|niveau de signal|B1|p|Der Signalpegel am Eingang ist zu gering für eine saubere Auswertung.|Le niveau du signal en entrée est trop faible pour une exploitation correcte.
+n|der Programmieradapter|adaptateur de programmation; programmateur|B2|p|Mit dem Programmieradapter wird die neue Firmware direkt auf den Chip geschrieben.|Avec l'adaptateur de programmation, le nouveau micrologiciel est écrit directement sur la puce.
+n|das Logikgatter|porte logique|B2|p|Ein einzelnes Logikgatter besteht intern aus nur wenigen Transistoren.|Une porte logique isolée se compose en interne de quelques transistors seulement.
+n|das UND-Gatter|porte ET|B2|p|Das UND-Gatter gibt nur dann eine Eins aus, wenn beide Eingänge auf Eins liegen.|La porte ET ne délivre un un que si les deux entrées sont à un.
+n|das ODER-Gatter|porte OU|B2|p|Am Ausgang des ODER-Gatters liegt eine Eins, sobald ein Eingang aktiv ist.|La sortie de la porte OU est à un dès qu'une entrée est active.
+n|das NICHT-Gatter|porte NON; inverseur|B2|p|Ein NICHT-Gatter kehrt den logischen Zustand des Eingangs einfach um.|Une porte NON inverse simplement l'état logique de l'entrée.
+n|die Wahrheitstabelle|table de vérité|B2|p|Stellt zuerst die Wahrheitstabelle auf und vereinfacht dann die Schaltung.|Établissez d'abord la table de vérité, puis simplifiez le circuit.
+n|das Flipflop|bascule|B2|p|Ein Flipflop speichert genau ein Bit, solange die Versorgung anliegt.|Une bascule mémorise exactement un bit tant que l'alimentation est présente.
+n|das Schieberegister|registre à décalage|B2|p|Mit einem Schieberegister steuern wir acht LEDs über nur drei Leitungen an.|Avec un registre à décalage, nous commandons huit LED avec seulement trois fils.
+n|der Multiplexer|multiplexeur|B2|p|Der Multiplexer schaltet nacheinander acht Sensoren auf denselben Wandler.|Le multiplexeur connecte successivement huit capteurs au même convertisseur.
+n|die Digitaltechnik|électronique numérique; technique numérique|B2|b|Im zweiten Lehrjahr stehen die Grundlagen der Digitaltechnik auf dem Plan.|En deuxième année d'apprentissage, les bases de l'électronique numérique sont au programme.
+n|die Schaltalgebra|algèbre de Boole; algèbre de commutation|C1|p|Mit den Regeln der Schaltalgebra lässt sich die Logik oft stark vereinfachen.|Avec les règles de l'algèbre de Boole, on peut souvent fortement simplifier la logique.
+n|die Flanke|front (d'un signal)|C1|p|Der Zähler reagiert nur auf die steigende Flanke des Eingangssignals.|Le compteur ne réagit qu'au front montant du signal d'entrée.
+n|der Halbaddierer|demi-additionneur|C1|a|Ein Halbaddierer lässt sich aus einem XOR- und einem UND-Gatter aufbauen.|Un demi-additionneur peut être réalisé avec une porte XOR et une porte ET.
+n|die Signallaufzeit|temps de propagation (du signal)|C1|p|Bei hohen Frequenzen spielt die Signallaufzeit auf den Leiterbahnen eine Rolle.|Aux fréquences élevées, le temps de propagation sur les pistes joue un rôle.
+n|der Tiefpass|filtre passe-bas|B1|p|Ein Tiefpass entfernt das hochfrequente Rauschen aus dem Messsignal.|Un filtre passe-bas élimine le bruit haute fréquence du signal de mesure.
+n|der Hochpass|filtre passe-haut|B1|p|Der Hochpass blockiert den Gleichanteil und lässt nur das Audiosignal durch.|Le filtre passe-haut bloque la composante continue et ne laisse passer que le signal audio.
+n|der Bandpass|filtre passe-bande|B2|p|Der Bandpass lässt nur Frequenzen rund um die Trägerfrequenz passieren.|Le filtre passe-bande ne laisse passer que les fréquences autour de la fréquence porteuse.
+n|die Bandsperre|filtre coupe-bande; filtre réjecteur|C1|a|Eine Bandsperre bei fünfzig Hertz unterdrückt das Netzbrummen im EKG-Signal.|Un filtre coupe-bande à cinquante hertz supprime le ronflement secteur dans le signal ECG.
+n|die Grenzfrequenz|fréquence de coupure|B2|p|An der Grenzfrequenz ist das Signal um drei Dezibel abgeschwächt.|À la fréquence de coupure, le signal est atténué de trois décibels.
+n|der Frequenzgang|réponse en fréquence|C1|p|Den Frequenzgang des Verstärkers haben wir mit dem Funktionsgenerator aufgenommen.|Nous avons relevé la réponse en fréquence de l'amplificateur avec le générateur de fonctions.
+n|die Abtastung|échantillonnage|B2|p|Bei der Abtastung wird das analoge Signal in regelmäßigen Abständen erfasst.|Lors de l'échantillonnage, le signal analogique est saisi à intervalles réguliers.
+n|das Abtasttheorem|théorème d'échantillonnage|C2|a|Nach dem Abtasttheorem muss die Abtastrate mehr als doppelt so hoch wie die höchste Signalfrequenz sein.|D'après le théorème d'échantillonnage, la fréquence d'échantillonnage doit être plus du double de la fréquence maximale du signal.
+n|der Alias-Effekt|repliement de spectre; aliasing|C2|a|Ohne Anti-Aliasing-Filter tritt beim Abtasten der Alias-Effekt auf.|Sans filtre anti-repliement, le repliement de spectre apparaît lors de l'échantillonnage.
+n|das Signal-Rausch-Verhältnis|rapport signal sur bruit|B2|p|Durch die Abschirmung hat sich das Signal-Rausch-Verhältnis deutlich verbessert.|Grâce au blindage, le rapport signal sur bruit s'est nettement amélioré.
+n|das Störsignal|signal parasite|B1|p|Auf dem Oszilloskop sieht man ein Störsignal mit genau fünfzig Hertz.|Sur l'oscilloscope, on voit un signal parasite d'exactement cinquante hertz.
+n|das Nutzsignal|signal utile|B2|p|Das Nutzsignal geht fast im Rauschen unter.|Le signal utile est presque noyé dans le bruit.
+n|die Verzerrung|distorsion|B2|p|Bei voller Lautstärke treten hörbare Verzerrungen auf.|À plein volume, des distorsions audibles apparaissent.
+n|die Fourier-Transformation|transformée de Fourier|C1|a|Mit einer schnellen Fourier-Transformation zerlegen wir das Signal in seine Frequenzanteile.|Avec une transformée de Fourier rapide, nous décomposons le signal en ses composantes fréquentielles.
+n|die Periodendauer|période|B2|p|Aus der Periodendauer auf dem Bildschirm berechnest du die Frequenz.|À partir de la période affichée à l'écran, tu calcules la fréquence.
+n|die Quantisierung|quantification|C1|a|Bei der Quantisierung wird jeder Abtastwert auf eine feste Stufe gerundet.|Lors de la quantification, chaque échantillon est arrondi à un palier fixe.
+n|der Quantisierungsfehler|erreur de quantification|C2|a|Ein Wandler mit mehr Bit verringert den Quantisierungsfehler.|Un convertisseur avec plus de bits réduit l'erreur de quantification.
+n|die Modulation|modulation|B2|p|Bei der Modulation wird die Information auf eine Trägerschwingung aufgeprägt.|Lors de la modulation, l'information est imprimée sur une onde porteuse.
+n|das Rechtecksignal|signal carré|B1|p|Der Ausgang des Timers liefert ein sauberes Rechtecksignal.|La sortie du temporisateur fournit un signal carré propre.
+n|das Sinussignal|signal sinusoïdal|B1|p|Für den Test speisen wir ein Sinussignal mit einem Kilohertz ein.|Pour le test, nous injectons un signal sinusoïdal d'un kilohertz.
+n|das Dreiecksignal|signal triangulaire|B1|p|Der Funktionsgenerator kann neben Sinus auch ein Dreiecksignal erzeugen.|En plus du sinus, le générateur de fonctions peut produire un signal triangulaire.
+n|die Spannungsspitze|pic de tension|B1|p|Beim Abschalten des Relais entsteht eine hohe Spannungsspitze.|À la coupure du relais, un pic de tension élevé apparaît.
+n|das Übersprechen|diaphonie|C1|a|Zu dicht verlegte Leitungen führen zu Übersprechen zwischen den Kanälen.|Des lignes posées trop près les unes des autres provoquent de la diaphonie entre les canaux.
+n|der Oszillator|oscillateur|B2|p|Der Oszillator schwingt erst an, wenn die Verstärkung groß genug ist.|L'oscillateur ne démarre que si le gain est suffisamment élevé.
+n|die Kippstufe|multivibrateur; bascule|C1|a|Die astabile Kippstufe lässt die beiden LEDs abwechselnd blinken.|Le multivibrateur astable fait clignoter les deux LED en alternance.
+n|der Phasenregelkreis|boucle à verrouillage de phase|C2|a|Ein Phasenregelkreis erzeugt aus dem Quarztakt eine viel höhere Systemfrequenz.|Une boucle à verrouillage de phase produit, à partir de l'horloge à quartz, une fréquence système bien plus élevée.
+n|der Frequenzteiler|diviseur de fréquence|C1|p|Ein Frequenzteiler macht aus dem schnellen Quarztakt einen Sekundentakt.|Un diviseur de fréquence transforme l'horloge rapide du quartz en une impulsion par seconde.
+n|der Jitter|gigue|C1|a|Zu viel Jitter im Takt führt zu Fehlern bei der Datenübertragung.|Trop de gigue dans l'horloge provoque des erreurs de transmission de données.
+n|die Schwingbedingung|condition d'oscillation|C1|a|Ist die Schwingbedingung nicht erfüllt, klingt die Schwingung sofort ab.|Si la condition d'oscillation n'est pas remplie, l'oscillation s'amortit immédiatement.
+n|der Tastkopf|sonde (d'oscilloscope)|B2|p|Vor der Messung muss der Tastkopf am Kalibrierausgang abgeglichen werden.|Avant la mesure, la sonde doit être compensée sur la sortie de calibrage.
+n|die Zeitbasis|base de temps|B2|p|Stell die Zeitbasis auf eine Millisekunde pro Teilung, damit du mehrere Perioden siehst.|Règle la base de temps sur une milliseconde par division pour voir plusieurs périodes.
+n|der Beschleunigungssensor|accéléromètre; capteur d'accélération|B2|p|Der Beschleunigungssensor im Smartphone erkennt, wie das Gerät gehalten wird.|L'accéléromètre du smartphone détecte comment l'appareil est tenu.
+n|der Hall-Sensor|capteur à effet Hall|B2|p|Ein Hall-Sensor misst die Drehzahl berührungslos über einen kleinen Magneten.|Un capteur à effet Hall mesure la vitesse de rotation sans contact grâce à un petit aimant.
+n|der Logikanalysator|analyseur logique|C1|a|Mit dem Logikanalysator haben wir die Kommunikation auf dem Datenbus mitgeschnitten.|Avec l'analyseur logique, nous avons enregistré la communication sur le bus de données.
+n|der Spektrumanalysator|analyseur de spectre|C1|a|Der Spektrumanalysator zeigt deutlich die Oberwellen des Schaltreglers.|L'analyseur de spectre montre clairement les harmoniques du régulateur à découpage.
+n|das Labornetzteil|alimentation de laboratoire|B1|b|Das Labornetzteil liefert einstellbare Spannungen bis dreißig Volt.|L'alimentation de laboratoire fournit des tensions réglables jusqu'à trente volts.
+n|die Durchgangsprüfung|test de continuité|B1|p|Bei der Durchgangsprüfung piept das Multimeter, wenn die Verbindung in Ordnung ist.|Lors du test de continuité, le multimètre bipe si la liaison est bonne.
+n|der Messwiderstand|résistance de mesure; shunt|C1|p|Der Strom wird über den Spannungsabfall an einem kleinen Messwiderstand bestimmt.|Le courant est déterminé à partir de la chute de tension aux bornes d'une petite résistance de mesure.
+n|die Störaussendung|émission de perturbations|C1|a|Die Störaussendung des Netzteils lag bei der Prüfung über dem Grenzwert.|Lors de l'essai, l'émission de perturbations de l'alimentation dépassait la valeur limite.
+n|die Störfestigkeit|immunité aux perturbations|C1|a|Zur Störfestigkeit gehört auch die Prüfung mit elektrostatischen Entladungen.|L'immunité aux perturbations comprend aussi l'essai aux décharges électrostatiques.
+n|der Klappferrit|ferrite clipsable|B2|p|Ein Klappferrit am USB-Kabel hat das Störproblem schnell gelöst.|Une ferrite clipsable sur le câble USB a rapidement résolu le problème de perturbations.
+n|die Masseschleife|boucle de masse|B2|p|Das Brummen kommt von einer Masseschleife zwischen Verstärker und Computer.|Le ronflement provient d'une boucle de masse entre l'amplificateur et l'ordinateur.
+n|die Entstörung|antiparasitage|C1|p|Zur Entstörung des Motors werden Kondensatoren direkt an die Bürsten gelötet.|Pour l'antiparasitage du moteur, des condensateurs sont soudés directement sur les balais.
+n|der Störimpuls|impulsion parasite|B2|p|Ein kurzer Störimpuls auf der Resetleitung hat den Controller neu gestartet.|Une brève impulsion parasite sur la ligne de réinitialisation a redémarré le contrôleur.
+n|die Störquelle|source de perturbations|B2|p|Als Störquelle haben wir schließlich das Schaltnetzteil der Beleuchtung identifiziert.|Nous avons finalement identifié l'alimentation à découpage de l'éclairage comme source de perturbations.
+n|die Abstrahlung|rayonnement; émission rayonnée|C1|p|Lange Leiterbahnen wirken wie Antennen und erhöhen die Abstrahlung.|De longues pistes agissent comme des antennes et augmentent le rayonnement.
+n|die EMV-Prüfung|essai CEM|B2|p|Die EMV-Prüfung findet in einer geschirmten Messkammer statt.|L'essai CEM a lieu dans une chambre de mesure blindée.
+n|die Funkstörung|perturbation radioélectrique|C1|p|Defekte Schaltnetzteile verursachen häufig Funkstörungen im Kurzwellenbereich.|Les alimentations à découpage défectueuses provoquent souvent des perturbations radioélectriques dans les ondes courtes.
+n|die Kriechstrecke|ligne de fuite|C1|a|Zwischen Netz- und Kleinspannungsseite muss die Kriechstrecke mindestens sechs Millimeter betragen.|Entre le côté secteur et le côté très basse tension, la ligne de fuite doit être d'au moins six millimètres.
+n|die Luftstrecke|distance d'isolement dans l'air|C1|a|Eine Fräsung in der Platine vergrößert die Luftstrecke zwischen den Kontakten.|Une fente fraisée dans la carte augmente la distance d'isolement dans l'air entre les contacts.
+v|prellen|rebondir (contact)|C1|a|Billige Schalter prellen oft mehrere Millisekunden lang.|Les interrupteurs bon marché rebondissent souvent pendant plusieurs millisecondes.
+v|abgleichen|ajuster; compenser|C1|p|Vor der Messung musst du den Tastkopf am Oszilloskop sorgfältig abgleichen.|Avant la mesure, tu dois soigneusement compenser la sonde sur l'oscilloscope.
+v|triggern|déclencher|B2|p|Das Oszilloskop soll auf die fallende Flanke des Signals triggern.|L'oscilloscope doit se déclencher sur le front descendant du signal.
+v|durchmessen|contrôler la continuité; vérifier à l'ohmmètre|B2|p|Wir haben das Kabel durchgemessen und eine unterbrochene Ader gefunden.|Nous avons contrôlé la continuité du câble et trouvé un conducteur coupé.
+v|entstören|antiparasiter|C1|p|Der alte Bohrmaschinenmotor muss mit einem Kondensator entstört werden.|L'ancien moteur de perceuse doit être antiparasité avec un condensateur.
+v|modulieren|moduler|C1|p|Das Audiosignal wird auf eine Trägerfrequenz von hundert Megahertz moduliert.|Le signal audio est modulé sur une fréquence porteuse de cent mégahertz.
+v|demodulieren|démoduler|C1|a|Im Empfänger wird das Signal demoduliert und anschließend verstärkt.|Dans le récepteur, le signal est démodulé puis amplifié.
+v|auslesen|lire (des données)|B1|p|Der Fehlerspeicher wird mit einem Diagnosegerät ausgelesen.|La mémoire des défauts est lue avec un appareil de diagnostic.
+v|übertakten|surcadencer; overclocker|B2|p|Wer den Prozessor übertaktet, muss für eine bessere Kühlung sorgen.|Celui qui surcadence le processeur doit prévoir un meilleur refroidissement.
+v|puffern|tamponner; mettre en mémoire tampon|C1|p|Die eingehenden Daten werden im Arbeitsspeicher gepuffert, bis der Prozessor Zeit hat.|Les données entrantes sont mises en mémoire tampon jusqu'à ce que le processeur soit disponible.
+v|multiplexen|multiplexer|C1|a|Die Siebensegmentanzeigen werden gemultiplext, um Pins zu sparen.|Les afficheurs sept segments sont multiplexés pour économiser des broches.
+v|digitalisieren|numériser|B1|b|Der Wandler digitalisiert das Sensorsignal, bevor es gespeichert wird.|Le convertisseur numérise le signal du capteur avant qu'il soit enregistré.
+v|filtern|filtrer|B1|b|Das Brummen lässt sich mit einem schmalbandigen Filter herausfiltern.|Le ronflement peut être éliminé par un filtre à bande étroite.
+v|einkoppeln|injecter (par couplage)|C1|a|Über das ungeschirmte Kabel werden Störungen in die Messleitung eingekoppelt.|Par le câble non blindé, des perturbations sont injectées dans la ligne de mesure.
+v|verzerren|déformer; distordre|B2|p|Ein überlasteter Verstärker verzerrt das Signal deutlich hörbar.|Un amplificateur surchargé déforme le signal de façon nettement audible.
+v|anschwingen|entrer en oscillation; démarrer (oscillateur)|C1|a|Der Quarzoszillator braucht einige Millisekunden, um sicher anzuschwingen.|L'oscillateur à quartz a besoin de quelques millisecondes pour démarrer de façon sûre.
+a|flankengesteuert|déclenché sur front|C2|a|Das flankengesteuerte Flipflop übernimmt den Eingang nur im Moment des Taktwechsels.|La bascule déclenchée sur front ne prend l'entrée en compte qu'au moment du changement d'horloge.
+a|bistabil|bistable|C2|a|Ein bistabiles Relais behält seine Schaltstellung auch ohne Strom.|Un relais bistable conserve sa position de commutation même sans courant.
+a|astabil|astable|C2|a|Mit zwei Transistoren lässt sich ein astabiler Multivibrator aufbauen.|Avec deux transistors, on peut réaliser un multivibrateur astable.
+a|sinusförmig|sinusoïdal|B2|p|Am Ausgang des Filters erhält man eine nahezu sinusförmige Spannung.|À la sortie du filtre, on obtient une tension presque sinusoïdale.
+a|frequenzabhängig|dépendant de la fréquence|B2|p|Der Widerstand eines Kondensators ist frequenzabhängig.|La résistance d'un condensateur dépend de la fréquence.
+a|hochfrequent|à haute fréquence|B2|p|Hochfrequente Störungen lassen sich gut mit Ferriten unterdrücken.|Les perturbations à haute fréquence peuvent être bien supprimées avec des ferrites.
+a|niederfrequent|à basse fréquence|B2|p|Das niederfrequente Brummen stammt vom Netztransformator.|Le ronflement basse fréquence provient du transformateur secteur.
+a|störfest|résistant aux perturbations|C1|a|Durch die differenzielle Übertragung ist der Bus sehr störfest.|Grâce à la transmission différentielle, le bus est très résistant aux perturbations.
+a|geschirmt|blindé|B1|p|Für das Mikrofon verwendest du ausschließlich geschirmtes Kabel.|Pour le microphone, tu utilises exclusivement du câble blindé.
+a|verdrillt|torsadé|B1|p|Die beiden Datenleitungen sind miteinander verdrillt, um Störungen zu verringern.|Les deux lignes de données sont torsadées ensemble pour réduire les perturbations.
+a|messtechnisch|métrologique; par la mesure|C1|p|Der Fehler ließ sich messtechnisch eindeutig nachweisen.|Le défaut a pu être démontré sans ambiguïté par la mesure.
+a|hochintegriert|à haute intégration|C2|a|Hochintegrierte Bausteine vereinen Prozessor, Speicher und Funk auf einem Chip.|Les circuits à haute intégration réunissent processeur, mémoire et radio sur une seule puce.
+a|elektromagnetisch|électromagnétique|B2|b|Elektromagnetische Felder können empfindliche Messungen verfälschen.|Les champs électromagnétiques peuvent fausser des mesures sensibles.
+a|synchron|synchrone|B2|p|Alle Zähler im Baustein arbeiten synchron mit demselben Takt.|Tous les compteurs du circuit fonctionnent de manière synchrone avec la même horloge.
+a|asynchron|asynchrone|B2|p|Die Schnittstelle überträgt die Daten asynchron ohne eigene Taktleitung.|L'interface transmet les données de façon asynchrone sans ligne d'horloge propre.

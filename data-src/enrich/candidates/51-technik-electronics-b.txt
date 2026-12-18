@@ -1,0 +1,155 @@
+# Lot 3 — Technik · Elektronik (radio, affichage, audio-vidéo, capteurs, alimentation, fabrication, microélectronique, dépannage, mesure)
+@src lot3-technik-2026-12
+@dom technik
+@sub electronics
+
+n|der Messfühler|sonde de mesure|B2|p|Der Messfühler steckt direkt im Kühlkörper des Transistors.|La sonde de mesure est insérée directement dans le dissipateur du transistor.
+n|die Empfindlichkeit|sensibilité|B2|b|Die Empfindlichkeit des Mikrofons wird in Millivolt pro Pascal angegeben.|La sensibilité du microphone est indiquée en millivolts par pascal.
+n|der Umrichter|convertisseur|B2|p|Der Umrichter wandelt die Gleichspannung der Batterie in Wechselspannung.|Le convertisseur transforme la tension continue de la batterie en tension alternative.
+n|der Spannungswandler|convertisseur de tension|B2|p|Ein kleiner Spannungswandler erzeugt aus fünf Volt die nötigen 3,3 Volt.|Un petit convertisseur de tension produit les 3,3 volts nécessaires à partir de cinq volts.
+n|die Spannungsversorgung|alimentation en tension|B2|b|Die Spannungsversorgung der Schaltung ist mit einer Feinsicherung abgesichert.|L'alimentation en tension du circuit est protégée par un fusible miniature.
+n|die Unterspannung|sous-tension|B2|p|Bei Unterspannung schaltet der Mikrocontroller sicher ab.|En cas de sous-tension, le microcontrôleur se coupe en sécurité.
+n|der Kurzschlussschutz|protection contre les courts-circuits|B2|p|Dank Kurzschlussschutz übersteht das Netzteil auch vertauschte Kabel.|Grâce à la protection contre les courts-circuits, l'alimentation résiste même à des câbles inversés.
+n|die Feinsicherung|fusible miniature|B2|p|Die Feinsicherung im Messgerät ist nach der falschen Strommessung durchgebrannt.|Le fusible miniature de l'appareil de mesure a fondu après la mauvaise mesure de courant.
+n|der Sicherungshalter|porte-fusible|B2|p|Der Sicherungshalter ist direkt neben der Netzbuchse eingelötet.|Le porte-fusible est soudé juste à côté de l'embase secteur.
+n|der Ladestrom|courant de charge|B2|p|Der Ladestrom sinkt, sobald der Akku fast voll ist.|Le courant de charge diminue dès que la batterie est presque pleine.
+n|die Notstromversorgung|alimentation de secours|B2|p|Die Notstromversorgung übernimmt bei einem Netzausfall innerhalb von Millisekunden.|L'alimentation de secours prend le relais en quelques millisecondes en cas de panne secteur.
+n|die Schablone|pochoir|B2|p|Die Lötpaste wird mit einer Schablone aus Edelstahl aufgedruckt.|La pâte à braser est imprimée à l'aide d'un pochoir en acier inoxydable.
+n|die Lötseite|côté soudure|B2|p|Auf der Lötseite der Platine sieht man nur Leiterbahnen und Lötstellen.|Sur le côté soudure de la carte, on ne voit que des pistes et des soudures.
+n|der Bestückungsplan|plan d'implantation|B2|p|Laut Bestückungsplan gehört der Kondensator C12 direkt neben den Regler.|D'après le plan d'implantation, le condensateur C12 va juste à côté du régulateur.
+n|der Kabelbaum|faisceau de câbles|B2|p|Im Auto führt ein dicker Kabelbaum vom Motorraum zum Armaturenbrett.|Dans la voiture, un épais faisceau de câbles va du compartiment moteur au tableau de bord.
+n|die Lötöse|cosse à souder|B2|p|Die Litze wird durch die Lötöse gesteckt und dann verlötet.|Le fil multibrin est passé dans la cosse à souder puis soudé.
+n|die Bauform|forme de boîtier; format|B2|p|Den gleichen Widerstand gibt es in vielen verschiedenen Bauformen.|La même résistance existe dans de nombreux formats de boîtier différents.
+n|die Prüfspitze|pointe de touche|B2|p|Die Prüfspitze muss fest auf das Lötauge gedrückt werden.|La pointe de touche doit être appuyée fermement sur la pastille.
+n|der Messaufbau|montage de mesure|B2|p|Der Messaufbau wird vor jeder Messreihe fotografiert und dokumentiert.|Le montage de mesure est photographié et documenté avant chaque série de mesures.
+n|das Platinenlayout|routage de la carte; layout|B2|p|Im Platinenlayout liegen die Leitungen zum Quarz möglichst kurz.|Dans le routage de la carte, les liaisons vers le quartz sont aussi courtes que possible.
+n|die Mikroelektronik|microélectronique|B2|p|Ohne Mikroelektronik gäbe es weder Smartphones noch moderne Autos.|Sans microélectronique, il n'y aurait ni smartphones ni voitures modernes.
+n|der Halbleiterchip|puce semi-conductrice|B2|p|Der Halbleiterchip ist kleiner als ein Fingernagel und enthält Milliarden Transistoren.|La puce semi-conductrice est plus petite qu'un ongle et contient des milliards de transistors.
+n|der Reinraum|salle blanche|B2|p|Im Reinraum tragen alle Mitarbeiter Schutzanzüge und Hauben.|En salle blanche, tous les employés portent des combinaisons et des charlottes.
+n|die Belichtung|insolation; exposition|B2|p|Bei der Belichtung fällt UV-Licht durch die Maske auf den Fotolack.|Lors de l'insolation, la lumière UV traverse le masque et atteint la résine photosensible.
+n|die Maske|masque (photolithographique)|B2|p|Ein winziges Staubkorn auf der Maske kann Hunderte von Chips zerstören.|Un minuscule grain de poussière sur le masque peut détruire des centaines de puces.
+n|der Speicherchip|puce mémoire|B2|b|Der Speicherchip auf der Platine behält seine Daten auch ohne Strom.|La puce mémoire de la carte conserve ses données même sans courant.
+n|das Germanium|germanium|B2|p|Die ersten Transistoren wurden aus Germanium hergestellt.|Les premiers transistors étaient fabriqués en germanium.
+n|die Isolierschicht|couche isolante|B2|p|Zwischen den Kupferlagen liegt eine Isolierschicht aus Epoxidharz.|Entre les couches de cuivre se trouve une couche isolante en résine époxy.
+n|der Kontaktfehler|défaut de contact|B2|p|Ein Kontaktfehler im Stecker verursacht die zeitweisen Aussetzer.|Un défaut de contact dans la fiche provoque les coupures intermittentes.
+n|die Alterung|vieillissement|B2|p|Durch Alterung verlieren Elektrolytkondensatoren einen Teil ihrer Kapazität.|Par vieillissement, les condensateurs électrolytiques perdent une partie de leur capacité.
+n|der Frequenzzähler|fréquencemètre|B2|p|Der Frequenzzähler zeigt die Taktfrequenz bis auf ein Hertz genau an.|Le fréquencemètre affiche la fréquence d'horloge à un hertz près.
+n|der Signalgenerator|générateur de signaux|B2|p|Der Signalgenerator speist ein Sinussignal von einem Kilohertz in den Verstärker ein.|Le générateur de signaux injecte un signal sinusoïdal d'un kilohertz dans l'amplificateur.
+n|die Strommesszange|pince ampèremétrique|B2|p|Mit der Strommesszange misst man den Strom, ohne die Leitung aufzutrennen.|Avec la pince ampèremétrique, on mesure le courant sans ouvrir le conducteur.
+n|der Bezugspunkt|point de référence|B2|p|Alle Spannungen im Schaltplan beziehen sich auf die Masse als Bezugspunkt.|Toutes les tensions du schéma se rapportent à la masse comme point de référence.
+n|das Gyroskop|gyroscope|C1|p|Das Gyroskop im Handy erkennt jede Drehung des Geräts.|Le gyroscope du portable détecte chaque rotation de l'appareil.
+n|der Übertrager|transformateur de signal|C1|p|Ein kleiner Übertrager trennt die Telefonleitung galvanisch vom Modem.|Un petit transformateur de signal isole galvaniquement la ligne téléphonique du modem.
+n|der Ringkerntransformator|transformateur torique|C1|p|Der Ringkerntransformator brummt leiser als ein gewöhnlicher Trafo.|Le transformateur torique ronfle moins qu'un transfo ordinaire.
+n|die Konstantstromquelle|source de courant constant|C1|p|Leuchtdioden werden am besten über eine Konstantstromquelle betrieben.|Les LED sont de préférence alimentées par une source de courant constant.
+n|die Brückenschaltung|montage en pont|C1|p|Mit einer Brückenschaltung lassen sich kleine Widerstandsänderungen genau messen.|Avec un montage en pont, on peut mesurer précisément de petites variations de résistance.
+n|die Oberflächenmontage|montage en surface (CMS)|C1|p|Bei der Oberflächenmontage werden die Bauteile direkt auf die Pads gesetzt.|Lors du montage en surface, les composants sont posés directement sur les pastilles.
+n|der Prüfadapter|adaptateur de test|C1|p|Im Prüfadapter wird jede Platine nach der Fertigung elektrisch getestet.|Dans l'adaptateur de test, chaque carte est testée électriquement après la fabrication.
+n|die Vergussmasse|résine d'enrobage|C1|p|Die Vergussmasse schützt die Elektronik des Sensors vor Feuchtigkeit.|La résine d'enrobage protège l'électronique du capteur contre l'humidité.
+n|der Schutzlack|vernis de protection; vernis de tropicalisation|C1|p|Nach dem Löten wird die Baugruppe mit einem Schutzlack überzogen.|Après le brasage, la carte est recouverte d'un vernis de protection.
+n|das Rastermaß|pas (de grille)|C1|p|Die meisten Stiftleisten haben ein Rastermaß von 2,54 Millimetern.|La plupart des barrettes à broches ont un pas de 2,54 millimètres.
+n|die Ausschussquote|taux de rebut|C1|p|Nach der Umstellung des Lötprofils sank die Ausschussquote deutlich.|Après la modification du profil de brasage, le taux de rebut a nettement baissé.
+n|das Ersatzschaltbild|schéma équivalent|C1|a|Im Ersatzschaltbild wird der Akku als Spannungsquelle mit Innenwiderstand dargestellt.|Dans le schéma équivalent, la batterie est représentée comme une source de tension avec résistance interne.
+n|die Netzliste|netlist; liste des connexions|C1|a|Aus dem Schaltplan erzeugt das Programm eine Netzliste für das Layout.|À partir du schéma, le programme génère une netlist pour le routage.
+n|das Kennlinienfeld|réseau de caractéristiques|C1|a|Im Kennlinienfeld des Transistors liest man den Kollektorstrom ab.|Dans le réseau de caractéristiques du transistor, on lit le courant de collecteur.
+n|die Normreihe|série normalisée|C1|p|Der berechnete Wert wird auf den nächsten Wert der Normreihe gerundet.|La valeur calculée est arrondie à la valeur la plus proche de la série normalisée.
+n|der Wafer|plaquette (de silicium); wafer|C1|p|Aus einem einzigen Wafer werden Hunderte von Chips gesägt.|D'une seule plaquette, on découpe des centaines de puces.
+n|die Siliziumscheibe|plaquette de silicium|C1|p|Die Siliziumscheibe wird vor der Belichtung mit Fotolack beschichtet.|La plaquette de silicium est recouverte de résine photosensible avant l'insolation.
+n|der Fotolack|résine photosensible|C1|a|Der belichtete Fotolack wird anschließend im Entwickler abgelöst.|La résine photosensible insolée est ensuite dissoute dans le révélateur.
+n|die Strukturbreite|finesse de gravure|C1|a|Mit kleinerer Strukturbreite passen mehr Transistoren auf den gleichen Chip.|Avec une finesse de gravure plus petite, davantage de transistors tiennent sur la même puce.
+n|die Oxidschicht|couche d'oxyde|C1|p|Eine dünne Oxidschicht isoliert das Gate vom Kanal des Transistors.|Une fine couche d'oxyde isole la grille du canal du transistor.
+n|die Diffusion|diffusion|C1|a|Bei hoher Temperatur dringen die Fremdatome durch Diffusion ins Silizium ein.|À haute température, les atomes étrangers pénètrent dans le silicium par diffusion.
+n|die Miniaturisierung|miniaturisation|C1|p|Die Miniaturisierung macht Bauteile so klein, dass man sie kaum noch von Hand löten kann.|La miniaturisation rend les composants si petits qu'on peut à peine les souder à la main.
+n|die Eichung|vérification légale; étalonnage légal|C1|p|Die Eichung von Stromzählern ist gesetzlich vorgeschrieben.|La vérification légale des compteurs électriques est imposée par la loi.
+n|das Bezugspotenzial|potentiel de référence|C1|a|Ohne gemeinsames Bezugspotenzial zeigen die beiden Oszilloskopkanäle Unsinn an.|Sans potentiel de référence commun, les deux voies de l'oscilloscope affichent n'importe quoi.
+n|die Fotolithografie|photolithographie|C2|a|Mit Fotolithografie werden die Strukturen der Schaltung auf den Wafer übertragen.|Par photolithographie, les structures du circuit sont transférées sur la plaquette.
+n|das Galliumarsenid|arséniure de gallium|C2|a|Für sehr hohe Frequenzen verwendet man Bauteile aus Galliumarsenid.|Pour les très hautes fréquences, on utilise des composants en arséniure de gallium.
+n|die Epitaxie|épitaxie|C2|a|Durch Epitaxie wächst eine dünne Kristallschicht auf dem Wafer auf.|Par épitaxie, une fine couche cristalline croît sur la plaquette.
+n|die Ionenimplantation|implantation ionique|C2|a|Die Ionenimplantation erlaubt eine sehr genaue Dotierung des Siliziums.|L'implantation ionique permet un dopage très précis du silicium.
+n|die Integrationsdichte|densité d'intégration|C2|a|Die Integrationsdichte moderner Prozessoren ist in den letzten Jahrzehnten enorm gestiegen.|La densité d'intégration des processeurs modernes a énormément augmenté au cours des dernières décennies.
+v|einschieben|insérer; glisser|B1|b|Die Speicherkarte muss man bis zum Einrasten in den Schlitz einschieben.|Il faut glisser la carte mémoire dans la fente jusqu'au déclic.
+v|andrücken|appuyer; presser|B1|b|Beim Löten muss man das Bauteil mit der Pinzette leicht andrücken.|Pendant le soudage, il faut presser légèrement le composant avec la pince brucelles.
+v|entstauben|dépoussiérer|B1|b|Den Kühlkörper des Netzteils sollte man einmal im Jahr entstauben.|On devrait dépoussiérer le dissipateur de l'alimentation une fois par an.
+v|betreiben|faire fonctionner; alimenter|B1|b|Man darf den Motor nur mit der angegebenen Spannung betreiben.|On ne doit faire fonctionner le moteur qu'avec la tension indiquée.
+v|verschmoren|griller; fondre (isolant)|B2|b|Durch den Kurzschluss ist die Isolierung der Leitung verschmort.|À cause du court-circuit, l'isolant du câble a grillé.
+v|aufblähen|gonfler|B2|b|Ein defekter Elko erkennt man oft daran, dass er sich aufgebläht hat.|On reconnaît souvent un condensateur défectueux au fait qu'il a gonflé.
+v|platzieren|placer; positionner|B2|p|Der Automat platziert bis zu zwanzigtausend Bauteile pro Stunde.|L'automate place jusqu'à vingt mille composants par heure.
+v|bedrucken|imprimer (sur)|B2|p|Die Platine wird mit den Bezeichnungen der Bauteile bedruckt.|La carte est imprimée avec les repères des composants.
+v|nachschalten|monter en aval|B2|p|Dem Gleichrichter wird ein Glättungskondensator nachgeschaltet.|Un condensateur de lissage est monté en aval du redresseur.
+v|zwischenschalten|intercaler|B2|p|Zum Schutz des Eingangs kann man einen Optokoppler zwischenschalten.|Pour protéger l'entrée, on peut intercaler un optocoupleur.
+v|registrieren|enregistrer; détecter|B2|b|Der Bewegungsmelder registriert jede Bewegung im Flur.|Le détecteur de mouvement enregistre chaque mouvement dans le couloir.
+v|nachjustieren|réajuster|B2|p|Nach dem Austausch des Fühlers muss der Nullpunkt nachjustiert werden.|Après le remplacement de la sonde, le zéro doit être réajusté.
+v|abweichen|s'écarter; différer|B2|b|Der gemessene Wert darf höchstens um fünf Prozent vom Sollwert abweichen.|La valeur mesurée ne doit pas s'écarter de plus de cinq pour cent de la valeur de consigne.
+v|einkapseln|encapsuler|C1|p|Der Chip wird nach dem Test in ein Kunststoffgehäuse eingekapselt.|La puce est encapsulée dans un boîtier plastique après le test.
+v|vergolden|dorer|C1|p|Die Kontakte des Steckers werden vergoldet, damit sie nicht oxidieren.|Les contacts du connecteur sont dorés pour qu'ils ne s'oxydent pas.
+v|galvanisieren|traiter par galvanoplastie; métalliser|C1|p|Die Bohrungen der Leiterplatte werden galvanisiert, um sie leitend zu machen.|Les trous du circuit imprimé sont métallisés par galvanoplastie pour les rendre conducteurs.
+v|strukturieren|structurer; graver des motifs|C1|a|Die Kupferschicht wird mit Fotolack und Ätzlösung strukturiert.|La couche de cuivre est structurée à l'aide de résine et de solution de gravure.
+v|miniaturisieren|miniaturiser|C1|p|Hörgeräte konnten dank neuer Chips stark miniaturisiert werden.|Les appareils auditifs ont pu être fortement miniaturisés grâce aux nouvelles puces.
+v|polen|brancher avec la bonne polarité; polariser|C1|p|Elektrolytkondensatoren müssen beim Einbau richtig gepolt werden.|Les condensateurs électrolytiques doivent être montés avec la bonne polarité.
+v|vervielfachen|multiplier|C1|p|Eine Kaskade aus Dioden und Kondensatoren vervielfacht die Spannung.|Une cascade de diodes et de condensateurs multiplie la tension.
+v|ausschlachten|récupérer les pièces (de)|C1|b|Für Ersatzteile wird ein defektes Gerät gleichen Typs ausgeschlachtet.|Pour avoir des pièces de rechange, on désosse un appareil défectueux du même type.
+v|aufdampfen|déposer par évaporation|C2|a|Auf den Wafer wird eine dünne Aluminiumschicht aufgedampft.|Une fine couche d'aluminium est déposée par évaporation sur la plaquette.
+v|implantieren|implanter|C2|a|In die freigelegten Bereiche werden Borionen implantiert.|Des ions bore sont implantés dans les zones dégagées.
+v|entflechten|router (une carte)|C2|a|Das Programm kann die vierlagige Leiterplatte nicht automatisch entflechten.|Le programme ne peut pas router automatiquement le circuit imprimé à quatre couches.
+a|winzig|minuscule|A2|b|Die winzigen Bauteile lassen sich nur mit der Pinzette greifen.|Les composants minuscules ne peuvent être saisis qu'avec la pince brucelles.
+a|gealtert|vieilli|B2|p|Gealterte Elkos haben einen höheren Innenwiderstand.|Les condensateurs électrolytiques vieillis ont une résistance interne plus élevée.
+a|oxidiert|oxydé|B2|b|Die oxidierten Kontakte werden mit Kontaktspray gereinigt.|Les contacts oxydés sont nettoyés avec un spray contact.
+a|verunreinigt|contaminé; souillé|B2|p|Verunreinigtes Flussmittel kann zu Kriechströmen führen.|Un flux contaminé peut provoquer des courants de fuite.
+a|druckempfindlich|sensible à la pression|B2|p|Die druckempfindliche Folie reagiert schon auf leichte Berührung.|Le film sensible à la pression réagit dès un léger contact.
+a|berührungsempfindlich|tactile; sensible au toucher|B2|b|Die berührungsempfindliche Oberfläche ersetzt die mechanischen Tasten.|La surface tactile remplace les touches mécaniques.
+a|inkompatibel|incompatible|B2|b|Das neue Ladegerät ist mit dem alten Akku inkompatibel.|Le nouveau chargeur est incompatible avec l'ancienne batterie.
+a|geregelt|régulé|B2|p|Für den Sensor wird eine geregelte Spannung von fünf Volt benötigt.|Pour le capteur, on a besoin d'une tension régulée de cinq volts.
+a|stabilisiert|stabilisé|B2|p|Das Labornetzteil liefert eine stabilisierte Ausgangsspannung.|L'alimentation de laboratoire fournit une tension de sortie stabilisée.
+a|spannungslos|hors tension|B2|b|Vor dem Löten muss die Schaltung vollständig spannungslos sein.|Avant de souder, le circuit doit être complètement hors tension.
+a|kalibriert|étalonné|B2|p|Nur ein kalibriertes Multimeter liefert verlässliche Messwerte.|Seul un multimètre étalonné fournit des valeurs de mesure fiables.
+a|integriert|intégré|B2|b|Der Mikrocontroller hat einen integrierten Analog-Digital-Wandler.|Le microcontrôleur possède un convertisseur analogique-numérique intégré.
+a|bestückt|équipé (de composants)|B2|p|Die bestückten Platinen kommen direkt in den Lötofen.|Les cartes équipées passent directement dans le four de brasage.
+a|beschichtet|revêtu; enduit|B2|p|Die beschichtete Seite des Wafers darf nicht berührt werden.|La face revêtue de la plaquette ne doit pas être touchée.
+a|mikroskopisch|microscopique|B2|b|Mikroskopische Risse in den Lötstellen entstehen durch häufige Temperaturwechsel.|Des fissures microscopiques dans les soudures apparaissent sous l'effet de fréquents cycles thermiques.
+a|bipolar|bipolaire|C1|p|Der Verstärker benötigt eine bipolare Versorgung von plus und minus zwölf Volt.|L'amplificateur nécessite une alimentation bipolaire de plus et moins douze volts.
+a|asymmetrisch|asymétrique|C1|p|Bei asymmetrischer Belastung verschiebt sich die Mittenspannung des Netzteils.|En cas de charge asymétrique, la tension médiane de l'alimentation se décale.
+a|gepulst|pulsé|C1|p|Die Infrarotdiode wird mit gepulstem Strom betrieben, um Störlicht auszublenden.|La diode infrarouge est alimentée en courant pulsé pour éliminer la lumière parasite.
+a|diskret|discret (à composants discrets)|C1|a|Die Endstufe ist diskret mit einzelnen Transistoren aufgebaut.|L'étage de sortie est réalisé en composants discrets avec des transistors individuels.
+a|hochrein|ultrapur|C1|a|Für Chips braucht man hochreines Silizium mit kaum Fremdatomen.|Pour les puces, il faut du silicium ultrapur avec très peu d'atomes étrangers.
+a|supraleitend|supraconducteur|C1|a|Supraleitende Spulen müssen mit flüssigem Helium gekühlt werden.|Les bobines supraconductrices doivent être refroidies à l'hélium liquide.
+a|monolithisch|monolithique|C2|a|Der Regler ist als monolithischer Schaltkreis auf einem einzigen Chip gefertigt.|Le régulateur est fabriqué comme circuit monolithique sur une seule puce.
+a|resistiv|résistif|C2|a|Ältere resistive Touchscreens reagieren nur auf Druck.|Les anciens écrans tactiles résistifs ne réagissent qu'à la pression.
+v|herausnehmen|retirer; sortir|A2|b|Vor dem Versand muss man die Batterien aus der Fernbedienung herausnehmen.|Avant l'expédition, il faut retirer les piles de la télécommande.
+v|aufdrehen|monter (le volume)|A2|b|Wenn man den Verstärker ganz aufdreht, beginnt der Lautsprecher zu scheppern.|Quand on monte l'amplificateur à fond, le haut-parleur commence à grésiller.
+v|zudrehen|baisser (le volume) à zéro; fermer|A2|b|Vor dem Umstecken der Kabel sollte man die Lautstärke ganz zudrehen.|Avant de changer les câbles, on devrait baisser complètement le volume.
+v|filmen|filmer|A2|b|Die Kamera kann die Lötstelle in Zeitlupe filmen.|La caméra peut filmer la soudure au ralenti.
+v|kratzen|gratter|A2|b|Mit dem Messer kann man den Lack von der Leiterbahn kratzen.|Avec le couteau, on peut gratter le vernis de la piste.
+v|pusten|souffler|A2|b|Bevor man den Stecker einsteckt, sollte man den Staub aus der Buchse pusten.|Avant de brancher la fiche, on devrait souffler la poussière hors de la prise.
+v|aufklappen|ouvrir (en dépliant)|A2|b|Um an den Akku zu kommen, muss man das Laptop vorsichtig aufklappen.|Pour accéder à la batterie, il faut ouvrir l'ordinateur portable avec précaution.
+v|zuklappen|refermer (un clapet)|A2|b|Wenn man den Deckel zuklappt, schaltet das Gerät in den Ruhezustand.|Quand on referme le couvercle, l'appareil passe en veille.
+v|säubern|nettoyer|A2|b|Nach dem Löten muss man die Platine mit Alkohol säubern.|Après le soudage, il faut nettoyer la carte à l'alcool.
+v|zurückspulen|rembobiner|B1|b|Bevor man die Kassette herausnimmt, sollte man das Band zurückspulen.|Avant de retirer la cassette, on devrait rembobiner la bande.
+v|vorspulen|avancer (une bande); faire défiler en avant|B1|b|Mit der Fernbedienung lässt sich die Aufnahme schnell vorspulen.|Avec la télécommande, on peut faire avancer rapidement l'enregistrement.
+v|einstöpseln|brancher|B1|b|Erst nach dem Einstöpseln des Kopfhörers schaltet der Lautsprecher ab.|Ce n'est qu'après avoir branché le casque que le haut-parleur se coupe.
+v|knipsen|prendre une photo|B1|b|Vor dem Auslöten sollte man die Platine mit dem Handy knipsen.|Avant de dessouder, on devrait prendre la carte en photo avec le portable.
+v|hängenbleiben|rester bloqué|B1|b|Bei einem Firmwarefehler kann das Radio beim Start hängenbleiben.|En cas d'erreur de micrologiciel, la radio peut rester bloquée au démarrage.
+v|einkleben|coller (dans)|B1|b|Der neue Akku wird mit doppelseitigem Klebeband ins Gehäuse eingeklebt.|La nouvelle batterie est collée dans le boîtier avec du ruban adhésif double face.
+v|festkleben|fixer avec de la colle|B1|b|Schwere Bauteile wie Elkos sollte man zusätzlich auf der Platine festkleben.|Les composants lourds comme les condensateurs électrolytiques devraient en plus être fixés à la colle sur la carte.
+v|umwickeln|envelopper; entourer|B1|b|Die blanke Stelle wird mit Isolierband umwickelt.|L'endroit dénudé est entouré de ruban isolant.
+v|abkratzen|gratter; enlever en grattant|B1|b|Bevor man den Draht löten kann, muss man den Lack abkratzen.|Avant de pouvoir souder le fil, il faut gratter le vernis.
+v|pressen|presser; appuyer|B1|b|Die Stiftleiste wird mit einer Zange in die Bohrungen gepresst.|La barrette à broches est pressée dans les trous avec une pince.
+v|aufwärmen|faire chauffer; laisser chauffer|B1|b|Röhrenverstärker sollte man vor dem Spielen ein paar Minuten aufwärmen lassen.|On devrait laisser chauffer quelques minutes un amplificateur à lampes avant de jouer.
+v|aufbewahren|conserver; ranger|B1|b|Empfindliche Bauteile werden in antistatischen Tüten aufbewahrt.|Les composants sensibles sont conservés dans des sachets antistatiques.
+v|klacken|cliqueter; faire clac|B1|b|Beim Einschalten hört man das Relais im Verstärker deutlich klacken.|À la mise sous tension, on entend nettement le relais de l'amplificateur faire clac.
+v|abhören|écouter; contrôler à l'écoute|B1|b|Der Tontechniker kann jeden Kanal einzeln über Kopfhörer abhören.|Le technicien du son peut écouter chaque voie séparément au casque.
+v|ausleiern|se détendre; s'user (par l'usage)|B1|b|Nach vielen Steckzyklen kann eine Buchse ausleiern und den Stecker nicht mehr halten.|Après de nombreux branchements, une prise peut s'user et ne plus tenir la fiche.
+v|spulen|bobiner; enrouler|B2|p|Für die Antenne werden zwanzig Windungen Kupferdraht auf einen Ferritstab gespult.|Pour l'antenne, on bobine vingt spires de fil de cuivre sur un bâtonnet de ferrite.
+v|freilegen|dégager; mettre à nu|B2|p|Um den Fehler zu finden, muss man die Leiterbahn unter dem Lack freilegen.|Pour trouver le défaut, il faut mettre à nu la piste sous le vernis.
+v|anlegen|appliquer (une tension)|B2|p|An den Eingang wird eine Spannung von genau einem Volt angelegt.|Une tension d'exactement un volt est appliquée à l'entrée.
+v|zusammenbrechen|s'effondrer|B2|p|Unter Last kann die Spannung eines schwachen Netzteils sofort zusammenbrechen.|Sous charge, la tension d'une alimentation trop faible peut s'effondrer immédiatement.
+v|einbrechen|chuter brusquement|B2|p|Beim Anlaufen des Motors kann die Versorgungsspannung kurz einbrechen.|Au démarrage du moteur, la tension d'alimentation peut chuter brièvement.
+v|transformieren|transformer|B2|p|Der Übertrager soll die Impedanz des Mikrofons auf einen höheren Wert transformieren.|Le transformateur doit transformer l'impédance du microphone vers une valeur plus élevée.
+v|abwinkeln|plier à angle droit|B2|p|Die Anschlussdrähte werden vor dem Einsetzen im Rastermaß abgewinkelt.|Les pattes sont pliées à angle droit au pas de la grille avant l'insertion.
+v|abkneifen|couper (à la pince)|B2|b|Nach dem Löten muss man die überstehenden Drähte abkneifen.|Après le soudage, il faut couper à la pince les fils qui dépassent.
+v|aufdrucken|imprimer (sur)|B2|p|Auf jedes Bauteil wird ein kurzer Code aufgedruckt.|Un code court est imprimé sur chaque composant.
+v|nachbilden|reproduire; simuler|B2|p|Mit wenigen Bauteilen lässt sich das Verhalten der Leitung im Labor nachbilden.|Avec quelques composants, on peut reproduire au labo le comportement de la ligne.
+v|anordnen|disposer; agencer|B2|p|Die Bauteile werden so angeordnet, dass die Leitungen möglichst kurz bleiben.|Les composants sont disposés de sorte que les liaisons restent aussi courtes que possible.
+v|morsen|transmettre en morse|B2|b|Viele Funkamateure können noch heute morsen.|Beaucoup de radioamateurs savent encore transmettre en morse aujourd'hui.
+v|mithören|écouter (en parallèle)|B2|b|Mit einem einfachen Empfänger kann man den unverschlüsselten Funk mithören.|Avec un simple récepteur, on peut écouter les communications radio non chiffrées.
+v|verstimmen|désaccorder|B2|p|Schon eine Hand in der Nähe der Spule kann den Schwingkreis verstimmen.|Une simple main près de la bobine peut désaccorder le circuit oscillant.
+v|durchschmoren|griller (par échauffement)|B2|b|Bei einem Dauerkurzschluss kann die dünne Leitung durchschmoren.|En cas de court-circuit permanent, le fil fin peut griller.
+v|durchschmelzen|fondre (complètement)|B2|b|Bei Überlast soll der Draht in der Sicherung durchschmelzen.|En cas de surcharge, le fil du fusible doit fondre.

@@ -1,0 +1,127 @@
+# Lot 3 — Technik · Automatisierungstechnik
+@src lot3-technik-2026-12
+@dom technik
+@sub automation
+n|die Übertragungsfunktion|fonction de transfert|C1|a|Die Übertragungsfunktion beschreibt, wie die Regelstrecke auf ein Eingangssignal reagiert.|La fonction de transfert décrit comment le système réglé réagit à un signal d'entrée.
+n|die Sprungfunktion|fonction échelon|B2|a|Als Testsignal wird eine Sprungfunktion auf den Eingang der Strecke gegeben.|Comme signal de test, on applique une fonction échelon à l'entrée du système.
+n|das Bode-Diagramm|diagramme de Bode|C1|a|Im Bode-Diagramm lassen sich Amplitude und Phase über der Frequenz ablesen.|Dans le diagramme de Bode, on lit l'amplitude et la phase en fonction de la fréquence.
+n|die Ortskurve|lieu de transfert; lieu de Nyquist|C2|a|Anhand der Ortskurve prüft man, ob der geschlossene Kreis stabil bleibt.|À l'aide du lieu de Nyquist, on vérifie si la boucle fermée reste stable.
+n|die Phasenreserve|marge de phase|C2|a|Mit einer Phasenreserve von fünfzig Grad ist der Regelkreis ausreichend gedämpft.|Avec une marge de phase de cinquante degrés, la boucle est suffisamment amortie.
+n|die Amplitudenreserve|marge de gain|C2|a|Eine zu kleine Amplitudenreserve führt schnell zu Dauerschwingungen.|Une marge de gain trop faible conduit vite à des oscillations entretenues.
+n|die bleibende Regelabweichung|écart statique|C1|p|Ein reiner P-Regler hinterlässt immer eine bleibende Regelabweichung.|Un régulateur purement proportionnel laisse toujours un écart statique.
+n|der PI-Regler|régulateur PI|B2|p|Für die Durchflussregelung reicht meistens ein PI-Regler aus.|Pour la régulation de débit, un régulateur PI suffit le plus souvent.
+n|der P-Regler|régulateur proportionnel; régulateur P|B2|p|Der P-Regler reagiert sofort, kann die Abweichung aber nicht ganz beseitigen.|Le régulateur proportionnel réagit immédiatement mais ne peut pas éliminer totalement l'écart.
+n|die Anregelzeit|temps de montée|C2|a|Die Anregelzeit gibt an, wann die Regelgröße zum ersten Mal den Sollwert erreicht.|Le temps de montée indique quand la grandeur réglée atteint la consigne pour la première fois.
+n|das Einschwingverhalten|comportement transitoire; régime transitoire|C1|a|Das Einschwingverhalten wird mit einem Oszilloskop aufgezeichnet und ausgewertet.|Le régime transitoire est enregistré à l'oscilloscope puis analysé.
+n|der Beharrungszustand|régime permanent|C2|a|Im Beharrungszustand ändern sich Druck und Temperatur nicht mehr.|En régime permanent, la pression et la température ne varient plus.
+n|das Störverhalten|comportement face aux perturbations|C1|a|Das Störverhalten zeigt, wie schnell der Regler eine plötzliche Last ausgleicht.|Le comportement face aux perturbations montre à quelle vitesse le régulateur compense une charge soudaine.
+n|das Führungsverhalten|comportement en poursuite|C2|a|Für das Führungsverhalten wird der Sollwert sprunghaft verändert.|Pour étudier le comportement en poursuite, on modifie brusquement la consigne.
+n|das Zeitverhalten|comportement temporel|B2|p|Das Zeitverhalten der Strecke bestimmt die Wahl des Reglers.|Le comportement temporel du système détermine le choix du régulateur.
+n|der Sollwertsprung|échelon de consigne|B2|p|Nach einem Sollwertsprung von zehn Grad schwingt die Temperatur kurz über.|Après un échelon de consigne de dix degrés, la température dépasse brièvement.
+n|das Totzeitglied|élément à retard pur|C2|a|Ein langes Förderband verhält sich regelungstechnisch wie ein Totzeitglied.|Du point de vue de la régulation, un long convoyeur se comporte comme un élément à retard pur.
+n|das Verzögerungsglied|élément de retard; élément du premier ordre|C1|a|Ein Raum mit Heizkörper lässt sich als Verzögerungsglied erster Ordnung beschreiben.|Une pièce avec radiateur peut être décrite comme un élément de retard du premier ordre.
+n|die Linearisierung|linéarisation|C1|a|Die Linearisierung gilt nur in der Nähe des gewählten Betriebspunkts.|La linéarisation n'est valable qu'au voisinage du point de fonctionnement choisi.
+n|die Zustandsregelung|régulation d'état|C2|a|Die Zustandsregelung nutzt alle inneren Größen des Systems zur Berechnung der Stellgröße.|La régulation d'état utilise toutes les grandeurs internes du système pour calculer la grandeur de réglage.
+n|die CNC-Steuerung|commande numérique; CNC|B2|p|Die CNC-Steuerung liest das Programm satzweise ein und bewegt die Achsen.|La commande numérique lit le programme bloc par bloc et déplace les axes.
+n|der Nullpunkt|point zéro; origine|B1|b|Nach dem Einschalten muss die Maschine ihren Nullpunkt wiederfinden.|Après la mise sous tension, la machine doit retrouver son origine.
+n|der Werkstücknullpunkt|origine pièce|B2|p|Der Werkstücknullpunkt wird mit dem Kantentaster an der linken Ecke gesetzt.|L'origine pièce est définie au coin gauche avec le palpeur d'arête.
+n|der Maschinennullpunkt|origine machine|B2|p|Der Maschinennullpunkt ist vom Hersteller festgelegt und nicht veränderbar.|L'origine machine est fixée par le constructeur et ne peut pas être modifiée.
+n|der Referenzpunkt|point de référence|B2|p|Beim Hochfahren fährt jede Achse zuerst auf ihren Referenzpunkt.|Au démarrage, chaque axe se rend d'abord à son point de référence.
+n|die Interpolation|interpolation|B2|a|Die Steuerung berechnet durch Interpolation die Zwischenpunkte der Bahn.|La commande calcule par interpolation les points intermédiaires de la trajectoire.
+n|die Linearinterpolation|interpolation linéaire|B2|a|Bei der Linearinterpolation fährt das Werkzeug auf einer Geraden zum Zielpunkt.|Avec l'interpolation linéaire, l'outil se déplace en ligne droite vers le point cible.
+n|die Kreisinterpolation|interpolation circulaire|B2|a|Für die Bohrung mit großem Durchmesser nutzt das Programm eine Kreisinterpolation.|Pour l'alésage de grand diamètre, le programme utilise une interpolation circulaire.
+n|das NC-Programm|programme CN|B2|p|Vor dem ersten Lauf wird das NC-Programm in der Simulation getestet.|Avant la première exécution, le programme CN est testé en simulation.
+n|der Verfahrweg|course; déplacement (d'un axe)|B2|p|Der Verfahrweg der X-Achse beträgt achthundert Millimeter.|La course de l'axe X est de huit cents millimètres.
+n|der Eilgang|avance rapide|B2|p|Im Eilgang fährt das Werkzeug ohne zu schneiden zur nächsten Position.|En avance rapide, l'outil se déplace sans couper vers la position suivante.
+n|die Positioniergenauigkeit|précision de positionnement|B2|p|Die Positioniergenauigkeit des Tisches liegt bei zwei Mikrometern.|La précision de positionnement de la table est de deux micromètres.
+n|die Wiederholgenauigkeit|répétabilité|B2|p|Für das Einsetzen der Stifte ist die Wiederholgenauigkeit des Roboters entscheidend.|Pour l'insertion des goupilles, la répétabilité du robot est déterminante.
+n|die Bewegungssteuerung|commande de mouvement|B2|p|Die Bewegungssteuerung koordiniert die Antriebe der Verpackungsmaschine.|La commande de mouvement coordonne les entraînements de la machine d'emballage.
+n|das Bewegungsprofil|profil de mouvement|B2|p|Ein weiches Bewegungsprofil schont die Mechanik und das Produkt.|Un profil de mouvement doux ménage la mécanique et le produit.
+n|die Rampe|rampe (d'accélération)|B1|p|Mit einer längeren Rampe läuft der Motor sanfter an.|Avec une rampe plus longue, le moteur démarre plus en douceur.
+n|der Gleichlauf|synchronisme; marche synchrone|B2|p|Die beiden Walzen müssen im exakten Gleichlauf drehen.|Les deux rouleaux doivent tourner en parfait synchronisme.
+n|die elektronische Kurvenscheibe|came électronique|C2|a|Die elektronische Kurvenscheibe ersetzt hier ein mechanisches Getriebe.|La came électronique remplace ici une transmission mécanique.
+n|der Software-Endschalter|fin de course logiciel|B2|p|Der Software-Endschalter stoppt die Achse kurz vor dem mechanischen Anschlag.|Le fin de course logiciel arrête l'axe juste avant la butée mécanique.
+n|das Handrad|manivelle électronique; volant à main|B1|b|Mit dem Handrad fährt der Einrichter die Achse millimeterweise an das Werkstück.|Avec la manivelle électronique, le régleur approche l'axe de la pièce millimètre par millimètre.
+n|die Funkverbindung|liaison radio|A2|b|Die Funkverbindung zum Kran bricht in der hinteren Halle manchmal ab.|La liaison radio avec le pont roulant se coupe parfois dans le hall du fond.
+n|die Funkstrecke|liaison hertzienne|B2|p|Über eine Funkstrecke werden die Daten des Pumpwerks zur Zentrale übertragen.|Les données de la station de pompage sont transmises à la centrale par liaison hertzienne.
+n|das Funkmodul|module radio|B1|p|Das Funkmodul überträgt die Messwerte alle zehn Sekunden an das Gateway.|Le module radio transmet les mesures toutes les dix secondes à la passerelle.
+n|das Informationsmodell|modèle d'information|C1|a|OPC UA beschreibt jede Maschine mit einem einheitlichen Informationsmodell.|OPC UA décrit chaque machine avec un modèle d'information unifié.
+n|das Telegramm|trame; télégramme|B2|p|Jedes Telegramm enthält die Adresse des Empfängers und eine Prüfsumme.|Chaque trame contient l'adresse du destinataire et une somme de contrôle.
+n|die Netzwerktopologie|topologie de réseau|C1|p|Die Netzwerktopologie der Anlage ist im Schaltplan auf Blatt zwölf dargestellt.|La topologie de réseau de l'installation est représentée sur la feuille douze du schéma.
+n|die Linientopologie|topologie en ligne|C1|p|In der Linientopologie fallen bei einem Kabelbruch alle folgenden Teilnehmer aus.|En topologie en ligne, une rupture de câble fait tomber tous les abonnés suivants.
+n|die Ringtopologie|topologie en anneau|C1|p|Die Ringtopologie bleibt auch bei einer unterbrochenen Leitung funktionsfähig.|La topologie en anneau reste opérationnelle même avec un câble interrompu.
+n|die Sterntopologie|topologie en étoile|B2|p|Bei der Sterntopologie hängen alle Geräte an einem zentralen Switch.|En topologie en étoile, tous les appareils sont raccordés à un commutateur central.
+n|die Gerätebeschreibungsdatei|fichier de description d'appareil|C2|a|Ohne die passende Gerätebeschreibungsdatei erkennt die Steuerung den Antrieb nicht.|Sans le bon fichier de description d'appareil, l'automate ne reconnaît pas l'entraînement.
+n|die Diagnosemeldung|message de diagnostic|B2|p|Die Diagnosemeldung zeigt genau an, welcher Teilnehmer nicht mehr antwortet.|Le message de diagnostic indique précisément quel abonné ne répond plus.
+n|die Kommunikationsstörung|défaut de communication|B2|p|Eine Kommunikationsstörung zum Antrieb führt sofort zum Stillstand der Linie.|Un défaut de communication avec l'entraînement entraîne immédiatement l'arrêt de la ligne.
+n|die Netzwerksegmentierung|segmentation du réseau|C1|a|Durch Netzwerksegmentierung bleibt das Produktionsnetz vom Büronetz getrennt.|Grâce à la segmentation du réseau, le réseau de production reste séparé du réseau bureautique.
+n|die Fernwirktechnik|télécontrôle; téléconduite|C1|a|Mit Fernwirktechnik überwacht der Wasserversorger seine weit verstreuten Brunnen.|Grâce au télécontrôle, le distributeur d'eau surveille ses puits très dispersés.
+n|die Signalstärke|intensité du signal|A2|b|Am Rand der Halle ist die Signalstärke des WLANs zu schwach.|Au bord du hall, l'intensité du signal Wi-Fi est trop faible.
+n|die Industriekamera|caméra industrielle|B1|b|Eine Industriekamera kontrolliert jedes Etikett auf korrekten Sitz.|Une caméra industrielle contrôle le bon positionnement de chaque étiquette.
+n|der Bildsensor|capteur d'image|B2|p|Ein größerer Bildsensor liefert auch bei wenig Licht scharfe Bilder.|Un capteur d'image plus grand fournit des images nettes même avec peu de lumière.
+n|das Objektiv|objectif|B1|b|Für das kleine Bauteil wird ein Objektiv mit langer Brennweite benötigt.|Pour la petite pièce, il faut un objectif à longue focale.
+n|das Auflicht|éclairage frontal; lumière incidente|B2|p|Mit Auflicht werden Kratzer auf der Oberfläche gut sichtbar.|Avec un éclairage frontal, les rayures de la surface deviennent bien visibles.
+n|das Durchlicht|rétroéclairage; lumière transmise|B2|p|Im Durchlicht erscheint die Kontur des Teils als scharfe schwarze Silhouette.|En rétroéclairage, le contour de la pièce apparaît comme une silhouette noire nette.
+n|die Belichtungszeit|temps d'exposition|B1|p|Bei schnellen Bändern muss die Belichtungszeit sehr kurz eingestellt werden.|Sur les convoyeurs rapides, le temps d'exposition doit être réglé très court.
+n|der Bildausschnitt|cadrage; zone d'image|B1|b|Der Bildausschnitt wird so gewählt, dass nur die Prüfstelle zu sehen ist.|Le cadrage est choisi de façon à ne voir que la zone à contrôler.
+n|die Kantenerkennung|détection de contours|C1|a|Mit Kantenerkennung misst das System den Abstand zwischen zwei Bohrungen.|Grâce à la détection de contours, le système mesure la distance entre deux perçages.
+n|die Objekterkennung|reconnaissance d'objets|B1|p|Die Objekterkennung unterscheidet zuverlässig zwischen Schrauben und Muttern.|La reconnaissance d'objets distingue de manière fiable les vis des écrous.
+n|die Lageerkennung|détection de position|B2|p|Dank Lageerkennung kann der Roboter ungeordnete Teile aus der Kiste greifen.|Grâce à la détection de position, le robot peut saisir des pièces en vrac dans le bac.
+n|die Oberflächeninspektion|inspection de surface|C1|p|Die Oberflächeninspektion findet Dellen im Blech, die das Auge übersieht.|L'inspection de surface trouve dans la tôle des bosses que l'œil ne voit pas.
+n|die Vollständigkeitsprüfung|contrôle de présence; contrôle d'exhaustivité|B2|p|Die Vollständigkeitsprüfung stellt sicher, dass in jeder Packung zwölf Tabletten liegen.|Le contrôle de présence garantit que chaque boîte contient douze comprimés.
+n|die Schrifterkennung|reconnaissance de caractères|B2|p|Die Schrifterkennung liest das Haltbarkeitsdatum auf jeder Dose.|La reconnaissance de caractères lit la date de péremption sur chaque boîte.
+n|das Graustufenbild|image en niveaux de gris|C1|p|Für die Vermessung reicht ein Graustufenbild völlig aus.|Pour la mesure, une image en niveaux de gris suffit largement.
+n|die Bildauswertung|analyse d'image|B2|p|Die Bildauswertung dauert pro Teil nur zwanzig Millisekunden.|L'analyse d'image ne dure que vingt millisecondes par pièce.
+n|das Prüfmerkmal|caractéristique contrôlée|B2|p|Jedes Prüfmerkmal hat eine eigene Toleranz im Prüfplan.|Chaque caractéristique contrôlée a sa propre tolérance dans le plan de contrôle.
+n|das Schlechtteil|pièce mauvaise; rebut|B1|p|Jedes Schlechtteil wird von einem Luftstoß vom Band geblasen.|Chaque pièce mauvaise est éjectée du convoyeur par un jet d'air.
+n|das Gutteil|pièce bonne|B1|p|Nur ein Gutteil darf in den Karton für den Kunden gelangen.|Seule une pièce bonne peut aller dans le carton destiné au client.
+n|die Bildrate|cadence d'images|B2|p|Die Kamera arbeitet mit einer Bildrate von hundert Bildern pro Sekunde.|La caméra travaille à une cadence de cent images par seconde.
+n|der Messtaster|palpeur de mesure|B2|p|Der Messtaster prüft nach der Bearbeitung automatisch den Bohrungsdurchmesser.|Après l'usinage, le palpeur de mesure contrôle automatiquement le diamètre de l'alésage.
+v|stabilisieren|stabiliser|B2|p|Ein zusätzlicher D-Anteil kann den schwingenden Regelkreis stabilisieren.|Une action dérivée supplémentaire peut stabiliser la boucle qui oscille.
+v|aufschwingen|entrer en oscillation croissante|C1|a|Bei zu hoher Verstärkung beginnt der Regelkreis aufzuschwingen.|Avec un gain trop élevé, la boucle commence à osciller de plus en plus fort.
+v|einschwingen|se stabiliser (après un transitoire)|C1|a|Nach dem Sollwertsprung braucht die Drehzahl etwa zwei Sekunden, um einzuschwingen.|Après l'échelon de consigne, la vitesse a besoin d'environ deux secondes pour se stabiliser.
+v|nachlaufen|continuer sur sa lancée; suivre avec retard|B2|p|Nach dem Abschalten kann die Spindel noch einige Sekunden nachlaufen.|Après l'arrêt, la broche peut encore tourner quelques secondes sur sa lancée.
+v|linearisieren|linéariser|C1|a|Die Kennlinie des Sensors wird in der Steuerung linearisiert.|La caractéristique du capteur est linéarisée dans l'automate.
+v|ausgleichen|compenser|B1|b|Der Regler muss die Wärmeverluste durch das offene Tor ausgleichen.|Le régulateur doit compenser les pertes de chaleur dues à la porte ouverte.
+v|begrenzen|limiter|B1|b|Die Stellgröße wird auf hundert Prozent begrenzt.|La grandeur de réglage est limitée à cent pour cent.
+v|antasten|palper|B2|p|Vor der Bearbeitung wird die Werkstückkante mit dem Taster angetastet.|Avant l'usinage, l'arête de la pièce est palpée avec le palpeur.
+v|mitschneiden|enregistrer; capturer (le trafic)|C1|p|Zur Fehlersuche sollte man den Datenverkehr eine Stunde lang mitschneiden.|Pour la recherche de panne, il faudrait capturer le trafic de données pendant une heure.
+v|ausleuchten|éclairer (uniformément)|B2|p|Ein Ringlicht soll das Prüfteil gleichmäßig ausleuchten.|Un éclairage annulaire doit éclairer uniformément la pièce à contrôler.
+v|fokussieren|faire la mise au point|B1|p|Nach dem Objektivwechsel muss die Kamera neu fokussiert werden.|Après le changement d'objectif, il faut refaire la mise au point de la caméra.
+v|ausschleusen|éjecter; évacuer|B2|p|Beschädigte Dosen werden automatisch aus dem Produktstrom ausgeschleust.|Les boîtes endommagées sont automatiquement éjectées du flux de produits.
+v|umsteuern|inverser (le sens)|B2|p|Am Ende des Hubs wird das Ventil umgesteuert und der Zylinder fährt zurück.|En fin de course, le distributeur est inversé et le vérin rentre.
+v|nachsteuern|corriger (la commande)|B2|p|Wenn die Bahn verläuft, muss der Regler seitlich nachsteuern.|Quand la bande se décale, le régulateur doit corriger latéralement.
+v|gegensteuern|contrer; corriger|B1|b|Steigt der Druck zu schnell, muss der Regler sofort gegensteuern.|Si la pression monte trop vite, le régulateur doit réagir immédiatement en sens inverse.
+v|aufschalten|appliquer (un signal); injecter|C1|a|Die gemessene Störgröße wird direkt auf den Reglerausgang aufgeschaltet.|La perturbation mesurée est directement appliquée à la sortie du régulateur.
+v|einregeln|régler (jusqu'à stabilisation)|B2|p|Der Heizkreis wird nach dem Umbau neu eingeregelt.|Le circuit de chauffage est réglé à nouveau après la transformation.
+v|vorgeben|prescrire; imposer (une consigne)|B1|p|Der Bediener kann die Solltemperatur am Panel vorgeben.|L'opérateur peut prescrire la température de consigne sur le panneau.
+v|driften|dériver|B2|p|Ältere Drucksensoren driften mit der Zeit und müssen nachkalibriert werden.|Les capteurs de pression anciens dérivent avec le temps et doivent être réétalonnés.
+v|überlagern|superposer|C1|a|Dem Messsignal ist eine Störung von fünfzig Hertz überlagert.|Une perturbation de cinquante hertz est superposée au signal de mesure.
+v|nachführen|asservir; faire suivre|C1|a|Die Kamera wird dem bewegten Werkstück automatisch nachgeführt.|La caméra est automatiquement asservie à la pièce en mouvement.
+v|zurückfahren|revenir; reculer (axe)|B1|b|Nach dem Messen soll der Taster in die Parkposition zurückfahren.|Après la mesure, le palpeur doit revenir en position de parking.
+v|oszillieren|osciller|C1|a|Das Ventil oszilliert, weil der Stellungsregler falsch eingestellt ist.|La vanne oscille parce que le positionneur est mal réglé.
+v|einmessen|étalonner; mesurer (repère)|C1|p|Nach einem Crash muss das Werkzeug des Roboters neu eingemessen werden.|Après une collision, l'outil du robot doit être réétalonné.
+v|überspielen|transférer (un programme)|B2|p|Das geänderte Programm wird abends auf die Steuerung überspielt.|Le programme modifié est transféré sur l'automate le soir.
+v|detektieren|détecter|B2|p|Der Sensor kann auch transparente Folien sicher detektieren.|Le capteur peut aussi détecter de manière fiable des films transparents.
+v|orten|localiser; repérer|B2|p|Mit einem Netzwerktester lässt sich der Kabelbruch schnell orten.|Avec un testeur réseau, on peut repérer rapidement la rupture de câble.
+a|schwingungsfähig|susceptible d'osciller|C1|a|Ein Regelkreis mit zwei Speichern ist grundsätzlich schwingungsfähig.|Une boucle avec deux éléments de stockage est en principe susceptible d'osciller.
+a|ungedämpft|non amorti|C1|a|Eine ungedämpfte Schwingung zeigt, dass der Kreis an der Stabilitätsgrenze arbeitet.|Une oscillation non amortie montre que la boucle fonctionne à la limite de stabilité.
+a|sprungförmig|en échelon|C1|a|Der Sollwert wird für den Test sprungförmig von zwanzig auf vierzig erhöht.|Pour l'essai, la consigne est augmentée en échelon de vingt à quarante.
+a|kabelgebunden|filaire|B1|b|Für sicherheitsrelevante Signale nutzt man lieber eine kabelgebundene Verbindung.|Pour les signaux de sécurité, on préfère utiliser une liaison filaire.
+a|störsicher|insensible aux perturbations|B2|p|Das Stromsignal ist auf langen Leitungen störsicherer als ein Spannungssignal.|Sur les grandes longueurs, le signal en courant est moins sensible aux perturbations qu'un signal en tension.
+a|abgeschirmt|blindé|B2|p|Für Analogsignale werden nur abgeschirmte Leitungen verwendet.|Pour les signaux analogiques, on n'utilise que des câbles blindés.
+a|unscharf|flou|A2|b|Das Kamerabild ist unscharf, weil sich das Objektiv verstellt hat.|L'image de la caméra est floue parce que l'objectif s'est déréglé.
+a|spiegelnd|réfléchissant|B2|p|Spiegelnde Oberflächen sind für die Bildverarbeitung besonders schwierig.|Les surfaces réfléchissantes sont particulièrement difficiles pour le traitement d'images.
+a|ruckfrei|sans à-coups|B2|p|Der Servoantrieb bewegt die Glasplatte ruckfrei zur Ablage.|Le servo-entraînement déplace la plaque de verre sans à-coups jusqu'à la dépose.
+a|unstetig|discontinu|C1|a|Ein Zweipunktregler hat ein unstetiges Ausgangssignal.|Un régulateur tout ou rien a un signal de sortie discontinu.
+a|sprunghaft|brusque; par à-coups|B2|p|Der Messwert ändert sich sprunghaft, wenn ein Kontakt wackelt.|La mesure change brusquement quand un contact est mal fixé.
+a|verzögert|retardé; temporisé|B2|p|Der Lüfter schaltet verzögert ab, damit der Motor abkühlen kann.|Le ventilateur s'arrête de façon temporisée pour que le moteur puisse refroidir.
+a|unverzögert|instantané; sans retard|B2|p|Beim Öffnen der Schutztür muss der Antrieb unverzögert abschalten.|À l'ouverture de la porte de protection, l'entraînement doit se couper sans retard.
+a|optoelektronisch|optoélectronique|C1|p|Lichtgitter gehören zu den optoelektronischen Schutzeinrichtungen an Pressen und Robotern.|Les barrières immatérielles font partie des dispositifs de protection optoélectroniques sur les presses et les robots.
+a|sensorlos|sans capteur|B2|a|Der Lüftermotor wird sensorlos geregelt, also ohne Drehgeber.|Le moteur du ventilateur est régulé sans capteur, donc sans codeur.
+a|kollisionsfrei|sans collision|B2|p|Die Simulation prüft, ob der Roboter seine Bahn kollisionsfrei abfahren kann.|La simulation vérifie si le robot peut parcourir sa trajectoire sans collision.
+a|empfindlich|sensible|A2|b|Der Kraftsensor ist sehr empfindlich und darf nicht überlastet werden.|Le capteur de force est très sensible et ne doit pas être surchargé.
+a|unempfindlich|insensible|B1|b|Induktive Sensoren sind gegenüber Staub und Öl weitgehend unempfindlich.|Les capteurs inductifs sont largement insensibles à la poussière et à l'huile.
+a|adressierbar|adressable|C1|p|Jeder Rauchmelder ist einzeln adressierbar und meldet seinen genauen Ort.|Chaque détecteur de fumée est adressable individuellement et signale sa position exacte.
+a|steuerbar|commandable; pilotable|B2|p|Die Klappe ist sowohl vor Ort als auch aus der Leitwarte steuerbar.|Le clapet est pilotable aussi bien sur place que depuis la salle de contrôle.
+a|einstellbar|réglable|B1|b|Die Schaltschwelle des Sensors ist mit einem Potentiometer einstellbar.|Le seuil de commutation du capteur est réglable par un potentiomètre.

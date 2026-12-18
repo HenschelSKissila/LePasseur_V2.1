@@ -1,0 +1,135 @@
+# Lot 2 — Technik · Automatisierungstechnik
+@src lot2-technik-2026-12
+@dom technik
+@sub automation
+n|der Servoantrieb|servo-entraînement; servomoteur|B2|p|Der Servoantrieb positioniert den Drehteller auf ein Hundertstel Millimeter genau.|Le servo-entraînement positionne le plateau tournant au centième de millimètre près.
+n|der Servoregler|variateur servo; servo-amplificateur|C1|a|Im Servoregler sind Strom-, Drehzahl- und Lageregelung zusammengefasst.|Le variateur servo regroupe la régulation de courant, de vitesse et de position.
+n|der Linearantrieb|entraînement linéaire; actionneur linéaire|C1|p|Der elektrische Linearantrieb ersetzt hier den früheren Pneumatikzylinder.|L'actionneur linéaire électrique remplace ici l'ancien vérin pneumatique.
+n|die Achse|axe|B1|b|Die Fräsmaschine hat fünf Achsen, die gleichzeitig verfahren können.|La fraiseuse a cinq axes qui peuvent se déplacer simultanément.
+n|die Lageregelung|régulation de position; asservissement de position|B2|a|Die Lageregelung sorgt dafür, dass der Schlitten exakt an der Zielposition hält.|L'asservissement de position garantit que le chariot s'arrête exactement à la position cible.
+n|der Schleppfehler|erreur de poursuite|C1|a|Ist der Schleppfehler zu groß, schaltet der Antrieb mit einer Fehlermeldung ab.|Si l'erreur de poursuite est trop grande, l'entraînement s'arrête avec un message d'erreur.
+n|die Referenzfahrt|prise d'origine; référencement|B2|a|Nach dem Einschalten fährt jede Achse zuerst eine Referenzfahrt.|Après la mise sous tension, chaque axe effectue d'abord une prise d'origine.
+n|die Bremsrampe|rampe de décélération|B2|a|Mit einer längeren Bremsrampe rutscht die Ware auf dem Band nicht mehr.|Avec une rampe de décélération plus longue, la marchandise ne glisse plus sur la bande.
+n|die Hochlaufzeit|temps d'accélération; temps de montée en vitesse|B2|a|Die Hochlaufzeit des Lüfters wurde im Umrichter auf fünf Sekunden gesetzt.|Le temps d'accélération du ventilateur a été réglé à cinq secondes dans le variateur.
+n|die Haltebremse|frein de maintien|B2|p|Die Haltebremse hält die senkrechte Achse fest, wenn der Motor stromlos ist.|Le frein de maintien bloque l'axe vertical quand le moteur n'est pas alimenté.
+n|der Industrieroboter|robot industriel|B1|b|Der Industrieroboter schweißt die Karosserieteile in weniger als einer Minute.|Le robot industriel soude les pièces de carrosserie en moins d'une minute.
+n|der Roboterarm|bras robotisé|B1|b|Der Roboterarm greift die Teile aus der Kiste und legt sie auf das Band.|Le bras robotisé saisit les pièces dans le bac et les pose sur la bande.
+n|der Greifer|préhenseur; pince|B1|p|Der Greifer des Roboters ist für weiche Verpackungen zu stark eingestellt.|Le préhenseur du robot est réglé trop fort pour les emballages souples.
+n|der Sauggreifer|ventouse de préhension; préhenseur à ventouse|B2|p|Glasscheiben werden mit einem Sauggreifer vom Stapel genommen.|Les vitres sont prises sur la pile au moyen d'un préhenseur à ventouse.
+n|der Endeffektor|effecteur terminal|C1|a|Für jedes Produkt wird ein anderer Endeffektor an den Roboter gekuppelt.|Pour chaque produit, un effecteur terminal différent est accouplé au robot.
+n|das Handhabungsgerät|manipulateur|C1|a|Ein einfaches Handhabungsgerät setzt die Deckel auf die Dosen.|Un manipulateur simple pose les couvercles sur les boîtes.
+n|der Knickarmroboter|robot articulé; robot polyarticulé|B2|a|Der Knickarmroboter hat sechs Achsen und kann fast jede Lage erreichen.|Le robot articulé a six axes et peut atteindre presque n'importe quelle position.
+n|der Portalroboter|robot portique|B2|a|Ein Portalroboter belädt die Drehmaschinen von oben.|Un robot portique charge les tours par le haut.
+n|der kollaborative Roboter|robot collaboratif; cobot|B2|p|Der kollaborative Roboter arbeitet ohne Schutzzaun direkt neben dem Monteur.|Le robot collaboratif travaille sans clôture de protection directement à côté du monteur.
+n|das Bediengerät|console de commande; pupitre portable|B2|p|Mit dem Bediengerät bringt der Programmierer dem Roboter neue Punkte bei.|Avec le pupitre portable, le programmeur apprend de nouveaux points au robot.
+n|die Roboterzelle|cellule robotisée|B1|p|Die Roboterzelle ist rundum mit einem Schutzzaun gesichert.|La cellule robotisée est sécurisée tout autour par une clôture de protection.
+n|der Arbeitsraum|espace de travail; volume de travail|B2|p|Niemand darf den Arbeitsraum des Roboters im Automatikbetrieb betreten.|Personne ne doit pénétrer dans l'espace de travail du robot en mode automatique.
+n|die Bahnsteuerung|commande de trajectoire|C1|a|Beim Kleben braucht man eine genaue Bahnsteuerung, damit die Raupe gleichmäßig wird.|Pour le collage, il faut une commande de trajectoire précise afin que le cordon soit régulier.
+n|die Bildverarbeitung|traitement d'images; vision industrielle|B2|p|Die Bildverarbeitung erkennt Kratzer, die das menschliche Auge übersieht.|La vision industrielle détecte des rayures que l'œil humain ne voit pas.
+n|das fahrerlose Transportsystem|système de transport sans conducteur; AGV|C1|p|Das fahrerlose Transportsystem bringt die Paletten selbstständig ins Lager.|Le système de transport sans conducteur amène les palettes de lui-même à l'entrepôt.
+n|das Förderband|convoyeur à bande; tapis roulant|A2|b|Das Förderband transportiert die Kartons zur Verpackungsstation.|Le convoyeur à bande transporte les cartons jusqu'au poste d'emballage.
+n|die Fertigungsstraße|ligne de production|B2|b|Die neue Fertigungsstraße produziert dreihundert Gehäuse pro Stunde.|La nouvelle ligne de production fabrique trois cents boîtiers par heure.
+n|die Mechatronik|mécatronique|B2|b|Die Mechatronik verbindet Maschinenbau, Elektrotechnik und Informatik.|La mécatronique réunit la mécanique, l'électrotechnique et l'informatique.
+n|der Mechatroniker|mécatronicien|A2|b|Der Mechatroniker sucht den Fehler zuerst am Sensor und dann im Programm.|Le mécatronicien cherche d'abord le défaut au niveau du capteur, puis dans le programme.
+n|der Feldbus|bus de terrain|B2|p|Über den Feldbus kommunizieren Sensoren und Antriebe mit der Steuerung.|Les capteurs et les entraînements communiquent avec l'automate par le bus de terrain.
+n|das Industrienetzwerk|réseau industriel|B2|p|Das Industrienetzwerk ist vom Büronetz durch eine Firewall getrennt.|Le réseau industriel est séparé du réseau bureautique par un pare-feu.
+n|der Busteilnehmer|participant au bus; nœud|B2|a|Jeder Busteilnehmer braucht eine eindeutige Adresse.|Chaque nœud du bus a besoin d'une adresse unique.
+n|der Busabschluss|terminaison de bus|B2|a|Ohne Busabschluss am letzten Gerät kommt es zu Übertragungsfehlern.|Sans terminaison de bus sur le dernier appareil, des erreurs de transmission se produisent.
+n|der Abschlusswiderstand|résistance de terminaison|B2|a|Der Abschlusswiderstand am Ende der Leitung verhindert Reflexionen.|La résistance de terminaison en bout de ligne empêche les réflexions.
+n|die Busleitung|câble de bus|B2|p|Die Busleitung darf nicht parallel zu Motorkabeln verlegt werden.|Le câble de bus ne doit pas être posé parallèlement aux câbles moteurs.
+n|die dezentrale Peripherie|périphérie décentralisée|C2|a|Die dezentrale Peripherie sitzt direkt an der Maschine und spart lange Kabelwege.|La périphérie décentralisée est installée directement sur la machine et évite de longs câbles.
+n|der Koppler|coupleur|C1|a|Ein Koppler verbindet die Eingangsklemmen mit dem Feldbus.|Un coupleur relie les bornes d'entrée au bus de terrain.
+n|der Telegrammverkehr|échange de télégrammes|C2|a|Mit einem Analysator lässt sich der Telegrammverkehr auf dem Bus mitschneiden.|Avec un analyseur, on peut enregistrer l'échange de télégrammes sur le bus.
+n|die Busadresse|adresse de bus|B2|p|Nach dem Gerätetausch muss die Busadresse am Drehschalter eingestellt werden.|Après l'échange de l'appareil, l'adresse de bus doit être réglée sur le sélecteur rotatif.
+n|die Echtzeitfähigkeit|capacité temps réel|C1|a|Für synchrone Achsen ist die Echtzeitfähigkeit des Netzwerks entscheidend.|Pour des axes synchrones, la capacité temps réel du réseau est déterminante.
+n|der Zyklus|cycle|B2|b|In jedem Zyklus werden alle Ausgänge aktualisiert.|À chaque cycle, toutes les sorties sont mises à jour.
+n|die Fernwartung|télémaintenance|B2|p|Über die Fernwartung konnte der Hersteller den Fehler von zu Hause beheben.|Grâce à la télémaintenance, le fabricant a pu corriger le défaut à distance.
+n|die Bedienoberfläche|interface opérateur; interface utilisateur|B2|b|Die Bedienoberfläche zeigt alle Störungen in roter Schrift an.|L'interface opérateur affiche tous les défauts en rouge.
+n|das Bedienpanel|pupitre opérateur; écran tactile|B1|b|Am Bedienpanel wählt der Schichtführer das nächste Rezept aus.|Sur le pupitre opérateur, le chef d'équipe choisit la recette suivante.
+n|die Prozessvisualisierung|visualisation de processus; supervision|B2|p|Die Prozessvisualisierung zeigt den Füllstand aller Tanks als farbige Balken.|La visualisation de processus affiche le niveau de toutes les cuves sous forme de barres colorées.
+n|das Prozessleitsystem|système de contrôle-commande; système numérique de contrôle-commande|C1|a|Im Chemiewerk steuert ein Prozessleitsystem mehrere Tausend Messstellen.|Dans l'usine chimique, un système de contrôle-commande pilote plusieurs milliers de points de mesure.
+n|die Leitwarte|salle de contrôle; salle de conduite|B2|p|In der Leitwarte überwachen zwei Mitarbeiter rund um die Uhr die Anlage.|Dans la salle de contrôle, deux employés surveillent l'installation jour et nuit.
+n|der Leitstand|poste de conduite; poste de commande|B2|p|Vom Leitstand aus kann jede Pumpe einzeln gestartet werden.|Depuis le poste de conduite, chaque pompe peut être démarrée individuellement.
+n|das Bedienbild|vue opérateur; synoptique|B2|a|Für jede Teilanlage gibt es ein eigenes Bedienbild.|Pour chaque partie de l'installation, il existe une vue opérateur dédiée.
+n|die Alarmmeldung|message d'alarme|B1|b|Eine Alarmmeldung erscheint, sobald der Öldruck unter zwei bar fällt.|Un message d'alarme apparaît dès que la pression d'huile tombe sous deux bars.
+n|die Quittierung|acquittement|B2|p|Ohne Quittierung durch den Bediener bleibt die Meldung auf dem Bildschirm.|Sans acquittement par l'opérateur, le message reste à l'écran.
+n|die Trendkurve|courbe de tendance|B2|p|Die Trendkurve zeigt, dass die Temperatur seit Stunden langsam steigt.|La courbe de tendance montre que la température augmente lentement depuis des heures.
+n|die Rezeptur|recette|B2|p|Für jede Rezeptur sind andere Temperaturen und Mischzeiten hinterlegt.|Pour chaque recette, des températures et des durées de mélange différentes sont enregistrées.
+n|die Datenerfassung|acquisition de données; saisie de données|B2|p|Die Datenerfassung an der Maschine liefert die Grundlage für die Auswertung.|L'acquisition de données sur la machine fournit la base de l'analyse.
+n|die Benutzerverwaltung|gestion des utilisateurs|B2|p|Über die Benutzerverwaltung wird festgelegt, wer Parameter ändern darf.|La gestion des utilisateurs détermine qui a le droit de modifier les paramètres.
+n|die Maschinensicherheit|sécurité des machines|B2|p|Für die Maschinensicherheit ist der Hersteller der Anlage verantwortlich.|Le fabricant de l'installation est responsable de la sécurité des machines.
+n|der Not-Halt|arrêt d'urgence|A2|b|Bei Gefahr muss jeder Mitarbeiter sofort den Not-Halt betätigen können.|En cas de danger, chaque employé doit pouvoir actionner immédiatement l'arrêt d'urgence.
+n|der Not-Halt-Taster|bouton d'arrêt d'urgence; coup-de-poing|B2|b|Der rote Not-Halt-Taster auf gelbem Grund ist an jeder Station gut erreichbar.|Le bouton d'arrêt d'urgence rouge sur fond jaune est facilement accessible à chaque poste.
+n|der Lichtvorhang|rideau lumineux; barrière immatérielle|B2|p|Greift jemand durch den Lichtvorhang, stoppt die Presse sofort.|Si quelqu'un passe la main à travers le rideau lumineux, la presse s'arrête immédiatement.
+n|das Sicherheitsrelais|relais de sécurité|B2|p|Das Sicherheitsrelais überwacht Not-Halt und Schutztür zweikanalig.|Le relais de sécurité surveille l'arrêt d'urgence et la porte de protection sur deux canaux.
+n|die Sicherheitssteuerung|automate de sécurité|B2|p|Eine Sicherheitssteuerung ersetzt bei großen Anlagen viele einzelne Sicherheitsrelais.|Dans les grandes installations, un automate de sécurité remplace de nombreux relais de sécurité individuels.
+n|die Schutztür|porte de protection|B1|b|Solange die Schutztür offen ist, kann die Maschine nicht gestartet werden.|Tant que la porte de protection est ouverte, la machine ne peut pas être démarrée.
+n|der Sicherheitsschalter|interrupteur de sécurité|B2|p|Ein Sicherheitsschalter mit Zuhaltung hält die Tür geschlossen, bis die Spindel steht.|Un interrupteur de sécurité avec interverrouillage maintient la porte fermée jusqu'à l'arrêt de la broche.
+n|die Zuhaltung|interverrouillage; verrouillage de porte|C1|a|Die Zuhaltung gibt die Schutztür erst nach dem Stillstand aller Achsen frei.|L'interverrouillage ne libère la porte de protection qu'après l'arrêt de tous les axes.
+n|die Schutzeinrichtung|dispositif de protection|B2|p|Keine Schutzeinrichtung darf überbrückt oder manipuliert werden.|Aucun dispositif de protection ne doit être ponté ou manipulé.
+n|die Zweihandschaltung|commande bimanuelle|B2|p|Dank der Zweihandschaltung hat der Bediener beim Pressen beide Hände außerhalb der Gefahrenzone.|Grâce à la commande bimanuelle, l'opérateur a les deux mains hors de la zone dangereuse pendant le pressage.
+n|der Zustimmtaster|bouton de validation; dispositif de validation|C1|a|Im Einrichtbetrieb bewegt sich der Roboter nur bei gedrücktem Zustimmtaster.|En mode réglage, le robot ne bouge que si le bouton de validation est enfoncé.
+n|der Einrichtbetrieb|mode réglage|B2|p|Im Einrichtbetrieb fährt die Maschine nur mit reduzierter Geschwindigkeit.|En mode réglage, la machine ne se déplace qu'à vitesse réduite.
+n|die Schaltmatte|tapis sensible|C1|a|Tritt jemand auf die Schaltmatte vor dem Roboter, bleibt dieser stehen.|Si quelqu'un marche sur le tapis sensible devant le robot, celui-ci s'arrête.
+n|der Schutzzaun|clôture de protection; grillage de protection|B1|b|Der Schutzzaun um die Anlage ist zwei Meter hoch.|La clôture de protection autour de l'installation fait deux mètres de haut.
+n|die Risikobeurteilung|appréciation du risque; évaluation des risques|C1|p|Laut Risikobeurteilung reicht hier ein einfacher Lichtvorhang nicht aus.|Selon l'appréciation du risque, un simple rideau lumineux ne suffit pas ici.
+n|die Redundanz|redondance|C1|p|Durch Redundanz bleibt die Sicherheitsfunktion auch bei einem Kanalfehler erhalten.|Grâce à la redondance, la fonction de sécurité est maintenue même en cas de défaut d'un canal.
+n|die Sicherheitsfunktion|fonction de sécurité|B2|p|Jede Sicherheitsfunktion muss bei der Abnahme einzeln geprüft werden.|Chaque fonction de sécurité doit être testée individuellement lors de la réception.
+n|der sichere Halt|arrêt sûr|C2|a|Der Antrieb bietet einen sicheren Halt ohne zusätzliches Schütz.|L'entraînement offre un arrêt sûr sans contacteur supplémentaire.
+n|der Wiederanlauf|redémarrage|B2|p|Ein automatischer Wiederanlauf nach dem Not-Halt ist verboten.|Un redémarrage automatique après l'arrêt d'urgence est interdit.
+n|die Fehlerdiagnose|diagnostic de défaut|B2|p|Die Fehlerdiagnose am Bedienpanel nennt den genauen Busteilnehmer.|Le diagnostic de défaut sur le pupitre indique le nœud exact du bus.
+n|die Fehlersuche|recherche de panne; dépannage|A2|b|Die Fehlersuche dauerte drei Stunden, weil der Stecker nur locker war.|La recherche de panne a duré trois heures parce que le connecteur était seulement desserré.
+n|die Fehlerursache|cause de la panne; cause du défaut|B1|b|Als Fehlerursache stellte sich ein verschmutzter Sensor heraus.|La cause de la panne s'est révélée être un capteur encrassé.
+n|der Diagnosepuffer|tampon de diagnostic|C1|a|Im Diagnosepuffer der Steuerung steht genau, wann der Fehler aufgetreten ist.|Le tampon de diagnostic de l'automate indique précisément quand le défaut est survenu.
+n|der Fehlerspeicher|mémoire des défauts|B2|p|Der Umrichter speichert die letzten zehn Störungen im Fehlerspeicher.|Le variateur enregistre les dix derniers défauts dans la mémoire des défauts.
+n|der Fehlercode|code d'erreur; code défaut|B1|b|Der Fehlercode im Display deutet auf eine Überlast des Motors hin.|Le code défaut à l'écran indique une surcharge du moteur.
+n|die Störmeldung|signalisation de défaut; message de défaut|B2|p|Jede Störmeldung wird mit Uhrzeit in einer Liste gespeichert.|Chaque message de défaut est enregistré avec l'heure dans une liste.
+n|die Stillstandszeit|temps d'arrêt|B2|p|Durch vorausschauende Wartung wurde die Stillstandszeit halbiert.|Grâce à la maintenance prédictive, le temps d'arrêt a été divisé par deux.
+n|der Signaltest|test des signaux; test des E/S|C1|p|Beim Signaltest wird jeder Sensor von Hand betätigt und am Bildschirm kontrolliert.|Lors du test des signaux, chaque capteur est actionné à la main et contrôlé à l'écran.
+n|die Statusanzeige|voyant d'état; indicateur d'état|B2|b|Die grüne Statusanzeige an der Baugruppe signalisiert fehlerfreien Betrieb.|Le voyant d'état vert du module signale un fonctionnement sans défaut.
+n|die Signalleuchte|colonne lumineuse; voyant de signalisation|B2|p|Die Signalleuchte auf dem Schaltschrank blinkt gelb bei einer Warnung.|La colonne lumineuse sur l'armoire clignote en jaune en cas d'avertissement.
+n|der Drahtbruch|rupture de fil|C1|p|Fällt das Stromsignal unter vier Milliampere, meldet die Baugruppe einen Drahtbruch.|Si le signal courant passe sous quatre milliampères, le module signale une rupture de fil.
+n|die Zustandsüberwachung|surveillance d'état|C1|p|Die Zustandsüberwachung misst Schwingungen und meldet Lagerschäden frühzeitig.|La surveillance d'état mesure les vibrations et signale tôt les dommages de roulements.
+n|die vorausschauende Wartung|maintenance prédictive|C1|p|Für die vorausschauende Wartung werden Motorströme dauerhaft aufgezeichnet.|Pour la maintenance prédictive, les courants moteurs sont enregistrés en continu.
+n|die Verfügbarkeit|disponibilité|B2|p|Die Verfügbarkeit der Anlage lag im letzten Monat bei achtundneunzig Prozent.|La disponibilité de l'installation était de quatre-vingt-dix-huit pour cent le mois dernier.
+n|die Prozessautomatisierung|automatisation des processus|C1|p|In der Prozessautomatisierung werden vor allem Temperaturen, Drücke und Durchflüsse geregelt.|En automatisation des processus, on régule surtout des températures, des pressions et des débits.
+n|die Fertigungsautomatisierung|automatisation de la production manufacturière|C1|a|Die Fertigungsautomatisierung hat die Montagezeit pro Gerät halbiert.|L'automatisation de la production a divisé par deux le temps de montage par appareil.
+n|der Automatisierungsgrad|degré d'automatisation|C1|p|Der Automatisierungsgrad in der Lackiererei ist besonders hoch.|Le degré d'automatisation dans l'atelier de peinture est particulièrement élevé.
+n|die Anlagensteuerung|commande d'installation|B2|p|Die Anlagensteuerung wurde komplett modernisiert.|La commande de l'installation a été entièrement modernisée.
+n|die Taktzeit|temps de cycle (production); cadence|B2|p|Durch den zweiten Greifer sank die Taktzeit von zwölf auf acht Sekunden.|Grâce à la deuxième pince, le temps de cycle est passé de douze à huit secondes.
+n|die Stückzahl|nombre de pièces; quantité produite|A2|b|Die Stückzahl jeder Schicht wird automatisch erfasst.|Le nombre de pièces de chaque équipe est enregistré automatiquement.
+n|die Werkstückerkennung|détection de pièce|C1|p|Ohne Werkstückerkennung würde der Roboter ins Leere greifen.|Sans détection de pièce, le robot saisirait dans le vide.
+n|die virtuelle Inbetriebnahme|mise en service virtuelle|C1|a|Dank virtueller Inbetriebnahme waren die meisten Programmfehler schon vor der Montage behoben.|Grâce à la mise en service virtuelle, la plupart des erreurs de programme étaient corrigées avant le montage.
+v|positionieren|positionner|B2|b|Der Servoantrieb kann den Schlitten auf zwei Mikrometer genau positionieren.|Le servo-entraînement peut positionner le chariot à deux micromètres près.
+v|referenzieren|référencer; faire la prise d'origine|C1|a|Nach dem Austausch des Motors muss die Achse neu referenziert werden.|Après le remplacement du moteur, l'axe doit être référencé à nouveau.
+v|einlernen|apprendre (une position); faire l'apprentissage|B2|a|Die neuen Ablagepositionen müssen mit dem Bediengerät eingelernt werden.|Les nouvelles positions de dépose doivent être apprises avec le pupitre portable.
+v|vernetzen|mettre en réseau; interconnecter|B2|p|Alle Maschinen der Halle sollen bis Jahresende vernetzt werden.|Toutes les machines du hall doivent être mises en réseau d'ici la fin de l'année.
+v|adressieren|adresser|C1|a|Jedes Feldgerät muss vor dem Einschalten richtig adressiert werden.|Chaque appareil de terrain doit être correctement adressé avant la mise sous tension.
+v|visualisieren|visualiser|B2|p|Die Füllstände werden am Leitstand in Echtzeit visualisiert.|Les niveaux sont visualisés en temps réel au poste de conduite.
+v|quittieren|acquitter|B2|p|Erst wenn die Ursache behoben ist, lässt sich die Störung quittieren.|Ce n'est qu'une fois la cause éliminée que le défaut peut être acquitté.
+v|freigeben|valider; autoriser|B2|p|Die Sicherheitssteuerung darf den Antrieb erst nach dem Schließen der Tür freigeben.|L'automate de sécurité ne doit valider l'entraînement qu'après la fermeture de la porte.
+v|eingrenzen|circonscrire; localiser|B2|p|Mit dem Messgerät konnte der Fehler auf ein einziges Kabel eingegrenzt werden.|Avec l'appareil de mesure, le défaut a pu être localisé sur un seul câble.
+v|beheben|éliminer; corriger; réparer|B1|b|Der Bereitschaftsdienst konnte die Störung in einer Stunde beheben.|Le service d'astreinte a pu éliminer le défaut en une heure.
+v|in Betrieb nehmen|mettre en service|B1|b|Nächste Woche soll die neue Abfüllanlage in Betrieb genommen werden.|La semaine prochaine, la nouvelle installation de remplissage doit être mise en service.
+v|nachrüsten|équiper ultérieurement; moderniser|B2|p|Die alte Säge wird mit einem Lichtvorhang nachgerüstet.|L'ancienne scie est équipée après coup d'un rideau lumineux.
+v|automatisieren|automatiser|B2|b|Die Firma will das Verpacken der Ersatzteile vollständig automatisieren.|L'entreprise veut automatiser complètement l'emballage des pièces de rechange.
+v|simulieren|simuler|B2|b|Der Ablauf wurde zuerst am Rechner simuliert.|La séquence a d'abord été simulée sur ordinateur.
+v|aufzeichnen|enregistrer|B1|b|Der Antrieb kann Strom und Drehzahl für die Fehlersuche aufzeichnen.|L'entraînement peut enregistrer le courant et la vitesse pour la recherche de panne.
+v|takten|cadencer; fonctionner par cycles|C1|a|Die Ventile takten mit einer Frequenz von zehn Hertz.|Les vannes commutent à une fréquence de dix hertz.
+a|automatisiert|automatisé|A2|b|Das Lager ist inzwischen fast vollständig automatisiert.|L'entrepôt est désormais presque entièrement automatisé.
+a|fehlerfrei|sans défaut; sans erreur|A2|b|Nach dem Tausch des Sensors lief die Anlage wieder fehlerfrei.|Après le remplacement du capteur, l'installation fonctionnait à nouveau sans défaut.
+a|sicherheitsrelevant|pertinent pour la sécurité; lié à la sécurité|B2|p|Alle sicherheitsrelevanten Signale werden zweikanalig verdrahtet.|Tous les signaux liés à la sécurité sont câblés sur deux canaux.
+a|zweikanalig|à deux canaux; bicanal|C1|a|Der Not-Halt-Kreis ist zweikanalig ausgeführt, damit ein einzelner Fehler erkannt wird.|Le circuit d'arrêt d'urgence est réalisé en bicanal afin qu'un défaut unique soit détecté.
+a|redundant|redondant|C1|p|Die Kommunikation zur Leitwarte läuft über zwei redundante Leitungen.|La communication vers la salle de contrôle passe par deux lignes redondantes.
+a|ausfallsicher|à sécurité intégrée; sûr en cas de défaillance|C1|a|Ventile in Gasanlagen müssen ausfallsicher schließen, wenn die Spannung fehlt.|Les vannes des installations de gaz doivent se fermer de manière sûre en cas d'absence de tension.
+a|dezentral|décentralisé|B2|p|Die Ein- und Ausgänge sind dezentral direkt an der Maschine angeordnet.|Les entrées et sorties sont disposées de façon décentralisée directement sur la machine.
+a|echtzeitfähig|capable de temps réel|C1|a|Für Bewegungssteuerungen braucht man ein echtzeitfähiges Netzwerk.|Pour les commandes de mouvement, il faut un réseau capable de temps réel.
+a|programmierbar|programmable|B2|b|Die Taktzeiten der Waschanlage sind frei programmierbar.|Les temps de cycle de l'installation de lavage sont librement programmables.
+a|störanfällig|sujet aux pannes; peu fiable|B1|b|Die alte Relaissteuerung war sehr störanfällig.|L'ancienne commande à relais était très sujette aux pannes.
+a|selbsttätig|automatique; de lui-même|C1|p|Nach dem Netzausfall darf die Maschine nicht selbsttätig wieder anlaufen.|Après une coupure de réseau, la machine ne doit pas redémarrer d'elle-même.
+a|drucklos|sans pression; dépressurisé|B2|p|Die Pneumatik muss vor dem Öffnen der Leitung drucklos gemacht werden.|La pneumatique doit être dépressurisée avant d'ouvrir la conduite.
+a|kollaborativ|collaboratif|C1|p|In der Montage arbeiten Menschen und kollaborative Roboter Seite an Seite.|Au montage, les humains et les robots collaboratifs travaillent côte à côte.
+a|manuell|manuel|A2|b|Bei Ausfall der Steuerung kann das Ventil manuell geöffnet werden.|En cas de panne de l'automate, la vanne peut être ouverte manuellement.
+adv|zyklisch|cycliquement; de façon cyclique|C1|p|Die Messwerte werden zyklisch alle hundert Millisekunden gelesen.|Les valeurs mesurées sont lues cycliquement toutes les cent millisecondes.
+adv|vollautomatisch|entièrement automatiquement|B1|b|Die neue Linie arbeitet vollautomatisch, auch in der Nachtschicht.|La nouvelle ligne fonctionne de manière entièrement automatique, même en équipe de nuit.
+adv|in Echtzeit|en temps réel|B1|b|Die Bedienoberfläche zeigt die Position des Roboters in Echtzeit.|L'interface opérateur montre la position du robot en temps réel.

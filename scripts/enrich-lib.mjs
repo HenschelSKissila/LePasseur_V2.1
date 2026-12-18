@@ -11,7 +11,7 @@
 import fs from 'node:fs';
 
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-export const DOMS = ['medizin', 'pflege'];
+export const DOMS = ['medizin', 'pflege', 'technik'];
 export const SPEC = { b: 'basic', p: 'professional', a: 'advanced' };
 export const KIND = { n: 'noun', v: 'verb', a: 'adj', adv: 'adv' };
 export const POS = { noun: 'Nomen', verb: 'Verb', adj: 'Adjektiv', adv: 'Adverb' };
@@ -25,6 +25,7 @@ export const SUBDOMAINS = {
   medizin: ['anatomy', 'physiology', 'symptoms', 'pathology', 'diagnostics', 'laboratory', 'radiology', 'cardiology',
     'pneumology', 'neurology', 'psychiatry', 'gastro_nephro_endo', 'surgery', 'anesthesia_icu', 'emergency',
     'pharmacology', 'devices', 'patient_record', 'infectiology', 'gynecology_obstetrics', 'pediatrics', 'dermatology', 'ophthalmology_ent'],
+  technik: ['electrical', 'electronics', 'mechanical', 'computer_science', 'physics', 'automation', 'production', 'mathematics'],
   pflege: ['hygiene', 'mobilisation', 'nutrition', 'elimination', 'monitoring', 'daily_care', 'wound_care', 'medication',
     'documentation', 'communication', 'palliative', 'organisation', 'geriatrics'],
 };

@@ -1,0 +1,110 @@
+# Lot 3 — Technik · Physik
+@src lot3-technik-2026-12
+@dom technik
+@sub physics
+n|die Energieumwandlung|conversion d'énergie|B2|b|Bei jeder Energieumwandlung geht ein Teil als Wärme verloren.|Lors de chaque conversion d'énergie, une partie est perdue sous forme de chaleur.
+n|die erneuerbare Energie|énergie renouvelable|B1|b|Der Anteil der erneuerbaren Energie am Strommix steigt jedes Jahr.|La part de l'énergie renouvelable dans le mix électrique augmente chaque année.
+n|die Solarenergie|énergie solaire|A2|b|Auf dem Hallendach wird Solarenergie für den eigenen Betrieb genutzt.|Sur le toit du hall, l'énergie solaire est utilisée pour l'entreprise elle-même.
+n|die Kernenergie|énergie nucléaire|B1|b|Die Kernenergie nutzt die Wärme aus der Spaltung von Urankernen.|L'énergie nucléaire utilise la chaleur issue de la fission des noyaux d'uranium.
+n|das Kernkraftwerk|centrale nucléaire|B1|b|Das Kernkraftwerk wurde nach vierzig Jahren Betrieb abgeschaltet.|La centrale nucléaire a été arrêtée après quarante ans d'exploitation.
+n|der Reaktor|réacteur|B2|p|Im Reaktor wird die Kettenreaktion mit Steuerstäben geregelt.|Dans le réacteur, la réaction en chaîne est régulée par des barres de contrôle.
+n|die Kettenreaktion|réaction en chaîne|B2|p|Jede Kernspaltung setzt Neutronen frei und hält so die Kettenreaktion aufrecht.|Chaque fission libère des neutrons et entretient ainsi la réaction en chaîne.
+n|der Energiespeicher|stockage d'énergie|B2|b|Große Batterien dienen als Energiespeicher für den Solarstrom.|De grosses batteries servent de stockage d'énergie pour l'électricité solaire.
+n|der Energieverbrauch|consommation d'énergie|A2|b|Der Energieverbrauch der Halle ist nach der Dämmung deutlich gesunken.|La consommation d'énergie du hall a nettement baissé après l'isolation.
+n|die Energiedichte|densité énergétique|C1|p|Benzin hat eine viel höhere Energiedichte als ein Lithium-Akku.|L'essence a une densité énergétique bien plus élevée qu'une batterie au lithium.
+n|die Astronomie|astronomie|B1|b|Die Astronomie beschäftigt sich mit Sternen, Planeten und Galaxien.|L'astronomie s'occupe des étoiles, des planètes et des galaxies.
+n|das Sonnensystem|système solaire|A2|b|Jupiter ist der größte Planet unseres Sonnensystems.|Jupiter est la plus grande planète de notre système solaire.
+n|die Umlaufbahn|orbite|B1|b|Der Satellit wird auf eine Umlaufbahn in vierhundert Kilometer Höhe gebracht.|Le satellite est placé sur une orbite à quatre cents kilomètres d'altitude.
+n|der Satellit|satellite|B1|b|Ein Satellit liefert die Daten für die Wettervorhersage.|Un satellite fournit les données pour les prévisions météo.
+n|die Galaxie|galaxie|B1|b|Eine Galaxie besteht aus Milliarden von Sternen.|Une galaxie se compose de milliards d'étoiles.
+n|das Lichtjahr|année-lumière|B1|b|Ein Lichtjahr ist eine Entfernung und keine Zeitangabe.|Une année-lumière est une distance et non une durée.
+n|die Mondphase|phase de la lune|A2|b|Die Mondphase hängt von der Stellung von Sonne, Erde und Mond ab.|La phase de la lune dépend de la position du soleil, de la terre et de la lune.
+n|die Sonnenfinsternis|éclipse de soleil|B1|b|Bei einer Sonnenfinsternis schiebt sich der Mond vor die Sonne.|Lors d'une éclipse de soleil, la lune passe devant le soleil.
+n|das Teleskop|télescope|B1|b|Mit dem Teleskop erkennt man die Ringe des Saturns.|Avec le télescope, on distingue les anneaux de Saturne.
+n|die Raumfahrt|astronautique; conquête spatiale|B1|b|Viele Werkstoffe wurden ursprünglich für die Raumfahrt entwickelt.|Beaucoup de matériaux ont été développés à l'origine pour l'astronautique.
+n|die Rakete|fusée|A2|b|Die Rakete muss die Fluchtgeschwindigkeit erreichen, um die Erde zu verlassen.|La fusée doit atteindre la vitesse de libération pour quitter la Terre.
+n|die Raumstation|station spatiale|A2|b|Die Raumstation umkreist die Erde etwa sechzehnmal am Tag.|La station spatiale fait le tour de la Terre environ seize fois par jour.
+n|die Schwerelosigkeit|apesanteur|B1|b|In der Schwerelosigkeit schweben Wassertropfen als Kugeln im Raum.|En apesanteur, les gouttes d'eau flottent sous forme de sphères.
+n|die Fluchtgeschwindigkeit|vitesse de libération|C1|p|Die Fluchtgeschwindigkeit der Erde beträgt rund elf Kilometer pro Sekunde.|La vitesse de libération de la Terre est d'environ onze kilomètres par seconde.
+n|das schwarze Loch|trou noir|B2|b|Aus einem schwarzen Loch kann nicht einmal Licht entkommen.|Même la lumière ne peut s'échapper d'un trou noir.
+n|der Urknall|big bang|B2|b|Nach heutigem Wissen entstand das Universum vor fast vierzehn Milliarden Jahren im Urknall.|Selon les connaissances actuelles, l'univers est né lors du big bang il y a près de quatorze milliards d'années.
+n|die Raumsonde|sonde spatiale|B2|b|Die Raumsonde sendet ihre Messdaten über Millionen Kilometer zur Erde.|La sonde spatiale envoie ses données sur des millions de kilomètres jusqu'à la Terre.
+n|die Sternwarte|observatoire|B2|b|Die Sternwarte der Hochschule bietet jeden Freitag Beobachtungsabende an.|L'observatoire de l'école propose des soirées d'observation chaque vendredi.
+n|das Weltall|univers; espace|A2|b|Im Weltall gibt es keine Luft, die den Schall weiterleiten könnte.|Dans l'espace, il n'y a pas d'air qui pourrait transmettre le son.
+n|der Astronaut|astronaute|A2|b|Der Astronaut trainiert täglich, um den Muskelabbau zu bremsen.|L'astronaute s'entraîne chaque jour pour freiner la fonte musculaire.
+n|die Erdrotation|rotation de la Terre|B2|b|Die Erdrotation bestimmt den Wechsel von Tag und Nacht.|La rotation de la Terre détermine l'alternance du jour et de la nuit.
+n|die dunkle Materie|matière noire|C1|p|Die dunkle Materie lässt sich bisher nur über ihre Schwerkraft nachweisen.|Jusqu'à présent, la matière noire ne se détecte que par sa gravitation.
+n|der Rückstoß|recul; réaction|B2|b|Die Rakete bewegt sich durch den Rückstoß der ausströmenden Gase.|La fusée avance grâce à la réaction des gaz éjectés.
+n|die Relativitätstheorie|théorie de la relativité|B2|b|Ohne die Relativitätstheorie wäre die GPS-Ortung um Kilometer ungenau.|Sans la théorie de la relativité, la localisation GPS serait imprécise de plusieurs kilomètres.
+n|die Zeitdilatation|dilatation du temps|C1|a|Wegen der Zeitdilatation gehen die Uhren in den Satelliten anders als am Boden.|À cause de la dilatation du temps, les horloges des satellites ne marchent pas comme au sol.
+n|das Bezugssystem|référentiel|C1|p|Ob ein Körper ruht, hängt vom gewählten Bezugssystem ab.|Qu'un corps soit au repos dépend du référentiel choisi.
+n|die Raumzeit|espace-temps|C1|a|Nach Einstein krümmt eine große Masse die Raumzeit.|Selon Einstein, une grande masse courbe l'espace-temps.
+n|die Ruheenergie|énergie de masse; énergie au repos|C2|a|Die Ruheenergie eines Teilchens berechnet man mit E gleich m mal c Quadrat.|L'énergie de masse d'une particule se calcule avec E égale m fois c au carré.
+n|das Quant|quantum|B2|p|Licht gibt seine Energie nur in einzelnen Quanten ab.|La lumière ne cède son énergie que par quanta individuels.
+n|die Quantenmechanik|mécanique quantique|B2|p|Die Quantenmechanik beschreibt das Verhalten von Elektronen im Atom.|La mécanique quantique décrit le comportement des électrons dans l'atome.
+n|die Unschärferelation|relation d'incertitude; principe d'incertitude|C1|a|Die Unschärferelation begrenzt, wie genau Ort und Impuls gleichzeitig bestimmbar sind.|La relation d'incertitude limite la précision avec laquelle position et quantité de mouvement sont déterminables simultanément.
+n|das plancksche Wirkungsquantum|constante de Planck|C2|a|Das plancksche Wirkungsquantum verknüpft die Energie eines Photons mit seiner Frequenz.|La constante de Planck relie l'énergie d'un photon à sa fréquence.
+n|das Energieniveau|niveau d'énergie|B2|p|Beim Wechsel auf ein niedrigeres Energieniveau sendet das Elektron Licht aus.|En passant à un niveau d'énergie inférieur, l'électron émet de la lumière.
+n|das Atommodell|modèle atomique|B1|b|Im einfachen Atommodell kreisen die Elektronen auf festen Bahnen um den Kern.|Dans le modèle atomique simple, les électrons tournent sur des orbites fixes autour du noyau.
+n|die Wellenfunktion|fonction d'onde|C2|a|Die Wellenfunktion liefert die Aufenthaltswahrscheinlichkeit eines Teilchens.|La fonction d'onde fournit la probabilité de présence d'une particule.
+n|der Tunneleffekt|effet tunnel|C2|a|Das Rastertunnelmikroskop nutzt den Tunneleffekt, um einzelne Atome abzubilden.|Le microscope à effet tunnel utilise l'effet tunnel pour représenter des atomes individuels.
+n|die Antimaterie|antimatière|B2|p|Trifft Antimaterie auf Materie, zerstrahlen beide vollständig in Energie.|Lorsque l'antimatière rencontre la matière, les deux s'annihilent entièrement en énergie.
+n|das Elementarteilchen|particule élémentaire|B2|p|Das Elektron gilt als Elementarteilchen ohne innere Struktur.|L'électron est considéré comme une particule élémentaire sans structure interne.
+n|der Teilchenbeschleuniger|accélérateur de particules|B2|p|Im Teilchenbeschleuniger werden Protonen fast auf Lichtgeschwindigkeit gebracht.|Dans l'accélérateur de particules, les protons sont amenés presque à la vitesse de la lumière.
+n|die Austrittsarbeit|travail d'extraction|C2|a|Die Austrittsarbeit von Cäsium ist so gering, dass schon sichtbares Licht Elektronen herauslöst.|Le travail d'extraction du césium est si faible que la lumière visible suffit à arracher des électrons.
+n|die Strömungslehre|mécanique des fluides|B2|p|In der Strömungslehre lernt man, wie sich Flüssigkeiten in Rohren verhalten.|En mécanique des fluides, on apprend comment les liquides se comportent dans les tuyaux.
+n|die Strömungsgeschwindigkeit|vitesse d'écoulement|B2|p|In der Engstelle steigt die Strömungsgeschwindigkeit deutlich an.|Dans le rétrécissement, la vitesse d'écoulement augmente nettement.
+n|die Kontinuitätsgleichung|équation de continuité|C1|a|Nach der Kontinuitätsgleichung fließt durch jeden Querschnitt dieselbe Menge.|Selon l'équation de continuité, la même quantité traverse chaque section.
+n|die Bernoulli-Gleichung|équation de Bernoulli|C1|a|Mit der Bernoulli-Gleichung berechnet man den Druckabfall in der Düse.|Avec l'équation de Bernoulli, on calcule la chute de pression dans la buse.
+n|der statische Druck|pression statique|B2|p|Der statische Druck wird mit einer Bohrung in der Rohrwand gemessen.|La pression statique se mesure par un perçage dans la paroi du tuyau.
+n|die Reynolds-Zahl|nombre de Reynolds|C1|a|Ab einer bestimmten Reynolds-Zahl wird die Rohrströmung turbulent.|À partir d'un certain nombre de Reynolds, l'écoulement dans le tube devient turbulent.
+n|der Strömungswiderstand|résistance à l'écoulement; traînée|B2|p|Eine glatte Oberfläche verringert den Strömungswiderstand des Fahrzeugs.|Une surface lisse réduit la traînée du véhicule.
+n|der Widerstandsbeiwert|coefficient de traînée|C2|a|Der Widerstandsbeiwert des neuen Modells wurde im Windkanal ermittelt.|Le coefficient de traînée du nouveau modèle a été déterminé en soufflerie.
+n|die Grenzschicht|couche limite|C2|a|In der Grenzschicht nimmt die Geschwindigkeit zur Wand hin auf null ab.|Dans la couche limite, la vitesse diminue jusqu'à zéro vers la paroi.
+n|der Überdruck|surpression|B1|b|Das Ventil öffnet bei einem Überdruck von sechs bar.|La soupape s'ouvre à une surpression de six bars.
+n|der Unterdruck|dépression|B1|b|Der Staubsauger erzeugt einen Unterdruck und saugt so die Luft an.|L'aspirateur crée une dépression et aspire ainsi l'air.
+n|der Luftdruck|pression atmosphérique|A2|b|Der Luftdruck nimmt mit steigender Höhe ab.|La pression atmosphérique diminue avec l'altitude.
+n|das archimedische Prinzip|principe d'Archimède|B2|b|Nach dem archimedischen Prinzip schwimmt ein Stahlschiff trotz seines Gewichts.|Selon le principe d'Archimède, un navire en acier flotte malgré son poids.
+n|die Aerodynamik|aérodynamique|B2|p|Gute Aerodynamik senkt den Kraftstoffverbrauch bei hohen Geschwindigkeiten.|Une bonne aérodynamique réduit la consommation de carburant à grande vitesse.
+n|der Windkanal|soufflerie|B2|p|Das Fahrzeugmodell wird im Windkanal mit Rauch angeströmt.|La maquette du véhicule est exposée à un flux de fumée dans la soufflerie.
+n|die Tragfläche|aile; surface portante|B2|p|An der Tragfläche entsteht durch die Strömung ein Auftrieb.|L'écoulement crée une portance sur l'aile.
+v|umkreisen|tourner autour de|B1|b|Der Mond umkreist die Erde in etwa siebenundzwanzig Tagen.|La Lune tourne autour de la Terre en vingt-sept jours environ.
+v|kreisen|tourner; graviter|B1|b|Die Planeten kreisen auf elliptischen Bahnen um die Sonne.|Les planètes gravitent sur des orbites elliptiques autour du Soleil.
+v|strömen|s'écouler|B1|b|Die Luft strömt durch den Spalt unter der Tür in den Raum.|L'air s'écoule dans la pièce par la fente sous la porte.
+v|verwirbeln|créer des turbulences; brasser|C1|p|Die Leitbleche verwirbeln die Luft, damit sie sich besser mischt.|Les déflecteurs brassent l'air pour qu'il se mélange mieux.
+v|umströmen|contourner (fluide)|C1|a|Die Luft umströmt das Profil an der Oberseite schneller als an der Unterseite.|L'air contourne le profil plus vite sur le dessus que sur le dessous.
+v|durchströmen|traverser (fluide)|B2|p|Das Kühlwasser durchströmt den Wärmetauscher von unten nach oben.|L'eau de refroidissement traverse l'échangeur de chaleur de bas en haut.
+v|anregen|exciter|B2|p|Das Atom wird durch Stoß angeregt und sendet danach Licht aus.|L'atome est excité par collision et émet ensuite de la lumière.
+v|verschmelzen|fusionner|B2|p|In der Sonne verschmelzen Wasserstoffkerne zu Helium.|Dans le Soleil, des noyaux d'hydrogène fusionnent en hélium.
+v|schweben|flotter; léviter|B1|b|Der Supraleiter lässt den Magneten über sich schweben.|Le supraconducteur fait léviter l'aimant au-dessus de lui.
+v|sinken|couler; baisser|A2|b|Ein Stein sinkt, weil seine Dichte größer als die von Wasser ist.|Une pierre coule parce que sa densité est supérieure à celle de l'eau.
+v|expandieren|se détendre; se dilater|C1|p|Das Gas expandiert in der Turbine und kühlt dabei ab.|Le gaz se détend dans la turbine et se refroidit ce faisant.
+v|zurücklegen|parcourir|B1|b|Das Licht kann in einer Sekunde fast dreihunderttausend Kilometer zurücklegen.|En une seconde, la lumière peut parcourir près de trois cent mille kilomètres.
+v|krümmen|courber|C1|a|Große Massen krümmen den Weg des Lichts.|Les grandes masses courbent la trajectoire de la lumière.
+v|aufheizen|chauffer; faire monter en température|B1|b|Der Ofen muss eine Stunde aufheizen, bevor die Teile hinein dürfen.|Le four doit chauffer une heure avant qu'on puisse y mettre les pièces.
+v|abbremsen|freiner; ralentir|B1|b|Der Moderator soll die schnellen Neutronen abbremsen.|Le modérateur doit ralentir les neutrons rapides.
+v|umlaufen|tourner autour de; circuler|C1|p|Die Erde braucht ein Jahr, um die Sonne einmal zu umlaufen.|La Terre met un an pour faire une fois le tour du Soleil.
+v|kollidieren|entrer en collision|B2|b|Im Beschleuniger kollidieren zwei Protonenstrahlen mit enormer Energie.|Dans l'accélérateur, deux faisceaux de protons entrent en collision avec une énergie énorme.
+v|verglühen|se consumer|B2|b|Die meisten Meteoroiden verglühen in der Atmosphäre.|La plupart des météoroïdes se consument dans l'atmosphère.
+v|zuführen|apporter; fournir|B2|p|Dem Wasser muss Wärme zugeführt werden, damit es verdampft.|Il faut apporter de la chaleur à l'eau pour qu'elle s'évapore.
+v|verdrängen|déplacer (un volume)|B2|b|Ein schwimmender Körper verdrängt so viel Wasser, wie er wiegt.|Un corps flottant déplace autant d'eau qu'il pèse.
+v|eintauchen|plonger; immerger|B1|b|Der Körper wird vollständig in das Wasser eingetaucht.|Le corps est entièrement immergé dans l'eau.
+v|auftauen|dégeler|A2|b|Die eingefrorene Leitung darf nur langsam auftauen.|La conduite gelée ne doit dégeler que lentement.
+a|kontinuierlich|continu|B2|b|Die Anlage wird kontinuierlich mit Rohstoff beschickt.|L'installation est alimentée en continu en matière première.
+a|relativistisch|relativiste|C1|a|Bei Elektronen im Beschleuniger muss man relativistisch rechnen.|Pour les électrons dans l'accélérateur, il faut faire un calcul relativiste.
+a|quantenmechanisch|quantique; de mécanique quantique|C1|a|Der Tunneleffekt lässt sich nur quantenmechanisch erklären.|L'effet tunnel ne s'explique que par la mécanique quantique.
+a|turbulent|turbulent|B2|p|Hinter dem Ventil ist die Strömung stark turbulent.|Derrière la vanne, l'écoulement est fortement turbulent.
+a|kompressibel|compressible|C1|p|Gase sind kompressibel, Flüssigkeiten fast gar nicht.|Les gaz sont compressibles, les liquides presque pas.
+a|inkompressibel|incompressible|C1|p|In der Hydraulik wird das Öl als inkompressibel betrachtet.|En hydraulique, l'huile est considérée comme incompressible.
+a|stromlinienförmig|aérodynamique; profilé|B2|b|Der stromlinienförmige Rumpf verringert den Luftwiderstand.|Le fuselage profilé réduit la résistance de l'air.
+a|astronomisch|astronomique|B2|b|Die astronomischen Daten werden von mehreren Teleskopen gesammelt.|Les données astronomiques sont collectées par plusieurs télescopes.
+a|kosmisch|cosmique|B2|p|Die kosmische Strahlung ist in großer Höhe deutlich stärker.|Le rayonnement cosmique est nettement plus fort en altitude.
+a|schwerelos|en apesanteur|B1|b|In der Raumstation sind die Astronauten scheinbar schwerelos.|Dans la station spatiale, les astronautes sont en apparence en apesanteur.
+a|unendlich|infini|B1|b|Mathematisch dauert der Abkühlvorgang unendlich lange.|Mathématiquement, le processus de refroidissement dure infiniment longtemps.
+a|subatomar|subatomique|C2|a|Protonen und Neutronen gehören zu den subatomaren Teilchen.|Les protons et les neutrons font partie des particules subatomiques.
+a|schräg|oblique; incliné|A2|b|Der Ball wird schräg nach oben geworfen.|La balle est lancée obliquement vers le haut.
+a|heliozentrisch|héliocentrique|C1|p|Kopernikus vertrat ein heliozentrisches Weltbild mit der Sonne im Mittelpunkt.|Copernic défendait une vision héliocentrique du monde avec le Soleil au centre.
+a|ultraviolett|ultraviolet|B2|b|Ultraviolettes Licht lässt die Markierungen auf dem Geldschein leuchten.|La lumière ultraviolette fait briller les marques sur le billet.
+a|infrarot|infrarouge|B2|b|Die Wärmebildkamera nimmt infrarotes Licht auf.|La caméra thermique capte la lumière infrarouge.
+a|sichtbar|visible|A2|b|Das sichtbare Licht macht nur einen kleinen Teil des Spektrums aus.|La lumière visible ne représente qu'une petite partie du spectre.
+a|unsichtbar|invisible|A2|b|Infrarotstrahlung ist für das menschliche Auge unsichtbar.|Le rayonnement infrarouge est invisible pour l'œil humain.

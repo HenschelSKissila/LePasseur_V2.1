@@ -1,0 +1,857 @@
+{
+  "technik|die Fotodiode": {
+    "decision": "ok"
+  },
+  "technik|die Freilaufdiode": {
+    "decision": "ok"
+  },
+  "technik|der Brückengleichrichter": {
+    "decision": "ok"
+  },
+  "technik|die Durchlassspannung": {
+    "decision": "ok"
+  },
+  "technik|die Sperrspannung": {
+    "decision": "ok"
+  },
+  "technik|die Durchlassrichtung": {
+    "decision": "ok"
+  },
+  "technik|die Sperrschicht": {
+    "decision": "ok"
+  },
+  "technik|der Emitter": {
+    "decision": "ok"
+  },
+  "technik|die Emitterschaltung": {
+    "decision": "ok"
+  },
+  "technik|die Stromverstärkung": {
+    "decision": "ok"
+  },
+  "technik|die Durchbruchspannung": {
+    "decision": "ok"
+  },
+  "technik|der Linearregler": {
+    "decision": "ok"
+  },
+  "technik|die Mitkopplung": {
+    "decision": "ok"
+  },
+  "technik|der Impedanzwandler": {
+    "decision": "ok"
+  },
+  "technik|der Eingangswiderstand": {
+    "decision": "ok"
+  },
+  "technik|der Ausgangswiderstand": {
+    "decision": "ok"
+  },
+  "technik|die Offsetspannung": {
+    "decision": "ok"
+  },
+  "technik|die Übersteuerung": {
+    "decision": "ok"
+  },
+  "technik|die Endstufe": {
+    "decision": "ok"
+  },
+  "technik|die Versorgungsspannung": {
+    "decision": "ok"
+  },
+  "technik|der Gleichspannungswandler": {
+    "decision": "ok"
+  },
+  "technik|die Schaltfrequenz": {
+    "decision": "fix",
+    "fr": "fréquence de découpage;fréquence de commutation",
+    "note": "« fréquence de commutation » est le terme général, « découpage » propre aux alimentations à découpage"
+  },
+  "technik|die Strombegrenzung": {
+    "decision": "ok"
+  },
+  "technik|die Leiterbahn": {
+    "decision": "ok"
+  },
+  "technik|die Lötstelle": {
+    "decision": "ok"
+  },
+  "technik|die Entlötlitze": {
+    "decision": "ok"
+  },
+  "technik|die Entlötpumpe": {
+    "decision": "ok"
+  },
+  "technik|das Flussmittel": {
+    "decision": "ok"
+  },
+  "technik|die Lötstation": {
+    "decision": "ok"
+  },
+  "technik|die Lötpaste": {
+    "decision": "ok"
+  },
+  "technik|das Lötauge": {
+    "decision": "ok"
+  },
+  "technik|die Bestückung": {
+    "decision": "ok"
+  },
+  "technik|das Wellenlöten": {
+    "decision": "ok"
+  },
+  "technik|der Lötstopplack": {
+    "decision": "ok"
+  },
+  "technik|die Massefläche": {
+    "decision": "ok"
+  },
+  "technik|die Stiftleiste": {
+    "decision": "ok"
+  },
+  "technik|die Lochrasterplatine": {
+    "decision": "ok"
+  },
+  "technik|das Steckbrett": {
+    "decision": "ok"
+  },
+  "technik|die Litze": {
+    "decision": "ok"
+  },
+  "technik|der Bestückungsautomat": {
+    "decision": "ok"
+  },
+  "technik|einlöten": {
+    "decision": "ok"
+  },
+  "technik|auslöten": {
+    "decision": "ok"
+  },
+  "technik|ätzen": {
+    "decision": "ok"
+  },
+  "technik|dotieren": {
+    "decision": "ok"
+  },
+  "technik|invertieren": {
+    "decision": "ok"
+  },
+  "technik|durchschalten": {
+    "decision": "ok"
+  },
+  "technik|ansteuern": {
+    "decision": "ok"
+  },
+  "technik|entkoppeln": {
+    "decision": "ok"
+  },
+  "technik|abgreifen": {
+    "decision": "ok"
+  },
+  "technik|hochohmig": {
+    "decision": "ok"
+  },
+  "technik|niederohmig": {
+    "decision": "ok"
+  },
+  "technik|rauscharm": {
+    "decision": "ok"
+  },
+  "technik|invertierend": {
+    "decision": "ok"
+  },
+  "technik|temperaturabhängig": {
+    "decision": "ok"
+  },
+  "technik|lichtempfindlich": {
+    "decision": "ok"
+  },
+  "technik|steckbar": {
+    "decision": "ok"
+  },
+  "technik|verlustbehaftet": {
+    "decision": "ok"
+  },
+  "technik|das eingebettete System": {
+    "decision": "ok"
+  },
+  "technik|der Stromsparmodus": {
+    "decision": "ok"
+  },
+  "technik|der Ruhestrom": {
+    "decision": "ok"
+  },
+  "technik|der Logikpegel": {
+    "decision": "ok"
+  },
+  "technik|der Pegelwandler": {
+    "decision": "ok"
+  },
+  "technik|die Flanke": {
+    "decision": "ok"
+  },
+  "technik|der Halbaddierer": {
+    "decision": "ok"
+  },
+  "technik|die Signallaufzeit": {
+    "decision": "ok"
+  },
+  "technik|das Störsignal": {
+    "decision": "ok"
+  },
+  "technik|das Nutzsignal": {
+    "decision": "ok"
+  },
+  "technik|die Fourier-Transformation": {
+    "decision": "ok"
+  },
+  "technik|der Quantisierungsfehler": {
+    "decision": "ok"
+  },
+  "technik|das Rechtecksignal": {
+    "decision": "ok"
+  },
+  "technik|das Dreiecksignal": {
+    "decision": "ok"
+  },
+  "technik|die Spannungsspitze": {
+    "decision": "ok"
+  },
+  "technik|die Kippstufe": {
+    "decision": "ok"
+  },
+  "technik|der Frequenzteiler": {
+    "decision": "ok"
+  },
+  "technik|die Schwingbedingung": {
+    "decision": "ok"
+  },
+  "technik|das Labornetzteil": {
+    "decision": "ok"
+  },
+  "technik|die Durchgangsprüfung": {
+    "decision": "ok"
+  },
+  "technik|der Messwiderstand": {
+    "decision": "ok"
+  },
+  "technik|die Störaussendung": {
+    "decision": "ok"
+  },
+  "technik|die Störfestigkeit": {
+    "decision": "ok"
+  },
+  "technik|die Entstörung": {
+    "decision": "ok"
+  },
+  "technik|der Störimpuls": {
+    "decision": "ok"
+  },
+  "technik|die Störquelle": {
+    "decision": "ok"
+  },
+  "technik|die Abstrahlung": {
+    "decision": "ok"
+  },
+  "technik|die EMV-Prüfung": {
+    "decision": "ok"
+  },
+  "technik|die Funkstörung": {
+    "decision": "ok"
+  },
+  "technik|die Kriechstrecke": {
+    "decision": "ok"
+  },
+  "technik|die Luftstrecke": {
+    "decision": "ok"
+  },
+  "technik|prellen": {
+    "decision": "ok"
+  },
+  "technik|abgleichen": {
+    "decision": "ok"
+  },
+  "technik|triggern": {
+    "decision": "ok"
+  },
+  "technik|durchmessen": {
+    "decision": "ok"
+  },
+  "technik|entstören": {
+    "decision": "ok"
+  },
+  "technik|demodulieren": {
+    "decision": "ok"
+  },
+  "technik|auslesen": {
+    "decision": "ok"
+  },
+  "technik|übertakten": {
+    "decision": "ok"
+  },
+  "technik|puffern": {
+    "decision": "ok"
+  },
+  "technik|digitalisieren": {
+    "decision": "ok"
+  },
+  "technik|filtern": {
+    "decision": "reject",
+    "note": "phrase fautive pour l'entrée : elle emploie « herausfiltern » (verbe distinct), pas « filtern » ; la traduction de la phrase ne contient pas non plus « filtrer »"
+  },
+  "technik|einkoppeln": {
+    "decision": "ok"
+  },
+  "technik|anschwingen": {
+    "decision": "ok"
+  },
+  "technik|sinusförmig": {
+    "decision": "ok"
+  },
+  "technik|frequenzabhängig": {
+    "decision": "ok"
+  },
+  "technik|hochfrequent": {
+    "decision": "ok"
+  },
+  "technik|niederfrequent": {
+    "decision": "ok"
+  },
+  "technik|störfest": {
+    "decision": "ok"
+  },
+  "technik|geschirmt": {
+    "decision": "ok"
+  },
+  "technik|verdrillt": {
+    "decision": "ok"
+  },
+  "technik|messtechnisch": {
+    "decision": "ok"
+  },
+  "technik|hochintegriert": {
+    "decision": "ok"
+  },
+  "technik|synchron": {
+    "decision": "ok"
+  },
+  "technik|das Ladekabel": {
+    "decision": "ok"
+  },
+  "technik|der Ein-Aus-Schalter": {
+    "decision": "ok"
+  },
+  "technik|die Kontrollleuchte": {
+    "decision": "ok"
+  },
+  "technik|der Lötdraht": {
+    "decision": "ok"
+  },
+  "technik|die Lötspitze": {
+    "decision": "ok"
+  },
+  "technik|die Heißluftstation": {
+    "decision": "ok"
+  },
+  "technik|der Prüfpunkt": {
+    "decision": "ok"
+  },
+  "technik|der Schaltungsentwurf": {
+    "decision": "ok"
+  },
+  "technik|der Schaltregler": {
+    "decision": "ok"
+  },
+  "technik|der Leistungstransistor": {
+    "decision": "ok"
+  },
+  "technik|der Basisstrom": {
+    "decision": "ok"
+  },
+  "technik|der Motortreiber": {
+    "decision": "ok"
+  },
+  "technik|der Spannungsfolger": {
+    "decision": "ok"
+  },
+  "technik|der Integrator": {
+    "decision": "ok"
+  },
+  "technik|der Leistungsverstärker": {
+    "decision": "ok"
+  },
+  "technik|die Spannungsverstärkung": {
+    "decision": "ok"
+  },
+  "technik|der Binärzähler": {
+    "decision": "ok"
+  },
+  "technik|der Speicherbaustein": {
+    "decision": "ok"
+  },
+  "technik|der Spitzenwert": {
+    "decision": "ok"
+  },
+  "technik|der Spitze-Spitze-Wert": {
+    "decision": "ok"
+  },
+  "technik|der Gleichanteil": {
+    "decision": "ok"
+  },
+  "technik|der Abtastwert": {
+    "decision": "ok"
+  },
+  "technik|die Messbrücke": {
+    "decision": "ok"
+  },
+  "technik|der Messverstärker": {
+    "decision": "ok"
+  },
+  "technik|der Feuchtesensor": {
+    "decision": "ok"
+  },
+  "technik|der Gassensor": {
+    "decision": "ok"
+  },
+  "technik|das Piezoelement": {
+    "decision": "ok"
+  },
+  "technik|die Brummspannung": {
+    "decision": "ok"
+  },
+  "technik|die Störspannung": {
+    "decision": "ok"
+  },
+  "technik|die Ferritperle": {
+    "decision": "ok"
+  },
+  "technik|nachlöten": {
+    "decision": "ok"
+  },
+  "technik|zünden": {
+    "decision": "ok"
+  },
+  "technik|quantisieren": {
+    "decision": "ok"
+  },
+  "technik|differenziell": {
+    "decision": "ok"
+  },
+  "technik|doppelseitig": {
+    "decision": "ok"
+  },
+  "technik|spannungsfest": {
+    "decision": "ok"
+  },
+  "technik|spannungsgesteuert": {
+    "decision": "ok"
+  },
+  "technik|breitbandig": {
+    "decision": "ok"
+  },
+  "technik|das Kegelrollenlager": {
+    "decision": "ok"
+  },
+  "technik|das Nadellager": {
+    "decision": "ok"
+  },
+  "technik|der Lagersitz": {
+    "decision": "ok"
+  },
+  "technik|der Innenring": {
+    "decision": "ok"
+  },
+  "technik|der Außenring": {
+    "decision": "ok"
+  },
+  "technik|der Wälzkörper": {
+    "decision": "ok"
+  },
+  "technik|das Stirnradgetriebe": {
+    "decision": "ok"
+  },
+  "technik|das Kegelradgetriebe": {
+    "decision": "ok"
+  },
+  "technik|die Verzahnung": {
+    "decision": "ok"
+  },
+  "technik|der Zahnriemen": {
+    "decision": "ok"
+  },
+  "technik|die Riemenscheibe": {
+    "decision": "ok"
+  },
+  "technik|der Riementrieb": {
+    "decision": "ok"
+  },
+  "technik|der Kettentrieb": {
+    "decision": "ok"
+  },
+  "technik|der Federring": {
+    "decision": "ok"
+  },
+  "technik|die Zylinderschraube": {
+    "decision": "ok"
+  },
+  "technik|die Senkschraube": {
+    "decision": "ok"
+  },
+  "technik|die Schraubensicherung": {
+    "decision": "ok"
+  },
+  "technik|die Sicherungsmutter": {
+    "decision": "ok"
+  },
+  "technik|die Nietverbindung": {
+    "decision": "ok"
+  },
+  "technik|der Blindniet": {
+    "decision": "ok"
+  },
+  "technik|die Keilwelle": {
+    "decision": "ok"
+  },
+  "technik|die Zugfeder": {
+    "decision": "ok"
+  },
+  "technik|die Flachdichtung": {
+    "decision": "ok"
+  },
+  "technik|die Klauenkupplung": {
+    "decision": "ok"
+  },
+  "technik|die Lamellenkupplung": {
+    "decision": "ok"
+  },
+  "technik|die Nenndrehzahl": {
+    "decision": "ok"
+  },
+  "technik|die Antriebsleistung": {
+    "decision": "ok"
+  },
+  "technik|die Antriebswelle": {
+    "decision": "ok"
+  },
+  "technik|die Gelenkwelle": {
+    "decision": "ok"
+  },
+  "technik|der Nocken": {
+    "decision": "ok"
+  },
+  "technik|die Fluchtung": {
+    "decision": "ok"
+  },
+  "technik|der Fluchtungsfehler": {
+    "decision": "ok"
+  },
+  "technik|der Rundlauf": {
+    "decision": "ok"
+  },
+  "technik|der Rundlauffehler": {
+    "decision": "ok"
+  },
+  "technik|das Lagerspiel": {
+    "decision": "ok"
+  },
+  "technik|der Schmiernippel": {
+    "decision": "ok"
+  },
+  "technik|die Fettpresse": {
+    "decision": "ok"
+  },
+  "technik|das Verschleißteil": {
+    "decision": "ok"
+  },
+  "technik|die Welle-Nabe-Verbindung": {
+    "decision": "ok"
+  },
+  "technik|die Flanschverbindung": {
+    "decision": "ok"
+  },
+  "technik|die Schraubenverbindung": {
+    "decision": "ok"
+  },
+  "technik|die Vorspannkraft": {
+    "decision": "ok"
+  },
+  "technik|das Anziehdrehmoment": {
+    "decision": "ok"
+  },
+  "technik|die Festigkeitsklasse": {
+    "decision": "ok"
+  },
+  "technik|das Festlager": {
+    "decision": "ok"
+  },
+  "technik|das Loslager": {
+    "decision": "ok"
+  },
+  "technik|kontern": {
+    "decision": "ok"
+  },
+  "technik|antreiben": {
+    "decision": "ok"
+  },
+  "technik|einrasten": {
+    "decision": "ok"
+  },
+  "technik|verschleißen": {
+    "decision": "ok"
+  },
+  "technik|nachschmieren": {
+    "decision": "ok"
+  },
+  "technik|nachziehen": {
+    "decision": "ok"
+  },
+  "technik|vorspannen": {
+    "decision": "ok"
+  },
+  "technik|untersetzen": {
+    "decision": "ok"
+  },
+  "technik|aufschrumpfen": {
+    "decision": "ok"
+  },
+  "technik|einlaufen": {
+    "decision": "ok"
+  },
+  "technik|festfressen": {
+    "decision": "ok"
+  },
+  "technik|spielfrei": {
+    "decision": "ok"
+  },
+  "technik|radial": {
+    "decision": "ok"
+  },
+  "technik|drehfest": {
+    "decision": "ok"
+  },
+  "technik|leichtgängig": {
+    "decision": "ok"
+  },
+  "technik|schwergängig": {
+    "decision": "ok"
+  },
+  "technik|linksgängig": {
+    "decision": "ok"
+  },
+  "technik|einfetten": {
+    "decision": "ok"
+  },
+  "technik|heißlaufen": {
+    "decision": "ok"
+  },
+  "technik|umlenken": {
+    "decision": "ok"
+  },
+  "technik|durchrutschen": {
+    "decision": "ok"
+  },
+  "technik|zusammenstecken": {
+    "decision": "ok"
+  },
+  "technik|aufstecken": {
+    "decision": "ok"
+  },
+  "technik|verkanten": {
+    "decision": "ok"
+  },
+  "technik|starr": {
+    "decision": "ok"
+  },
+  "technik|die Streckgrenze": {
+    "decision": "ok"
+  },
+  "technik|die Druckspannung": {
+    "decision": "ok"
+  },
+  "technik|die Biegespannung": {
+    "decision": "ok"
+  },
+  "technik|der Dauerbruch": {
+    "decision": "ok"
+  },
+  "technik|die Kerbwirkung": {
+    "decision": "ok"
+  },
+  "technik|die Beanspruchung": {
+    "decision": "ok"
+  },
+  "technik|das Biegemoment": {
+    "decision": "ok"
+  },
+  "technik|die Knickung": {
+    "decision": "ok"
+  },
+  "technik|die Flächenpressung": {
+    "decision": "ok"
+  },
+  "technik|das Widerstandsmoment": {
+    "decision": "ok"
+  },
+  "technik|die zulässige Spannung": {
+    "decision": "ok"
+  },
+  "technik|die Festigkeitsberechnung": {
+    "decision": "ok"
+  },
+  "technik|die Steifigkeit": {
+    "decision": "ok"
+  },
+  "technik|die Rissbildung": {
+    "decision": "ok"
+  },
+  "technik|der Baustahl": {
+    "decision": "ok"
+  },
+  "technik|der Werkzeugstahl": {
+    "decision": "ok"
+  },
+  "technik|der Vergütungsstahl": {
+    "decision": "ok"
+  },
+  "technik|der Einsatzstahl": {
+    "decision": "ok"
+  },
+  "technik|der Federstahl": {
+    "decision": "ok"
+  },
+  "technik|der Stahlguss": {
+    "decision": "ok"
+  },
+  "technik|der Grauguss": {
+    "decision": "ok"
+  },
+  "technik|das Legierungselement": {
+    "decision": "ok"
+  },
+  "technik|das Nichteisenmetall": {
+    "decision": "ok"
+  },
+  "technik|das Polyamid": {
+    "decision": "ok"
+  },
+  "technik|der Korrosionsschutz": {
+    "decision": "ok"
+  },
+  "technik|das Vergüten": {
+    "decision": "ok"
+  },
+  "technik|das Einsatzhärten": {
+    "decision": "ok"
+  },
+  "technik|die Randschicht": {
+    "decision": "ok"
+  },
+  "technik|das Toleranzfeld": {
+    "decision": "ok"
+  },
+  "technik|die Allgemeintoleranz": {
+    "decision": "ok"
+  },
+  "technik|die Rechtwinkligkeit": {
+    "decision": "ok"
+  },
+  "technik|die Rundheit": {
+    "decision": "ok"
+  },
+  "technik|der Mittenrauwert": {
+    "decision": "ok"
+  },
+  "technik|die Oberflächengüte": {
+    "decision": "ok"
+  },
+  "technik|die Einzelteilzeichnung": {
+    "decision": "ok"
+  },
+  "technik|die Zusammenbauzeichnung": {
+    "decision": "ok"
+  },
+  "technik|die Explosionsdarstellung": {
+    "decision": "ok"
+  },
+  "technik|das Schriftfeld": {
+    "decision": "ok"
+  },
+  "technik|die Zeichnungsnummer": {
+    "decision": "ok"
+  },
+  "technik|die Schnittdarstellung": {
+    "decision": "ok"
+  },
+  "technik|die Draufsicht": {
+    "decision": "ok"
+  },
+  "technik|die Seitenansicht": {
+    "decision": "ok"
+  },
+  "technik|die Schraffur": {
+    "decision": "ok"
+  },
+  "technik|die Mittellinie": {
+    "decision": "ok"
+  },
+  "technik|die verdeckte Kante": {
+    "decision": "ok"
+  },
+  "technik|das Normteil": {
+    "decision": "ok"
+  },
+  "technik|das Volumenmodell": {
+    "decision": "ok"
+  },
+  "technik|der Konstrukteur": {
+    "decision": "ok"
+  },
+  "technik|der Bauraum": {
+    "decision": "ok"
+  },
+  "technik|die Schwingungsdämpfung": {
+    "decision": "ok"
+  },
+  "technik|der Schwingungsdämpfer": {
+    "decision": "ok"
+  },
+  "technik|die Schwingungsisolierung": {
+    "decision": "ok"
+  },
+  "technik|das Gummilager": {
+    "decision": "ok"
+  },
+  "technik|die Erregerfrequenz": {
+    "decision": "ok"
+  },
+  "technik|die kritische Drehzahl": {
+    "decision": "ok"
+  },
+  "technik|die Laufruhe": {
+    "decision": "ok"
+  },
+  "technik|der Lagerschaden": {
+    "decision": "ok"
+  },
+  "technik|aufkohlen": {
+    "decision": "ok"
+  },
+  "technik|bemaßen": {
+    "decision": "ok"
+  },
+  "technik|korrodieren": {
+    "decision": "ok"
+  },
+  "technik|legieren": {
+    "decision": "ok"
+  },
+  "technik|konstruieren": {
+    "decision": "ok"
+  },
+  "technik|sich durchbiegen": {
+    "decision": "ok"
+  },
+  "technik|verspröden": {
+    "decision": "ok"
+  }
+}

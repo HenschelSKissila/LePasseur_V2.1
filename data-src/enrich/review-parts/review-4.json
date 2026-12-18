@@ -1,0 +1,863 @@
+{
+  "technik|die Drehzahlregelung": {
+    "decision": "ok"
+  },
+  "technik|die Druckregelung": {
+    "decision": "ok"
+  },
+  "technik|die Füllstandsregelung": {
+    "decision": "ok"
+  },
+  "technik|die Steuerkette": {
+    "decision": "ok"
+  },
+  "technik|das Stabilitätsverhalten": {
+    "decision": "ok"
+  },
+  "technik|die Ausregelzeit": {
+    "decision": "fix",
+    "fr": "temps d'établissement;temps de réponse",
+    "note": "« temps de réponse » plus large ; Ausregelzeit = temps d'établissement"
+  },
+  "technik|der Messumformer": {
+    "decision": "ok"
+  },
+  "technik|der Fühler": {
+    "decision": "ok"
+  },
+  "technik|der Druckmessumformer": {
+    "decision": "ok"
+  },
+  "technik|die Messgenauigkeit": {
+    "decision": "ok"
+  },
+  "technik|das Messsignal": {
+    "decision": "ok"
+  },
+  "technik|das Normsignal": {
+    "decision": "ok"
+  },
+  "technik|die Messstelle": {
+    "decision": "ok"
+  },
+  "technik|der Schwellwert": {
+    "decision": "ok"
+  },
+  "technik|die Steuerspannung": {
+    "decision": "ok"
+  },
+  "technik|der Steuerstromkreis": {
+    "decision": "ok"
+  },
+  "technik|die Verdrahtung": {
+    "decision": "ok"
+  },
+  "technik|die Ansteuerung": {
+    "decision": "ok"
+  },
+  "technik|die Ventilinsel": {
+    "decision": "ok"
+  },
+  "technik|die Wartungseinheit": {
+    "decision": "ok"
+  },
+  "technik|die Elektropneumatik": {
+    "decision": "ok"
+  },
+  "technik|einlesen": {
+    "decision": "ok"
+  },
+  "technik|ausregeln": {
+    "decision": "ok"
+  },
+  "technik|nachregeln": {
+    "decision": "ok"
+  },
+  "technik|rücksetzen": {
+    "decision": "ok"
+  },
+  "technik|zurücksetzen": {
+    "decision": "ok"
+  },
+  "technik|wandeln": {
+    "decision": "ok"
+  },
+  "technik|berührungslos": {
+    "decision": "ok"
+  },
+  "technik|speicherprogrammierbar": {
+    "decision": "ok"
+  },
+  "technik|doppeltwirkend": {
+    "decision": "ok"
+  },
+  "technik|der Servoantrieb": {
+    "decision": "ok"
+  },
+  "technik|der Linearantrieb": {
+    "decision": "ok"
+  },
+  "technik|die Lageregelung": {
+    "decision": "ok"
+  },
+  "technik|die Hochlaufzeit": {
+    "decision": "ok"
+  },
+  "technik|die Haltebremse": {
+    "decision": "ok"
+  },
+  "technik|der Roboterarm": {
+    "decision": "ok"
+  },
+  "technik|der Greifer": {
+    "decision": "ok"
+  },
+  "technik|der Sauggreifer": {
+    "decision": "ok"
+  },
+  "technik|das Handhabungsgerät": {
+    "decision": "ok"
+  },
+  "technik|der Portalroboter": {
+    "decision": "ok"
+  },
+  "technik|der kollaborative Roboter": {
+    "decision": "ok"
+  },
+  "technik|das Bediengerät": {
+    "decision": "ok"
+  },
+  "technik|die Roboterzelle": {
+    "decision": "ok"
+  },
+  "technik|die Bahnsteuerung": {
+    "decision": "ok"
+  },
+  "technik|das fahrerlose Transportsystem": {
+    "decision": "ok"
+  },
+  "technik|das Förderband": {
+    "decision": "ok"
+  },
+  "technik|die Fertigungsstraße": {
+    "decision": "ok"
+  },
+  "technik|das Industrienetzwerk": {
+    "decision": "ok"
+  },
+  "technik|der Busteilnehmer": {
+    "decision": "fix",
+    "fr": "abonné du bus;nœud;participant au bus",
+    "note": "terme usuel en français : abonné (du bus)"
+  },
+  "technik|der Abschlusswiderstand": {
+    "decision": "ok"
+  },
+  "technik|die Busleitung": {
+    "decision": "ok"
+  },
+  "technik|die dezentrale Peripherie": {
+    "decision": "ok"
+  },
+  "technik|der Koppler": {
+    "decision": "ok"
+  },
+  "technik|die Busadresse": {
+    "decision": "ok"
+  },
+  "technik|die Echtzeitfähigkeit": {
+    "decision": "ok"
+  },
+  "technik|die Bedienoberfläche": {
+    "decision": "ok"
+  },
+  "technik|der Leitstand": {
+    "decision": "ok"
+  },
+  "technik|das Bedienbild": {
+    "decision": "ok"
+  },
+  "technik|die Alarmmeldung": {
+    "decision": "ok"
+  },
+  "technik|die Quittierung": {
+    "decision": "ok"
+  },
+  "technik|die Trendkurve": {
+    "decision": "ok"
+  },
+  "technik|die Rezeptur": {
+    "decision": "ok"
+  },
+  "technik|die Maschinensicherheit": {
+    "decision": "ok"
+  },
+  "technik|der Not-Halt-Taster": {
+    "decision": "ok"
+  },
+  "technik|der Lichtvorhang": {
+    "decision": "ok"
+  },
+  "technik|das Sicherheitsrelais": {
+    "decision": "ok"
+  },
+  "technik|die Sicherheitssteuerung": {
+    "decision": "ok"
+  },
+  "technik|die Schutztür": {
+    "decision": "ok"
+  },
+  "technik|der Sicherheitsschalter": {
+    "decision": "ok"
+  },
+  "technik|die Zuhaltung": {
+    "decision": "ok"
+  },
+  "technik|die Schutzeinrichtung": {
+    "decision": "ok"
+  },
+  "technik|die Zweihandschaltung": {
+    "decision": "ok"
+  },
+  "technik|der Zustimmtaster": {
+    "decision": "ok"
+  },
+  "technik|der Einrichtbetrieb": {
+    "decision": "ok"
+  },
+  "technik|die Sicherheitsfunktion": {
+    "decision": "ok"
+  },
+  "technik|der sichere Halt": {
+    "decision": "ok"
+  },
+  "technik|die Fehlerdiagnose": {
+    "decision": "ok"
+  },
+  "technik|die Fehlerursache": {
+    "decision": "ok"
+  },
+  "technik|der Fehlerspeicher": {
+    "decision": "ok"
+  },
+  "technik|der Fehlercode": {
+    "decision": "ok"
+  },
+  "technik|die Störmeldung": {
+    "decision": "ok"
+  },
+  "technik|die Stillstandszeit": {
+    "decision": "ok"
+  },
+  "technik|der Signaltest": {
+    "decision": "ok"
+  },
+  "technik|die Statusanzeige": {
+    "decision": "ok"
+  },
+  "technik|die Signalleuchte": {
+    "decision": "reject",
+    "note": "traduction de la phrase fausse : « colonne lumineuse » = Signalsäule ; Signalleuchte = voyant / lampe de signalisation"
+  },
+  "technik|der Drahtbruch": {
+    "decision": "ok"
+  },
+  "technik|die Zustandsüberwachung": {
+    "decision": "ok"
+  },
+  "technik|die vorausschauende Wartung": {
+    "decision": "ok"
+  },
+  "technik|die Fertigungsautomatisierung": {
+    "decision": "ok"
+  },
+  "technik|der Automatisierungsgrad": {
+    "decision": "ok"
+  },
+  "technik|die Anlagensteuerung": {
+    "decision": "ok"
+  },
+  "technik|die Taktzeit": {
+    "decision": "ok"
+  },
+  "technik|die virtuelle Inbetriebnahme": {
+    "decision": "ok"
+  },
+  "technik|positionieren": {
+    "decision": "ok"
+  },
+  "technik|einlernen": {
+    "decision": "ok"
+  },
+  "technik|visualisieren": {
+    "decision": "ok"
+  },
+  "technik|freigeben": {
+    "decision": "ok"
+  },
+  "technik|eingrenzen": {
+    "decision": "ok"
+  },
+  "technik|nachrüsten": {
+    "decision": "ok"
+  },
+  "technik|takten": {
+    "decision": "ok"
+  },
+  "technik|automatisiert": {
+    "decision": "ok"
+  },
+  "technik|fehlerfrei": {
+    "decision": "ok"
+  },
+  "technik|sicherheitsrelevant": {
+    "decision": "ok"
+  },
+  "technik|ausfallsicher": {
+    "decision": "ok"
+  },
+  "technik|echtzeitfähig": {
+    "decision": "ok"
+  },
+  "technik|programmierbar": {
+    "decision": "ok"
+  },
+  "technik|störanfällig": {
+    "decision": "ok"
+  },
+  "technik|drucklos": {
+    "decision": "ok"
+  },
+  "technik|kollaborativ": {
+    "decision": "ok"
+  },
+  "technik|zyklisch": {
+    "decision": "ok"
+  },
+  "technik|vollautomatisch": {
+    "decision": "fix",
+    "fr": "de manière entièrement automatique;en mode entièrement automatique",
+    "note": "« entièrement automatiquement » non idiomatique"
+  },
+  "technik|das Feldgerät": {
+    "decision": "ok"
+  },
+  "technik|die Feldebene": {
+    "decision": "ok"
+  },
+  "technik|die Automatisierungspyramide": {
+    "decision": "ok"
+  },
+  "technik|die Steuerungsebene": {
+    "decision": "ok"
+  },
+  "technik|die Prozessleittechnik": {
+    "decision": "ok"
+  },
+  "technik|der Grenzwertschalter": {
+    "decision": "ok"
+  },
+  "technik|der Schwimmerschalter": {
+    "decision": "ok"
+  },
+  "technik|der Kraftsensor": {
+    "decision": "ok"
+  },
+  "technik|die Wägezelle": {
+    "decision": "ok"
+  },
+  "technik|der Farbsensor": {
+    "decision": "ok"
+  },
+  "technik|der Barcodeleser": {
+    "decision": "ok"
+  },
+  "technik|der Sensorkopf": {
+    "decision": "ok"
+  },
+  "technik|der Messbereichsendwert": {
+    "decision": "ok"
+  },
+  "technik|der Rohwert": {
+    "decision": "ok"
+  },
+  "technik|die Glättung": {
+    "decision": "ok"
+  },
+  "technik|die Regelgüte": {
+    "decision": "ok"
+  },
+  "technik|die Reglereinstellung": {
+    "decision": "ok"
+  },
+  "technik|die Vorsteuerung": {
+    "decision": "ok"
+  },
+  "technik|das Blockschaltbild": {
+    "decision": "ok"
+  },
+  "technik|die Ablaufkette": {
+    "decision": "ok"
+  },
+  "technik|die Weiterschaltbedingung": {
+    "decision": "ok"
+  },
+  "technik|der Programmbaustein": {
+    "decision": "ok"
+  },
+  "technik|der Datenbaustein": {
+    "decision": "ok"
+  },
+  "technik|der strukturierte Text": {
+    "decision": "ok"
+  },
+  "technik|die Programmänderung": {
+    "decision": "ok"
+  },
+  "technik|der Servicetechniker": {
+    "decision": "ok"
+  },
+  "technik|der Störungsfall": {
+    "decision": "fix",
+    "fr": "cas de défaut;cas de panne",
+    "note": "« en cas de défaut » est une locution, pas la traduction du nom"
+  },
+  "technik|die Ausfallzeit": {
+    "decision": "ok"
+  },
+  "technik|die Betriebsart": {
+    "decision": "ok"
+  },
+  "technik|der Schlüsselschalter": {
+    "decision": "ok"
+  },
+  "technik|der Einrichter": {
+    "decision": "ok"
+  },
+  "technik|skalieren": {
+    "decision": "ok"
+  },
+  "technik|nachstellen": {
+    "decision": "ok"
+  },
+  "technik|verschmutzt": {
+    "decision": "ok"
+  },
+  "technik|potenzialfrei": {
+    "decision": "ok"
+  },
+  "technik|eigensicher": {
+    "decision": "ok"
+  },
+  "technik|der Drehmeißel": {
+    "decision": "ok"
+  },
+  "technik|fräsen": {
+    "decision": "ok"
+  },
+  "technik|der Winkelschleifer": {
+    "decision": "ok"
+  },
+  "technik|das Schutzgas": {
+    "decision": "ok"
+  },
+  "technik|das Gussteil": {
+    "decision": "ok"
+  },
+  "technik|der Druckguss": {
+    "decision": "ok"
+  },
+  "technik|der Lunker": {
+    "decision": "ok"
+  },
+  "technik|die Spritzgießmaschine": {
+    "decision": "ok"
+  },
+  "technik|die Abkantpresse": {
+    "decision": "ok"
+  },
+  "technik|abkanten": {
+    "decision": "ok"
+  },
+  "technik|das Strangpressen": {
+    "decision": "ok"
+  },
+  "technik|die Stützstruktur": {
+    "decision": "ok"
+  },
+  "technik|das Wasserstrahlschneiden": {
+    "decision": "ok"
+  },
+  "technik|das Brennschneiden": {
+    "decision": "ok"
+  },
+  "technik|entgraten": {
+    "decision": "ok"
+  },
+  "technik|das Gewindeschneiden": {
+    "decision": "ok"
+  },
+  "technik|die Zerspanung": {
+    "decision": "ok"
+  },
+  "technik|zerspanen": {
+    "decision": "ok"
+  },
+  "technik|spanend": {
+    "decision": "ok"
+  },
+  "technik|die Schnittgeschwindigkeit": {
+    "decision": "ok"
+  },
+  "technik|der Vorschub": {
+    "decision": "ok"
+  },
+  "technik|die Schnitttiefe": {
+    "decision": "ok"
+  },
+  "technik|die Wendeschneidplatte": {
+    "decision": "fix",
+    "fr": "plaquette réversible;plaquette amovible;plaquette indexable",
+    "note": "terme usuel : plaquette réversible / indexable"
+  },
+  "technik|der Rohling": {
+    "decision": "ok"
+  },
+  "technik|das Halbzeug": {
+    "decision": "ok"
+  },
+  "technik|einspannen": {
+    "decision": "ok"
+  },
+  "technik|polieren": {
+    "decision": "ok"
+  },
+  "technik|zuschneiden": {
+    "decision": "ok"
+  },
+  "technik|schweißbar": {
+    "decision": "ok"
+  },
+  "technik|verzogen": {
+    "decision": "ok"
+  },
+  "technik|das Fließband": {
+    "decision": "ok"
+  },
+  "technik|die Baugruppe": {
+    "decision": "ok"
+  },
+  "technik|das Einzelteil": {
+    "decision": "ok"
+  },
+  "technik|zusammenbauen": {
+    "decision": "ok"
+  },
+  "technik|nieten": {
+    "decision": "ok"
+  },
+  "technik|verkleben": {
+    "decision": "ok"
+  },
+  "technik|der Akkuschrauber": {
+    "decision": "ok"
+  },
+  "technik|ausrichten": {
+    "decision": "ok"
+  },
+  "technik|die Endmontage": {
+    "decision": "ok"
+  },
+  "technik|die Vormontage": {
+    "decision": "ok"
+  },
+  "technik|einpressen": {
+    "decision": "ok"
+  },
+  "technik|die Gewindelehre": {
+    "decision": "ok"
+  },
+  "technik|der Grenzlehrdorn": {
+    "decision": "ok"
+  },
+  "technik|die Rachenlehre": {
+    "decision": "ok"
+  },
+  "technik|vermessen": {
+    "decision": "ok"
+  },
+  "technik|der Messraum": {
+    "decision": "ok"
+  },
+  "technik|das Prüfmittel": {
+    "decision": "ok"
+  },
+  "technik|die Prüfmittelüberwachung": {
+    "decision": "ok"
+  },
+  "technik|der Prüfplan": {
+    "decision": "ok"
+  },
+  "technik|die Erstmusterprüfung": {
+    "decision": "ok"
+  },
+  "technik|die Wareneingangsprüfung": {
+    "decision": "reject",
+    "note": "traduction de la phrase inexacte : « verbogene Bleche » = tôles tordues, pas « pliées »"
+  },
+  "technik|die Endprüfung": {
+    "decision": "ok"
+  },
+  "technik|das Messprotokoll": {
+    "decision": "ok"
+  },
+  "technik|die Maßhaltigkeit": {
+    "decision": "ok"
+  },
+  "technik|maßhaltig": {
+    "decision": "ok"
+  },
+  "technik|das Nennmaß": {
+    "decision": "ok"
+  },
+  "technik|das Istmaß": {
+    "decision": "ok"
+  },
+  "technik|die Nacharbeit": {
+    "decision": "ok"
+  },
+  "technik|nacharbeiten": {
+    "decision": "ok"
+  },
+  "technik|fehlerhaft": {
+    "decision": "ok"
+  },
+  "technik|die Prozessfähigkeit": {
+    "decision": "ok"
+  },
+  "technik|die Werkstoffprüfung": {
+    "decision": "ok"
+  },
+  "technik|der Schmierplan": {
+    "decision": "ok"
+  },
+  "technik|die Schmierstelle": {
+    "decision": "ok"
+  },
+  "technik|der Ölstand": {
+    "decision": "ok"
+  },
+  "technik|ablassen": {
+    "decision": "ok"
+  },
+  "technik|die vorbeugende Instandhaltung": {
+    "decision": "ok"
+  },
+  "technik|die vorausschauende Instandhaltung": {
+    "decision": "ok"
+  },
+  "technik|der Instandhalter": {
+    "decision": "ok"
+  },
+  "technik|der Wartungsplan": {
+    "decision": "ok"
+  },
+  "technik|das Wartungsintervall": {
+    "decision": "ok"
+  },
+  "technik|die Betriebsstunde": {
+    "decision": "ok"
+  },
+  "technik|der Maschinenausfall": {
+    "decision": "ok"
+  },
+  "technik|die Störungsbehebung": {
+    "decision": "ok"
+  },
+  "technik|die Ursachenanalyse": {
+    "decision": "ok"
+  },
+  "technik|verschlissen": {
+    "decision": "ok"
+  },
+  "technik|das Ersatzteillager": {
+    "decision": "ok"
+  },
+  "technik|undicht": {
+    "decision": "ok"
+  },
+  "technik|entfetten": {
+    "decision": "ok"
+  },
+  "technik|entlüften": {
+    "decision": "ok"
+  },
+  "technik|die Schwingungsanalyse": {
+    "decision": "ok"
+  },
+  "technik|die Generalüberholung": {
+    "decision": "ok"
+  },
+  "technik|stilllegen": {
+    "decision": "ok"
+  },
+  "technik|wartungsfrei": {
+    "decision": "ok"
+  },
+  "technik|wartungsfreundlich": {
+    "decision": "ok"
+  },
+  "technik|betriebsbereit": {
+    "decision": "ok"
+  },
+  "technik|funktionsfähig": {
+    "decision": "ok"
+  },
+  "technik|der Probelauf": {
+    "decision": "ok"
+  },
+  "technik|das Abnahmeprotokoll": {
+    "decision": "ok"
+  },
+  "technik|die Werksabnahme": {
+    "decision": "ok"
+  },
+  "technik|der Funktionstest": {
+    "decision": "ok"
+  },
+  "technik|die Anlaufphase": {
+    "decision": "ok"
+  },
+  "technik|die Serienfertigung": {
+    "decision": "ok"
+  },
+  "technik|die Einzelfertigung": {
+    "decision": "ok"
+  },
+  "technik|schnittfest": {
+    "decision": "ok"
+  },
+  "technik|die Atemschutzmaske": {
+    "decision": "ok"
+  },
+  "technik|der Auffanggurt": {
+    "decision": "ok"
+  },
+  "technik|der Sicherheitsbeauftragte": {
+    "decision": "ok"
+  },
+  "technik|der Beinaheunfall": {
+    "decision": "ok"
+  },
+  "technik|das Schutzgitter": {
+    "decision": "ok"
+  },
+  "technik|das Gebotszeichen": {
+    "decision": "ok"
+  },
+  "technik|das Verbotszeichen": {
+    "decision": "ok"
+  },
+  "technik|der Fluchtweg": {
+    "decision": "ok"
+  },
+  "technik|rutschfest": {
+    "decision": "ok"
+  },
+  "technik|der Staplerfahrer": {
+    "decision": "ok"
+  },
+  "technik|das Hochregallager": {
+    "decision": "reject",
+    "note": "phrase allemande fautive : « fahrerlose Bediengeräte » n'est pas usuel, le terme attendu est Regalbediengeräte"
+  },
+  "technik|der Materialfluss": {
+    "decision": "ok"
+  },
+  "technik|die Materialbereitstellung": {
+    "decision": "ok"
+  },
+  "technik|der Lagerbestand": {
+    "decision": "ok"
+  },
+  "technik|die Lagerhaltung": {
+    "decision": "ok"
+  },
+  "technik|einlagern": {
+    "decision": "ok"
+  },
+  "technik|der Wareneingang": {
+    "decision": "ok"
+  },
+  "technik|kommissionieren": {
+    "decision": "ok"
+  },
+  "technik|der Kleinladungsträger": {
+    "decision": "ok"
+  },
+  "technik|die schlanke Produktion": {
+    "decision": "ok"
+  },
+  "technik|der kontinuierliche Verbesserungsprozess": {
+    "decision": "ok"
+  },
+  "technik|der Verbesserungsvorschlag": {
+    "decision": "ok"
+  },
+  "technik|die Wertstromanalyse": {
+    "decision": "ok"
+  },
+  "technik|die Rüstzeit": {
+    "decision": "ok"
+  },
+  "technik|die Fließfertigung": {
+    "decision": "ok"
+  },
+  "technik|die Werkstattfertigung": {
+    "decision": "ok"
+  },
+  "technik|der Schichtleiter": {
+    "decision": "fix",
+    "fr": "chef de poste;chef d'équipe",
+    "note": "Schichtleiter = responsable d'une équipe de quart : chef de poste"
+  },
+  "technik|der Schichtplan": {
+    "decision": "ok"
+  },
+  "technik|der Vorarbeiter": {
+    "decision": "ok"
+  },
+  "technik|der Akkordlohn": {
+    "decision": "ok"
+  },
+  "technik|die Losgröße": {
+    "decision": "ok"
+  },
+  "technik|die Produktionsplanung": {
+    "decision": "ok"
+  },
+  "technik|die Kapazitätsplanung": {
+    "decision": "ok"
+  },
+  "technik|die Auslastung": {
+    "decision": "ok"
+  },
+  "technik|der Arbeitsplan": {
+    "decision": "ok"
+  },
+  "technik|der Arbeitsgang": {
+    "decision": "ok"
+  },
+  "technik|die Vorgabezeit": {
+    "decision": "ok"
+  },
+  "technik|die Arbeitsvorbereitung": {
+    "decision": "ok"
+  },
+  "technik|die Termintreue": {
+    "decision": "ok"
+  },
+  "technik|termingerecht": {
+    "decision": "ok"
+  }
+}

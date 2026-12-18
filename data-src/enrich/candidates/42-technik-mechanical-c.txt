@@ -1,0 +1,125 @@
+# Lot 2 — Technik · Maschinenbau / Mechanik (Hydraulik, Pneumatik, Wärme- und Strömungsmaschinen, Werkzeuge)
+@src lot2-technik-2026-12
+@dom technik
+@sub mechanical
+n|der Hydraulikzylinder|vérin hydraulique|B2|p|Der Hydraulikzylinder hebt die Ladefläche des Kippers an.|Le vérin hydraulique soulève la benne du camion.
+n|der Kolben|piston|B1|b|Der Kolben bewegt sich im Zylinder auf und ab.|Le piston monte et descend dans le cylindre.
+n|die Kolbenstange|tige de piston|B2|p|Die Kolbenstange ist verchromt, damit die Dichtungen nicht verschleißen.|La tige de piston est chromée pour que les joints ne s'usent pas.
+n|das Ventil|vanne; valve; soupape|B1|b|Das Ventil schließt automatisch, wenn der Druck abfällt.|La vanne se ferme automatiquement quand la pression chute.
+n|das Rückschlagventil|clapet anti-retour|B2|p|Das Rückschlagventil lässt das Öl nur in eine Richtung durch.|Le clapet anti-retour ne laisse passer l'huile que dans un sens.
+n|das Druckbegrenzungsventil|limiteur de pression|C1|p|Das Druckbegrenzungsventil öffnet bei 160 bar und schützt so die Anlage.|Le limiteur de pression s'ouvre à 160 bars et protège ainsi l'installation.
+n|das Drosselventil|valve d'étranglement; étrangleur|C1|p|Mit dem Drosselventil wird die Ausfahrgeschwindigkeit des Zylinders eingestellt.|La valve d'étranglement permet de régler la vitesse de sortie du vérin.
+n|das Druckminderventil|réducteur de pression; détendeur|C1|p|Das Druckminderventil senkt den Netzdruck auf zwei bar für die Blaspistole.|Le réducteur de pression abaisse la pression du réseau à deux bars pour la soufflette.
+n|das Proportionalventil|distributeur proportionnel|C2|a|Ein Proportionalventil regelt den Volumenstrom stufenlos über ein elektrisches Signal.|Un distributeur proportionnel règle le débit en continu au moyen d'un signal électrique.
+n|das Sicherheitsventil|soupape de sécurité|B2|p|Das Sicherheitsventil am Druckluftbehälter muss jährlich geprüft werden.|La soupape de sécurité du réservoir d'air comprimé doit être contrôlée chaque année.
+n|der Kugelhahn|robinet à boisseau sphérique; vanne à boule|B2|p|Vor der Reparatur wird der Kugelhahn in der Zuleitung geschlossen.|Avant la réparation, on ferme le robinet à boisseau sphérique de l'arrivée.
+n|der Absperrhahn|robinet d'arrêt|B1|b|Dreh bitte den Absperrhahn zu, bevor du den Schlauch abnimmst.|Ferme le robinet d'arrêt avant de retirer le tuyau, s'il te plaît.
+n|die Pumpe|pompe|A2|b|Die Pumpe fördert das Kühlwasser durch den ganzen Kreislauf.|La pompe fait circuler l'eau de refroidissement dans tout le circuit.
+n|die Zahnradpumpe|pompe à engrenages|B2|p|Die Zahnradpumpe ist robust und für Hydrauliköl gut geeignet.|La pompe à engrenages est robuste et bien adaptée à l'huile hydraulique.
+n|die Kolbenpumpe|pompe à pistons|B2|p|Für sehr hohe Drücke setzt man eine Kolbenpumpe ein.|Pour des pressions très élevées, on utilise une pompe à pistons.
+n|die Kreiselpumpe|pompe centrifuge|B2|p|Die Kreiselpumpe muss vor dem Start vollständig mit Wasser gefüllt sein.|La pompe centrifuge doit être entièrement remplie d'eau avant le démarrage.
+n|die Flügelzellenpumpe|pompe à palettes|C1|a|Die Flügelzellenpumpe läuft leiser als eine Zahnradpumpe gleicher Größe.|La pompe à palettes est plus silencieuse qu'une pompe à engrenages de même taille.
+n|der Hydraulikmotor|moteur hydraulique|B2|p|Ein Hydraulikmotor treibt die Seilwinde des Krans an.|Un moteur hydraulique entraîne le treuil de la grue.
+n|das Hydraulikaggregat|groupe hydraulique; centrale hydraulique|C1|p|Das Hydraulikaggregat steht neben der Presse und versorgt alle Zylinder.|La centrale hydraulique se trouve à côté de la presse et alimente tous les vérins.
+n|die Hydraulikpresse|presse hydraulique|B2|p|Mit der Hydraulikpresse werden die Lager in die Gehäuse gedrückt.|Les roulements sont enfoncés dans les carters avec la presse hydraulique.
+n|der Kompressor|compresseur|B1|b|Der Kompressor springt an, sobald der Druck im Kessel unter sieben bar fällt.|Le compresseur se met en marche dès que la pression dans la cuve tombe sous sept bars.
+n|der Verdichter|compresseur|C1|p|Der Verdichter der Kälteanlage läuft im Sommer fast ununterbrochen.|Le compresseur de l'installation frigorifique tourne presque sans interruption en été.
+n|das Druckluftnetz|réseau d'air comprimé|B2|p|Undichtigkeiten im Druckluftnetz kosten jedes Jahr viel Energie.|Les fuites du réseau d'air comprimé coûtent beaucoup d'énergie chaque année.
+n|der Luftverbrauch|consommation d'air|B2|p|Der Luftverbrauch der Blasdüsen ist höher als erwartet.|La consommation d'air des buses de soufflage est plus élevée que prévu.
+n|das Hydrauliköl|huile hydraulique|B2|p|Das Hydrauliköl muss sauber sein, sonst verschleißen Pumpe und Ventile.|L'huile hydraulique doit être propre, sinon la pompe et les vannes s'usent.
+n|der Hydraulikschlauch|flexible hydraulique|B2|p|Ein geplatzter Hydraulikschlauch hat den Bagger lahmgelegt.|Un flexible hydraulique éclaté a immobilisé la pelleteuse.
+n|der Druckspeicher|accumulateur hydraulique|C1|a|Vor Arbeiten an der Hydraulik muss der Druckspeicher entladen werden.|Avant toute intervention sur l'hydraulique, l'accumulateur doit être déchargé.
+n|der Druckregler|régulateur de pression|B2|p|Am Druckregler der Wartungseinheit stellen wir sechs bar ein.|Nous réglons six bars sur le régulateur de pression de l'unité de conditionnement.
+n|der Systemdruck|pression du système|B2|p|Der Systemdruck ist über Nacht von 200 auf 150 bar gefallen.|La pression du système est tombée de 200 à 150 bars pendant la nuit.
+n|der Druckverlust|perte de charge|C1|p|Lange, dünne Leitungen verursachen einen hohen Druckverlust.|Des conduites longues et fines provoquent une perte de charge élevée.
+n|die Kavitation|cavitation|C1|a|Kavitation zerstört mit der Zeit das Laufrad der Pumpe.|La cavitation détruit à la longue la roue de la pompe.
+n|die Schnellkupplung|raccord rapide|B2|p|Über die Schnellkupplung lässt sich der Druckluftschlauch in Sekunden wechseln.|Grâce au raccord rapide, le tuyau d'air comprimé se change en quelques secondes.
+n|die Verschraubung|raccord vissé|B2|p|Die Verschraubung an der Pumpe tropft und muss erneuert werden.|Le raccord vissé de la pompe goutte et doit être remplacé.
+n|die Schlauchschelle|collier de serrage|B1|b|Die Schlauchschelle am Kühlerschlauch hat sich gelockert.|Le collier de serrage de la durite de radiateur s'est desserré.
+n|die Rohrleitung|tuyauterie; conduite|B1|b|Die Rohrleitung wird alle zwei Meter an der Wand befestigt.|La conduite est fixée au mur tous les deux mètres.
+n|die Saugleitung|conduite d'aspiration|B2|p|Luft in der Saugleitung lässt die Pumpe laut und unruhig laufen.|De l'air dans la conduite d'aspiration fait fonctionner la pompe de façon bruyante et irrégulière.
+n|die Druckleitung|conduite de refoulement|B2|p|Die Druckleitung hinter der Pumpe muss für 250 bar ausgelegt sein.|La conduite de refoulement en aval de la pompe doit être dimensionnée pour 250 bars.
+n|die Förderhöhe|hauteur manométrique|C1|a|Die Pumpe schafft eine Förderhöhe von 30 Metern.|La pompe atteint une hauteur manométrique de 30 mètres.
+n|das Schauglas|voyant de niveau|C1|p|Durch das Schauglas kann man den Ölstand im Getriebe kontrollieren.|Le voyant de niveau permet de contrôler le niveau d'huile dans le réducteur.
+n|die Dichtheitsprüfung|essai d'étanchéité|C1|p|Nach dem Zusammenbau wird das Ventil einer Dichtheitsprüfung unterzogen.|Après l'assemblage, la vanne est soumise à un essai d'étanchéité.
+n|die Undichtigkeit|défaut d'étanchéité; fuite|B2|b|Mit Lecksuchspray lässt sich jede Undichtigkeit an den Leitungen schnell finden.|Avec un spray détecteur de fuites, on trouve rapidement chaque fuite sur les conduites.
+n|die Hubkraft|force de levage|B2|p|Der Zylinder erreicht bei 200 bar eine Hubkraft von fünf Tonnen.|À 200 bars, le vérin atteint une force de levage de cinq tonnes.
+n|die Hebebühne|pont élévateur|B1|b|Das Auto steht schon auf der Hebebühne für den Reifenwechsel.|La voiture est déjà sur le pont élévateur pour le changement de pneus.
+n|der Wärmetauscher|échangeur de chaleur|B2|p|Der Wärmetauscher kühlt das Hydrauliköl mit Leitungswasser.|L'échangeur de chaleur refroidit l'huile hydraulique avec l'eau du réseau.
+n|der Ölkühler|refroidisseur d'huile|B2|p|Bei hohen Außentemperaturen schaltet sich der Lüfter am Ölkühler zu.|Par fortes températures extérieures, le ventilateur du refroidisseur d'huile s'enclenche.
+n|der Kühlkreislauf|circuit de refroidissement|B2|p|Im Kühlkreislauf der Spritzgießmaschine zirkuliert ein Wasser-Glykol-Gemisch.|Un mélange eau-glycol circule dans le circuit de refroidissement de la presse à injecter.
+n|das Kühlmittel|liquide de refroidissement|B2|b|Vor dem Winter wird der Frostschutz im Kühlmittel geprüft.|Avant l'hiver, on contrôle l'antigel dans le liquide de refroidissement.
+n|die Betriebstemperatur|température de service|B2|b|Das Öl erreicht seine Betriebstemperatur erst nach etwa 20 Minuten.|L'huile n'atteint sa température de service qu'au bout d'environ 20 minutes.
+n|der Verbrennungsmotor|moteur à combustion interne|B2|b|Der Verbrennungsmotor des Notstromaggregats läuft mit Diesel.|Le moteur à combustion interne du groupe électrogène fonctionne au gazole.
+n|der Hubraum|cylindrée|B2|p|Der Motor hat einen Hubraum von zwei Litern und vier Zylinder.|Le moteur a une cylindrée de deux litres et quatre cylindres.
+n|der Kolbenring|segment de piston|B2|p|Verschlissene Kolbenringe erhöhen den Ölverbrauch deutlich.|Des segments de piston usés augmentent nettement la consommation d'huile.
+n|der Zylinderkopf|culasse|B2|p|Der Zylinderkopf wird nach Vorgabe in drei Stufen angezogen.|La culasse est serrée en trois étapes selon les prescriptions.
+n|die Zylinderkopfdichtung|joint de culasse|B2|p|Weißer Rauch aus dem Auspuff deutet auf eine defekte Zylinderkopfdichtung hin.|Une fumée blanche à l'échappement indique un joint de culasse défectueux.
+n|der Turbolader|turbocompresseur|B2|p|Der Turbolader nutzt die Energie der Abgase, um mehr Luft in den Motor zu drücken.|Le turbocompresseur utilise l'énergie des gaz d'échappement pour envoyer plus d'air dans le moteur.
+n|die Dampfturbine|turbine à vapeur|C1|p|Die Dampfturbine treibt den Generator des Heizkraftwerks an.|La turbine à vapeur entraîne le générateur de la centrale de cogénération.
+n|die Gasturbine|turbine à gaz|C1|p|Gasturbinen werden auch als Antrieb in Flugzeugen eingesetzt.|Les turbines à gaz sont aussi utilisées pour la propulsion des avions.
+n|das Laufrad|roue (de pompe); rotor|C1|p|Das Laufrad der Pumpe war durch Fremdkörper beschädigt.|La roue de la pompe avait été endommagée par des corps étrangers.
+n|das Lüfterrad|hélice de ventilateur|B2|p|Am Lüfterrad hatte sich eine dicke Staubschicht abgesetzt.|Une épaisse couche de poussière s'était déposée sur l'hélice du ventilateur.
+n|die Kreuzschlitzschraube|vis cruciforme|B1|b|Für die Kreuzschlitzschraube brauchst du den passenden Bit.|Pour la vis cruciforme, il te faut l'embout adapté.
+n|der Maulschlüssel|clé plate|B1|b|Halte die Mutter mit dem Maulschlüssel gegen, während ich die Schraube drehe.|Bloque l'écrou avec la clé plate pendant que je tourne la vis.
+n|der Ringschlüssel|clé polygonale|B1|b|Der Ringschlüssel rutscht bei festsitzenden Muttern nicht so leicht ab.|La clé polygonale ripe moins facilement sur les écrous grippés.
+n|der Rollgabelschlüssel|clé à molette|B1|b|Mit dem Rollgabelschlüssel kann man verschiedene Schlüsselweiten greifen.|La clé à molette permet de saisir différentes ouvertures.
+n|die Ratsche|clé à cliquet|B1|b|Mit der Ratsche geht das Lösen der Radschrauben deutlich schneller.|Avec la clé à cliquet, le desserrage des vis de roue va beaucoup plus vite.
+n|der Steckschlüssel|clé à douille|B1|b|Für die versenkten Muttern braucht man einen langen Steckschlüssel.|Pour les écrous en retrait, il faut une longue clé à douille.
+n|der Innensechskantschlüssel|clé six pans; clé Allen|B2|b|Die Zylinderschrauben werden mit einem Innensechskantschlüssel angezogen.|Les vis à tête cylindrique se serrent avec une clé six pans.
+n|der Schlagschrauber|clé à chocs|B2|p|Mit dem Schlagschrauber lösen sich auch festgerostete Radmuttern.|Avec la clé à chocs, même les écrous de roue rouillés se desserrent.
+n|die Kombizange|pince universelle|B1|b|Mit der Kombizange kann man greifen, biegen und Draht abkneifen.|Avec la pince universelle, on peut saisir, plier et couper du fil.
+n|die Wasserpumpenzange|pince multiprise|B1|b|Die Überwurfmutter am Siphon lässt sich mit der Wasserpumpenzange lösen.|L'écrou-raccord du siphon se desserre avec la pince multiprise.
+n|der Seitenschneider|pince coupante|B1|b|Mit dem Seitenschneider werden die Kabelbinder abgeschnitten.|On coupe les colliers de serrage avec la pince coupante.
+n|die Spitzzange|pince à bec long|B1|b|Mit der Spitzzange kommt man auch an kleine Teile in engen Ecken.|Avec la pince à bec long, on atteint même les petites pièces dans les coins étroits.
+n|die Rohrzange|clé serre-tube|B2|b|Die festsitzende Muffe wurde mit der Rohrzange gelöst.|Le manchon bloqué a été desserré avec la clé serre-tube.
+n|die Sicherungsringzange|pince à circlips|B2|p|Der Sicherungsring lässt sich nur mit einer Sicherungsringzange sauber ausbauen.|Le circlip ne se démonte proprement qu'avec une pince à circlips.
+n|der Gummihammer|maillet en caoutchouc|B1|b|Mit dem Gummihammer klopft man die Abdeckung vorsichtig in Position.|Avec le maillet en caoutchouc, on met le capot en place en tapotant prudemment.
+n|der Fäustel|massette|B2|p|Mit dem Fäustel schlägt man kräftig auf den Meißel.|On frappe fort sur le burin avec la massette.
+n|der Meißel|burin|B2|b|Den abgerissenen Schraubenkopf haben wir mit einem Meißel entfernt.|Nous avons enlevé la tête de vis cassée au burin.
+n|der Splinttreiber|chasse-goupille|C1|p|Mit dem Splinttreiber wird der Spannstift aus der Bohrung geschlagen.|On chasse la goupille élastique du perçage avec le chasse-goupille.
+n|die Bügelsäge|scie à métaux|B1|b|Das Rohr wird mit der Bügelsäge auf Länge gekürzt.|Le tube est raccourci à la bonne longueur avec la scie à métaux.
+n|die Blechschere|cisaille à tôle|B2|p|Dünnes Blech kann man mit der Blechschere zuschneiden.|On peut découper de la tôle fine avec la cisaille à tôle.
+n|der Anschlagwinkel|équerre à chapeau|B2|p|Mit dem Anschlagwinkel prüft man, ob die Kante genau rechtwinklig ist.|Avec l'équerre à chapeau, on vérifie que l'arête est parfaitement d'équerre.
+n|die Wasserwaage|niveau à bulle|A2|b|Die Maschine wird mit einer Wasserwaage genau waagerecht aufgestellt.|La machine est installée bien à l'horizontale à l'aide d'un niveau à bulle.
+n|das Windeisen|tourne-à-gauche|C1|p|Den Gewindebohrer spannt man zum Gewindeschneiden von Hand in ein Windeisen.|Pour tarauder à la main, on serre le taraud dans un tourne-à-gauche.
+n|der Abzieher|extracteur|B2|p|Das festsitzende Lager wird mit einem Abzieher von der Welle gezogen.|Le roulement bloqué est retiré de l'arbre à l'aide d'un extracteur.
+n|die Reißnadel|pointe à tracer|B2|p|Mit der Reißnadel werden die Bohrungsmitten auf dem Blech markiert.|Les centres des perçages sont marqués sur la tôle avec la pointe à tracer.
+n|der Werkzeugkasten|boîte à outils|A2|b|Nach der Arbeit kommt jedes Werkzeug zurück in den Werkzeugkasten.|Après le travail, chaque outil retourne dans la boîte à outils.
+n|der Werkstattwagen|servante d'atelier|B2|b|Im Werkstattwagen liegen alle Schlüssel sortiert in Schubladen.|Dans la servante d'atelier, toutes les clés sont rangées dans des tiroirs.
+n|die Schraubzwinge|serre-joint|B1|b|Die beiden Bretter werden mit Schraubzwingen zusammengehalten, bis der Leim trocken ist.|Les deux planches sont maintenues avec des serre-joints jusqu'à ce que la colle soit sèche.
+n|die Drahtbürste|brosse métallique|A2|b|Den Rost entfernst du am besten zuerst mit der Drahtbürste.|Le mieux est d'enlever d'abord la rouille avec la brosse métallique.
+n|der Gliedermaßstab|mètre pliant|B1|b|Mit dem Gliedermaßstab misst der Monteur den Abstand zwischen den Stützen.|Le monteur mesure l'écart entre les supports avec le mètre pliant.
+n|das Maßband|mètre ruban|A2|b|Für die Länge des Förderbands reicht das kurze Maßband nicht.|Le petit mètre ruban ne suffit pas pour mesurer la longueur du convoyeur.
+n|die Ölkanne|burette d'huile|B1|b|Mit der Ölkanne gibt man ein paar Tropfen auf jede Gelenkstelle.|Avec la burette d'huile, on met quelques gouttes sur chaque articulation.
+v|verdichten|comprimer|C1|p|Der Kompressor verdichtet die angesaugte Luft auf zehn bar.|Le compresseur comprime l'air aspiré à dix bars.
+v|ansaugen|aspirer|B2|p|Die Pumpe kann das Öl nur ansaugen, wenn die Saugleitung dicht ist.|La pompe ne peut aspirer l'huile que si la conduite d'aspiration est étanche.
+v|drosseln|étrangler; réduire|C1|p|Die Abluft wird gedrosselt, damit der Zylinder langsamer ausfährt.|L'échappement est étranglé pour que le vérin sorte plus lentement.
+v|absperren|fermer; couper (une conduite)|B2|b|Vor dem Filterwechsel muss die Druckluftzufuhr abgesperrt werden.|Avant le remplacement du filtre, il faut couper l'arrivée d'air comprimé.
+v|ankörnen|pointer|C1|p|Vor dem Bohren muss jede Bohrungsmitte angekörnt werden.|Avant le perçage, chaque centre de perçage doit être pointé.
+v|anreißen|tracer|C1|p|Die Umrisse des Ausschnitts werden mit der Reißnadel auf das Blech angerissen.|Les contours de la découpe sont tracés sur la tôle avec la pointe à tracer.
+v|meißeln|buriner|B2|p|Der alte Mörtel um die Ankerschraube muss vorsichtig weggemeißelt werden.|Le vieux mortier autour du boulon d'ancrage doit être buriné prudemment.
+v|lockern|desserrer|B1|b|Zuerst die Radmuttern lockern, dann das Auto anheben.|D'abord desserrer les écrous de roue, puis soulever la voiture.
+v|instand setzen|remettre en état|C1|p|Die defekte Pumpe wird in der eigenen Werkstatt instand gesetzt.|La pompe défectueuse est remise en état dans notre propre atelier.
+v|nachspannen|retendre|B2|p|Der Keilriemen muss nach den ersten Betriebsstunden nachgespannt werden.|La courroie trapézoïdale doit être retendue après les premières heures de service.
+v|einölen|huiler|B1|b|Vor der Lagerung sollte man die blanken Teile leicht einölen.|Avant le stockage, il faut huiler légèrement les pièces non revêtues.
+v|zentrieren|centrer|B2|p|Die Kupplungshälften werden mit einem Zentrierbund zueinander zentriert.|Les deux demi-accouplements sont centrés l'un par rapport à l'autre par un épaulement de centrage.
+v|festklemmen|bloquer; coincer|B2|b|Das Werkstück wird mit zwei Schrauben auf dem Tisch festgeklemmt.|La pièce est bloquée sur la table avec deux vis.
+v|abschrauben|dévisser|A2|b|Du musst nur die vier Schrauben abschrauben, dann geht der Deckel ab.|Tu dois seulement dévisser les quatre vis, ensuite le couvercle s'enlève.
+v|anschrauben|visser; fixer par vis|A2|b|Die Halterung wird direkt an die Wand angeschraubt.|Le support est vissé directement au mur.
+v|aufbocken|mettre sur cales; caler|C1|p|Vor dem Radwechsel muss der Anhänger sicher aufgebockt werden.|Avant le changement de roue, la remorque doit être calée en toute sécurité.
+v|aufhebeln|forcer avec un levier|C1|p|Der Deckel klemmt und muss mit einem Schraubendreher aufgehebelt werden.|Le couvercle coince et doit être ouvert en faisant levier avec un tournevis.
+a|druckfest|résistant à la pression|C1|p|Der Behälter ist bis 16 bar druckfest.|Le réservoir résiste à une pression de 16 bars.
+a|ölfrei|sans huile|B2|p|Für die Lebensmittelindustrie braucht man ölfreie Druckluft.|Pour l'industrie alimentaire, il faut de l'air comprimé sans huile.
+a|wassergekühlt|refroidi par eau|B2|p|Der wassergekühlte Motor bleibt auch unter Volllast kühl.|Le moteur refroidi par eau reste froid même à pleine charge.
+a|luftgekühlt|refroidi par air|B2|p|Ältere Motorräder haben oft einen luftgekühlten Motor.|Les motos anciennes ont souvent un moteur refroidi par air.
+a|verstellbar|réglable|B1|b|Die Höhe der Werkbank ist stufenweise verstellbar.|La hauteur de l'établi est réglable par crans.
+a|ausgeschlagen|ovalisé; qui a du jeu|C1|p|Die Lagerbuchse ist ausgeschlagen, deshalb wackelt der Hebel.|La bague de palier est ovalisée, c'est pourquoi le levier a du jeu.
+a|zweistufig|à deux étages|B2|p|Der zweistufige Kompressor erreicht höhere Drücke bei weniger Wärme.|Le compresseur à deux étages atteint des pressions plus élevées en chauffant moins.
+a|mehrstufig|à plusieurs étages|B2|p|Für große Förderhöhen setzt man mehrstufige Kreiselpumpen ein.|Pour les grandes hauteurs manométriques, on utilise des pompes centrifuges à plusieurs étages.
+a|handfest|serré à la main|B2|p|Die Verschraubung zunächst nur handfest anziehen und dann eine Viertelumdrehung nachziehen.|Serrer d'abord le raccord à la main, puis ajouter un quart de tour.
+a|festgerostet|grippé par la rouille|B2|b|Die festgerostete Mutter wurde mit Rostlöser behandelt.|L'écrou grippé par la rouille a été traité au dégrippant.
+a|abgedichtet|étanche; étanchéifié|B2|p|Der Motor ist gegen Staub und Strahlwasser abgedichtet.|Le moteur est étanche à la poussière et aux jets d'eau.
+v|auseinanderbauen|démonter|B1|b|Um das Laufrad zu prüfen, müssen wir die Pumpe auseinanderbauen.|Pour contrôler la roue, nous devons démonter la pompe.
+v|einhängen|accrocher|B1|b|Die Zugfeder wird zuerst unten und dann oben eingehängt.|Le ressort de traction est d'abord accroché en bas, puis en haut.
+a|ölig|huileux|B1|b|Ölige Hände sind an der Werkbank eine echte Rutschgefahr für Werkzeuge.|Les mains huileuses font facilement glisser les outils à l'établi.

@@ -1,0 +1,56 @@
+# Lot 3 — Technik · Elektronik (radio, affichage, audio-vidéo, capteurs, alimentation, fabrication, microélectronique, dépannage, mesure)
+@src lot3-technik-2026-12
+@dom technik
+@sub electronics
+
+v|ausfransen|s'effilocher|B2|b|Die Litze darf beim Abisolieren nicht ausfransen.|Le fil multibrin ne doit pas s'effilocher lors du dénudage.
+v|gegenprüfen|contre-vérifier|B2|p|Jeden auffälligen Messwert sollte man mit einem zweiten Gerät gegenprüfen.|Toute valeur mesurée suspecte devrait être contre-vérifiée avec un second appareil.
+v|einpendeln|se stabiliser|B2|p|Nach dem Einschalten muss sich die Temperatur des Quarzofens erst einpendeln.|Après la mise sous tension, la température du four à quartz doit d'abord se stabiliser.
+v|umspritzen|surmouler|C1|p|Der Sensor wird mit Kunststoff umspritzt, damit er wasserdicht ist.|Le capteur est surmoulé de plastique pour être étanche.
+v|benetzen|mouiller (par la brasure)|C1|a|Das flüssige Lot muss das Pad und den Anschluss vollständig benetzen.|La brasure liquide doit mouiller entièrement la pastille et la patte.
+v|anpeilen|viser; relever (la direction de)|C1|p|Mit der Yagi-Antenne lässt sich der Sender gezielt anpeilen.|Avec l'antenne Yagi, on peut viser précisément l'émetteur.
+v|tempern|recuire|C2|a|Nach der Implantation wird der Wafer getempert, um Gitterschäden auszuheilen.|Après l'implantation, la plaquette est recuite pour réparer les défauts du réseau cristallin.
+v|knicken|plier; casser (en pliant)|A2|b|Man darf das Flachbandkabel nicht scharf knicken.|On ne doit pas plier brusquement le câble plat.
+v|platzen|éclater|A2|b|Ein falsch gepolter Elko kann mit einem lauten Knall platzen.|Un condensateur électrolytique branché à l'envers peut éclater avec une forte détonation.
+v|wickeln|enrouler; bobiner|A2|b|Für die Spule muss man den Draht sauber um den Kern wickeln.|Pour la bobine, il faut enrouler proprement le fil autour du noyau.
+v|losschrauben|dévisser|A2|b|Zuerst muss man die vier Schrauben am Boden losschrauben.|Il faut d'abord dévisser les quatre vis du fond.
+v|abknicken|se plier; plier|B1|b|Direkt hinter dem Stecker knickt das Ladekabel bei jeder Benutzung ab.|Juste derrière la fiche, le câble de charge se plie à chaque utilisation.
+v|verstauben|se couvrir de poussière|B1|b|Wenn der Lüfter verstaubt, steigt die Temperatur im Gehäuse deutlich.|Quand le ventilateur s'encrasse de poussière, la température du boîtier augmente nettement.
+v|anwärmen|réchauffer; chauffer légèrement|B1|b|Mit dem Heißluftföhn kann man den Schrumpfschlauch vorsichtig anwärmen.|Avec le pistolet à air chaud, on peut chauffer légèrement la gaine thermorétractable.
+v|zerkratzen|rayer|B1|b|Mit dem Schraubenzieher hat er versehentlich das Display zerkratzt.|Avec le tournevis, il a rayé l'écran par mégarde.
+v|aufblinken|clignoter brièvement; s'allumer brièvement|B1|b|Bei jedem empfangenen Datenpaket soll die gelbe Leuchtdiode kurz aufblinken.|À chaque paquet de données reçu, la LED jaune doit clignoter brièvement.
+v|einfädeln|enfiler|B1|b|Die Litze lässt sich leichter einfädeln, wenn man sie vorher verdrillt.|Le fil multibrin s'enfile plus facilement si on le torsade auparavant.
+v|verblassen|pâlir; s'estomper|B2|b|Bei alten Displays verblassen die Farben mit der Zeit.|Sur les anciens écrans, les couleurs s'estompent avec le temps.
+v|aufflackern|vaciller; se rallumer brièvement|B2|b|Beim Anlaufen des Kompressors lässt die Spannungsspitze die Lampen kurz aufflackern.|Au démarrage du compresseur, le pic de tension fait brièvement vaciller les lampes.
+v|auflöten|souder (dessus)|B2|p|Der fehlende Widerstand wird direkt auf die Lötpads aufgelötet.|La résistance manquante est soudée directement sur les pastilles.
+v|verschmieren|étaler; barbouiller|B2|b|Zu viel Flussmittel verschmiert beim Löten die ganze Platine.|Trop de flux barbouille toute la carte pendant le soudage.
+v|nachhallen|résonner (encore)|B2|p|In der leeren Halle hallt jeder Ton aus den Lautsprechern lange nach.|Dans la halle vide, chaque son des haut-parleurs résonne longtemps.
+v|zusammenschneiden|monter (une vidéo)|B2|b|Aus den Aufnahmen des Lötkurses wollen wir ein kurzes Video zusammenschneiden.|À partir des enregistrements du cours de soudage, nous voulons monter une courte vidéo.
+v|abspulen|dérouler; dévider|B2|p|Für die Messung wird das Kabel komplett von der Trommel abgespult.|Pour la mesure, le câble est entièrement déroulé du touret.
+v|einbrennen|marquer (l'écran); rester gravé|C1|p|Bei OLED-Displays kann sich ein Standbild dauerhaft einbrennen.|Sur les écrans OLED, une image fixe peut rester gravée durablement.
+v|nachschwingen|osciller (encore); continuer d'osciller|C1|a|Nach dem Abschalten schwingt der Kreis noch einige Perioden nach.|Après la coupure, le circuit continue d'osciller pendant quelques périodes.
+v|verhallen|s'éteindre (son); se perdre|C1|p|Der Ton soll im Studio schnell verhallen, deshalb sind die Wände gedämmt.|Le son doit s'éteindre rapidement dans le studio, c'est pourquoi les murs sont isolés.
+v|kriechen|cheminer (courant de fuite); ramper|C1|a|Auf verschmutzten Platinen kann Strom über die Oberfläche kriechen.|Sur des cartes encrassées, le courant peut cheminer à la surface.
+v|vertonen|sonoriser|C1|p|Das Schulungsvideo zur Lötstation wird nachträglich vertont.|La vidéo de formation sur la station de soudage est sonorisée après coup.
+a|ausgelaufen|qui a coulé (pile)|A2|b|Ausgelaufene Batterien haben die Kontakte im Batteriefach zerfressen.|Des piles qui ont coulé ont rongé les contacts du compartiment.
+a|gebraucht|d'occasion|A2|b|Das gebrauchte Oszilloskop funktioniert noch einwandfrei.|L'oscilloscope d'occasion fonctionne encore parfaitement.
+a|lautlos|silencieux|A2|b|Ohne Lüfter arbeitet der kleine Rechner völlig lautlos.|Sans ventilateur, le petit ordinateur fonctionne en silence total.
+a|solarbetrieben|alimenté à l'énergie solaire|B1|b|Die solarbetriebene Gartenleuchte lädt tagsüber ihren Akku auf.|La lampe de jardin solaire recharge sa batterie pendant la journée.
+a|biegsam|flexible; souple|B1|b|Die biegsame Leiterplatte verbindet das Display mit der Hauptplatine.|Le circuit imprimé souple relie l'écran à la carte mère.
+a|verpixelt|pixélisé|B1|b|Bei schwachem Empfang wirkt das Fernsehbild stark verpixelt.|Quand la réception est faible, l'image télévisée paraît très pixélisée.
+a|akkubetrieben|fonctionnant sur batterie|B1|b|Das akkubetriebene Messgerät hält etwa zehn Stunden durch.|L'appareil de mesure sur batterie tient environ dix heures.
+a|verfärbt|décoloré; bruni|B1|b|Eine braun verfärbte Stelle auf der Platine deutet auf Überhitzung hin.|Une zone brunie sur la carte indique une surchauffe.
+a|ausziehbar|télescopique; extensible|B1|b|Das Radio hat eine ausziehbare Antenne für besseren Empfang.|La radio a une antenne télescopique pour une meilleure réception.
+a|abnehmbar|amovible|B1|b|Das abnehmbare Bedienteil schützt das Autoradio vor Diebstahl.|La façade amovible protège l'autoradio contre le vol.
+a|gefälscht|contrefait|B1|b|Gefälschte Speicherkarten melden oft eine viel zu hohe Kapazität.|Les cartes mémoire contrefaites annoncent souvent une capacité bien trop élevée.
+a|faltbar|pliable|B1|b|Das faltbare Solarmodul lädt unterwegs das Handy.|Le panneau solaire pliable recharge le portable en déplacement.
+a|geknickt|plié; coudé|B1|b|Das geknickte Kabel muss ausgetauscht werden.|Le câble plié doit être remplacé.
+a|brillant|brillant; éclatant|B2|b|Das neue Display zeigt brillante Farben auch bei Tageslicht.|Le nouvel écran affiche des couleurs éclatantes même à la lumière du jour.
+a|kontrastreich|riche en contraste; contrasté|B2|b|Für die Werkstatt eignet sich ein kontrastreiches Display am besten.|Pour l'atelier, un écran bien contrasté convient le mieux.
+a|vergilbt|jauni|B2|b|Das vergilbte Gehäuse zeigt, wie alt der Computer ist.|Le boîtier jauni montre à quel point l'ordinateur est vieux.
+a|verwaschen|délavé; flou|B2|b|Mit dem billigen Kabel wirkt das Bild verwaschen und kontrastarm.|Avec le câble bon marché, l'image paraît délavée et peu contrastée.
+a|verrauscht|bruité; plein de souffle|B2|p|Die Aufnahme ist verrauscht, weil das Mikrofon zu weit entfernt stand.|L'enregistrement est plein de souffle parce que le microphone était trop éloigné.
+a|fabrikneu|neuf (sortant d'usine)|B2|b|Selbst fabrikneue Bauteile sollte man vor dem Einbau kurz prüfen.|Même des composants neufs devraient être brièvement contrôlés avant le montage.
+a|schrill|strident|B2|b|Der Summer gibt einen schrillen Warnton von sich.|Le buzzer émet un signal sonore strident.
+a|feinfühlig|délicat; sensible|C1|p|Der Abgleich des Empfängers erfordert ein feinfühliges Drehen am Trimmer.|L'alignement du récepteur exige de tourner le trimmer avec délicatesse.
+a|generalüberholt|reconditionné|C1|b|Die Werkstatt verkauft generalüberholte Messgeräte mit Garantie.|L'atelier vend des appareils de mesure reconditionnés avec garantie.

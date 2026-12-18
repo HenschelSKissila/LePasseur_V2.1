@@ -1,0 +1,101 @@
+# Lot 3 — Technik · Informatik (web, applications mobiles, intelligence artificielle, science des données)
+@src lot3-technik-2026-12
+@dom technik
+@sub computer_science
+n|die App|application (mobile)|A2|b|Mit der App können die Monteure ihre Arbeitszeiten direkt auf der Baustelle erfassen.|Avec l'application, les monteurs peuvent saisir leurs heures de travail directement sur le chantier.
+v|antippen|toucher (du doigt)|A2|b|Zum Bestätigen müssen Sie das grüne Häkchen auf dem Display antippen.|Pour confirmer, vous devez toucher la coche verte sur l'écran.
+n|der Onlineshop|boutique en ligne|A2|b|Ersatzteile für die Kaffeemaschine bestellt die Firma im Onlineshop des Herstellers.|L'entreprise commande les pièces détachées de la machine à café dans la boutique en ligne du fabricant.
+n|der Chatbot|chatbot (agent conversationnel)|B1|b|Einfache Fragen zu Lieferzeiten beantwortet inzwischen ein Chatbot auf der Webseite.|Les questions simples sur les délais de livraison sont désormais traitées par un chatbot sur le site web.
+n|der Sprachassistent|assistant vocal|B1|b|Der Sprachassistent im Auto liest eingehende Nachrichten laut vor.|L'assistant vocal de la voiture lit à voix haute les messages entrants.
+n|der Webentwickler|développeur web|B1|b|Der Webentwickler passt die Startseite an das neue Firmendesign an.|Le développeur web adapte la page d'accueil au nouveau design de l'entreprise.
+n|die Navigationsleiste|barre de navigation|B1|b|In der Navigationsleiste oben fehlt noch der Link zum Impressum.|Dans la barre de navigation en haut, il manque encore le lien vers les mentions légales.
+n|das Kontaktformular|formulaire de contact|B1|b|Anfragen über das Kontaktformular landen direkt im Postfach des Vertriebs.|Les demandes envoyées par le formulaire de contact arrivent directement dans la boîte du service commercial.
+n|die Bildschirmsperre|verrouillage de l'écran|B1|b|Ohne aktivierte Bildschirmsperre darf das Diensthandy nicht genutzt werden.|Sans verrouillage de l'écran activé, le téléphone professionnel ne doit pas être utilisé.
+n|der Fingerabdrucksensor|capteur d'empreintes digitales|B1|b|Der Fingerabdrucksensor funktioniert mit nassen Händen oft nicht zuverlässig.|Le capteur d'empreintes digitales ne fonctionne souvent pas de manière fiable avec des mains mouillées.
+n|die Beta-Version|version bêta|B1|b|Die Beta-Version der App wird zuerst von zwanzig Kollegen getestet.|La version bêta de l'application est d'abord testée par vingt collègues.
+n|die Webanwendung|application web|B2|p|Die Webanwendung läuft in jedem Browser, eine Installation ist nicht nötig.|L'application web fonctionne dans n'importe quel navigateur, aucune installation n'est nécessaire.
+n|die Webentwicklung|développement web|B2|p|In der Webentwicklung ändern sich die Werkzeuge fast jedes Jahr.|Dans le développement web, les outils changent presque chaque année.
+n|das Frontend|front-end (interface utilisateur)|B2|p|Das Frontend zeigt die Daten an, die das Backend aus der Datenbank liefert.|Le front-end affiche les données que le back-end fournit à partir de la base de données.
+n|das Backend|back-end|B2|p|Im Backend werden die Bestellungen geprüft und an das Lager weitergegeben.|Dans le back-end, les commandes sont vérifiées et transmises à l'entrepôt.
+n|der Hyperlink|hyperlien|B2|b|Ein Klick auf den Hyperlink im Handbuch führt direkt zur passenden Abbildung.|Un clic sur l'hyperlien du manuel mène directement à l'illustration correspondante.
+n|das Webformular|formulaire web|B2|p|Das Webformular prüft schon bei der Eingabe, ob die Postleitzahl gültig ist.|Le formulaire web vérifie dès la saisie si le code postal est valide.
+v|hosten|héberger|B2|p|Die Firmenwebseite wird bei einem Anbieter in Frankfurt gehostet.|Le site de l'entreprise est hébergé chez un prestataire à Francfort.
+n|die Weiterleitung|redirection|B2|p|Nach dem Umzug der Seite sorgt eine Weiterleitung dafür, dass alte Links funktionieren.|Après le déménagement du site, une redirection garantit que les anciens liens fonctionnent.
+n|das SSL-Zertifikat|certificat SSL|B2|p|Läuft das SSL-Zertifikat ab, warnt der Browser jeden Besucher vor der Seite.|Si le certificat SSL expire, le navigateur avertit chaque visiteur à propos du site.
+n|die Suchmaschinenoptimierung|référencement naturel (SEO)|B2|p|Durch gezielte Suchmaschinenoptimierung erscheint der Betrieb bei regionalen Suchanfragen weiter oben.|Grâce à un référencement naturel ciblé, l'entreprise apparaît plus haut dans les recherches régionales.
+v|abrufen|consulter (récupérer)|B2|p|Die aktuellen Lagerbestände werden alle fünf Minuten vom Server abgerufen.|Les stocks actuels sont récupérés sur le serveur toutes les cinq minutes.
+v|einbetten|intégrer (incorporer)|B2|p|Das Schulungsvideo ist direkt in die Hilfeseite eingebettet.|La vidéo de formation est intégrée directement dans la page d'aide.
+v|validieren|valider|B2|p|Die Eingaben im Formular werden sowohl im Browser als auch auf dem Server validiert.|Les saisies du formulaire sont validées aussi bien dans le navigateur que sur le serveur.
+n|die Push-Benachrichtigung|notification push|B2|p|Bei einer Störung der Anlage erhält der Schichtleiter sofort eine Push-Benachrichtigung.|En cas de panne de l'installation, le chef d'équipe reçoit immédiatement une notification push.
+n|die Gesichtserkennung|reconnaissance faciale|B2|p|Die Gesichtserkennung am Eingang ersetzt im Labor den Werksausweis.|Au laboratoire, la reconnaissance faciale à l'entrée remplace le badge d'entreprise.
+n|die Ortung|localisation|B2|p|Die Ortung der Servicefahrzeuge erfolgt über GPS und Mobilfunk.|La localisation des véhicules de service se fait par GPS et réseau mobile.
+n|die Wischgeste|geste de balayage|B2|b|Mit einer Wischgeste nach links gelangt man zur nächsten Seite der Checkliste.|D'un geste de balayage vers la gauche, on passe à la page suivante de la liste de contrôle.
+a|nativ|natif|B2|p|Die native App reagiert schneller als die Version im Browser.|L'application native réagit plus vite que la version dans le navigateur.
+a|geräteübergreifend|multi-appareils|B2|p|Notizen werden geräteübergreifend synchronisiert, also auf Laptop und Handy gleichzeitig.|Les notes sont synchronisées sur tous les appareils, donc sur l'ordinateur portable et le téléphone en même temps.
+n|der Statuscode|code d'état|C1|a|Der Statuscode 404 bedeutet, dass die angeforderte Seite nicht gefunden wurde.|Le code d'état 404 signifie que la page demandée n'a pas été trouvée.
+n|der Endpunkt|point de terminaison|C1|a|Jeder Endpunkt der Schnittstelle liefert die Daten im JSON-Format zurück.|Chaque point de terminaison de l'interface renvoie les données au format JSON.
+v|rendern|faire le rendu|C1|a|Die Seite wird auf dem Server gerendert und fertig an den Browser geschickt.|La page est rendue sur le serveur et envoyée prête au navigateur.
+n|die Auszeichnungssprache|langage de balisage|C1|a|HTML ist eine Auszeichnungssprache und keine Programmiersprache im engeren Sinn.|HTML est un langage de balisage et non un langage de programmation au sens strict.
+n|die Eingabevalidierung|validation des saisies|C1|a|Eine fehlende Eingabevalidierung öffnet Angreifern die Tür für Datenbankmanipulationen.|L'absence de validation des saisies ouvre la porte aux attaquants pour manipuler la base de données.
+n|das Content-Management-System|système de gestion de contenu|C1|p|Über das Content-Management-System pflegt die Marketingabteilung die Texte ohne Programmierkenntnisse.|Grâce au système de gestion de contenu, le service marketing gère les textes sans connaissances en programmation.
+n|der Emulator|émulateur|C1|a|Die App wird zuerst im Emulator und danach auf echten Geräten getestet.|L'application est d'abord testée dans l'émulateur, puis sur de vrais appareils.
+a|serverseitig|côté serveur|C1|a|Die Preise werden serverseitig berechnet, damit niemand sie im Browser manipulieren kann.|Les prix sont calculés côté serveur pour que personne ne puisse les manipuler dans le navigateur.
+a|clientseitig|côté client|C1|a|Die clientseitige Prüfung ersetzt nicht die Kontrolle auf dem Server.|La vérification côté client ne remplace pas le contrôle sur le serveur.
+n|die Responsivität|adaptabilité (responsive)|C2|a|Die Responsivität der Oberfläche wird auf zehn verschiedenen Bildschirmgrößen geprüft.|L'adaptabilité de l'interface est vérifiée sur dix tailles d'écran différentes.
+n|das Sprachmodell|modèle de langage|B2|p|Das Sprachmodell fasst lange Prüfberichte in wenigen Sätzen zusammen.|Le modèle de langage résume de longs rapports d'essai en quelques phrases.
+n|die Bilderkennung|reconnaissance d'images|B2|p|Eine Kamera mit Bilderkennung sortiert beschädigte Teile automatisch aus.|Une caméra avec reconnaissance d'images écarte automatiquement les pièces endommagées.
+n|die Spracherkennung|reconnaissance vocale|B2|p|Dank Spracherkennung kann der Techniker den Bericht diktieren, statt ihn zu tippen.|Grâce à la reconnaissance vocale, le technicien peut dicter le rapport au lieu de le taper.
+n|die maschinelle Übersetzung|traduction automatique|B2|p|Die maschinelle Übersetzung der Betriebsanleitung muss von einem Fachmann geprüft werden.|La traduction automatique du mode d'emploi doit être vérifiée par un spécialiste.
+v|klassifizieren|classifier|B2|p|Das Modell klassifiziert eingehende E-Mails nach Reklamation, Bestellung und Anfrage.|Le modèle classe les e-mails entrants en réclamation, commande et demande.
+n|die Klassifizierung|classification|B2|p|Bei der Klassifizierung der Fehlerbilder erreicht das System eine hohe Trefferquote.|Lors de la classification des types de défauts, le système atteint un taux de réussite élevé.
+v|vorhersagen|prédire|B2|p|Das System soll vorhersagen, wann ein Lager ausgetauscht werden muss.|Le système doit prédire quand un roulement doit être remplacé.
+v|generieren|générer|B2|p|Aus den Messdaten wird jeden Morgen automatisch ein Bericht generiert.|À partir des données de mesure, un rapport est généré automatiquement chaque matin.
+a|KI-gestützt|assisté par IA|B2|p|Die KI-gestützte Qualitätskontrolle erkennt auch feine Kratzer im Lack.|Le contrôle qualité assisté par IA détecte aussi de fines rayures dans la peinture.
+a|lernfähig|capable d'apprendre|B2|p|Das lernfähige System verbessert seine Ergebnisse mit jeder neuen Rückmeldung.|Le système capable d'apprendre améliore ses résultats à chaque nouveau retour.
+n|der Trainingsdatensatz|jeu de données d'entraînement|C1|a|Der Trainingsdatensatz enthält zehntausend Fotos von guten und fehlerhaften Schweißnähten.|Le jeu de données d'entraînement contient dix mille photos de soudures bonnes et défectueuses.
+n|das überwachte Lernen|apprentissage supervisé|C1|a|Beim überwachten Lernen braucht jedes Trainingsbeispiel eine bekannte richtige Antwort.|Dans l'apprentissage supervisé, chaque exemple d'entraînement a besoin d'une bonne réponse connue.
+n|das unüberwachte Lernen|apprentissage non supervisé|C1|a|Mit unüberwachtem Lernen findet der Algorithmus selbst Gruppen ähnlicher Kunden.|Avec l'apprentissage non supervisé, l'algorithme trouve lui-même des groupes de clients similaires.
+n|das bestärkende Lernen|apprentissage par renforcement|C2|a|Beim bestärkenden Lernen lernt der Roboter durch Belohnung für erfolgreiche Griffe.|Dans l'apprentissage par renforcement, le robot apprend grâce à une récompense pour les saisies réussies.
+n|die Regression|régression|C1|a|Mit einer linearen Regression wird der Energieverbrauch aus der Außentemperatur geschätzt.|Avec une régression linéaire, on estime la consommation d'énergie à partir de la température extérieure.
+n|die Überanpassung|surapprentissage|C2|a|Wegen Überanpassung erkennt das Modell nur die Trainingsbilder, aber keine neuen Teile.|À cause du surapprentissage, le modèle ne reconnaît que les images d'entraînement, mais aucune nouvelle pièce.
+n|die Aktivierungsfunktion|fonction d'activation|C1|a|Jedes Neuron im Netz berechnet seine Ausgabe über eine Aktivierungsfunktion.|Chaque neurone du réseau calcule sa sortie à l'aide d'une fonction d'activation.
+n|die Verlustfunktion|fonction de perte|C1|a|Während des Trainings sinkt der Wert der Verlustfunktion von Epoche zu Epoche.|Pendant l'entraînement, la valeur de la fonction de perte diminue d'une époque à l'autre.
+n|das Gradientenverfahren|méthode du gradient|C2|a|Das Gradientenverfahren passt die Gewichte schrittweise in Richtung kleinerer Fehler an.|La méthode du gradient ajuste les poids pas à pas dans le sens d'erreurs plus faibles.
+n|die Merkmalsextraktion|extraction de caractéristiques|C1|a|Vor der Merkmalsextraktion werden die Schwingungssignale gefiltert und normiert.|Avant l'extraction de caractéristiques, les signaux de vibration sont filtrés et normalisés.
+a|generativ|génératif|C1|a|Generative Modelle erzeugen aus einer kurzen Beschreibung ganze Texte oder Bilder.|Les modèles génératifs produisent des textes ou des images entiers à partir d'une courte description.
+a|voreingenommen|biaisé|C1|p|Sind die Trainingsdaten einseitig, trifft das Modell voreingenommene Entscheidungen.|Si les données d'entraînement sont déséquilibrées, le modèle prend des décisions biaisées.
+v|annotieren|annoter|C1|a|Zwei Werkstudenten annotieren die Bilder und markieren jeden Riss von Hand.|Deux étudiants salariés annotent les images et marquent chaque fissure à la main.
+n|die Trefferquote|taux de réussite|C1|p|Die Trefferquote der automatischen Prüfung liegt inzwischen über neunundneunzig Prozent.|Le taux de réussite du contrôle automatique dépasse désormais quatre-vingt-dix-neuf pour cent.
+n|die Datenvisualisierung|visualisation de données|B2|p|Eine gute Datenvisualisierung zeigt Engpässe in der Produktion auf einen Blick.|Une bonne visualisation de données montre les goulets d'étranglement de la production en un coup d'œil.
+n|das Dashboard|tableau de bord|B2|p|Auf dem Dashboard sieht die Werkleitung alle Kennzahlen der Linien in Echtzeit.|Sur le tableau de bord, la direction de l'usine voit en temps réel tous les indicateurs des lignes.
+n|der Datenpunkt|point de données|B2|p|Jeder Datenpunkt im Diagramm steht für eine Messung pro Minute.|Chaque point de données du graphique correspond à une mesure par minute.
+n|die Datenquelle|source de données|B2|p|Für den Bericht werden drei Datenquellen zusammengeführt: Lager, Vertrieb und Einkauf.|Pour le rapport, trois sources de données sont réunies : stock, ventes et achats.
+n|die Datenbasis|base de données (ensemble de données)|B2|p|Für eine verlässliche Prognose ist die Datenbasis von drei Monaten zu klein.|Pour une prévision fiable, une base de données de trois mois est trop petite.
+n|die Datenaufbereitung|préparation des données|C1|a|Die Datenaufbereitung kostet oft mehr Zeit als die eigentliche Analyse.|La préparation des données prend souvent plus de temps que l'analyse proprement dite.
+v|aggregieren|agréger|C1|a|Die Sekundenwerte werden für den Monatsbericht zu Stundenmitteln aggregiert.|Les valeurs à la seconde sont agrégées en moyennes horaires pour le rapport mensuel.
+n|die Pivot-Tabelle|tableau croisé dynamique|B2|p|Mit einer Pivot-Tabelle lassen sich die Ausfälle schnell nach Maschine und Monat ordnen.|Avec un tableau croisé dynamique, on peut rapidement classer les pannes par machine et par mois.
+n|die Zeitreihe|série chronologique|C1|a|Die Zeitreihe der Temperatur zeigt jeden Montag einen deutlichen Anstieg.|La série chronologique de la température montre une nette hausse chaque lundi.
+a|unstrukturiert|non structuré|B2|p|E-Mails und Freitexte gelten als unstrukturierte Daten und sind schwer auszuwerten.|Les e-mails et les textes libres sont considérés comme des données non structurées et sont difficiles à analyser.
+a|strukturiert|structuré|B2|p|In der Datenbank liegen die Auftragsdaten strukturiert in Tabellen vor.|Dans la base de données, les données des commandes sont disponibles de manière structurée dans des tableaux.
+v|sortieren|trier|A2|b|Die Liste lässt sich mit einem Klick nach Datum sortieren.|La liste peut être triée par date en un clic.
+a|numerisch|numérique (chiffré)|B2|p|In das Feld Menge dürfen nur numerische Werte eingegeben werden.|Dans le champ Quantité, seules des valeurs numériques peuvent être saisies.
+a|alphanumerisch|alphanumérique|C1|p|Die Seriennummer ist alphanumerisch und enthält zwölf Zeichen.|Le numéro de série est alphanumérique et comporte douze caractères.
+a|textbasiert|en mode texte|B2|p|Auf dem Server gibt es keine grafische Oberfläche, nur eine textbasierte Konsole.|Sur le serveur, il n'y a pas d'interface graphique, seulement une console en mode texte.
+v|abarbeiten|traiter (dans l'ordre)|C1|p|Der Server muss die Anfragen in der Reihenfolge ihres Eingangs abarbeiten.|Le serveur doit traiter les requêtes dans leur ordre d'arrivée.
+v|zuweisen|attribuer|B2|p|Der Router soll jedem Gerät im Netz automatisch eine IP-Adresse zuweisen.|Le routeur doit attribuer automatiquement une adresse IP à chaque appareil du réseau.
+v|portieren|porter (un logiciel)|C1|a|Die alte Steuerungssoftware soll auf eine moderne Plattform portiert werden.|L'ancien logiciel de commande doit être porté sur une plateforme moderne.
+v|migrieren|migrer|C1|p|Am Wochenende werden alle Postfächer auf den neuen Mailserver migriert.|Le week-end, toutes les boîtes aux lettres sont migrées vers le nouveau serveur de messagerie.
+v|replizieren|répliquer|C1|a|Die Datenbank wird in Echtzeit auf einen zweiten Standort repliziert.|La base de données est répliquée en temps réel sur un deuxième site.
+v|indizieren|indexer|C1|a|Damit die Suche schnell bleibt, werden neue Dokumente nachts indiziert.|Pour que la recherche reste rapide, les nouveaux documents sont indexés la nuit.
+v|allokieren|allouer|C2|a|Das Programm allokiert beim Start Speicher für zehntausend Messwerte.|Le programme alloue au démarrage de la mémoire pour dix mille mesures.
+v|parallelisieren|paralléliser|C2|a|Die Berechnung lässt sich gut parallelisieren und auf acht Kerne verteilen.|Le calcul se parallélise bien et peut être réparti sur huit cœurs.
+v|modularisieren|modulariser|C2|a|Um die Wartung zu erleichtern, wurde das große Programm modularisiert.|Pour faciliter la maintenance, le gros programme a été modularisé.
+v|emulieren|émuler|C2|a|Die Software emuliert eine alte Steuerung, damit die Programme weiter laufen.|Le logiciel émule une ancienne commande pour que les programmes continuent de fonctionner.
+v|überladen|surcharger (une méthode)|C1|a|Die Methode wird überladen, damit sie sowohl ganze Zahlen als auch Texte annimmt.|La méthode est surchargée pour accepter aussi bien des entiers que des textes.
+a|modular|modulaire|B2|p|Die Software ist modular aufgebaut, sodass man einzelne Teile austauschen kann.|Le logiciel a une structure modulaire, de sorte qu'on peut remplacer certaines parties.
+a|skalierbar|évolutif (extensible)|C1|p|Die Cloudlösung ist skalierbar und wächst mit der Zahl der Nutzer.|La solution cloud est évolutive et grandit avec le nombre d'utilisateurs.
+a|kryptografisch|cryptographique|C1|a|Jede Nachricht wird mit einem kryptografischen Verfahren vor Manipulation geschützt.|Chaque message est protégé contre la manipulation par un procédé cryptographique.
+a|unverschlüsselt|non chiffré|B2|p|Kundendaten dürfen niemals unverschlüsselt per E-Mail verschickt werden.|Les données clients ne doivent jamais être envoyées par e-mail sans être chiffrées.
+a|verschlüsselt|chiffré|B1|b|Die Festplatten aller Dienstlaptops sind vollständig verschlüsselt.|Les disques durs de tous les ordinateurs portables de service sont entièrement chiffrés.
+a|sicherheitskritisch|critique pour la sécurité|C1|p|Sicherheitskritische Updates werden außerhalb des normalen Wartungsfensters eingespielt.|Les mises à jour critiques pour la sécurité sont installées en dehors de la fenêtre de maintenance habituelle.
+n|die Ende-zu-Ende-Verschlüsselung|chiffrement de bout en bout|B2|p|Dank Ende-zu-Ende-Verschlüsselung kann selbst der Anbieter die Nachrichten nicht lesen.|Grâce au chiffrement de bout en bout, même le fournisseur ne peut pas lire les messages.

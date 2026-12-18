@@ -1,0 +1,136 @@
+# Lot 2 — Technik · Physik
+@src lot2-technik-2026-12
+@dom technik
+@sub physics
+n|die Mechanik|mécanique|B1|b|Die Mechanik beschreibt die Bewegung von Körpern und die Wirkung von Kräften.|La mécanique décrit le mouvement des corps et l'effet des forces.
+n|die Gewichtskraft|poids;force de pesanteur|B2|b|Die Gewichtskraft eines Körpers hängt von seiner Masse und der Fallbeschleunigung ab.|Le poids d'un corps dépend de sa masse et de l'accélération de la pesanteur.
+n|die Beschleunigung|accélération|B1|b|Aus dem Weg-Zeit-Diagramm lässt sich die Beschleunigung des Wagens berechnen.|À partir du diagramme distance-temps, on peut calculer l'accélération du chariot.
+n|die Fallbeschleunigung|accélération de la pesanteur|B2|p|Die Fallbeschleunigung beträgt in Mitteleuropa etwa 9,81 Meter pro Sekunde zum Quadrat.|En Europe centrale, l'accélération de la pesanteur vaut environ 9,81 mètres par seconde carrée.
+n|der freie Fall|chute libre|B2|b|Beim freien Fall im Vakuum fallen Feder und Kugel gleich schnell.|En chute libre dans le vide, la plume et la bille tombent à la même vitesse.
+n|die Trägheit|inertie|B2|b|Wegen der Trägheit rutscht die Ladung beim Bremsen nach vorne.|À cause de l'inertie, le chargement glisse vers l'avant au freinage.
+n|das Trägheitsmoment|moment d'inertie|C1|p|Das Trägheitsmoment der Schwungscheibe hängt stark von ihrem Radius ab.|Le moment d'inertie du volant dépend fortement de son rayon.
+n|die Impulserhaltung|conservation de la quantité de mouvement|C1|p|Mit der Impulserhaltung berechnen wir die Geschwindigkeit nach dem Stoß.|Avec la conservation de la quantité de mouvement, nous calculons la vitesse après le choc.
+n|der Drehimpuls|moment cinétique|C1|a|Eine Eiskunstläuferin dreht sich schneller, weil ihr Drehimpuls erhalten bleibt.|Une patineuse tourne plus vite parce que son moment cinétique est conservé.
+n|der Stoß|choc;collision|B1|b|Beim elastischen Stoß geht keine kinetische Energie verloren.|Lors d'un choc élastique, aucune énergie cinétique n'est perdue.
+n|die Lageenergie|énergie potentielle de pesanteur|B2|p|Beim Hochheben der Last nimmt ihre Lageenergie zu.|En soulevant la charge, son énergie potentielle de pesanteur augmente.
+n|die Bewegungsenergie|énergie cinétique|B1|b|Beim Bremsen wird die Bewegungsenergie in Wärme umgewandelt.|Au freinage, l'énergie cinétique est transformée en chaleur.
+n|die Energieerhaltung|conservation de l'énergie|B2|b|Nach dem Satz der Energieerhaltung kann Energie weder entstehen noch verschwinden.|Selon le principe de conservation de l'énergie, l'énergie ne peut ni apparaître ni disparaître.
+n|die Reibung|frottement|B1|b|Durch Reibung erwärmen sich die Bremsscheiben stark.|Sous l'effet du frottement, les disques de frein chauffent fortement.
+n|die Reibungszahl|coefficient de frottement|B2|p|Die Reibungszahl zwischen Gummi und trockenem Asphalt ist relativ hoch.|Le coefficient de frottement entre le caoutchouc et l'asphalte sec est relativement élevé.
+n|die Haftreibung|frottement statique;adhérence|B2|p|Solange die Haftreibung ausreicht, bleibt die Kiste auf der Rampe stehen.|Tant que le frottement statique suffit, la caisse reste immobile sur la rampe.
+n|die Gleitreibung|frottement de glissement|B2|p|Die Gleitreibung ist meist kleiner als die Haftreibung.|Le frottement de glissement est généralement plus faible que le frottement statique.
+n|der Luftwiderstand|résistance de l'air|B1|b|Bei hohen Geschwindigkeiten steigt der Luftwiderstand stark an.|À grande vitesse, la résistance de l'air augmente fortement.
+n|die Schwerkraft|gravité;pesanteur|B1|b|Die Schwerkraft zieht alle Körper zum Erdmittelpunkt hin.|La gravité attire tous les corps vers le centre de la Terre.
+n|die Gravitation|gravitation|B2|b|Die Gravitation hält den Mond auf seiner Bahn um die Erde.|La gravitation maintient la Lune sur son orbite autour de la Terre.
+n|die Zentripetalkraft|force centripète|C1|p|Die Zentripetalkraft hält das Fahrzeug in der Kurve auf seiner Bahn.|La force centripète maintient le véhicule sur sa trajectoire dans le virage.
+n|die Fliehkraft|force centrifuge|B2|b|In der Zentrifuge trennt die Fliehkraft die Bestandteile der Probe.|Dans la centrifugeuse, la force centrifuge sépare les composants de l'échantillon.
+n|die Winkelgeschwindigkeit|vitesse angulaire|B2|p|Die Winkelgeschwindigkeit der Scheibe wird in Radiant pro Sekunde angegeben.|La vitesse angulaire du disque s'exprime en radians par seconde.
+n|die Kreisbewegung|mouvement circulaire|B2|b|Bei einer gleichförmigen Kreisbewegung ändert sich ständig die Richtung der Geschwindigkeit.|Dans un mouvement circulaire uniforme, la direction de la vitesse change constamment.
+n|der Hebel|levier|B1|b|Mit einem langen Hebel lässt sich die schwere Platte leicht anheben.|Avec un long levier, on peut soulever facilement la plaque lourde.
+n|das Hebelgesetz|loi du levier|B2|b|Nach dem Hebelgesetz gilt: Kraft mal Kraftarm gleich Last mal Lastarm.|Selon la loi du levier : force fois bras de force égale charge fois bras de charge.
+n|die schiefe Ebene|plan incliné|B2|b|Auf der schiefen Ebene zerlegen wir die Gewichtskraft in zwei Komponenten.|Sur le plan incliné, nous décomposons le poids en deux composantes.
+n|der Flaschenzug|palan|B2|b|Mit einem Flaschenzug braucht man nur einen Bruchteil der Kraft.|Avec un palan, il ne faut qu'une fraction de la force.
+n|der Vektor|vecteur|B2|b|Die Geschwindigkeit ist ein Vektor mit Betrag und Richtung.|La vitesse est un vecteur avec une norme et une direction.
+n|die Kräftezerlegung|décomposition des forces|C1|p|Die Kräftezerlegung zeigt, welcher Anteil der Last auf das Seil wirkt.|La décomposition des forces montre quelle part de la charge agit sur le câble.
+n|das Kräfteparallelogramm|parallélogramme des forces|C1|p|Die resultierende Kraft lässt sich zeichnerisch mit dem Kräfteparallelogramm ermitteln.|La force résultante peut être déterminée graphiquement avec le parallélogramme des forces.
+n|die Resultierende|résultante|C1|p|Die Resultierende aller Kräfte ist null, also ruht der Körper.|La résultante de toutes les forces est nulle, donc le corps est au repos.
+n|die Gegenkraft|réaction;force opposée|B2|b|Jede Kraft erzeugt eine gleich große Gegenkraft in entgegengesetzter Richtung.|Toute force engendre une réaction de même intensité dans le sens opposé.
+n|die Bahnkurve|trajectoire|C1|p|Die Bahnkurve eines waagerecht geworfenen Körpers ist eine Parabel.|La trajectoire d'un corps lancé horizontalement est une parabole.
+n|der Wurf|lancer;jet|B1|b|Beim schrägen Wurf erreicht der Ball bei 45 Grad die größte Weite.|Lors d'un lancer oblique, la balle atteint la plus grande portée à 45 degrés.
+n|die Schwingung|oscillation;vibration|B2|b|Die Schwingung der Feder wird mit einem Bewegungssensor aufgezeichnet.|L'oscillation du ressort est enregistrée avec un capteur de mouvement.
+n|das Pendel|pendule|B1|b|Die Schwingungsdauer des Pendels hängt nur von seiner Länge ab.|La période du pendule ne dépend que de sa longueur.
+n|die Schwingungsdauer|période (d'oscillation)|B2|p|Wir messen die Schwingungsdauer über zehn Perioden, um den Fehler zu verringern.|Nous mesurons la période sur dix oscillations pour réduire l'erreur.
+n|die Dämpfung|amortissement|B2|p|Eine starke Dämpfung verhindert, dass die Messnadel lange nachschwingt.|Un fort amortissement empêche l'aiguille de mesure d'osciller longtemps.
+n|die Resonanz|résonance|B2|b|Bei Resonanz kann die Amplitude der Brücke gefährlich groß werden.|À la résonance, l'amplitude du pont peut devenir dangereusement grande.
+n|die Eigenfrequenz|fréquence propre|C1|p|Die Eigenfrequenz des Bauteils darf nicht mit der Drehzahl des Motors zusammenfallen.|La fréquence propre de la pièce ne doit pas coïncider avec la vitesse de rotation du moteur.
+n|die Federkonstante|constante de raideur;raideur du ressort|B2|p|Aus der Dehnung der Feder bestimmen wir ihre Federkonstante.|À partir de l'allongement du ressort, nous déterminons sa constante de raideur.
+n|das hookesche Gesetz|loi de Hooke|C1|p|Im elastischen Bereich gilt das hookesche Gesetz für die Feder.|Dans le domaine élastique, la loi de Hooke s'applique au ressort.
+n|der Schweredruck|pression hydrostatique|C1|p|Der Schweredruck im Wasser nimmt pro zehn Meter Tiefe um etwa ein Bar zu.|La pression hydrostatique dans l'eau augmente d'environ un bar tous les dix mètres de profondeur.
+n|die Viskosität|viscosité|C1|p|Die Viskosität des Öls nimmt mit steigender Temperatur ab.|La viscosité de l'huile diminue lorsque la température augmente.
+n|die Strömung|écoulement;courant|B1|b|Im engen Rohrabschnitt ist die Strömung schneller als im weiten.|Dans la section étroite du tube, l'écoulement est plus rapide que dans la section large.
+n|die laminare Strömung|écoulement laminaire|C1|a|Bei kleiner Geschwindigkeit bleibt die laminare Strömung im Rohr erhalten.|À faible vitesse, l'écoulement laminaire se maintient dans le tube.
+n|die Turbulenz|turbulence|B2|b|Hinter dem Hindernis bilden sich Wirbel und Turbulenzen.|Derrière l'obstacle se forment des tourbillons et des turbulences.
+n|die Thermodynamik|thermodynamique|B2|b|Die Thermodynamik erklärt, warum keine Maschine einen Wirkungsgrad von hundert Prozent erreicht.|La thermodynamique explique pourquoi aucune machine n'atteint un rendement de cent pour cent.
+n|der Hauptsatz|principe (de la thermodynamique)|C1|p|Der erste Hauptsatz der Thermodynamik ist eine Form der Energieerhaltung.|Le premier principe de la thermodynamique est une forme de conservation de l'énergie.
+n|die Wärme|chaleur|A2|b|Die Wärme fließt immer vom wärmeren zum kälteren Körper.|La chaleur passe toujours du corps le plus chaud au corps le plus froid.
+n|die Wärmemenge|quantité de chaleur|B2|p|Die zugeführte Wärmemenge wird aus Masse, Temperaturänderung und spezifischer Wärmekapazität berechnet.|La quantité de chaleur apportée se calcule à partir de la masse, de la variation de température et de la capacité thermique massique.
+n|die Wärmekapazität|capacité thermique|B2|p|Wasser hat eine sehr hohe Wärmekapazität und speichert deshalb viel Energie.|L'eau a une capacité thermique très élevée et stocke donc beaucoup d'énergie.
+n|die Wärmeleitfähigkeit|conductivité thermique|C1|p|Kupfer hat eine hohe Wärmeleitfähigkeit und eignet sich für Kühlkörper.|Le cuivre a une conductivité thermique élevée et convient aux dissipateurs.
+n|die Wärmeleitung|conduction thermique|B1|b|Durch Wärmeleitung wird der Griff des Metalltopfs schnell heiß.|Par conduction thermique, la poignée de la casserole métallique devient vite chaude.
+n|die Wärmestrahlung|rayonnement thermique|B2|b|Die Wärmekamera macht die Wärmestrahlung der Bauteile sichtbar.|La caméra thermique rend visible le rayonnement thermique des composants.
+n|die Konvektion|convection|B2|p|Im Heizkörper sorgt die Konvektion für die Verteilung der warmen Luft.|Dans le radiateur, la convection assure la répartition de l'air chaud.
+n|die Wärmeübertragung|transfert thermique|B2|p|Rippen vergrößern die Oberfläche und verbessern die Wärmeübertragung.|Les ailettes augmentent la surface et améliorent le transfert thermique.
+n|der Wärmeübergang|transfert de chaleur (par convection)|C1|a|Der Wärmeübergang an der Rohrwand hängt von der Strömungsgeschwindigkeit ab.|Le transfert de chaleur à la paroi du tube dépend de la vitesse d'écoulement.
+n|die absolute Temperatur|température absolue|C1|p|In den Gasgesetzen muss man immer mit der absoluten Temperatur rechnen.|Dans les lois des gaz, il faut toujours calculer avec la température absolue.
+n|der absolute Nullpunkt|zéro absolu|B2|b|Der absolute Nullpunkt liegt bei minus 273,15 Grad Celsius.|Le zéro absolu se situe à moins 273,15 degrés Celsius.
+n|das Kelvin|kelvin|B2|b|Temperaturdifferenzen werden in der Physik meist in Kelvin angegeben.|En physique, les écarts de température sont généralement exprimés en kelvins.
+n|der Schmelzpunkt|point de fusion|B1|b|Zinn hat einen niedrigen Schmelzpunkt und eignet sich zum Löten.|L'étain a un point de fusion bas et convient au brasage.
+n|die Verdampfung|vaporisation;évaporation|B2|b|Bei der Verdampfung nimmt das Wasser viel Energie auf.|Lors de la vaporisation, l'eau absorbe beaucoup d'énergie.
+n|die Kondensation|condensation|B2|b|An der kalten Scheibe kommt es zur Kondensation des Wasserdampfs.|Sur la vitre froide, la vapeur d'eau se condense.
+n|die Verdampfungswärme|chaleur latente de vaporisation|C2|a|Die hohe Verdampfungswärme des Wassers wird in Kühltürmen genutzt.|La forte chaleur latente de vaporisation de l'eau est exploitée dans les tours de refroidissement.
+n|die Wärmeausdehnung|dilatation thermique|B1|b|Wegen der Wärmeausdehnung haben Brücken Dehnungsfugen.|À cause de la dilatation thermique, les ponts ont des joints de dilatation.
+n|der Ausdehnungskoeffizient|coefficient de dilatation|C1|p|Der Ausdehnungskoeffizient von Glas ist kleiner als der von Aluminium.|Le coefficient de dilatation du verre est plus faible que celui de l'aluminium.
+n|das ideale Gas|gaz parfait|C1|p|Luft kann bei Normaldruck näherungsweise als ideales Gas behandelt werden.|À pression normale, l'air peut être traité approximativement comme un gaz parfait.
+n|die Zustandsgleichung|équation d'état|C1|a|Mit der Zustandsgleichung berechnen wir das Volumen des Gases nach der Erwärmung.|Avec l'équation d'état, nous calculons le volume du gaz après l'échauffement.
+n|die Entropie|entropie|C2|a|In einem abgeschlossenen System nimmt die Entropie niemals ab.|Dans un système isolé, l'entropie ne diminue jamais.
+n|die Enthalpie|enthalpie|C2|a|Die Enthalpie des Dampfes lesen wir aus der Dampftafel ab.|Nous lisons l'enthalpie de la vapeur dans la table de vapeur.
+n|der Kreisprozess|cycle thermodynamique|C1|a|Der Carnot-Kreisprozess liefert den höchstmöglichen Wirkungsgrad einer Wärmekraftmaschine.|Le cycle de Carnot fournit le rendement maximal possible d'une machine thermique.
+n|die isotherme Zustandsänderung|transformation isotherme|C2|a|Bei einer isothermen Zustandsänderung bleibt die Temperatur des Gases konstant.|Lors d'une transformation isotherme, la température du gaz reste constante.
+n|die Optik|optique|B2|b|In der Optik lernen wir, wie Linsen ein Bild erzeugen.|En optique, nous apprenons comment les lentilles forment une image.
+n|der Lichtstrahl|rayon lumineux|B1|b|Der Lichtstrahl wird an der Grenzfläche zum Wasser gebrochen.|Le rayon lumineux est réfracté à l'interface avec l'eau.
+n|die Brechung|réfraction|B2|b|Die Brechung des Lichts lässt den Stab im Wasser geknickt erscheinen.|La réfraction de la lumière fait paraître le bâton brisé dans l'eau.
+n|der Brechungsindex|indice de réfraction|B2|p|Der Brechungsindex des Glases wurde mit einem Refraktometer bestimmt.|L'indice de réfraction du verre a été déterminé avec un réfractomètre.
+n|der Einfallswinkel|angle d'incidence|B2|p|Wir vergrößern den Einfallswinkel schrittweise um fünf Grad.|Nous augmentons l'angle d'incidence par pas de cinq degrés.
+n|die Totalreflexion|réflexion totale|B2|p|In der Glasfaser wird das Licht durch Totalreflexion weitergeleitet.|Dans la fibre optique, la lumière est guidée par réflexion totale.
+n|die Linse|lentille|B1|b|Die Linse bündelt das Sonnenlicht in einem hellen Punkt.|La lentille concentre la lumière du soleil en un point lumineux.
+n|die Sammellinse|lentille convergente|B2|p|Eine Sammellinse erzeugt auf dem Schirm ein umgekehrtes, reelles Bild.|Une lentille convergente forme sur l'écran une image réelle et inversée.
+n|die Zerstreuungslinse|lentille divergente|B2|p|Eine Zerstreuungslinse erzeugt nur virtuelle Bilder.|Une lentille divergente ne forme que des images virtuelles.
+n|die Brennweite|distance focale|B2|p|Die Brennweite der Linse bestimmen wir mit einem weit entfernten Gegenstand.|Nous déterminons la distance focale de la lentille avec un objet très éloigné.
+n|der Brennpunkt|foyer|B2|b|Parallele Strahlen treffen sich hinter der Linse im Brennpunkt.|Les rayons parallèles se rencontrent derrière la lentille au foyer.
+n|die optische Achse|axe optique|C1|p|Die Lampe muss genau auf der optischen Achse stehen.|La lampe doit se trouver exactement sur l'axe optique.
+n|die optische Bank|banc d'optique|C1|p|Linse, Blende und Schirm werden auf der optischen Bank ausgerichtet.|La lentille, le diaphragme et l'écran sont alignés sur le banc d'optique.
+n|die Blende|diaphragme|B2|p|Mit einer kleineren Blende wird das Bild schärfer, aber dunkler.|Avec un diaphragme plus petit, l'image devient plus nette mais plus sombre.
+n|die Wellenlänge|longueur d'onde|B2|b|Rotes Licht hat eine größere Wellenlänge als blaues Licht.|La lumière rouge a une longueur d'onde plus grande que la lumière bleue.
+n|die Beugung|diffraction|B2|p|Hinter dem schmalen Spalt zeigt sich die Beugung des Laserlichts.|Derrière la fente étroite apparaît la diffraction de la lumière laser.
+n|die Interferenz|interférence|B2|p|Durch Interferenz entstehen auf dem Schirm helle und dunkle Streifen.|Par interférence apparaissent sur l'écran des franges claires et sombres.
+n|der Doppelspalt|fentes de Young;double fente|C1|a|Mit dem Doppelspalt wird die Wellennatur des Lichts nachgewiesen.|Avec les fentes de Young, on démontre la nature ondulatoire de la lumière.
+n|das Beugungsgitter|réseau de diffraction|C1|a|Mit dem Beugungsgitter messen wir die Wellenlänge des Lasers.|Avec le réseau de diffraction, nous mesurons la longueur d'onde du laser.
+n|die Polarisation|polarisation|B2|p|Die Polarisation des Lichts wird mit zwei gekreuzten Filtern gezeigt.|La polarisation de la lumière est démontrée avec deux filtres croisés.
+n|die Lichtgeschwindigkeit|vitesse de la lumière|B1|b|Die Lichtgeschwindigkeit im Vakuum beträgt fast 300 000 Kilometer pro Sekunde.|La vitesse de la lumière dans le vide est de près de 300 000 kilomètres par seconde.
+n|die Beleuchtungsstärke|éclairement|B2|p|Die Beleuchtungsstärke am Arbeitsplatz wird mit einem Luxmeter geprüft.|L'éclairement au poste de travail est contrôlé avec un luxmètre.
+n|der Lichtstrom|flux lumineux|C1|p|Der Lichtstrom einer Lampe wird in Lumen angegeben.|Le flux lumineux d'une lampe s'exprime en lumens.
+n|die Welle|onde|B1|b|Eine Welle transportiert Energie, aber keine Materie.|Une onde transporte de l'énergie, mais pas de matière.
+n|die Longitudinalwelle|onde longitudinale|C1|p|Schall breitet sich in Luft als Longitudinalwelle aus.|Le son se propage dans l'air sous forme d'onde longitudinale.
+n|die Transversalwelle|onde transversale|C1|p|Bei einer Transversalwelle schwingen die Teilchen quer zur Ausbreitungsrichtung.|Dans une onde transversale, les particules oscillent perpendiculairement à la direction de propagation.
+n|die stehende Welle|onde stationnaire|B2|p|Auf der gespannten Saite bildet sich eine stehende Welle.|Sur la corde tendue se forme une onde stationnaire.
+n|die Ausbreitungsgeschwindigkeit|vitesse de propagation|B2|p|Die Ausbreitungsgeschwindigkeit von Schall in Stahl ist viel höher als in Luft.|La vitesse de propagation du son dans l'acier est bien plus élevée que dans l'air.
+n|die Akustik|acoustique|B2|b|Die Akustik des Hörsaals wurde durch Absorber verbessert.|L'acoustique de l'amphithéâtre a été améliorée par des absorbeurs.
+n|der Schall|son|B1|b|Schall braucht ein Medium und kann sich im Vakuum nicht ausbreiten.|Le son a besoin d'un milieu et ne peut pas se propager dans le vide.
+n|die Schallgeschwindigkeit|vitesse du son|B1|b|Die Schallgeschwindigkeit in Luft beträgt etwa 343 Meter pro Sekunde.|La vitesse du son dans l'air est d'environ 343 mètres par seconde.
+n|der Schalldruckpegel|niveau de pression acoustique|B2|p|Der Schalldruckpegel an der Maschine liegt bei 85 Dezibel.|Le niveau de pression acoustique près de la machine est de 85 décibels.
+n|das Dezibel|décibel|B1|b|Eine Erhöhung um zehn Dezibel wird als doppelt so laut empfunden.|Une augmentation de dix décibels est perçue comme deux fois plus forte.
+n|der Infraschall|infrasons|B2|p|Infraschall liegt unterhalb der menschlichen Hörschwelle.|Les infrasons se situent en dessous du seuil d'audition humain.
+n|der Dopplereffekt|effet Doppler|B2|p|Wegen des Dopplereffekts klingt die Sirene beim Näherkommen höher.|À cause de l'effet Doppler, la sirène paraît plus aiguë quand elle s'approche.
+n|das Echo|écho|B1|b|Aus der Laufzeit des Echos berechnen wir die Entfernung zur Wand.|À partir du temps de parcours de l'écho, nous calculons la distance au mur.
+n|die Schalldämmung|isolation acoustique|B2|p|Die Schalldämmung der Wand wurde nach der Sanierung gemessen.|L'isolation acoustique du mur a été mesurée après la rénovation.
+n|die Stimmgabel|diapason|B2|b|Die angeschlagene Stimmgabel bringt die zweite Gabel zum Mitschwingen.|Le diapason frappé fait vibrer le second par résonance.
+n|die Schwebung|battement|C2|a|Zwei leicht verstimmte Töne erzeugen eine hörbare Schwebung.|Deux sons légèrement désaccordés produisent un battement audible.
+v|beschleunigen|accélérer|B1|b|Der Wagen wird auf der Fahrbahn gleichmäßig beschleunigt.|Le chariot est accéléré uniformément sur la piste.
+v|bündeln|concentrer;focaliser|B2|p|Der Hohlspiegel bündelt die Strahlen in seinem Brennpunkt.|Le miroir concave concentre les rayons en son foyer.
+v|sich ausbreiten|se propager|B2|b|Schall breitet sich in Wasser viel schneller aus als in Luft.|Le son se propage beaucoup plus vite dans l'eau que dans l'air.
+v|dämpfen|amortir;atténuer|B2|p|Gummipuffer dämpfen die Schwingungen der Maschine.|Des tampons en caoutchouc amortissent les vibrations de la machine.
+v|sich ausdehnen|se dilater|B1|b|Beim Erwärmen dehnt sich die Metallstange um einige Millimeter aus.|En chauffant, la barre métallique se dilate de quelques millimètres.
+v|verdampfen|s'évaporer;se vaporiser|B1|b|Im Kessel verdampft das Wasser bei hohem Druck.|Dans la chaudière, l'eau se vaporise sous haute pression.
+v|kondensieren|condenser|B2|b|Der Dampf kondensiert an den kalten Rohren des Wärmetauschers.|La vapeur se condense sur les tubes froids de l'échangeur de chaleur.
+v|erstarren|se solidifier|B2|b|Das flüssige Blei erstarrt in der Form innerhalb weniger Minuten.|Le plomb liquide se solidifie dans le moule en quelques minutes.
+v|sieden|bouillir|B2|b|Das Wasser im Becherglas beginnt bei 100 Grad zu sieden.|L'eau dans le bécher commence à bouillir à 100 degrés.
+v|ablenken|dévier|B2|b|Das Magnetfeld lenkt den Elektronenstrahl nach oben ab.|Le champ magnétique dévie le faisceau d'électrons vers le haut.
+v|abstrahlen|rayonner;émettre|C1|p|Ein heißer Körper strahlt Energie in Form von Infrarotlicht ab.|Un corps chaud rayonne de l'énergie sous forme de lumière infrarouge.
+v|absorbieren|absorber|B2|b|Schwarze Flächen absorbieren mehr Licht als weiße.|Les surfaces noires absorbent plus de lumière que les blanches.
+v|auslenken|écarter (de la position d'équilibre)|C1|p|Das Pendel wird um zehn Grad ausgelenkt und dann losgelassen.|Le pendule est écarté de dix degrés puis lâché.
+a|gleichförmig|uniforme|B2|p|Bei einer gleichförmigen Bewegung bleibt die Geschwindigkeit konstant.|Dans un mouvement uniforme, la vitesse reste constante.
+a|reibungsfrei|sans frottement|B2|p|In der Rechnung nehmen wir an, dass die Rolle reibungsfrei läuft.|Dans le calcul, nous supposons que la poulie tourne sans frottement.
+a|lichtdurchlässig|translucide;transparent|B2|b|Die lichtdurchlässige Abdeckung schützt den Sensor vor Staub.|Le cache translucide protège le capteur de la poussière.
+a|akustisch|acoustique|B2|b|Die Maschine gibt bei einer Störung ein akustisches Signal aus.|En cas de défaut, la machine émet un signal acoustique.
+a|adiabatisch|adiabatique|C2|a|Bei einer adiabatischen Verdichtung erwärmt sich die Luft im Zylinder.|Lors d'une compression adiabatique, l'air se réchauffe dans le cylindre.
+a|monochromatisch|monochromatique|C1|a|Für den Versuch brauchen wir monochromatisches Licht aus einem Laser.|Pour l'expérience, nous avons besoin de lumière monochromatique provenant d'un laser.

@@ -15,6 +15,10 @@ export const SUBDOMAINS: Record<string, string> = {
   surgery: 'Chirurgie', anesthesia_icu: 'Anesthésie, réanimation', emergency: 'Urgences', pharmacology: 'Pharmacologie',
   devices: 'Matériel médical', patient_record: 'Dossier patient', gynecology_obstetrics: 'Gynécologie, obstétrique',
   pediatrics: 'Pédiatrie', dermatology: 'Dermatologie', ophthalmology_ent: 'Ophtalmologie, ORL',
+  // Technik (cahier V4 § 3.2)
+  electrical: 'Elektrotechnik — électrotechnique', electronics: 'Elektronik — électronique', mechanical: 'Maschinenbau — mécanique',
+  computer_science: 'Informatik — informatique', physics: 'Physik — physique', automation: 'Automatisierung — automatisme',
+  production: 'Produktion, Instandhaltung — production, maintenance', mathematics: 'Mathematik — mathématiques',
 };
 export const subLabel = (sub?: string) => (sub && sub !== 'all' ? SUBDOMAINS[sub] ?? sub : '');
 /** Libellé d'un domaine (+ sous-domaine) ; « pflege » des anciennes données = Medizin › Pflege */

@@ -1,0 +1,138 @@
+# Lot 2 — Technik · Maschinenbau / Mechanik (Festigkeit, Werkstoffe, Toleranzen, Zeichnung, Schwingungen)
+@src lot2-technik-2026-12
+@dom technik
+@sub mechanical
+n|die Festigkeitslehre|résistance des matériaux|C1|p|In der Festigkeitslehre lernen die Studierenden, Spannungen in Trägern zu berechnen.|En résistance des matériaux, les étudiants apprennent à calculer les contraintes dans les poutres.
+n|die Druckfestigkeit|résistance à la compression|B2|p|Grauguss hat eine viel höhere Druckfestigkeit als Zugfestigkeit.|La fonte grise a une résistance à la compression bien plus élevée que sa résistance à la traction.
+n|die Streckgrenze|limite d'élasticité|C1|p|Oberhalb der Streckgrenze verformt sich der Stahl bleibend.|Au-delà de la limite d'élasticité, l'acier se déforme de façon permanente.
+n|die Bruchdehnung|allongement à la rupture|C1|p|Eine hohe Bruchdehnung zeigt, dass der Werkstoff sich gut umformen lässt.|Un allongement à la rupture élevé montre que le matériau se met bien en forme.
+n|die Zugspannung|contrainte de traction|B2|p|An der Unterseite des Balkens entstehen Zugspannungen.|Des contraintes de traction apparaissent sur la face inférieure de la poutre.
+n|die Druckspannung|contrainte de compression|B2|p|Die Druckspannung im Fundament bleibt deutlich unter dem zulässigen Wert.|La contrainte de compression dans la fondation reste nettement en dessous de la valeur admissible.
+n|die Biegespannung|contrainte de flexion|C1|p|Die größte Biegespannung tritt an der Einspannstelle des Trägers auf.|La plus grande contrainte de flexion apparaît à l'encastrement de la poutre.
+n|die Schubspannung|contrainte de cisaillement|C1|p|Im Querschnitt des Bolzens wirkt vor allem Schubspannung.|C'est surtout une contrainte de cisaillement qui agit dans la section de l'axe.
+n|die Torsion|torsion|B2|p|Die Antriebswelle wird hauptsächlich auf Torsion beansprucht.|L'arbre d'entraînement est sollicité principalement en torsion.
+n|die Biegung|flexion|B2|p|Der Kragarm versagt bei dieser Last zuerst durch Biegung.|Sous cette charge, la console cède d'abord en flexion.
+n|die Durchbiegung|flèche|B2|p|Die Durchbiegung des Trägers darf zwei Millimeter nicht überschreiten.|La flèche de la poutre ne doit pas dépasser deux millimètres.
+n|die Materialermüdung|fatigue du matériau|B2|p|Nach Millionen von Lastwechseln führte Materialermüdung zum Bruch der Achse.|Après des millions de cycles de charge, la fatigue du matériau a provoqué la rupture de l'essieu.
+n|der Dauerbruch|rupture par fatigue|C1|a|Die typischen Rastlinien auf der Bruchfläche deuten auf einen Dauerbruch hin.|Les lignes d'arrêt typiques sur la surface de rupture indiquent une rupture par fatigue.
+n|die Dauerfestigkeit|limite d'endurance|C1|a|Kerben und raue Oberflächen senken die Dauerfestigkeit erheblich.|Les entailles et les surfaces rugueuses réduisent considérablement la limite d'endurance.
+n|die Wöhlerkurve|courbe de Wöhler|C2|a|Aus der Wöhlerkurve lässt sich die ertragbare Lastspielzahl ablesen.|La courbe de Wöhler permet de lire le nombre de cycles supportable.
+n|die Kerbwirkung|effet d'entaille|C1|a|Ein großer Radius am Wellenabsatz verringert die Kerbwirkung.|Un grand rayon à l'épaulement de l'arbre réduit l'effet d'entaille.
+n|die Kerbe|entaille|B2|p|Schon eine kleine Kerbe kann der Ausgangspunkt eines Risses sein.|Même une petite entaille peut être le point de départ d'une fissure.
+n|der Sicherheitsfaktor|coefficient de sécurité|B2|p|Für Hebezeuge rechnen wir mit einem Sicherheitsfaktor von mindestens vier.|Pour les appareils de levage, nous calculons avec un coefficient de sécurité d'au moins quatre.
+n|die Beanspruchung|sollicitation|C1|p|Bei der Auslegung muss jede Beanspruchung des Bauteils berücksichtigt werden.|Lors du dimensionnement, il faut tenir compte de chaque sollicitation de la pièce.
+n|das Biegemoment|moment fléchissant|C1|a|Das maximale Biegemoment liegt in der Mitte des Trägers.|Le moment fléchissant maximal se situe au milieu de la poutre.
+n|die Knickung|flambage|C1|a|Schlanke Druckstäbe müssen zusätzlich auf Knickung nachgerechnet werden.|Les barres comprimées élancées doivent en plus être vérifiées au flambage.
+n|die Flächenpressung|pression de contact; pression superficielle|C1|a|Die Flächenpressung zwischen Passfeder und Nut ist hier zu hoch.|La pression de contact entre la clavette et la rainure est trop élevée ici.
+n|das Flächenträgheitsmoment|moment quadratique|C2|a|Ein I-Profil hat bei gleichem Gewicht ein größeres Flächenträgheitsmoment als ein Vollstab.|À poids égal, un profilé en I a un moment quadratique plus grand qu'une barre pleine.
+n|das Widerstandsmoment|module de résistance à la flexion|C2|a|Mit dem Widerstandsmoment berechnet man die Biegespannung im Randbereich.|Le module de résistance à la flexion permet de calculer la contrainte de flexion en fibre extrême.
+n|die zulässige Spannung|contrainte admissible|C1|a|Die berechnete Spannung liegt knapp unter der zulässigen Spannung.|La contrainte calculée se situe juste en dessous de la contrainte admissible.
+n|die Festigkeitsberechnung|calcul de résistance|C1|p|Die Festigkeitsberechnung für den neuen Kranhaken liegt dem Prüfer vor.|Le calcul de résistance du nouveau crochet de grue a été remis au contrôleur.
+n|die Steifigkeit|rigidité|B2|p|Rippen im Gussgehäuse erhöhen die Steifigkeit ohne viel zusätzliches Gewicht.|Les nervures du carter moulé augmentent la rigidité sans beaucoup de poids supplémentaire.
+n|die Rissbildung|fissuration|B2|p|Bei der Sichtprüfung wurde Rissbildung an den Schweißnähten festgestellt.|Lors du contrôle visuel, on a constaté une fissuration au niveau des soudures.
+n|der Zugversuch|essai de traction|B2|p|Im Zugversuch wird die Probe bis zum Bruch langsam auseinandergezogen.|Lors de l'essai de traction, l'éprouvette est étirée lentement jusqu'à la rupture.
+n|der Kerbschlagbiegeversuch|essai de résilience Charpy|C2|a|Der Kerbschlagbiegeversuch zeigt, wie zäh der Stahl bei tiefen Temperaturen bleibt.|L'essai de résilience Charpy montre à quel point l'acier reste tenace à basse température.
+n|der Baustahl|acier de construction|B2|p|Der Rahmen der Maschine besteht aus geschweißtem Baustahl S235.|Le bâti de la machine est en acier de construction S235 soudé.
+n|der Edelstahl|acier inoxydable; inox|B1|b|In der Lebensmittelindustrie sind fast alle Behälter aus Edelstahl.|Dans l'industrie alimentaire, presque toutes les cuves sont en acier inoxydable.
+n|der Werkzeugstahl|acier à outils|B2|p|Stanzwerkzeuge werden aus gehärtetem Werkzeugstahl hergestellt.|Les outils de découpe sont fabriqués en acier à outils trempé.
+n|der Vergütungsstahl|acier pour trempe et revenu|C1|a|Für hoch belastete Wellen nimmt man oft den Vergütungsstahl 42CrMo4.|Pour les arbres très sollicités, on prend souvent l'acier pour trempe et revenu 42CrMo4.
+n|der Einsatzstahl|acier de cémentation|C1|a|Zahnräder aus Einsatzstahl haben eine harte Oberfläche und einen zähen Kern.|Les engrenages en acier de cémentation ont une surface dure et un cœur tenace.
+n|der Federstahl|acier à ressort|C1|p|Die Blattfeder ist aus Federstahl gefertigt und hoch elastisch.|La lame de ressort est en acier à ressort et très élastique.
+n|der Kohlenstoffstahl|acier au carbone|B2|p|Unlegierter Kohlenstoffstahl rostet ohne Beschichtung sehr schnell.|L'acier au carbone non allié rouille très vite sans revêtement.
+n|der Stahlguss|acier moulé|C1|p|Das Pumpengehäuse besteht aus Stahlguss, weil es hohen Drücken standhalten muss.|Le corps de pompe est en acier moulé car il doit résister à des pressions élevées.
+n|der Grauguss|fonte grise|C1|p|Maschinenbetten aus Grauguss dämpfen Vibrationen besonders gut.|Les bâtis de machine en fonte grise amortissent particulièrement bien les vibrations.
+n|das Legierungselement|élément d'alliage|C1|p|Chrom ist das wichtigste Legierungselement für nichtrostende Stähle.|Le chrome est le principal élément d'alliage des aciers inoxydables.
+n|die Aluminiumlegierung|alliage d'aluminium|B2|p|Die Felge ist aus einer leichten Aluminiumlegierung gegossen.|La jante est coulée dans un alliage d'aluminium léger.
+n|das Leichtmetall|métal léger|B2|b|Im Fahrzeugbau ersetzt Leichtmetall immer häufiger den schweren Stahl.|Dans la construction automobile, le métal léger remplace de plus en plus l'acier lourd.
+n|das Nichteisenmetall|métal non ferreux|B2|p|Kupfer, Aluminium und Zink gehören zu den Nichteisenmetallen.|Le cuivre, l'aluminium et le zinc font partie des métaux non ferreux.
+n|das Messing|laiton|B2|b|Die Armaturen im Heizungskeller sind aus Messing.|Les robinetteries de la chaufferie sont en laiton.
+n|das Polyamid|polyamide|C1|p|Gleitbuchsen aus Polyamid laufen geräuscharm und brauchen kaum Schmierung.|Les bagues de glissement en polyamide sont silencieuses et n'ont presque pas besoin de lubrification.
+n|die Kohlenstofffaser|fibre de carbone|B2|p|Der Roboterarm wurde mit Kohlenstofffasern verstärkt, um Gewicht zu sparen.|Le bras du robot a été renforcé avec des fibres de carbone pour gagner du poids.
+n|der Kohlenstoffgehalt|teneur en carbone|B2|p|Mit steigendem Kohlenstoffgehalt wird Stahl härter, aber schlechter schweißbar.|Plus la teneur en carbone augmente, plus l'acier devient dur mais moins soudable.
+n|das Gefüge|microstructure|C1|a|Im Schliffbild erkennt man das feinkörnige Gefüge des Stahls.|Sur la micrographie, on distingue la microstructure à grains fins de l'acier.
+n|der Martensit|martensite|C2|a|Beim schnellen Abkühlen entsteht harter, spröder Martensit.|Un refroidissement rapide produit de la martensite dure et fragile.
+n|der Austenit|austénite|C2|a|Oberhalb von etwa 723 Grad wandelt sich das Gefüge in Austenit um.|Au-dessus d'environ 723 degrés, la microstructure se transforme en austénite.
+n|der Korrosionsschutz|protection anticorrosion|B2|p|Als Korrosionsschutz erhalten die Träger eine Grundierung und zwei Lackschichten.|Comme protection anticorrosion, les poutres reçoivent un apprêt et deux couches de peinture.
+n|das Vergüten|trempe et revenu|C1|a|Durch Vergüten erhält die Welle eine hohe Festigkeit bei guter Zähigkeit.|Par trempe et revenu, l'arbre obtient une haute résistance avec une bonne ténacité.
+n|das Spannungsarmglühen|recuit de détente|C2|a|Nach dem Schweißen wird der Rahmen durch Spannungsarmglühen entspannt.|Après le soudage, le bâti est détensionné par un recuit de détente.
+n|das Einsatzhärten|cémentation|C1|a|Beim Einsatzhärten wird die Randschicht mit Kohlenstoff angereichert und dann gehärtet.|Lors de la cémentation, la couche superficielle est enrichie en carbone puis trempée.
+n|das Nitrieren|nitruration|C1|a|Durch Nitrieren werden die Zylinderlaufbahnen besonders verschleißfest.|La nitruration rend les chemises de cylindre particulièrement résistantes à l'usure.
+n|das Abschrecken|trempe (refroidissement rapide)|C1|p|Zum Abschrecken wird das glühende Teil in ein Ölbad getaucht.|Pour la trempe, la pièce chauffée au rouge est plongée dans un bain d'huile.
+n|die Randschicht|couche superficielle|C1|a|Die gehärtete Randschicht ist nur wenige Zehntelmillimeter dick.|La couche superficielle trempée ne fait que quelques dixièmes de millimètre d'épaisseur.
+n|die Spielpassung|ajustement avec jeu|B2|p|Eine Spielpassung erlaubt, dass sich der Bolzen in der Bohrung frei dreht.|Un ajustement avec jeu permet à l'axe de tourner librement dans l'alésage.
+n|die Presspassung|ajustement serré|B2|p|Bei einer Presspassung muss die Nabe vor der Montage erwärmt werden.|Avec un ajustement serré, le moyeu doit être chauffé avant le montage.
+n|die Übergangspassung|ajustement incertain|C1|a|Je nach Istmaß ergibt eine Übergangspassung Spiel oder Übermaß.|Selon la cote réelle, un ajustement incertain donne du jeu ou du serrage.
+n|die Maßtoleranz|tolérance dimensionnelle|B2|p|Die Maßtoleranz für diese Bohrung beträgt plus minus zwei Hundertstel.|La tolérance dimensionnelle de cet alésage est de plus ou moins deux centièmes.
+n|das Toleranzfeld|zone de tolérance|C1|a|Alle gemessenen Durchmesser liegen innerhalb des Toleranzfelds.|Tous les diamètres mesurés se situent dans la zone de tolérance.
+n|die Allgemeintoleranz|tolérance générale|C1|p|Für Maße ohne Toleranzangabe gilt die Allgemeintoleranz aus dem Schriftfeld.|Pour les cotes sans tolérance indiquée, c'est la tolérance générale du cartouche qui s'applique.
+n|die Ebenheit|planéité|C1|p|Die Ebenheit der Dichtfläche wird mit einem Haarlineal geprüft.|La planéité de la surface d'étanchéité est contrôlée avec une règle de précision.
+n|die Rechtwinkligkeit|perpendicularité|C1|p|Die Rechtwinkligkeit der Anschlagkante ist auf der Zeichnung toleriert.|La perpendicularité de l'arête de butée est tolérancée sur le dessin.
+n|die Rundheit|circularité|C1|p|Wegen mangelnder Rundheit lief der Kolben ungleichmäßig.|En raison d'un défaut de circularité, le piston fonctionnait de façon irrégulière.
+n|die Koaxialität|coaxialité|C1|a|Die Koaxialität der beiden Lagersitze ist entscheidend für die Lebensdauer.|La coaxialité des deux portées de roulement est déterminante pour la durée de vie.
+n|der Mittenrauwert|rugosité moyenne arithmétique (Ra)|C2|a|Für die Dichtfläche ist ein Mittenrauwert von höchstens 0,8 Mikrometern gefordert.|Pour la surface d'étanchéité, on exige une rugosité moyenne Ra de 0,8 micromètre au maximum.
+n|die Oberflächengüte|état de surface|C1|p|Die geforderte Oberflächengüte ist mit dem Symbol in der Zeichnung angegeben.|L'état de surface exigé est indiqué sur le dessin par le symbole correspondant.
+n|die technische Zeichnung|dessin technique|B1|b|Ohne technische Zeichnung kann die Werkstatt das Teil nicht fertigen.|Sans dessin technique, l'atelier ne peut pas fabriquer la pièce.
+n|die Einzelteilzeichnung|dessin de définition|C1|p|Für jedes Drehteil wird eine eigene Einzelteilzeichnung erstellt.|Un dessin de définition est établi pour chaque pièce tournée.
+n|die Zusammenbauzeichnung|dessin d'ensemble|C1|p|Die Zusammenbauzeichnung zeigt, wie die Teile der Pumpe zusammengehören.|Le dessin d'ensemble montre comment les pièces de la pompe s'assemblent.
+n|die Explosionsdarstellung|vue éclatée|B2|p|In der Explosionsdarstellung sind alle Einzelteile mit Positionsnummern versehen.|Dans la vue éclatée, toutes les pièces portent un numéro de repère.
+n|das Schriftfeld|cartouche|B2|p|Im Schriftfeld stehen Maßstab, Werkstoff und Name des Zeichners.|Le cartouche indique l'échelle, le matériau et le nom du dessinateur.
+n|die Zeichnungsnummer|numéro de plan|B2|b|Bitte geben Sie bei jeder Bestellung die Zeichnungsnummer an.|Veuillez indiquer le numéro de plan à chaque commande.
+n|die Bemaßung|cotation|B2|p|Die Bemaßung muss so angelegt sein, dass man nichts nachrechnen muss.|La cotation doit être conçue de façon à ne rien devoir recalculer.
+n|die Maßlinie|ligne de cote|B2|p|Die Maßzahl steht immer über der Maßlinie.|La cote chiffrée se trouve toujours au-dessus de la ligne de cote.
+n|die Schnittdarstellung|vue en coupe|B2|p|Erst die Schnittdarstellung zeigt die inneren Kanäle des Ventilblocks.|Seule la vue en coupe montre les canaux internes du bloc de distribution.
+n|die Draufsicht|vue de dessus|B2|p|In der Draufsicht erkennt man die Lage der vier Befestigungsbohrungen.|La vue de dessus montre la position des quatre perçages de fixation.
+n|die Vorderansicht|vue de face|B1|b|Die Vorderansicht wird immer zuerst gezeichnet.|La vue de face est toujours dessinée en premier.
+n|die Seitenansicht|vue de côté; vue de profil|B1|b|Die Seitenansicht steht rechts neben der Vorderansicht.|La vue de côté se trouve à droite de la vue de face.
+n|die Schraffur|hachures|B2|p|Die Schraffur kennzeichnet die Schnittflächen des Bauteils.|Les hachures signalent les surfaces coupées de la pièce.
+n|die Mittellinie|axe; trait d'axe|B2|p|Bei rotationssymmetrischen Teilen darf die Mittellinie nie fehlen.|Sur les pièces de révolution, le trait d'axe ne doit jamais manquer.
+n|die verdeckte Kante|arête cachée|B2|p|Eine verdeckte Kante wird als Strichlinie dargestellt.|Une arête cachée est représentée en trait interrompu.
+n|die Linienart|type de trait|B2|p|Jede Linienart hat in der technischen Zeichnung eine feste Bedeutung.|Chaque type de trait a une signification précise dans le dessin technique.
+n|die Fase|chanfrein|B2|p|An der Wellenkante ist eine Fase von einem Millimeter mal 45 Grad vorgesehen.|Un chanfrein de 1 millimètre à 45 degrés est prévu sur l'arête de l'arbre.
+n|die Rundung|arrondi|B2|b|Scharfe Ecken werden durch eine Rundung mit drei Millimetern Radius ersetzt.|Les angles vifs sont remplacés par un arrondi de trois millimètres de rayon.
+n|das Normteil|pièce normalisée|B2|p|Schrauben und Stifte werden als Normteile aus der CAD-Bibliothek geladen.|Les vis et les goupilles sont chargées comme pièces normalisées depuis la bibliothèque CAO.
+n|das CAD-Modell|modèle CAO|B2|p|Das CAD-Modell der Halterung wurde direkt an den 3D-Drucker geschickt.|Le modèle CAO du support a été envoyé directement à l'imprimante 3D.
+n|das Volumenmodell|modèle volumique|C1|p|Aus dem Volumenmodell leitet das Programm automatisch alle Ansichten ab.|À partir du modèle volumique, le logiciel génère automatiquement toutes les vues.
+n|die Finite-Elemente-Methode|méthode des éléments finis|C1|a|Mit der Finite-Elemente-Methode wurden die Spannungen im Gehäuse simuliert.|Les contraintes dans le carter ont été simulées par la méthode des éléments finis.
+n|der Konstrukteur|concepteur; dessinateur-projeteur|B2|b|Der Konstrukteur hat die Halterung nach unseren Rückmeldungen geändert.|Le concepteur a modifié le support d'après nos retours.
+n|das Konstruktionsbüro|bureau d'études|B2|b|Die Zeichnungen kommen direkt aus dem Konstruktionsbüro in die Fertigung.|Les plans vont directement du bureau d'études à la fabrication.
+n|das Lastenheft|cahier des charges|B2|p|Im Lastenheft legt der Kunde alle Anforderungen an die Maschine fest.|Dans le cahier des charges, le client définit toutes les exigences relatives à la machine.
+n|der Bauraum|encombrement; espace disponible|C1|p|Der verfügbare Bauraum reicht für einen größeren Motor nicht aus.|L'espace disponible ne suffit pas pour un moteur plus gros.
+n|die Schwingungsdämpfung|amortissement des vibrations|C1|p|Gummipuffer unter dem Kompressor sorgen für eine wirksame Schwingungsdämpfung.|Des tampons en caoutchouc sous le compresseur assurent un amortissement efficace des vibrations.
+n|der Schwingungsdämpfer|amortisseur de vibrations|B2|p|Am Ende der Kurbelwelle sitzt ein Schwingungsdämpfer gegen Drehschwingungen.|Un amortisseur de vibrations est monté en bout de vilebrequin contre les vibrations de torsion.
+n|die Schwingungsisolierung|isolation vibratoire|C1|a|Ohne Schwingungsisolierung überträgt die Presse ihre Stöße auf das ganze Gebäude.|Sans isolation vibratoire, la presse transmet ses chocs à tout le bâtiment.
+n|das Gummilager|support élastique; silentbloc|B2|p|Der Motor ist auf vier Gummilagern gelagert, damit er ruhig läuft.|Le moteur repose sur quatre supports élastiques pour fonctionner sans vibrations.
+n|die Erregerfrequenz|fréquence d'excitation|C2|a|Die Erregerfrequenz darf nicht in der Nähe der Eigenfrequenz des Rahmens liegen.|La fréquence d'excitation ne doit pas se situer près de la fréquence propre du bâti.
+n|die kritische Drehzahl|vitesse critique|C1|a|Beim Hochlauf muss die Welle die kritische Drehzahl zügig durchfahren.|Lors de la montée en vitesse, l'arbre doit franchir rapidement la vitesse critique.
+n|die Laufruhe|régularité de fonctionnement|C1|p|Nach dem Auswuchten hat sich die Laufruhe der Spindel deutlich verbessert.|Après l'équilibrage, la régularité de fonctionnement de la broche s'est nettement améliorée.
+n|der Lagerschaden|dommage de roulement; avarie de palier|B2|p|Ein Lagerschaden kündigt sich oft durch steigende Temperatur und Geräusche an.|Un dommage de roulement s'annonce souvent par une hausse de température et des bruits.
+v|aufkohlen|cémenter; carburer|C2|a|Die Zahnräder werden bei 900 Grad mehrere Stunden aufgekohlt.|Les engrenages sont cémentés pendant plusieurs heures à 900 degrés.
+v|bemaßen|coter|B2|p|Bohrungen werden immer vom gleichen Bezugspunkt aus bemaßt.|Les perçages sont toujours cotés à partir du même point de référence.
+v|schraffieren|hachurer|B2|p|Die geschnittenen Flächen werden unter 45 Grad schraffiert.|Les surfaces coupées sont hachurées à 45 degrés.
+v|korrodieren|se corroder|B2|p|Unbeschichtete Stahlteile korrodieren im Freien schon nach wenigen Wochen.|Les pièces en acier non revêtues se corrodent à l'extérieur après quelques semaines seulement.
+v|legieren|allier|C1|p|Stahl wird mit Chrom und Nickel legiert, um ihn rostfrei zu machen.|On allie l'acier avec du chrome et du nickel pour le rendre inoxydable.
+v|beanspruchen|solliciter|C1|p|Die Schraube wird hier vor allem auf Zug beansprucht.|Ici, la vis est sollicitée surtout en traction.
+v|konstruieren|concevoir|B2|b|Wir müssen eine Vorrichtung konstruieren, die beide Teile gleichzeitig hält.|Nous devons concevoir un montage qui tienne les deux pièces en même temps.
+v|sich durchbiegen|fléchir|B2|p|Unter der vollen Last biegt sich der Träger um drei Millimeter durch.|Sous la pleine charge, la poutre fléchit de trois millimètres.
+v|ausknicken|flamber|C1|a|Eine zu schlanke Kolbenstange kann unter Druck ausknicken.|Une tige de piston trop élancée peut flamber sous l'effet de la compression.
+v|verspröden|se fragiliser|C2|a|Kunststoffe verspröden unter UV-Strahlung mit der Zeit.|Les plastiques se fragilisent avec le temps sous le rayonnement UV.
+v|aussteifen|raidir; rigidifier|C1|p|Der Rahmen wurde mit zwei Diagonalstreben ausgesteift.|Le bâti a été rigidifié avec deux entretoises diagonales.
+a|duktil|ductile|C1|a|Duktile Werkstoffe verformen sich deutlich, bevor sie brechen.|Les matériaux ductiles se déforment nettement avant de rompre.
+a|rostfrei|inoxydable|B1|b|Für die Spülmaschine wurden nur rostfreie Schrauben verwendet.|Pour le lave-vaisselle, seules des vis inoxydables ont été utilisées.
+a|hochfest|à haute résistance|C1|p|Für die Verbindung sind hochfeste Schrauben der Klasse 10.9 vorgeschrieben.|Des vis à haute résistance de classe 10.9 sont prescrites pour l'assemblage.
+a|warmfest|résistant à chaud|C1|a|Turbinenschaufeln müssen aus besonders warmfesten Legierungen bestehen.|Les aubes de turbine doivent être en alliages particulièrement résistants à chaud.
+a|temperaturbeständig|résistant à la température|B2|b|Die Dichtung ist bis 200 Grad temperaturbeständig.|Le joint résiste à la température jusqu'à 200 degrés.
+a|gehärtet|trempé|B2|p|Die Führungsbahnen sind gehärtet und geschliffen.|Les glissières sont trempées et rectifiées.
+a|legiert|allié|C1|p|Legierte Stähle sind teurer, aber deutlich belastbarer.|Les aciers alliés sont plus chers, mais nettement plus résistants.
+a|unlegiert|non allié|C1|p|Für einfache Halterungen genügt ein unlegierter Baustahl.|Pour de simples supports, un acier de construction non allié suffit.
+a|glasfaserverstärkt|renforcé de fibres de verre|C1|p|Das Gehäuse des Elektrowerkzeugs besteht aus glasfaserverstärktem Polyamid.|Le boîtier de l'outil électrique est en polyamide renforcé de fibres de verre.
+a|schwingungsarm|à faibles vibrations|C1|p|Der neue Lüfter läuft deutlich schwingungsarmer als das alte Modell.|Le nouveau ventilateur génère nettement moins de vibrations que l'ancien modèle.
+a|biegesteif|rigide en flexion|C1|a|Ein Hohlprofil ist bei gleichem Gewicht biegesteifer als ein Flachstahl.|À poids égal, un profilé creux est plus rigide en flexion qu'un fer plat.
+a|verwindungssteif|rigide en torsion|C1|p|Der Maschinenrahmen muss verwindungssteif sein, damit die Achsen genau bleiben.|Le bâti doit être rigide en torsion pour que les axes restent précis.
+a|maßstabsgetreu|à l'échelle|B2|b|Die Skizze ist nicht maßstabsgetreu, nur die Maßzahlen gelten.|Le croquis n'est pas à l'échelle, seules les cotes chiffrées font foi.
+a|steif|rigide|B2|b|Die Konsole ist nicht steif genug und schwingt beim Bohren mit.|La console n'est pas assez rigide et vibre pendant le perçage.
+a|bruchfest|résistant à la rupture|B2|p|Das Seil ist bis zu einer Last von zwei Tonnen bruchfest.|Le câble résiste à la rupture jusqu'à une charge de deux tonnes.
+a|schlagfest|résistant aux chocs|B2|b|Das Gehäuse besteht aus schlagfestem Kunststoff.|Le boîtier est en plastique résistant aux chocs.
+a|abriebfest|résistant à l'abrasion|C1|p|Für die Förderrinne wird eine besonders abriebfeste Beschichtung verwendet.|Pour la goulotte, on utilise un revêtement particulièrement résistant à l'abrasion.
+a|ölbeständig|résistant à l'huile|B2|p|Die Dichtungen müssen ölbeständig sein, sonst quellen sie auf.|Les joints doivent résister à l'huile, sinon ils gonflent.
+a|planparallel|à faces parallèles|C1|a|Die Unterlegplatten werden planparallel geschliffen.|Les cales sont rectifiées avec des faces parallèles.
+a|lotrecht|d'aplomb; vertical|B2|b|Die Säule der Bohrmaschine muss lotrecht stehen.|La colonne de la perceuse doit être d'aplomb.

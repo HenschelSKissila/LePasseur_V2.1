@@ -1,0 +1,143 @@
+# Lot 2 — Technik · Physik
+@src lot2-technik-2026-12
+@dom technik
+@sub physics
+n|der Elektromagnetismus|électromagnétisme|C1|p|Der Elektromagnetismus verbindet elektrische und magnetische Erscheinungen in einer Theorie.|L'électromagnétisme réunit les phénomènes électriques et magnétiques en une seule théorie.
+n|die Elementarladung|charge élémentaire|B2|p|Die Ladung eines Elektrons entspricht genau einer negativen Elementarladung.|La charge d'un électron correspond exactement à une charge élémentaire négative.
+n|das elektrische Feld|champ électrique|B2|b|Zwischen den Kondensatorplatten herrscht ein homogenes elektrisches Feld.|Entre les plaques du condensateur règne un champ électrique uniforme.
+n|die Feldstärke|intensité du champ|B2|p|Die Feldstärke nimmt mit dem Abstand zur Ladung schnell ab.|L'intensité du champ diminue rapidement avec la distance à la charge.
+n|die Feldlinie|ligne de champ|B2|p|Die Feldlinien verlaufen vom Nordpol zum Südpol des Magneten.|Les lignes de champ vont du pôle nord au pôle sud de l'aimant.
+n|die magnetische Flussdichte|induction magnétique;densité de flux magnétique|C1|a|Die magnetische Flussdichte wird mit einer Hallsonde in Tesla gemessen.|L'induction magnétique est mesurée en teslas avec une sonde à effet Hall.
+n|das Tesla|tesla|C1|p|Ein Kernspintomograf arbeitet mit Feldern von mehreren Tesla.|Un appareil d'IRM fonctionne avec des champs de plusieurs teslas.
+n|der Dauermagnet|aimant permanent|B1|b|Der Dauermagnet behält seine Magnetisierung ohne äußere Stromquelle.|L'aimant permanent conserve son aimantation sans source de courant extérieure.
+n|der Elektromagnet|électroaimant|B1|b|Der Elektromagnet hebt den Stahlschrott nur, solange Strom fließt.|L'électroaimant ne soulève la ferraille que tant que le courant passe.
+n|die Lorentzkraft|force de Lorentz|C1|a|Die Lorentzkraft lenkt bewegte Ladungen im Magnetfeld seitlich ab.|La force de Lorentz dévie latéralement les charges en mouvement dans un champ magnétique.
+n|die Induktionsspannung|tension induite|C1|p|Je schneller der Magnet bewegt wird, desto größer ist die Induktionsspannung.|Plus l'aimant est déplacé rapidement, plus la tension induite est grande.
+n|die elektromagnetische Welle|onde électromagnétique|B2|b|Licht ist eine elektromagnetische Welle und braucht kein Medium.|La lumière est une onde électromagnétique et n'a pas besoin de milieu.
+n|das Coulombsche Gesetz|loi de Coulomb|C1|a|Mit dem Coulombschen Gesetz berechnen wir die Kraft zwischen zwei Ladungen.|Avec la loi de Coulomb, nous calculons la force entre deux charges.
+n|die Influenz|influence électrostatique|C2|a|Durch Influenz werden die Ladungen in der Metallkugel getrennt.|Par influence électrostatique, les charges sont séparées dans la sphère métallique.
+n|die Atomphysik|physique atomique|B2|p|In der Atomphysik untersuchen wir den Aufbau der Elektronenhülle.|En physique atomique, nous étudions la structure du cortège électronique.
+n|die Kernphysik|physique nucléaire|B2|p|Die Kernphysik beschäftigt sich mit Aufbau und Umwandlung der Atomkerne.|La physique nucléaire s'intéresse à la structure et à la transformation des noyaux atomiques.
+n|das Proton|proton|B2|b|Die Zahl der Protonen bestimmt, um welches Element es sich handelt.|Le nombre de protons détermine de quel élément il s'agit.
+n|das Neutron|neutron|B2|b|Ein Neutron hat ungefähr die gleiche Masse wie ein Proton.|Un neutron a environ la même masse qu'un proton.
+n|die Elektronenhülle|cortège électronique;nuage électronique|C1|p|Die Elektronen in der Elektronenhülle sind auf verschiedene Schalen verteilt.|Les électrons du cortège électronique sont répartis sur différentes couches.
+n|das Isotop|isotope|B2|p|Kohlenstoff-14 ist ein radioaktives Isotop, das zur Altersbestimmung dient.|Le carbone 14 est un isotope radioactif utilisé pour la datation.
+n|die Alphastrahlung|rayonnement alpha|B2|p|Alphastrahlung wird schon von einem Blatt Papier abgeschirmt.|Le rayonnement alpha est arrêté dès une feuille de papier.
+n|die Gammastrahlung|rayonnement gamma|B2|p|Zur Abschirmung von Gammastrahlung braucht man dicke Bleiwände.|Pour se protéger du rayonnement gamma, il faut d'épais murs de plomb.
+n|die ionisierende Strahlung|rayonnement ionisant|C1|p|Im Kontrollbereich tragen alle Mitarbeiter ein Dosimeter gegen ionisierende Strahlung.|En zone contrôlée, tous les employés portent un dosimètre contre le rayonnement ionisant.
+n|das Zählrohr|compteur Geiger;tube compteur|C1|p|Das Zählrohr registriert ohne Präparat nur die Hintergrundstrahlung.|Sans source, le tube compteur n'enregistre que le rayonnement de fond.
+n|die Kernspaltung|fission nucléaire|B1|b|Bei der Kernspaltung von Uran wird sehr viel Energie frei.|Lors de la fission nucléaire de l'uranium, une très grande quantité d'énergie est libérée.
+n|die Kernfusion|fusion nucléaire|B2|b|In der Sonne liefert die Kernfusion von Wasserstoff die Energie.|Dans le Soleil, c'est la fusion nucléaire de l'hydrogène qui fournit l'énergie.
+n|die Abschirmung|blindage;écran de protection|B2|p|Die Abschirmung aus Blei schützt das Personal vor der Strahlung.|Le blindage en plomb protège le personnel du rayonnement.
+n|der Fotoeffekt|effet photoélectrique|C1|a|Der Fotoeffekt zeigt, dass Licht aus einzelnen Energiepaketen besteht.|L'effet photoélectrique montre que la lumière est constituée de paquets d'énergie individuels.
+n|die Quantenphysik|physique quantique|C1|p|Die Quantenphysik erklärt, warum Atome nur bestimmte Spektrallinien aussenden.|La physique quantique explique pourquoi les atomes n'émettent que certaines raies spectrales.
+n|die Spektrallinie|raie spectrale|C1|a|Jedes Element besitzt charakteristische Spektrallinien.|Chaque élément possède des raies spectrales caractéristiques.
+n|die Festkörperphysik|physique du solide|C1|a|Die Festkörperphysik liefert die Grundlagen für Halbleiterbauelemente.|La physique du solide fournit les bases des composants à semi-conducteurs.
+n|das Kristallgitter|réseau cristallin|B2|p|Im Kristallgitter sind die Atome regelmäßig angeordnet.|Dans le réseau cristallin, les atomes sont disposés de manière régulière.
+n|die Gitterkonstante|paramètre de maille|C2|a|Die Gitterkonstante des Kristalls wird durch Röntgenbeugung bestimmt.|Le paramètre de maille du cristal est déterminé par diffraction des rayons X.
+n|der Supraleiter|supraconducteur|C1|a|Ein Supraleiter verliert unterhalb der Sprungtemperatur seinen elektrischen Widerstand.|Un supraconducteur perd sa résistance électrique en dessous de la température critique.
+n|die Supraleitung|supraconductivité|C1|a|Die Supraleitung tritt bei diesen Werkstoffen erst nahe dem absoluten Nullpunkt auf.|La supraconductivité n'apparaît dans ces matériaux que près du zéro absolu.
+n|die Elastizität|élasticité|B2|b|Die Elastizität des Stahls ermöglicht die Rückkehr in die ursprüngliche Form.|L'élasticité de l'acier lui permet de revenir à sa forme initiale.
+n|der Elastizitätsmodul|module d'élasticité;module de Young|B2|p|Der Elastizitätsmodul von Stahl liegt bei etwa 210 Gigapascal.|Le module d'élasticité de l'acier est d'environ 210 gigapascals.
+n|die Verformung|déformation|B2|b|Die Verformung des Stabs wird mit Dehnungsmessstreifen erfasst.|La déformation de la barre est mesurée avec des jauges de contrainte.
+n|die Dehnung|allongement;déformation relative|B2|p|Die Dehnung gibt die Längenänderung im Verhältnis zur Ausgangslänge an.|L'allongement indique la variation de longueur rapportée à la longueur initiale.
+n|die Zugfestigkeit|résistance à la traction|B2|p|Die Zugfestigkeit wird im Zugversuch an genormten Proben ermittelt.|La résistance à la traction est déterminée par essai de traction sur des éprouvettes normalisées.
+n|der Ferromagnetismus|ferromagnétisme|C2|a|Eisen, Nickel und Kobalt zeigen Ferromagnetismus.|Le fer, le nickel et le cobalt présentent un ferromagnétisme.
+n|die Oberflächenspannung|tension superficielle|B2|p|Wegen der Oberflächenspannung bildet Wasser auf der Platte runde Tropfen.|À cause de la tension superficielle, l'eau forme des gouttes rondes sur la plaque.
+n|die Kapillarwirkung|capillarité|C1|p|Durch die Kapillarwirkung steigt das Wasser im dünnen Glasröhrchen nach oben.|Par capillarité, l'eau monte dans le fin tube de verre.
+n|die Basiseinheit|unité de base|B2|p|Das Internationale Einheitensystem hat sieben Basiseinheiten.|Le Système international d'unités comporte sept unités de base.
+n|die abgeleitete Einheit|unité dérivée|C1|p|Das Newton ist eine abgeleitete Einheit aus Kilogramm, Meter und Sekunde.|Le newton est une unité dérivée du kilogramme, du mètre et de la seconde.
+n|das Einheitensystem|système d'unités|B2|p|In Europa wird im Labor das internationale Einheitensystem verwendet.|En Europe, on utilise au laboratoire le système international d'unités.
+n|das Newton|newton|B1|b|Ein Newton entspricht ungefähr der Gewichtskraft einer Tafel Schokolade.|Un newton correspond à peu près au poids d'une tablette de chocolat.
+n|das Pascal|pascal|B2|b|Ein Bar entspricht hunderttausend Pascal.|Un bar équivaut à cent mille pascals.
+n|das Kilogramm|kilogramme|A2|b|Das Kilogramm ist die Basiseinheit der Masse.|Le kilogramme est l'unité de base de la masse.
+n|die Sekunde|seconde|A2|b|Die Sekunde wird heute mit Atomuhren festgelegt.|La seconde est aujourd'hui définie à l'aide d'horloges atomiques.
+n|das Mol|mole|C1|p|Ein Mol eines Stoffes enthält etwa sechs mal zehn hoch dreiundzwanzig Teilchen.|Une mole d'une substance contient environ six fois dix puissance vingt-trois particules.
+n|das Candela|candela|C2|a|Die Lichtstärke wird in der Einheit Candela angegeben.|L'intensité lumineuse s'exprime en candelas.
+n|die Naturkonstante|constante fondamentale;constante physique|C1|p|Die Lichtgeschwindigkeit ist eine Naturkonstante mit einem festgelegten Wert.|La vitesse de la lumière est une constante fondamentale dont la valeur est fixée.
+n|die Größengleichung|équation aux grandeurs|C1|p|In der Größengleichung müssen die Einheiten auf beiden Seiten übereinstimmen.|Dans l'équation aux grandeurs, les unités doivent concorder des deux côtés.
+n|die Einheitenumrechnung|conversion d'unités|B2|b|Viele Rechenfehler entstehen bei der Einheitenumrechnung von Kilometern pro Stunde.|Beaucoup d'erreurs de calcul surviennent lors de la conversion d'unités à partir des kilomètres par heure.
+n|der Zahlenwert|valeur numérique|B2|p|Der Zahlenwert allein sagt ohne Einheit nichts aus.|La valeur numérique seule ne veut rien dire sans unité.
+n|die Messunsicherheit|incertitude de mesure|C1|p|Jedes Messergebnis muss zusammen mit seiner Messunsicherheit angegeben werden.|Tout résultat de mesure doit être indiqué avec son incertitude de mesure.
+n|die Messgröße|grandeur mesurée;mesurande|B2|p|Die Messgröße in diesem Versuch ist die Fallzeit der Kugel.|La grandeur mesurée dans cette expérience est le temps de chute de la bille.
+n|das Messergebnis|résultat de mesure|B2|b|Das Messergebnis wird auf zwei Nachkommastellen gerundet.|Le résultat de mesure est arrondi à deux décimales.
+n|die Messreihe|série de mesures|B2|p|Für jede Temperatur nehmen wir eine eigene Messreihe auf.|Pour chaque température, nous enregistrons une série de mesures distincte.
+n|der systematische Fehler|erreur systématique|C1|p|Eine falsch kalibrierte Waage verursacht einen systematischen Fehler.|Une balance mal étalonnée provoque une erreur systématique.
+n|der zufällige Fehler|erreur aléatoire|C1|p|Zufällige Fehler lassen sich durch viele Wiederholungen verringern.|Les erreurs aléatoires peuvent être réduites par de nombreuses répétitions.
+n|der Mittelwert|moyenne;valeur moyenne|B1|b|Aus zehn Einzelmessungen bilden wir den Mittelwert.|À partir de dix mesures individuelles, nous calculons la moyenne.
+n|die Standardabweichung|écart-type|B2|p|Die Standardabweichung zeigt, wie stark die Messwerte streuen.|L'écart-type montre à quel point les valeurs mesurées sont dispersées.
+n|die Fehlerfortpflanzung|propagation des erreurs;propagation des incertitudes|C2|a|Mit der Fehlerfortpflanzung schätzen wir die Unsicherheit der berechneten Dichte ab.|Avec la propagation des incertitudes, nous estimons l'incertitude de la masse volumique calculée.
+n|die Ablesegenauigkeit|précision de lecture|B2|p|Die Ablesegenauigkeit des Lineals beträgt einen halben Millimeter.|La précision de lecture de la règle est d'un demi-millimètre.
+n|die signifikante Stelle|chiffre significatif|C1|p|Das Ergebnis darf nicht mehr signifikante Stellen haben als die Messwerte.|Le résultat ne doit pas avoir plus de chiffres significatifs que les valeurs mesurées.
+n|der Ausreißer|valeur aberrante|B2|p|Den offensichtlichen Ausreißer streichen wir nach Rücksprache aus der Messreihe.|Après concertation, nous retirons la valeur aberrante évidente de la série de mesures.
+n|die Ausgleichsgerade|droite de régression;droite d'ajustement|C1|p|Durch die Messpunkte wird eine Ausgleichsgerade gelegt.|On trace une droite d'ajustement passant au mieux par les points de mesure.
+n|der Messpunkt|point de mesure|B1|b|Jeder Messpunkt wird mit einem kleinen Kreuz ins Diagramm eingezeichnet.|Chaque point de mesure est reporté dans le diagramme par une petite croix.
+n|der Fehlerbalken|barre d'erreur|C1|p|Die Fehlerbalken zeigen die Unsicherheit jedes einzelnen Messpunkts.|Les barres d'erreur montrent l'incertitude de chaque point de mesure.
+n|die Proportionalität|proportionnalité|B2|b|Das Diagramm bestätigt die Proportionalität zwischen Kraft und Dehnung.|Le diagramme confirme la proportionnalité entre la force et l'allongement.
+n|die Größenordnung|ordre de grandeur|B2|b|Eine Überschlagsrechnung zeigt, ob das Ergebnis in der richtigen Größenordnung liegt.|Un calcul approximatif montre si le résultat est dans le bon ordre de grandeur.
+n|der Versuchsaufbau|montage expérimental|B2|b|Bevor wir messen, prüft die Lehrkraft den gesamten Versuchsaufbau.|Avant que nous mesurions, l'enseignant vérifie l'ensemble du montage expérimental.
+n|die Versuchsdurchführung|déroulement de l'expérience;mode opératoire|B2|p|Die Versuchsdurchführung wird im Protokoll Schritt für Schritt beschrieben.|Le déroulement de l'expérience est décrit pas à pas dans le compte rendu.
+n|die Fehlerbetrachtung|analyse des erreurs|B2|p|In der Fehlerbetrachtung diskutieren wir die Ursachen der Abweichungen.|Dans l'analyse des erreurs, nous discutons des causes des écarts.
+n|der Kraftmesser|dynamomètre|B1|b|Der Kraftmesser zeigt beim Ziehen des Klotzes 2,5 Newton an.|Le dynamomètre indique 2,5 newtons quand on tire le bloc.
+n|der Messschieber|pied à coulisse|B2|p|Den Durchmesser des Drahts messen wir mit dem Messschieber.|Nous mesurons le diamètre du fil avec le pied à coulisse.
+n|die Bügelmessschraube|micromètre|C1|p|Mit der Bügelmessschraube lässt sich die Blechdicke auf ein Hundertstel genau messen.|Avec le micromètre, on peut mesurer l'épaisseur de la tôle au centième près.
+n|das Kalorimeter|calorimètre|B2|p|Im Kalorimeter wird die spezifische Wärmekapazität des Metalls bestimmt.|Dans le calorimètre, on détermine la capacité thermique massique du métal.
+n|der Messzylinder|éprouvette graduée|B1|b|Das Volumen des Steins bestimmen wir mit dem Messzylinder.|Nous déterminons le volume de la pierre avec l'éprouvette graduée.
+n|die Laborordnung|règlement du laboratoire|B1|b|Zu Beginn des Praktikums unterschreiben alle die Laborordnung.|Au début des travaux pratiques, tout le monde signe le règlement du laboratoire.
+v|runden|arrondir|B1|b|Das Endergebnis wird auf drei signifikante Stellen gerundet.|Le résultat final est arrondi à trois chiffres significatifs.
+v|umrechnen|convertir|B1|b|Die Geschwindigkeit muss zuerst in Meter pro Sekunde umgerechnet werden.|La vitesse doit d'abord être convertie en mètres par seconde.
+v|abschätzen|estimer|B2|b|Bevor wir rechnen, sollten wir das Ergebnis grob abschätzen.|Avant de calculer, nous devrions estimer grossièrement le résultat.
+v|streuen|être dispersé;diffuser|C1|p|Die Messwerte streuen stark, weil der Startzeitpunkt ungenau ist.|Les valeurs mesurées sont très dispersées parce que l'instant de départ est imprécis.
+v|herleiten|démontrer;déduire|C1|p|Die Formel für die Fallzeit wird aus den Bewegungsgleichungen hergeleitet.|La formule du temps de chute est déduite des équations du mouvement.
+v|magnetisieren|aimanter|C1|p|Der Schraubendreher wird mit einem starken Magneten magnetisiert.|Le tournevis est aimanté avec un aimant puissant.
+v|abschirmen|blinder;faire écran|C1|p|Die Messleitung muss gegen äußere Störfelder abgeschirmt werden.|Le câble de mesure doit être blindé contre les champs parasites extérieurs.
+v|zerfallen|se désintégrer|B2|p|Die instabilen Kerne zerfallen unter Aussendung von Strahlung.|Les noyaux instables se désintègrent en émettant un rayonnement.
+v|abstoßen|repousser|B2|b|Zwei Nordpole stoßen sich gegenseitig ab, wie der Versuch zeigt.|Deux pôles nord se repoussent mutuellement, comme le montre l'expérience.
+v|ionisieren|ioniser|C2|a|Die Strahlung ionisiert die Gasmoleküle im Zählrohr.|Le rayonnement ionise les molécules de gaz dans le tube compteur.
+v|sich verformen|se déformer|B2|b|Unter der hohen Last verformt sich der Träger sichtbar.|Sous la forte charge, la poutre se déforme visiblement.
+a|radioaktiv|radioactif|B2|b|Radioaktive Präparate werden in einem abgeschlossenen Bleischrank aufbewahrt.|Les sources radioactives sont conservées dans une armoire plombée fermée à clé.
+a|proportional|proportionnel|B2|b|Die Dehnung der Feder ist proportional zur angehängten Masse.|L'allongement du ressort est proportionnel à la masse suspendue.
+a|umgekehrt proportional|inversement proportionnel|C1|p|Der Druck eines Gases ist bei konstanter Temperatur umgekehrt proportional zum Volumen.|À température constante, la pression d'un gaz est inversement proportionnelle au volume.
+a|systematisch|systématique|B2|b|Alle Werte liegen systematisch zu hoch, das Gerät ist also falsch eingestellt.|Toutes les valeurs sont systématiquement trop élevées, l'appareil est donc mal réglé.
+a|instabil|instable|B2|b|Instabile Atomkerne wandeln sich durch radioaktiven Zerfall um.|Les noyaux atomiques instables se transforment par désintégration radioactive.
+a|messbar|mesurable|B2|b|Die Längenänderung ist erst ab einer Temperaturdifferenz von zwanzig Kelvin messbar.|La variation de longueur n'est mesurable qu'à partir d'un écart de température de vingt kelvins.
+a|empirisch|empirique|C1|p|Die Formel wurde empirisch aus vielen Messreihen gewonnen.|La formule a été obtenue empiriquement à partir de nombreuses séries de mesures.
+a|näherungsweise|approximativement|C1|p|Bei kleinen Winkeln gilt die Formel für das Pendel näherungsweise.|Pour de petits angles, la formule du pendule s'applique approximativement.
+n|die Normalkraft|force normale;réaction normale|B2|p|Die Normalkraft wirkt senkrecht zur Unterlage und bestimmt die Reibung.|La force normale agit perpendiculairement au support et détermine le frottement.
+n|die Hangabtriebskraft|composante du poids parallèle à la pente|C1|p|Je steiler die Rampe ist, desto größer wird die Hangabtriebskraft.|Plus la rampe est raide, plus la composante du poids parallèle à la pente devient grande.
+n|die Bewegungsgleichung|équation du mouvement|C1|p|Die Bewegungsgleichung beschreibt den Ort des Körpers in Abhängigkeit von der Zeit.|L'équation du mouvement décrit la position du corps en fonction du temps.
+n|die Durchschnittsgeschwindigkeit|vitesse moyenne|B1|b|Die Durchschnittsgeschwindigkeit ergibt sich aus Gesamtstrecke geteilt durch Gesamtzeit.|La vitesse moyenne s'obtient en divisant la distance totale par le temps total.
+n|die Momentangeschwindigkeit|vitesse instantanée|C1|p|Die Momentangeschwindigkeit entspricht der Steigung der Tangente im Weg-Zeit-Diagramm.|La vitesse instantanée correspond à la pente de la tangente dans le diagramme distance-temps.
+n|der Hohlspiegel|miroir concave|B2|p|Im Scheinwerfer sorgt ein Hohlspiegel für ein paralleles Lichtbündel.|Dans le phare, un miroir concave produit un faisceau lumineux parallèle.
+n|die Lichtstärke|intensité lumineuse|C1|p|Die Lichtstärke der Leuchtdiode wird in Candela angegeben.|L'intensité lumineuse de la diode électroluminescente s'exprime en candelas.
+n|die Hörschwelle|seuil d'audition|B2|b|Mit zunehmendem Alter steigt die Hörschwelle bei hohen Frequenzen an.|Avec l'âge, le seuil d'audition augmente aux hautes fréquences.
+n|die Schallwelle|onde sonore|B1|b|Die Schallwelle wird an der Betonwand fast vollständig reflektiert.|L'onde sonore est presque entièrement réfléchie sur le mur en béton.
+n|die spezifische Wärmekapazität|capacité thermique massique|C1|p|Die spezifische Wärmekapazität von Wasser beträgt etwa 4,19 Kilojoule pro Kilogramm und Kelvin.|La capacité thermique massique de l'eau est d'environ 4,19 kilojoules par kilogramme et par kelvin.
+n|die Schmelzwärme|chaleur latente de fusion|C2|a|Während des Schmelzens wird die Schmelzwärme aufgenommen, ohne dass die Temperatur steigt.|Pendant la fusion, la chaleur latente de fusion est absorbée sans que la température augmente.
+n|der Wärmestrom|flux thermique|C1|p|Der Wärmestrom durch die Wand hängt von ihrer Dicke und Fläche ab.|Le flux thermique à travers le mur dépend de son épaisseur et de sa surface.
+n|der Tripelpunkt|point triple|C2|a|Am Tripelpunkt existieren fester, flüssiger und gasförmiger Zustand nebeneinander.|Au point triple, les états solide, liquide et gazeux coexistent.
+n|die Sprungtemperatur|température critique (de supraconduction)|C2|a|Unterhalb der Sprungtemperatur verschwindet der Widerstand des Materials vollständig.|En dessous de la température critique, la résistance du matériau disparaît complètement.
+n|die Röntgenstrahlung|rayons X;rayonnement X|B2|b|Röntgenstrahlung durchdringt Weichteile, wird aber von Knochen und Metall stärker absorbiert.|Les rayons X traversent les tissus mous mais sont davantage absorbés par les os et le métal.
+n|die Betastrahlung|rayonnement bêta|B2|p|Betastrahlung kann schon von wenigen Millimetern Aluminium abgeschirmt werden.|Le rayonnement bêta peut être arrêté par quelques millimètres d'aluminium.
+n|das Elektronvolt|électronvolt|C1|a|In der Atomphysik werden Energien häufig in Elektronvolt angegeben.|En physique atomique, les énergies sont souvent exprimées en électronvolts.
+n|der Literaturwert|valeur de référence;valeur tabulée|B2|p|Unser Ergebnis weicht nur um drei Prozent vom Literaturwert ab.|Notre résultat ne s'écarte que de trois pour cent de la valeur de référence.
+n|die Einzelmessung|mesure individuelle|B2|p|Jede Einzelmessung wird mit Datum und Uhrzeit dokumentiert.|Chaque mesure individuelle est documentée avec la date et l'heure.
+n|die Parallaxe|parallaxe|C1|p|Wer schräg auf die Skala schaut, macht einen Ablesefehler durch Parallaxe.|Celui qui regarde l'échelle de biais commet une erreur de lecture due à la parallaxe.
+n|der Nullpunktfehler|erreur de zéro|C1|p|Vor der Messung korrigieren wir den Nullpunktfehler der Waage durch Tarieren.|Avant la mesure, nous corrigeons l'erreur de zéro de la balance en tarant.
+n|das Weg-Zeit-Diagramm|diagramme distance-temps|B2|p|Im Weg-Zeit-Diagramm ergibt eine gleichförmige Bewegung eine Gerade.|Dans le diagramme distance-temps, un mouvement uniforme donne une droite.
+v|verdunsten|s'évaporer|B1|b|Bei warmem Wetter verdunstet das Wasser aus der offenen Schale schnell.|Par temps chaud, l'eau de la coupelle ouverte s'évapore rapidement.
+v|tarieren|tarer|C1|p|Vor dem Einwiegen muss die Waage mit dem leeren Becherglas tariert werden.|Avant la pesée, la balance doit être tarée avec le bécher vide.
+v|extrapolieren|extrapoler|C1|p|Aus der Ausgleichsgeraden extrapolieren wir den Wert beim absoluten Nullpunkt.|À partir de la droite d'ajustement, nous extrapolons la valeur au zéro absolu.
+a|ferromagnetisch|ferromagnétique|C1|a|Nur ferromagnetische Werkstoffe werden vom Haftmagneten festgehalten.|Seuls les matériaux ferromagnétiques sont retenus par l'aimant de fixation.
+v|erhitzen|chauffer|B1|b|Die Metallprobe wird im Wasserbad auf hundert Grad erhitzt.|L'échantillon métallique est chauffé au bain-marie à cent degrés.
+v|rotieren|tourner;être en rotation|B2|b|Die Scheibe rotiert mit konstanter Winkelgeschwindigkeit um ihre Achse.|Le disque tourne autour de son axe à vitesse angulaire constante.
+v|mitschwingen|vibrer par résonance;entrer en résonance|C1|p|Bei bestimmten Drehzahlen beginnt das Gehäuse hörbar mitzuschwingen.|À certaines vitesses de rotation, le carter commence à vibrer par résonance de façon audible.
+v|aussenden|émettre|B2|b|Angeregte Atome senden Licht einer bestimmten Wellenlänge aus, wenn sie zurückfallen.|Les atomes excités émettent une lumière d'une longueur d'onde déterminée lorsqu'ils retombent.
+v|emittieren|émettre|C1|p|Die Leuchtdiode soll Licht im infraroten Bereich emittieren.|La diode électroluminescente doit émettre de la lumière dans le domaine infrarouge.
+v|auftreffen|frapper;arriver sur|B2|p|Das Licht muss senkrecht auf den Sensor auftreffen.|La lumière doit frapper le capteur perpendiculairement.
+v|mitteln|faire la moyenne|C1|p|Die fünf Zeitmessungen werden gemittelt, bevor wir weiterrechnen.|On fait la moyenne des cinq mesures de temps avant de poursuivre le calcul.
+v|polarisieren|polariser|C1|a|Der Filter soll das Licht der Lampe linear polarisieren.|Le filtre doit polariser linéairement la lumière de la lampe.
+a|gedämpft|amorti|B2|p|Die gedämpfte Schwingung kommt nach wenigen Perioden zur Ruhe.|L'oscillation amortie s'arrête au bout de quelques périodes.
+a|dimensionslos|sans dimension;adimensionnel|C1|a|Die Reibungszahl ist eine dimensionslose Größe.|Le coefficient de frottement est une grandeur sans dimension.
+a|lichtundurchlässig|opaque|B2|b|Der lichtundurchlässige Deckel verhindert Fremdlicht im Messraum.|Le couvercle opaque empêche la lumière parasite dans la chambre de mesure.
+a|schalldicht|insonorisé|B2|b|Die Prüfkabine ist schalldicht, damit keine Außengeräusche stören.|La cabine d'essai est insonorisée pour qu'aucun bruit extérieur ne gêne.

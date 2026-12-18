@@ -1,0 +1,139 @@
+# Lot 2 — Technik · Informatik (programmation, algorithmes, systèmes, matériel)
+@src lot2-technik-2026-12
+@dom technik
+@sub computer_science
+n|der Quellcode|code source|B2|b|Der Quellcode des Projekts liegt auf einem internen Server der Firma.|Le code source du projet se trouve sur un serveur interne de l'entreprise.
+n|die Fehlerbehandlung|gestion des erreurs|B2|p|Ohne saubere Fehlerbehandlung stürzt die Anwendung bei falschen Eingaben sofort ab.|Sans gestion propre des erreurs, l'application plante immédiatement en cas de saisie incorrecte.
+n|die Versionsverwaltung|gestion de versions|B2|p|Jede Änderung am Code wird in der Versionsverwaltung nachvollziehbar festgehalten.|Chaque modification du code est enregistrée de manière traçable dans la gestion de versions.
+n|die Datenbankabfrage|requête de base de données|B2|p|Die Datenbankabfrage liefert alle Kunden, die im letzten Monat bestellt haben.|La requête de base de données renvoie tous les clients qui ont commandé le mois dernier.
+n|die Verzweigung|branchement (conditionnel)|B2|p|Mit einer Verzweigung reagiert das Skript unterschiedlich auf gerade und ungerade Zahlen.|Grâce à un branchement, le script réagit différemment aux nombres pairs et impairs.
+n|die Anweisung|instruction|B2|p|Jede Anweisung endet in dieser Programmiersprache mit einem Semikolon.|Dans ce langage de programmation, chaque instruction se termine par un point-virgule.
+n|der Datentyp|type de données|B2|p|Für Geldbeträge sollte man einen genauen Datentyp statt Gleitkommazahlen wählen.|Pour les montants d'argent, il vaut mieux choisir un type de données exact plutôt que des flottants.
+n|die Ganzzahl|entier; nombre entier|B2|p|Die Funktion erwartet eine Ganzzahl und meldet bei Dezimalwerten einen Fehler.|La fonction attend un entier et signale une erreur pour les valeurs décimales.
+n|die Gleitkommazahl|nombre à virgule flottante; flottant|B2|p|Beim Vergleich zweier Gleitkommazahlen entstehen leicht kleine Rundungsfehler.|Lors de la comparaison de deux nombres à virgule flottante, de petites erreurs d'arrondi apparaissent facilement.
+n|die Zeichenkette|chaîne de caractères|B2|p|Der Benutzername wird als Zeichenkette in der Datenbank abgelegt.|Le nom d'utilisateur est stocké sous forme de chaîne de caractères dans la base de données.
+n|der Wahrheitswert|valeur booléenne; valeur de vérité|C1|p|Die Prüfung liefert einen Wahrheitswert, also entweder wahr oder falsch.|Le contrôle renvoie une valeur booléenne, c'est-à-dire soit vrai, soit faux.
+n|der Parameter|paramètre|B2|b|Die Funktion bekommt zwei Parameter: die Breite und die Höhe des Rechtecks.|La fonction reçoit deux paramètres : la largeur et la hauteur du rectangle.
+n|der Rückgabewert|valeur de retour|B2|p|Der Rückgabewert der Methode zeigt an, ob das Speichern erfolgreich war.|La valeur de retour de la méthode indique si l'enregistrement a réussi.
+n|der Funktionsaufruf|appel de fonction|B2|p|Jeder Funktionsaufruf legt einen neuen Eintrag auf dem Stapelspeicher an.|Chaque appel de fonction crée une nouvelle entrée sur la pile.
+n|die Oberklasse|superclasse; classe mère|C1|a|Die Klasse Auto erbt Attribute und Methoden von der Oberklasse Fahrzeug.|La classe Voiture hérite des attributs et des méthodes de la superclasse Véhicule.
+n|die Unterklasse|sous-classe; classe fille|C1|a|In der Unterklasse wird die Methode zur Flächenberechnung überschrieben.|Dans la sous-classe, la méthode de calcul de surface est redéfinie.
+n|die objektorientierte Programmierung|programmation orientée objet|B2|p|Im zweiten Semester lernen die Studierenden die Grundlagen der objektorientierten Programmierung.|Au deuxième semestre, les étudiants apprennent les bases de la programmation orientée objet.
+n|die Vererbung|héritage|B2|p|Durch Vererbung müssen gemeinsame Eigenschaften nur einmal programmiert werden.|Grâce à l'héritage, les propriétés communes ne doivent être programmées qu'une seule fois.
+n|die Kapselung|encapsulation|C1|a|Die Kapselung verhindert, dass andere Klassen direkt auf interne Daten zugreifen.|L'encapsulation empêche d'autres classes d'accéder directement aux données internes.
+n|der Konstruktor|constructeur|C1|a|Der Konstruktor setzt beim Anlegen des Objekts alle Startwerte.|Le constructeur fixe toutes les valeurs initiales lors de la création de l'objet.
+n|der Zeiger|pointeur|B2|p|In C zeigt ein Zeiger auf die Speicheradresse einer anderen Variable.|En C, un pointeur désigne l'adresse mémoire d'une autre variable.
+n|der Compiler|compilateur|B2|p|Der Compiler meldet in Zeile zwölf eine fehlende Klammer.|Le compilateur signale une parenthèse manquante à la ligne douze.
+v|kompilieren|compiler|B2|p|Nach jeder Änderung muss das Projekt neu kompiliert werden.|Après chaque modification, le projet doit être recompilé.
+n|der Interpreter|interpréteur|C1|p|Python-Skripte werden von einem Interpreter Zeile für Zeile ausgeführt.|Les scripts Python sont exécutés ligne par ligne par un interpréteur.
+n|die Skriptsprache|langage de script|B2|p|Für kleine Automatisierungsaufgaben im Büro reicht oft eine einfache Skriptsprache.|Pour les petites tâches d'automatisation au bureau, un simple langage de script suffit souvent.
+n|der Syntaxfehler|erreur de syntaxe|B2|b|Ein vergessenes Anführungszeichen führte zu einem Syntaxfehler beim Start.|Un guillemet oublié a provoqué une erreur de syntaxe au démarrage.
+n|der Laufzeitfehler|erreur d'exécution|B2|p|Die Division durch null verursacht einen Laufzeitfehler, den der Compiler nicht erkennt.|La division par zéro provoque une erreur d'exécution que le compilateur ne détecte pas.
+n|der Bug|bogue; bug|B1|b|Seit dem letzten Update verursacht ein Bug falsche Summen in der Rechnung.|Depuis la dernière mise à jour, un bogue provoque des totaux erronés sur la facture.
+n|der Debugger|débogueur|B2|p|Mit dem Debugger kann man den Programmablauf Schritt für Schritt verfolgen.|Avec le débogueur, on peut suivre le déroulement du programme pas à pas.
+v|debuggen|déboguer|B2|p|Wir haben den ganzen Nachmittag gebraucht, um die Schnittstelle zu debuggen.|Il nous a fallu tout l'après-midi pour déboguer l'interface.
+n|der Haltepunkt|point d'arrêt|C1|p|Setze einen Haltepunkt vor die Schleife und prüfe dann die Variablen.|Place un point d'arrêt avant la boucle, puis vérifie les variables.
+n|die Programmbibliothek|bibliothèque logicielle; bibliothèque de programmes|B2|p|Für die Diagramme verwenden wir eine bewährte Programmbibliothek, statt alles selbst zu schreiben.|Pour les graphiques, nous utilisons une bibliothèque logicielle éprouvée au lieu de tout écrire nous-mêmes.
+n|das Framework|framework; cadriciel|B2|p|Die Weboberfläche wurde mit einem modernen Framework in wenigen Wochen umgesetzt.|L'interface web a été réalisée en quelques semaines avec un framework moderne.
+n|die Entwicklungsumgebung|environnement de développement|B2|p|Die Entwicklungsumgebung markiert Tippfehler im Code schon während des Schreibens.|L'environnement de développement signale les fautes de frappe dans le code dès la saisie.
+v|auskommentieren|commenter (mettre en commentaire)|C1|p|Die alte Berechnung wurde vorerst nur auskommentiert und nicht gelöscht.|L'ancien calcul a été provisoirement mis en commentaire et non supprimé.
+n|die Einrückung|indentation|B2|p|In Python bestimmt die Einrückung, welche Zeilen zu einem Block gehören.|En Python, l'indentation détermine quelles lignes appartiennent à un bloc.
+n|der Operator|opérateur|B2|p|Der Operator für den Vergleich besteht in vielen Sprachen aus zwei Gleichheitszeichen.|Dans de nombreux langages, l'opérateur de comparaison se compose de deux signes égal.
+n|die Zuweisung|affectation|B2|p|Bei der Zuweisung erhält die Variable den Wert rechts vom Gleichheitszeichen.|Lors de l'affectation, la variable reçoit la valeur située à droite du signe égal.
+n|das Array|tableau|B2|p|Die Messwerte eines Tages werden in einem Array mit 24 Elementen gespeichert.|Les valeurs mesurées d'une journée sont stockées dans un tableau de 24 éléments.
+n|die verkettete Liste|liste chaînée|C1|a|In einer verketteten Liste verweist jedes Element auf seinen Nachfolger.|Dans une liste chaînée, chaque élément renvoie à son successeur.
+n|der Stapelspeicher|pile|C1|a|Bei zu tiefer Rekursion läuft der Stapelspeicher irgendwann über.|En cas de récursivité trop profonde, la pile finit par déborder.
+n|die Warteschlange|file d'attente|B2|p|Druckaufträge landen in einer Warteschlange und werden nacheinander abgearbeitet.|Les tâches d'impression arrivent dans une file d'attente et sont traitées l'une après l'autre.
+n|der Binärbaum|arbre binaire|C1|a|In einem Binärbaum hat jeder Knoten höchstens zwei Kinder.|Dans un arbre binaire, chaque nœud a au plus deux enfants.
+n|die Hashtabelle|table de hachage|C1|a|Eine Hashtabelle findet einen Eintrag meist in konstanter Zeit.|Une table de hachage trouve généralement une entrée en temps constant.
+n|der Hashwert|valeur de hachage; empreinte|C1|a|Vom Passwort wird nur der Hashwert gespeichert, nie der Klartext.|Seule la valeur de hachage du mot de passe est stockée, jamais le texte en clair.
+n|die Rekursion|récursivité; récursion|C1|p|Die Fakultät lässt sich elegant mit einer Rekursion berechnen.|La factorielle se calcule élégamment par récursivité.
+a|rekursiv|récursif|C1|p|Die Funktion ruft sich rekursiv auf, bis die Liste leer ist.|La fonction s'appelle de façon récursive jusqu'à ce que la liste soit vide.
+n|der Sortieralgorithmus|algorithme de tri|B2|p|Für große Datenmengen ist dieser Sortieralgorithmus deutlich schneller als der einfache Vergleich.|Pour de grands volumes de données, cet algorithme de tri est nettement plus rapide que la comparaison simple.
+n|die binäre Suche|recherche dichotomique|C1|a|Die binäre Suche funktioniert nur, wenn die Liste vorher sortiert wurde.|La recherche dichotomique ne fonctionne que si la liste a été triée auparavant.
+n|die Zeitkomplexität|complexité temporelle|C2|a|Die Zeitkomplexität dieses Verfahrens wächst quadratisch mit der Anzahl der Elemente.|La complexité temporelle de cette méthode croît de façon quadratique avec le nombre d'éléments.
+n|der Pseudocode|pseudo-code|B2|p|Bevor wir programmieren, beschreiben wir den Ablauf zuerst in Pseudocode.|Avant de programmer, nous décrivons d'abord le déroulement en pseudo-code.
+n|das Struktogramm|structogramme; diagramme de Nassi-Shneiderman|C1|p|In der Prüfung sollte der Algorithmus als Struktogramm dargestellt werden.|À l'examen, l'algorithme devait être représenté sous forme de structogramme.
+n|der Programmablaufplan|organigramme de programmation|C1|p|Der Programmablaufplan zeigt alle Entscheidungen des Programms mit Rauten.|L'organigramme de programmation représente toutes les décisions du programme par des losanges.
+n|die Datenstruktur|structure de données|B2|p|Die Wahl der Datenstruktur entscheidet oft über die Geschwindigkeit des Programms.|Le choix de la structure de données détermine souvent la vitesse du programme.
+n|die Ausnahmebehandlung|gestion des exceptions|C1|p|Die Ausnahmebehandlung sorgt dafür, dass eine fehlende Datei sauber gemeldet wird.|La gestion des exceptions garantit qu'un fichier manquant est signalé proprement.
+v|abfangen|intercepter; capturer (une exception)|B2|p|Die Ausnahme sollte im aufrufenden Code abgefangen und protokolliert werden.|L'exception doit être interceptée et journalisée dans le code appelant.
+v|aufrufen|appeler (une fonction)|B2|p|Die Prüffunktion wird vor jedem Speichervorgang automatisch aufgerufen.|La fonction de vérification est appelée automatiquement avant chaque enregistrement.
+v|deklarieren|déclarer|B2|p|In Java muss jede Variable vor der Verwendung mit ihrem Typ deklariert werden.|En Java, chaque variable doit être déclarée avec son type avant d'être utilisée.
+v|initialisieren|initialiser|B2|p|Vergisst man, den Zähler zu initialisieren, enthält er einen zufälligen Wert.|Si l'on oublie d'initialiser le compteur, il contient une valeur aléatoire.
+v|implementieren|implémenter|B2|p|Bis Freitag soll die neue Suchfunktion implementiert und getestet sein.|D'ici vendredi, la nouvelle fonction de recherche doit être implémentée et testée.
+a|ausführbar|exécutable|B2|p|Nach dem Kompilieren liegt eine ausführbare Datei im Ordner für die Ausgabe.|Après la compilation, un fichier exécutable se trouve dans le dossier de sortie.
+n|der Maschinencode|code machine|B2|p|Der Prozessor versteht ausschließlich Maschinencode aus Nullen und Einsen.|Le processeur ne comprend que le code machine fait de zéros et de uns.
+n|die Assemblersprache|langage assembleur|C1|a|Zeitkritische Routinen für den Mikroprozessor wurden früher in Assemblersprache geschrieben.|Autrefois, les routines critiques en temps pour le microprocesseur étaient écrites en langage assembleur.
+n|die Hochsprache|langage de haut niveau|C1|p|Eine Hochsprache nimmt dem Entwickler die Verwaltung der Register ab.|Un langage de haut niveau décharge le développeur de la gestion des registres.
+n|der Überlauf|dépassement (de capacité)|C1|a|Bei Werten über 32 767 kommt es in dieser Variable zu einem Überlauf.|Au-delà de 32 767, cette variable subit un dépassement de capacité.
+n|das Speicherleck|fuite de mémoire|C1|a|Ein Speicherleck sorgt dafür, dass der Dienst nach einigen Tagen immer langsamer wird.|Une fuite de mémoire fait que le service ralentit de plus en plus au bout de quelques jours.
+n|die Nebenläufigkeit|concurrence; exécution concurrente|C2|a|Fehler durch Nebenläufigkeit treten oft nur sporadisch auf und sind schwer zu finden.|Les erreurs dues à la concurrence n'apparaissent souvent que sporadiquement et sont difficiles à trouver.
+n|der Thread|thread; fil d'exécution|C1|a|Die Berechnung läuft in einem eigenen Thread, damit die Oberfläche bedienbar bleibt.|Le calcul s'exécute dans un thread séparé pour que l'interface reste utilisable.
+n|die Verklemmung|interblocage|C2|a|Warten zwei Prozesse gegenseitig aufeinander, entsteht eine Verklemmung.|Lorsque deux processus s'attendent mutuellement, il se produit un interblocage.
+n|der Hintergrundprozess|processus d'arrière-plan|B2|p|Ein Hintergrundprozess sichert jede Nacht automatisch die Projektdaten.|Un processus d'arrière-plan sauvegarde automatiquement les données du projet chaque nuit.
+n|der Betriebssystemkern|noyau du système d'exploitation|C1|a|Der Betriebssystemkern verteilt die Rechenzeit auf alle laufenden Prozesse.|Le noyau du système d'exploitation répartit le temps de calcul entre tous les processus en cours.
+n|der Treiber|pilote|B2|b|Ohne den passenden Treiber erkennt der Rechner den neuen Drucker nicht.|Sans le pilote adapté, l'ordinateur ne reconnaît pas la nouvelle imprimante.
+n|der Arbeitsspeicher|mémoire vive|B1|b|Mit 16 Gigabyte Arbeitsspeicher laufen auch große Simulationen flüssig.|Avec 16 gigaoctets de mémoire vive, même les grandes simulations tournent de manière fluide.
+n|der Prozessor|processeur|B1|b|Bei der Videobearbeitung ist der Prozessor ständig voll ausgelastet.|Lors du montage vidéo, le processeur est constamment utilisé à pleine charge.
+n|der Prozessorkern|cœur de processeur|B2|p|Das Programm verteilt die Aufgaben gleichmäßig auf jeden Prozessorkern.|Le programme répartit les tâches équitablement sur chaque cœur de processeur.
+n|die Hauptplatine|carte mère|B2|b|Der neue Arbeitsspeicher passt leider nicht auf diese ältere Hauptplatine.|La nouvelle mémoire vive ne s'adapte malheureusement pas à cette ancienne carte mère.
+n|die Grafikkarte|carte graphique|B1|b|Für das Training neuronaler Netze nutzt das Labor eine leistungsstarke Grafikkarte.|Pour l'entraînement des réseaux de neurones, le labo utilise une carte graphique puissante.
+n|die Taktfrequenz|fréquence d'horloge|B2|p|Eine höhere Taktfrequenz erhöht die Leistung, aber auch die Wärmeentwicklung.|Une fréquence d'horloge plus élevée augmente les performances, mais aussi le dégagement de chaleur.
+n|der Cache|mémoire cache; cache|B2|p|Häufig benötigte Daten hält der Prozessor im Cache bereit.|Le processeur garde les données fréquemment utilisées à disposition dans le cache.
+n|der Befehlssatz|jeu d'instructions|C1|a|Der Befehlssatz eines Prozessors legt fest, welche Operationen er direkt ausführen kann.|Le jeu d'instructions d'un processeur détermine quelles opérations il peut exécuter directement.
+n|der Hauptspeicher|mémoire principale|B2|p|Beim Programmstart wird der Code von der Festplatte in den Hauptspeicher geladen.|Au lancement du programme, le code est chargé du disque dur vers la mémoire principale.
+n|der Massenspeicher|mémoire de masse|C1|p|Als Massenspeicher dienen im Rechenzentrum vor allem schnelle SSDs.|Dans le centre de données, ce sont surtout des SSD rapides qui servent de mémoire de masse.
+n|der USB-Stick|clé USB|A2|b|Bring die Präsentation bitte auf einem USB-Stick zur Besprechung mit.|Apporte la présentation sur une clé USB pour la réunion, s'il te plaît.
+n|das Peripheriegerät|périphérique|B2|b|Drucker, Scanner und Tastatur gehören zu den typischen Peripheriegeräten eines Arbeitsplatzes.|L'imprimante, le scanner et le clavier font partie des périphériques typiques d'un poste de travail.
+n|die Benutzeroberfläche|interface utilisateur|B2|b|Die neue Benutzeroberfläche ist übersichtlicher und auch auf dem Tablet gut bedienbar.|La nouvelle interface utilisateur est plus claire et facile à utiliser sur tablette.
+a|hexadezimal|hexadécimal|C1|p|Farben werden im Webdesign oft hexadezimal angegeben, zum Beispiel als FF0000.|En conception web, les couleurs sont souvent indiquées en hexadécimal, par exemple FF0000.
+n|der Speicherplatz|espace de stockage|B1|b|Auf dem Laptop ist kaum noch Speicherplatz für neue Projekte frei.|Il ne reste presque plus d'espace de stockage libre sur l'ordinateur portable pour de nouveaux projets.
+n|die Speicherkapazität|capacité de stockage|B2|b|Die Speicherkapazität des Archivservers wird nächstes Jahr verdoppelt.|La capacité de stockage du serveur d'archives sera doublée l'an prochain.
+v|hochfahren|démarrer (un ordinateur)|B1|b|Nach dem Stromausfall musste der Laborleiter alle Rechner neu hochfahren.|Après la panne de courant, le responsable du labo a dû redémarrer tous les ordinateurs.
+v|herunterfahren|éteindre (un ordinateur)|B1|b|Bitte den Rechner am Freitag vollständig herunterfahren, damit die Updates installiert werden.|Merci d'éteindre complètement l'ordinateur vendredi pour que les mises à jour soient installées.
+n|der Neustart|redémarrage|B1|b|Nach der Installation des Treibers ist ein Neustart erforderlich.|Après l'installation du pilote, un redémarrage est nécessaire.
+v|installieren|installer|A2|b|Die Software darf nur von der IT-Abteilung installiert werden.|Le logiciel ne peut être installé que par le service informatique.
+v|deinstallieren|désinstaller|B1|b|Alte Programme sollte man deinstallieren, statt nur das Symbol zu löschen.|Il faut désinstaller les anciens programmes au lieu de seulement supprimer l'icône.
+n|der Dateipfad|chemin d'accès (du fichier)|B2|p|Im Skript ist der Dateipfad fest eingetragen, deshalb läuft es nur auf diesem Rechner.|Le chemin d'accès est codé en dur dans le script, c'est pourquoi il ne fonctionne que sur cet ordinateur.
+n|das Verzeichnis|répertoire|B2|b|Die Protokolldateien liegen in einem eigenen Verzeichnis auf dem Server.|Les fichiers journaux se trouvent dans un répertoire dédié sur le serveur.
+n|die Dateiendung|extension de fichier|B1|b|An der Dateiendung erkennt das System, mit welchem Programm die Datei geöffnet wird.|C'est à l'extension de fichier que le système reconnaît avec quel programme ouvrir le fichier.
+n|die Berechtigung|droit d'accès; autorisation|B2|p|Für den Ordner der Personalabteilung fehlt dir leider die Berechtigung.|Il te manque malheureusement le droit d'accès au dossier du service du personnel.
+n|die Kommandozeile|ligne de commande|B2|p|Über die Kommandozeile lassen sich viele Aufgaben schneller erledigen als mit der Maus.|En ligne de commande, beaucoup de tâches s'effectuent plus vite qu'avec la souris.
+n|die Shell|shell; interpréteur de commandes|C1|p|In der Shell startet der Administrator das Wartungsskript mit einem kurzen Befehl.|Dans le shell, l'administrateur lance le script de maintenance avec une courte commande.
+n|der Systemaufruf|appel système|C2|a|Zum Öffnen einer Datei stellt das Programm einen Systemaufruf an den Kern.|Pour ouvrir un fichier, le programme effectue un appel système au noyau.
+n|die Speicherverwaltung|gestion de la mémoire|C1|a|Die automatische Speicherverwaltung gibt nicht mehr benötigte Objekte selbstständig frei.|La gestion automatique de la mémoire libère d'elle-même les objets qui ne sont plus utilisés.
+n|der virtuelle Speicher|mémoire virtuelle|C1|a|Reicht der Arbeitsspeicher nicht aus, lagert das System Daten in den virtuellen Speicher aus.|Si la mémoire vive ne suffit pas, le système déplace des données vers la mémoire virtuelle.
+n|die Auslagerungsdatei|fichier d'échange|C1|a|Bei knappem Arbeitsspeicher wächst die Auslagerungsdatei auf mehrere Gigabyte an.|Quand la mémoire vive est insuffisante, le fichier d'échange grossit jusqu'à plusieurs gigaoctets.
+n|der Interrupt|interruption|C1|a|Ein Tastendruck löst einen Interrupt aus, den der Prozessor sofort bearbeitet.|Une pression sur une touche déclenche une interruption que le processeur traite immédiatement.
+n|das Multitasking|multitâche|B2|p|Dank Multitasking können mehrere Programme scheinbar gleichzeitig laufen.|Grâce au multitâche, plusieurs programmes peuvent tourner apparemment en même temps.
+n|die Virtualisierung|virtualisation|C1|p|Durch Virtualisierung laufen auf einem physischen Server zehn getrennte Systeme.|Grâce à la virtualisation, dix systèmes séparés tournent sur un seul serveur physique.
+n|die virtuelle Maschine|machine virtuelle|B2|p|Die alte Buchhaltungssoftware läuft nur noch in einer virtuellen Maschine.|L'ancien logiciel de comptabilité ne fonctionne plus que dans une machine virtuelle.
+n|das Dateiformat|format de fichier|B1|b|Die Zeichnungen müssen in einem Dateiformat verschickt werden, das der Kunde öffnen kann.|Les plans doivent être envoyés dans un format de fichier que le client peut ouvrir.
+n|die Komprimierung|compression|B2|p|Durch die Komprimierung schrumpft das Archiv auf ein Drittel seiner Größe.|Grâce à la compression, l'archive est réduite au tiers de sa taille.
+v|komprimieren|compresser|B2|p|Große Bilddateien sollten vor dem Versand komprimiert werden.|Les gros fichiers d'images doivent être compressés avant l'envoi.
+v|entpacken|décompresser; extraire|B2|b|Zuerst musst du das Archiv entpacken, dann startest du das Installationsprogramm.|Tu dois d'abord décompresser l'archive, puis tu lances le programme d'installation.
+a|kompatibel|compatible|B2|b|Die neue Version ist leider nicht mit den alten Projektdateien kompatibel.|La nouvelle version n'est malheureusement pas compatible avec les anciens fichiers de projet.
+a|abwärtskompatibel|rétrocompatible|C1|p|Das Dateiformat bleibt abwärtskompatibel, ältere Versionen können es also weiter lesen.|Le format de fichier reste rétrocompatible : les anciennes versions peuvent donc toujours le lire.
+a|plattformunabhängig|multiplateforme; indépendant de la plateforme|C1|p|Die App wurde plattformunabhängig entwickelt und läuft unter Windows, Linux und macOS.|L'application a été développée de manière multiplateforme et fonctionne sous Windows, Linux et macOS.
+n|der Texteditor|éditeur de texte|B1|b|Konfigurationsdateien lassen sich mit jedem einfachen Texteditor bearbeiten.|Les fichiers de configuration peuvent être modifiés avec n'importe quel éditeur de texte simple.
+v|einrücken|indenter|C1|p|Der Inhalt der Schleife muss um vier Leerzeichen eingerückt werden.|Le contenu de la boucle doit être indenté de quatre espaces.
+n|das Leerzeichen|espace (caractère)|B1|b|Ein überflüssiges Leerzeichen im Dateinamen hat den Import verhindert.|Une espace superflue dans le nom du fichier a empêché l'importation.
+n|die Namenskonvention|convention de nommage|C1|p|Laut unserer Namenskonvention beginnen alle Klassennamen mit einem Großbuchstaben.|Selon notre convention de nommage, tous les noms de classes commencent par une majuscule.
+v|refaktorisieren|refactoriser|C1|a|Bevor neue Funktionen dazukommen, wollen wir das alte Modul refaktorisieren.|Avant d'ajouter de nouvelles fonctions, nous voulons refactoriser l'ancien module.
+n|die Rechenzeit|temps de calcul|B2|p|Die Simulation benötigt auf dem Laborrechner etwa drei Stunden Rechenzeit.|La simulation nécessite environ trois heures de temps de calcul sur l'ordinateur du labo.
+n|die Speicheradresse|adresse mémoire|C1|a|Jede Speicheradresse verweist auf genau ein Byte im Arbeitsspeicher.|Chaque adresse mémoire renvoie à exactement un octet de la mémoire vive.
+a|boolesch|booléen|C1|p|Die Variable ist boolesch und speichert nur, ob die Tür offen ist.|La variable est booléenne et indique seulement si la porte est ouverte.
+n|der Zufallszahlengenerator|générateur de nombres aléatoires|C1|p|Für die Verschlüsselung braucht man einen besonders sicheren Zufallszahlengenerator.|Pour le chiffrement, il faut un générateur de nombres aléatoires particulièrement sûr.
+v|verschachteln|imbriquer|C1|p|Zu tief verschachtelte Schleifen machen den Code schwer lesbar.|Des boucles trop profondément imbriquées rendent le code difficile à lire.
+v|zurückgeben|renvoyer (une valeur)|B2|p|Die Funktion soll den Mittelwert aller Messungen zurückgeben.|La fonction doit renvoyer la moyenne de toutes les mesures.
+n|die Typumwandlung|conversion de type|C1|a|Bei der Typumwandlung von Text in eine Zahl kann eine Ausnahme auftreten.|Lors de la conversion de type d'un texte en nombre, une exception peut se produire.
+n|der Index|indice; index|B2|p|In vielen Sprachen hat das erste Element eines Arrays den Index null.|Dans de nombreux langages, le premier élément d'un tableau a l'indice zéro.
+n|die Endlosschleife|boucle infinie|B2|b|Wegen einer falschen Abbruchbedingung hing das Programm in einer Endlosschleife fest.|À cause d'une mauvaise condition d'arrêt, le programme était bloqué dans une boucle infinie.
+n|der Absturz|plantage|B1|b|Nach dem dritten Absturz an diesem Tag hat sie den Support angerufen.|Après le troisième plantage de la journée, elle a appelé le support.
+v|abstürzen|planter (logiciel)|B1|b|Das Programm ist abgestürzt, bevor ich die Datei speichern konnte.|Le programme a planté avant que je puisse enregistrer le fichier.
+n|der Arbeitsplatzrechner|poste de travail|B2|b|Jeder Arbeitsplatzrechner im Konstruktionsbüro hat zwei große Monitore.|Chaque poste de travail du bureau d'études dispose de deux grands écrans.
+n|der Großrechner|ordinateur central|C1|p|Banken verarbeiten ihre Buchungen zum Teil noch immer auf Großrechnern.|Les banques traitent encore en partie leurs écritures sur des ordinateurs centraux.
+n|der Quantencomputer|ordinateur quantique|B2|p|Ein Quantencomputer könnte heutige Verschlüsselungsverfahren eines Tages knacken.|Un ordinateur quantique pourrait un jour casser les méthodes de chiffrement actuelles.
+n|der Steckplatz|emplacement (slot); connecteur d'extension|B2|p|Auf der Hauptplatine ist noch ein Steckplatz für weiteren Arbeitsspeicher frei.|Il reste un emplacement libre sur la carte mère pour de la mémoire vive supplémentaire.
+n|der USB-Anschluss|port USB|A2|b|Die Maus funktioniert erst, seit sie an einem anderen USB-Anschluss steckt.|La souris ne fonctionne que depuis qu'elle est branchée sur un autre port USB.

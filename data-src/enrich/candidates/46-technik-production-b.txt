@@ -1,0 +1,144 @@
+# Lot 2 — Technik · Produktion und Instandhaltung (Prüftechnik, Instandhaltung, Inbetriebnahme, Arbeitsschutz, Logistik, Planung)
+@src lot2-technik-2026-12
+@dom technik
+@sub production
+n|die Sichtprüfung|contrôle visuel|B2|p|Bei der Sichtprüfung achtet die Prüferin auf Kratzer und Lackfehler.|Lors du contrôle visuel, la contrôleuse fait attention aux rayures et défauts de peinture.
+n|das Messprotokoll|rapport de mesure;procès-verbal de mesure|B2|p|Das Messprotokoll wird zusammen mit der Lieferung an den Kunden geschickt.|Le rapport de mesure est envoyé au client avec la livraison.
+n|die Maßhaltigkeit|précision dimensionnelle|C1|p|Die Maßhaltigkeit der Spritzgussteile hängt stark von der Werkzeugtemperatur ab.|La précision dimensionnelle des pièces injectées dépend fortement de la température du moule.
+a|maßhaltig|conforme aux cotes|C1|p|Nur maßhaltige Teile dürfen in die Montage weitergegeben werden.|Seules les pièces conformes aux cotes peuvent être transmises au montage.
+n|das Nennmaß|cote nominale|C1|p|Das Nennmaß der Bohrung beträgt zwanzig Millimeter.|La cote nominale de l'alésage est de vingt millimètres.
+n|das Istmaß|cote réelle|C1|p|Das Istmaß weicht nur um drei Hundertstel von der Zeichnung ab.|La cote réelle ne s'écarte que de trois centièmes du dessin.
+n|die Oberflächenrauheit|rugosité de surface|C1|p|Die Oberflächenrauheit der Dichtfläche wird mit einem Tastschnittgerät gemessen.|La rugosité de la surface d'étanchéité est mesurée avec un rugosimètre.
+n|der Ausschuss|rebut|B2|p|Seit dem Werkzeugwechsel ist der Ausschuss auf unter ein Prozent gesunken.|Depuis le changement d'outil, le taux de rebut est passé sous un pour cent.
+n|die Nacharbeit|retouche;reprise|B2|p|Die Nacharbeit an den undichten Gehäusen kostet uns jede Woche viele Stunden.|La reprise des boîtiers non étanches nous coûte de nombreuses heures chaque semaine.
+v|nacharbeiten|retoucher;reprendre|B2|p|Die zu großen Bohrungen können nicht nachgearbeitet werden und gehen in den Schrott.|Les perçages trop grands ne peuvent pas être repris et partent à la ferraille.
+a|fehlerhaft|défectueux|B1|b|Fehlerhafte Teile werden sofort in die rote Kiste gelegt.|Les pièces défectueuses sont immédiatement mises dans la caisse rouge.
+n|die Prozessfähigkeit|capabilité du processus|C1|a|Der Kunde verlangt einen Nachweis der Prozessfähigkeit für alle kritischen Maße.|Le client exige une preuve de capabilité du processus pour toutes les cotes critiques.
+n|die Regelkarte|carte de contrôle|C1|a|Auf der Regelkarte sieht man, dass der Durchmesser langsam nach oben wandert.|Sur la carte de contrôle, on voit que le diamètre dérive lentement vers le haut.
+n|die Rückverfolgbarkeit|traçabilité|C1|p|Für die Rückverfolgbarkeit erhält jedes Bauteil eine eingelaserte Seriennummer.|Pour la traçabilité, chaque pièce reçoit un numéro de série gravé au laser.
+n|die Werkstoffprüfung|essai des matériaux|B2|p|In der Werkstoffprüfung wird jede neue Stahlcharge auf ihre Festigkeit getestet.|Au laboratoire d'essai des matériaux, chaque nouvelle coulée d'acier est testée pour sa résistance.
+n|der Schmierstoff|lubrifiant|B2|p|Für die Lebensmittelindustrie sind nur zugelassene Schmierstoffe erlaubt.|Dans l'industrie alimentaire, seuls des lubrifiants homologués sont autorisés.
+n|der Schmierplan|plan de lubrification|B2|p|Laut Schmierplan wird die Kette alle fünfzig Betriebsstunden gefettet.|Selon le plan de lubrification, la chaîne est graissée toutes les cinquante heures de fonctionnement.
+n|die Schmierstelle|point de graissage|B2|p|An der Presse gibt es insgesamt vierzehn Schmierstellen.|La presse compte au total quatorze points de graissage.
+v|abschmieren|graisser|B2|p|Die Gelenke des Baggers müssen täglich abgeschmiert werden.|Les articulations de la pelleteuse doivent être graissées tous les jours.
+n|der Ölwechsel|vidange|B1|b|Der Ölwechsel am Getriebe ist nach 8000 Betriebsstunden fällig.|La vidange de la boîte de vitesses est à faire après 8000 heures de fonctionnement.
+n|der Ölstand|niveau d'huile|B1|b|Kontrolliere bitte den Ölstand im Schauglas, bevor du die Pumpe startest.|Vérifie le niveau d'huile dans le voyant avant de démarrer la pompe, s'il te plaît.
+v|nachfüllen|remplir;compléter le niveau|B1|b|Das Hydrauliköl muss nachgefüllt werden, der Stand ist unter Minimum.|Il faut compléter l'huile hydraulique, le niveau est sous le minimum.
+v|ablassen|vidanger|B2|p|Bevor das alte Öl abgelassen wird, sollte die Maschine warm gelaufen sein.|Avant de vidanger l'huile usagée, la machine doit avoir tourné pour chauffer.
+n|die vorbeugende Instandhaltung|maintenance préventive|B2|p|Dank vorbeugender Instandhaltung hatten wir dieses Jahr kaum ungeplante Stillstände.|Grâce à la maintenance préventive, nous n'avons eu presque aucun arrêt imprévu cette année.
+n|die vorausschauende Instandhaltung|maintenance prédictive|C1|a|Für die vorausschauende Instandhaltung werden Schwingungen und Temperaturen laufend ausgewertet.|Pour la maintenance prédictive, vibrations et températures sont analysées en continu.
+n|die Instandsetzung|remise en état;réparation|B2|p|Die Instandsetzung der Hydraulikpresse dauert voraussichtlich drei Tage.|La remise en état de la presse hydraulique devrait durer trois jours.
+n|der Instandhalter|technicien de maintenance|B2|p|Nachts ist immer ein Instandhalter in Bereitschaft.|La nuit, un technicien de maintenance est toujours d'astreinte.
+n|der Wartungsplan|plan de maintenance|B2|p|Im Wartungsplan sind alle Arbeiten mit Intervall und Zuständigkeit aufgeführt.|Le plan de maintenance liste tous les travaux avec leur intervalle et leur responsable.
+n|das Wartungsintervall|intervalle de maintenance|B2|p|Bei staubiger Umgebung sollte das Wartungsintervall halbiert werden.|Dans un environnement poussiéreux, l'intervalle de maintenance devrait être divisé par deux.
+n|die Inspektion|inspection|B1|b|Bei der jährlichen Inspektion wurden Risse am Kranhaken festgestellt.|Lors de l'inspection annuelle, des fissures ont été constatées sur le crochet de la grue.
+v|inspizieren|inspecter|B2|p|Die Förderbänder werden jeden Freitag von der Instandhaltung inspiziert.|Les convoyeurs sont inspectés chaque vendredi par la maintenance.
+n|die Betriebsstunde|heure de fonctionnement|B2|p|Die Spindel hat schon über 20 000 Betriebsstunden hinter sich.|La broche a déjà plus de 20 000 heures de fonctionnement.
+n|der Betriebsstundenzähler|compteur horaire|C1|p|Der Betriebsstundenzähler zeigt an, wann die nächste Wartung fällig ist.|Le compteur horaire indique quand la prochaine maintenance est due.
+n|der Maschinenausfall|panne de machine|B2|b|Nach dem Maschinenausfall musste die Produktion auf eine andere Linie verlagert werden.|Après la panne de machine, la production a dû être transférée sur une autre ligne.
+n|die Störungsbehebung|dépannage|B2|p|Die Störungsbehebung wird im Schichtbuch mit Uhrzeit dokumentiert.|Le dépannage est consigné avec l'heure dans le cahier de quart.
+n|die Ursachenanalyse|analyse des causes|C1|p|Nach dem dritten Bruch derselben Welle wurde eine gründliche Ursachenanalyse gestartet.|Après la troisième rupture du même arbre, une analyse approfondie des causes a été lancée.
+n|die Abnutzung|usure|B2|b|Die Abnutzung der Führungsschienen ist mit bloßem Auge erkennbar.|L'usure des rails de guidage est visible à l'œil nu.
+a|abgenutzt|usé|B1|b|Die abgenutzten Bürsten des Motors müssen ersetzt werden.|Les balais usés du moteur doivent être remplacés.
+a|verschlissen|usé|B2|p|Die Bremsbeläge des Krans sind verschlissen und dürfen so nicht weiter benutzt werden.|Les garnitures de frein de la grue sont usées et ne doivent plus être utilisées ainsi.
+n|das Ersatzteil|pièce de rechange|B1|b|Das Ersatzteil kommt erst übermorgen, bis dahin steht die Maschine still.|La pièce de rechange n'arrive qu'après-demain, d'ici là la machine est à l'arrêt.
+n|das Ersatzteillager|magasin de pièces de rechange|B2|p|Im Ersatzteillager wird jede Entnahme sofort im System gebucht.|Au magasin de pièces de rechange, chaque sortie est immédiatement enregistrée dans le système.
+v|auswechseln|remplacer;changer|B1|b|Der Filter wird alle drei Monate ausgewechselt.|Le filtre est changé tous les trois mois.
+n|die Leckage|fuite|B2|p|Eine kleine Leckage an der Hydraulik kann im Jahr hunderte Liter Öl kosten.|Une petite fuite sur l'hydraulique peut coûter des centaines de litres d'huile par an.
+a|undicht|qui fuit;non étanche|B2|b|Die Kupplung der Druckluftleitung ist undicht, man hört es zischen.|Le raccord de la conduite d'air comprimé fuit, on l'entend siffler.
+v|rosten|rouiller|B1|b|Ungeschützte Stahlteile fangen in der feuchten Halle schnell an zu rosten.|Les pièces en acier non protégées commencent vite à rouiller dans le hall humide.
+a|rostig|rouillé|A2|b|Die rostigen Schrauben lassen sich nur mit Kriechöl lösen.|Les vis rouillées ne se desserrent qu'avec de l'huile dégrippante.
+v|entfetten|dégraisser|B2|p|Die Oberflächen müssen vor dem Kleben gründlich entfettet werden.|Les surfaces doivent être soigneusement dégraissées avant le collage.
+v|entlüften|purger|B2|p|Nach dem Ölwechsel muss die Hydraulik vollständig entlüftet werden.|Après la vidange, le circuit hydraulique doit être entièrement purgé.
+n|die Schwingungsanalyse|analyse vibratoire|C1|a|Die Schwingungsanalyse hat einen beginnenden Lagerschaden am Lüfter gezeigt.|L'analyse vibratoire a révélé un début d'endommagement du roulement du ventilateur.
+n|die Thermografie|thermographie|C1|a|Mit Thermografie lassen sich überhitzte Klemmen im Schaltschrank schnell finden.|La thermographie permet de trouver rapidement les bornes en surchauffe dans l'armoire électrique.
+n|die Generalüberholung|révision générale|B2|p|Nach zwanzig Jahren Betrieb steht für die Presse eine Generalüberholung an.|Après vingt ans de service, la presse doit subir une révision générale.
+v|stilllegen|mettre à l'arrêt;mettre hors service|C1|p|Die beschädigte Anlage musste man sofort stilllegen und absperren.|Il a fallu immédiatement mettre à l'arrêt et isoler l'installation endommagée.
+a|wartungsfrei|sans entretien|B2|b|Die neuen Lager sind wartungsfrei und lebenslang geschmiert.|Les nouveaux roulements sont sans entretien et lubrifiés à vie.
+a|wartungsfreundlich|facile à entretenir|C1|p|Bei der Konstruktion wurde darauf geachtet, dass die Maschine wartungsfreundlich ist.|Lors de la conception, on a veillé à ce que la machine soit facile à entretenir.
+a|störungsfrei|sans panne;sans incident|B2|p|Seit dem Umbau läuft die Linie weitgehend störungsfrei.|Depuis la transformation, la ligne fonctionne en grande partie sans panne.
+a|betriebsbereit|opérationnel;prêt à fonctionner|B2|b|Nach dem Einschalten braucht die Anlage etwa zehn Minuten, bis sie betriebsbereit ist.|Après la mise sous tension, l'installation a besoin d'environ dix minutes pour être opérationnelle.
+a|funktionsfähig|en état de marche|B2|b|Der Notstromgenerator wird monatlich getestet, damit er im Ernstfall funktionsfähig ist.|Le groupe électrogène de secours est testé chaque mois afin d'être en état de marche en cas d'urgence.
+n|die Betriebsanleitung|notice d'utilisation;manuel d'utilisation|B1|b|Die Betriebsanleitung muss immer griffbereit an der Maschine liegen.|La notice d'utilisation doit toujours être à portée de main près de la machine.
+n|der Probelauf|marche d'essai;essai de fonctionnement|B2|p|Beim ersten Probelauf ohne Material lief der Roboter noch zu langsam.|Lors de la première marche d'essai à vide, le robot était encore trop lent.
+n|das Abnahmeprotokoll|procès-verbal de réception|C1|p|Erst wenn der Kunde das Abnahmeprotokoll unterschreibt, wird die Schlussrate fällig.|Le dernier versement n'est dû que lorsque le client signe le procès-verbal de réception.
+n|die Werksabnahme|réception en usine|C1|a|Bei der Werksabnahme beim Hersteller wurde die Maschine eine Woche lang getestet.|Lors de la réception en usine chez le fabricant, la machine a été testée pendant une semaine.
+n|der Funktionstest|test de fonctionnement|B1|b|Nach jeder Reparatur folgt ein Funktionstest mit dem Bediener.|Chaque réparation est suivie d'un test de fonctionnement avec l'opérateur.
+n|die Anlaufphase|phase de démarrage|B2|p|In der Anlaufphase ist die Ausschussquote erfahrungsgemäß noch hoch.|Pendant la phase de démarrage, le taux de rebut est généralement encore élevé.
+n|die Nullserie|présérie;série zéro|C1|p|Die Teile der Nullserie werden unter Serienbedingungen gefertigt, aber noch nicht verkauft.|Les pièces de la présérie sont fabriquées dans les conditions de série, mais pas encore vendues.
+n|die Serienfertigung|fabrication en série|B2|p|Für die Serienfertigung wurde eine zweite Linie aufgebaut.|Une deuxième ligne a été installée pour la fabrication en série.
+n|die Einzelfertigung|fabrication à l'unité|B2|p|In der Einzelfertigung baut unser Team Sondermaschinen nach Kundenwunsch.|En fabrication à l'unité, notre équipe construit des machines spéciales sur demande du client.
+n|der Arbeitsschutz|protection au travail;sécurité au travail|B2|b|Der Arbeitsschutz hat in unserem Betrieb höchste Priorität.|Dans notre entreprise, la sécurité au travail a la priorité absolue.
+n|die Arbeitssicherheit|sécurité au travail|B2|b|Die Fachkraft für Arbeitssicherheit begeht jeden Monat die Werkhallen.|Le spécialiste de la sécurité au travail inspecte les ateliers chaque mois.
+n|die persönliche Schutzausrüstung|équipement de protection individuelle|B2|b|Ohne persönliche Schutzausrüstung darf niemand die Gießerei betreten.|Personne ne doit entrer dans la fonderie sans équipement de protection individuelle.
+n|der Schutzhelm|casque de protection|B1|b|Unter dem Hallenkran ist ein Schutzhelm Pflicht.|Sous le pont roulant, le casque de protection est obligatoire.
+n|der Gehörschutz|protection auditive|B1|b|In der Stanzerei muss ab 85 Dezibel Gehörschutz getragen werden.|Dans l'atelier de poinçonnage, il faut porter une protection auditive à partir de 85 décibels.
+n|der Sicherheitsschuh|chaussure de sécurité|B1|b|Sicherheitsschuhe mit Stahlkappe schützen die Zehen vor herabfallenden Teilen.|Les chaussures de sécurité à embout acier protègent les orteils des chutes de pièces.
+n|der Schutzhandschuh|gant de protection|B1|b|Beim Umgang mit scharfkantigen Blechen sind Schutzhandschuhe vorgeschrieben.|Pour manipuler des tôles à arêtes vives, les gants de protection sont obligatoires.
+a|schnittfest|résistant aux coupures|C1|p|Für die Blechmontage bekommen alle Mitarbeiter schnittfeste Handschuhe.|Pour le montage des tôles, tous les employés reçoivent des gants résistant aux coupures.
+n|die Warnweste|gilet de sécurité|B1|b|Im Versandbereich müssen alle wegen der Stapler eine Warnweste tragen.|Dans la zone d'expédition, tout le monde doit porter un gilet de sécurité à cause des chariots.
+n|die Atemschutzmaske|masque respiratoire|B2|b|Beim Schleifen von Verbundwerkstoffen ist eine Atemschutzmaske unbedingt nötig.|Pour poncer des matériaux composites, un masque respiratoire est indispensable.
+n|der Auffanggurt|harnais antichute|B2|p|Wer auf das Hallendach steigt, muss einen Auffanggurt anlegen.|Quiconque monte sur le toit du hall doit mettre un harnais antichute.
+n|die Gefährdungsbeurteilung|évaluation des risques|C1|p|Für jeden neuen Arbeitsplatz muss eine Gefährdungsbeurteilung erstellt werden.|Une évaluation des risques doit être établie pour chaque nouveau poste de travail.
+n|die Sicherheitsunterweisung|formation à la sécurité|B2|p|Die jährliche Sicherheitsunterweisung ist für alle Beschäftigten Pflicht.|La formation annuelle à la sécurité est obligatoire pour tous les salariés.
+n|der Sicherheitsbeauftragte|délégué à la sécurité|B2|p|Melde die kaputte Leiter bitte dem Sicherheitsbeauftragten.|Signale l'échelle cassée au délégué à la sécurité, s'il te plaît.
+n|der Arbeitsunfall|accident du travail|B1|b|Jeder Arbeitsunfall muss der Berufsgenossenschaft gemeldet werden.|Tout accident du travail doit être déclaré à l'organisme d'assurance accidents.
+n|der Beinaheunfall|presque-accident;quasi-accident|C1|p|Auch ein Beinaheunfall wird erfasst, um daraus zu lernen.|Même un presque-accident est enregistré afin d'en tirer des enseignements.
+n|der Not-Aus|arrêt d'urgence|B2|b|Als der Kollege ins Band griff, drückte sie sofort den Not-Aus.|Quand le collègue a mis la main dans le convoyeur, elle a immédiatement appuyé sur l'arrêt d'urgence.
+n|die Schutzhaube|capot de protection|B2|p|Die Maschine startet nur, wenn die Schutzhaube geschlossen ist.|La machine ne démarre que si le capot de protection est fermé.
+n|das Schutzgitter|grille de protection|B2|p|Das Schutzgitter um den Roboter darf während des Betriebs nicht geöffnet werden.|La grille de protection autour du robot ne doit pas être ouverte pendant le fonctionnement.
+n|die Quetschstelle|point d'écrasement|C1|p|An der Presse wurden alle Quetschstellen gelb-schwarz markiert.|Sur la presse, tous les points d'écrasement ont été marqués en jaune et noir.
+n|das Gebotszeichen|signal d'obligation|C1|p|Das blaue Gebotszeichen an der Tür zeigt, dass Schutzbrille getragen werden muss.|Le signal d'obligation bleu sur la porte indique que les lunettes de protection sont obligatoires.
+n|das Verbotszeichen|signal d'interdiction|B2|p|Ein rundes Verbotszeichen weist darauf hin, dass hier nicht geraucht werden darf.|Un signal d'interdiction rond indique qu'il est interdit de fumer ici.
+n|der Fluchtweg|voie d'évacuation;issue de secours|B1|b|Paletten dürfen niemals auf dem Fluchtweg abgestellt werden.|Les palettes ne doivent jamais être déposées sur la voie d'évacuation.
+n|der Gefahrstoff|substance dangereuse|B2|p|Gefahrstoffe werden in einem separaten, belüfteten Schrank gelagert.|Les substances dangereuses sont stockées dans une armoire séparée et ventilée.
+n|das Sicherheitsdatenblatt|fiche de données de sécurité|C1|p|Im Sicherheitsdatenblatt steht, welche Handschuhe für den Reiniger geeignet sind.|La fiche de données de sécurité indique quels gants conviennent pour le nettoyant.
+a|rutschfest|antidérapant|B2|b|Der Boden in der Waschanlage wurde mit einer rutschfesten Beschichtung versehen.|Le sol de la station de lavage a reçu un revêtement antidérapant.
+n|der Gabelstapler|chariot élévateur|B1|b|Den Gabelstapler darf nur fahren, wer einen Staplerschein hat.|Seul un titulaire du permis cariste peut conduire le chariot élévateur.
+n|der Staplerfahrer|cariste|B2|b|Der Staplerfahrer bringt die fertigen Paletten ins Versandlager.|Le cariste apporte les palettes terminées à l'entrepôt d'expédition.
+n|der Hubwagen|transpalette|B1|b|Mit dem Hubwagen schiebt er die Gitterbox bis zur Montagelinie.|Avec le transpalette, il pousse le caisson grillagé jusqu'à la ligne de montage.
+n|die Palette|palette|A2|b|Auf jede Palette passen genau vierzig Kartons.|Exactement quarante cartons tiennent sur chaque palette.
+v|stapeln|empiler|B1|b|Die Kisten dürfen höchstens vier Lagen hoch gestapelt werden.|Les caisses ne doivent pas être empilées sur plus de quatre niveaux.
+n|das Hochregallager|entrepôt à rayonnages de grande hauteur|C1|p|Im Hochregallager holen fahrerlose Bediengeräte die Paletten automatisch aus den Fächern.|Dans l'entrepôt grande hauteur, des transstockeurs automatiques sortent les palettes des alvéoles.
+n|der Hallenkran|pont roulant|B2|p|Mit dem Hallenkran wird das schwere Getriebe auf den Prüfstand gehoben.|Avec le pont roulant, la lourde boîte de vitesses est soulevée sur le banc d'essai.
+n|der Materialfluss|flux de matières|C1|p|Durch das neue Hallenlayout wurde der Materialfluss deutlich kürzer.|Grâce au nouvel aménagement du hall, le flux de matières a nettement raccourci.
+n|die Materialbereitstellung|mise à disposition des matériaux|C1|p|Eine gute Materialbereitstellung verhindert Wartezeiten am Band.|Une bonne mise à disposition des matériaux évite les temps d'attente sur la ligne.
+n|der Lagerbestand|stock|B2|b|Der Lagerbestand an Schrauben reicht nur noch für zwei Tage.|Le stock de vis ne suffit plus que pour deux jours.
+n|die Lagerhaltung|gestion des stocks;stockage|B2|p|Eine hohe Lagerhaltung bindet viel Kapital.|Un stockage important immobilise beaucoup de capital.
+v|einlagern|stocker;entreposer|B2|p|Die Rohlinge werden nach dem Wareneingang im Regal eingelagert.|Après la réception, les bruts sont stockés dans le rayonnage.
+n|der Wareneingang|réception des marchandises|B2|b|Im Wareneingang wird jede Lieferung mit dem Lieferschein abgeglichen.|À la réception des marchandises, chaque livraison est comparée au bon de livraison.
+n|die Kommissionierung|préparation de commandes|B2|p|Die Kommissionierung der Montagesätze erfolgt am Vortag.|La préparation des kits de montage se fait la veille.
+v|kommissionieren|préparer (des commandes)|C1|p|Die Lagermitarbeiter kommissionieren die Teile nach einer Pickliste.|Les magasiniers préparent les pièces d'après une liste de prélèvement.
+n|der Kleinladungsträger|bac de manutention|C2|a|Die Schrauben werden im Kleinladungsträger direkt an den Arbeitsplatz geliefert.|Les vis sont livrées directement au poste de travail dans un bac de manutention.
+n|die schlanke Produktion|production allégée;lean manufacturing|C1|p|Die schlanke Produktion zielt darauf ab, jede Art von Verschwendung zu vermeiden.|La production allégée vise à éviter toute forme de gaspillage.
+n|der kontinuierliche Verbesserungsprozess|processus d'amélioration continue|C1|p|Im kontinuierlichen Verbesserungsprozess bringen die Werker ihre eigenen Ideen ein.|Dans le processus d'amélioration continue, les opérateurs apportent leurs propres idées.
+n|der Verbesserungsvorschlag|suggestion d'amélioration|B2|b|Ihr Verbesserungsvorschlag spart der Firma jährlich mehrere tausend Euro.|Sa suggestion d'amélioration fait économiser plusieurs milliers d'euros par an à l'entreprise.
+n|der Wertstrom|flux de valeur|C1|a|Im Wertstrom sieht man genau, wo Teile tagelang herumliegen.|Dans le flux de valeur, on voit exactement où des pièces traînent pendant des jours.
+n|die Wertstromanalyse|cartographie de la chaîne de valeur|C2|a|Die Wertstromanalyse zeigte, dass nur fünf Prozent der Durchlaufzeit wertschöpfend sind.|La cartographie de la chaîne de valeur a montré que seuls cinq pour cent du délai de traversée créent de la valeur.
+n|die Durchlaufzeit|délai de traversée;temps de passage|B2|p|Die Durchlaufzeit eines Auftrags konnte von zehn auf vier Tage gesenkt werden.|Le délai de traversée d'une commande a pu être ramené de dix à quatre jours.
+n|die Rüstzeit|temps de changement de série;temps de réglage|B2|p|Mit Schnellspannsystemen wurde die Rüstzeit halbiert.|Grâce aux systèmes de serrage rapide, le temps de changement de série a été divisé par deux.
+n|die Fließfertigung|production en ligne;production à la chaîne|C1|p|In der Fließfertigung durchläuft jedes Produkt dieselben Stationen in fester Reihenfolge.|En production en ligne, chaque produit passe par les mêmes postes dans un ordre fixe.
+n|die Werkstattfertigung|production en ateliers|C1|a|Bei der Werkstattfertigung sind gleichartige Maschinen in einer Abteilung zusammengefasst.|Dans la production en ateliers, les machines similaires sont regroupées dans un même service.
+n|die Fertigungsinsel|îlot de production|C1|p|In der Fertigungsinsel stellt ein kleines Team das Bauteil komplett her.|Dans l'îlot de production, une petite équipe fabrique la pièce de bout en bout.
+n|die Gesamtanlageneffektivität|taux de rendement synthétique|C2|a|Die Gesamtanlageneffektivität berücksichtigt Verfügbarkeit, Leistung und Qualität.|Le taux de rendement synthétique tient compte de la disponibilité, de la performance et de la qualité.
+n|der Schichtleiter|chef d'équipe|B2|b|Der Schichtleiter entscheidet, welche Linie zuerst wieder anläuft.|Le chef d'équipe décide quelle ligne redémarre en premier.
+n|der Schichtplan|planning des équipes|B2|b|Der Schichtplan für Dezember hängt seit gestern am Schwarzen Brett.|Le planning des équipes de décembre est affiché sur le tableau depuis hier.
+n|die Frühschicht|équipe du matin;poste du matin|B1|b|Die Frühschicht beginnt um sechs Uhr und endet um zwei.|L'équipe du matin commence à six heures et finit à quatorze heures.
+n|die Nachtschicht|équipe de nuit;poste de nuit|B1|b|In der Nachtschicht ist nur eine Linie besetzt.|Pendant le poste de nuit, une seule ligne est occupée.
+n|der Vorarbeiter|chef d'équipe;contremaître|B2|b|Der Vorarbeiter verteilt morgens die Aufträge an seine Kolonne.|Le contremaître répartit le matin les tâches entre les membres de son équipe.
+n|der Akkordlohn|salaire aux pièces|C1|p|Im Akkordlohn hängt der Verdienst direkt von der Stückzahl ab.|Avec le salaire aux pièces, la rémunération dépend directement du nombre de pièces.
+n|die Losgröße|taille de lot|B2|p|Kleine Losgrößen lohnen sich nur, wenn das Umrüsten schnell geht.|Les petites tailles de lot ne sont rentables que si le changement d'outillage est rapide.
+n|die Produktionsplanung|planification de la production|B2|p|Die Produktionsplanung muss den Eilauftrag noch in diese Woche einschieben.|La planification de la production doit encore intercaler la commande urgente cette semaine.
+n|die Kapazitätsplanung|planification des capacités|C1|p|Bei der Kapazitätsplanung fiel auf, dass die Lackiererei im Mai überlastet sein wird.|La planification des capacités a révélé que l'atelier de peinture sera surchargé en mai.
+n|die Auslastung|taux de charge;taux d'utilisation|B2|p|Die Auslastung der Fräsmaschinen liegt derzeit bei über neunzig Prozent.|Le taux de charge des fraiseuses dépasse actuellement quatre-vingt-dix pour cent.
+n|der Fertigungsauftrag|ordre de fabrication|B2|p|Jeder Fertigungsauftrag enthält Zeichnung, Stückliste und Arbeitsplan.|Chaque ordre de fabrication contient le dessin, la nomenclature et la gamme de fabrication.
+n|der Arbeitsplan|gamme de fabrication|C1|p|Im Arbeitsplan steht, auf welcher Maschine jeder Schritt ausgeführt wird.|La gamme de fabrication indique sur quelle machine chaque étape est réalisée.
+n|die Stückliste|nomenclature|B2|p|Laut Stückliste fehlen für die Baugruppe noch zwei Distanzhülsen.|D'après la nomenclature, il manque encore deux entretoises pour le sous-ensemble.
+n|der Arbeitsgang|opération;étape de travail|B2|p|Das Teil durchläuft sieben Arbeitsgänge, vom Sägen bis zum Lackieren.|La pièce passe par sept opérations, du sciage à la peinture.
+n|die Vorgabezeit|temps alloué;temps standard|C1|a|Die Vorgabezeit für das Montieren eines Ventils beträgt vier Minuten.|Le temps alloué pour monter une vanne est de quatre minutes.
+n|die Arbeitsvorbereitung|préparation du travail;bureau des méthodes|C1|p|Die Arbeitsvorbereitung erstellt die CNC-Programme, bevor der Auftrag in die Halle geht.|Le bureau des méthodes établit les programmes CNC avant que la commande parte à l'atelier.
+n|die Termintreue|respect des délais|B2|p|Unsere Termintreue ist seit der neuen Planungssoftware deutlich besser geworden.|Notre respect des délais s'est nettement amélioré depuis le nouveau logiciel de planification.
+a|termingerecht|dans les délais|B2|p|Trotz des Maschinenausfalls konnte der Auftrag termingerecht ausgeliefert werden.|Malgré la panne de machine, la commande a pu être livrée dans les délais.
+n|der Produktionsleiter|directeur de production|B2|b|Der Produktionsleiter bespricht jeden Morgen die Kennzahlen mit den Meistern.|Le directeur de production discute chaque matin des indicateurs avec les agents de maîtrise.
+v|fertigen|fabriquer|B2|b|Die Gehäuse fertigen wir selbst, die Elektronik wird zugekauft.|Nous fabriquons nous-mêmes les boîtiers, l'électronique est achetée à l'extérieur.
+v|einplanen|prévoir;planifier|B2|b|Für den Umbau der Linie müssen wir zwei Wochen Stillstand einplanen.|Pour la transformation de la ligne, nous devons prévoir deux semaines d'arrêt.

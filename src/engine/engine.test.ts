@@ -21,8 +21,8 @@ beforeAll(() => {
   register = JSON.parse(fs.readFileSync(`${dir}/lexical-register.json`, 'utf8'));
 });
 
-/** Entrée ajoutée par l'enrichissement lexical V4 (domaine Medizin, ou Pflege à partir de l'id 35000) */
-const isNew = (w: Word) => w.dom === 'medizin' && !(w.subdomain === 'pflege' && w.id < 35000);
+/** Entrée ajoutée par l'enrichissement lexical V4 : seules ces entrées portent un statut de vérification */
+const isNew = (w: Word) => !!(w as Word & { reviewStatus?: string }).reviewStatus;
 /** Même clé que scripts/enrich-lib.mjs : sans article ni parenthèse ni trait d'union */
 const dedupKey = (de: string) => de.normalize('NFC').replace(/\([^)]*\)/g, ' ').trim().replace(/^(der|die|das)\s+/, '').replace(/[-‐–]/g, '').replace(/\s+/g, ' ').trim();
 
@@ -224,8 +224,9 @@ describe('sessions', () => {
   it('Pflege est un sous-domaine de Medizin', () => {
     expect(lib.words.some((w) => (w.dom as string) === 'pflege')).toBe(false);
     const pflege = lib.wordsFor('medizin', 'all', 'pflege');
-    expect(pflege.length).toBe(781);
-    expect(lib.wordsFor('pflege' as never, 'all').length).toBe(781); // ancien domaine encore accepté
+    expect(pflege.length).toBe(version.byDomain.pflege);
+    expect(pflege.length).toBeGreaterThan(780);
+    expect(lib.wordsFor('pflege' as never, 'all').length).toBe(pflege.length); // ancien domaine encore accepté
     expect(lib.subdomainsOf('medizin')[0].k).toBe('pflege');
     // un test Pflege ne contient que des mots Pflege
     const keys = buildLevelTest(lib, 'medizin', 'B1', 'full', 7, new Set(), 'pflege').flatMap((q) => q.targets).filter((k) => k.startsWith('w:'));

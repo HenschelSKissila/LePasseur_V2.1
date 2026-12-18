@@ -54,7 +54,7 @@ export async function loadState(): Promise<AppState> {
 /** Ancien domaine « pflege » → Medizin › Pflege ; sous-domaine seulement pour Medizin */
 export function normalizeState(s: AppState): AppState {
   if ((s.domain as string) === 'pflege') return { ...s, domain: 'medizin', sub: 'pflege' };
-  if (!s.sub || s.domain !== 'medizin') return { ...s, sub: 'all' };
+  if (!s.sub || s.domain === 'general') return { ...s, sub: 'all' };
   return s;
 }
 export async function saveState(s: AppState) {

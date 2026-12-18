@@ -57,7 +57,7 @@ export function Home({ go }: { go: (t: Tab, l?: PracticeLaunch) => void }) {
           const lv = LEVELS.find((l) => l === state.level && lib.wordsFor(dom, l, s).length) ?? LEVELS.find((l) => lib.wordsFor(dom, l, s).length) ?? 'A1';
           update({ sub: s, level: lv });
         }} />
-        <div className="flex gap-2 overflow-x-auto pb-1" role="group" aria-label="Niveau">
+        <div className="grid grid-cols-6 gap-2" role="group" aria-label="Niveau">
           {LEVELS.map((l) => (
             <Chip key={l} on={state.level === l} onClick={() => levelsAvail.includes(l) && update({ level: l })}
               title={levelsAvail.includes(l) ? `${lib.wordsFor(dom, l, sub).length} mots` : 'Aucun mot à ce niveau dans ce domaine'}>

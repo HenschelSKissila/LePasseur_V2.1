@@ -1,0 +1,314 @@
+B2	die Messkette	chaîne de mesure
+B2	der Messbereich	plage de mesure
+B2	der Anzeigewert	affichage
+B2	der Messwert	mesure
+B2	die Steuerleitung	ligne de commande
+B2	die Automatisierungstechnik	automatisation
+B2	die Pneumatik	pneumatique
+B2	die Steuerung	commande
+B2	die Regelung	régulation
+B2	der Aktor	actionneur
+B2	der Sensor	capteur
+B2	das Exoskelett	exosquelette
+C1	die Biomechatronik	biomécatronique
+B2	die Regelungstechnik	régulation
+B2	die Messtechnik	mesure
+B2	die Kalibrierung	étalonnage
+B2	messen	mesurer
+B2	regeln	réguler
+B2	automatisch	automatique
+B2	genau	exact
+B2	pneumatisch	pneumatique
+B2	präzise	précis
+B2	die speicherprogrammierbare Steuerung	automate programmable industriel
+B2	die Steuerungstechnik	technique de commande
+B2	das Steuerungsprogramm	programme de commande
+B2	der Funktionsbaustein	bloc fonctionnel
+B2	der Kontaktplan	schéma à contacts
+B2	der Funktionsplan	logigramme
+C1	die Anweisungsliste	liste d'instructions
+B2	die Ablaufsteuerung	commande séquentielle
+C2	die Verknüpfungssteuerung	commande combinatoire
+B2	die Schrittkette	séquence d'étapes
+B2	der Merker	mémento
+B1	der Zeitgeber	temporisateur
+B2	die Zykluszeit	temps de cycle
+B2	die Eingangsbaugruppe	module d'entrées
+B2	die Ausgangsbaugruppe	module de sorties
+B2	der Digitaleingang	entrée numérique
+B2	der Analogeingang	entrée analogique
+B2	der Analogausgang	sortie analogique
+B1	das Eingangssignal	signal d'entrée
+B1	das Ausgangssignal	signal de sortie
+C1	die Symboltabelle	table des symboles
+B1	die Programmiersoftware	logiciel de programmation
+B2	das Programmiergerät	console de programmation
+B2	die Verriegelung	verrouillage
+B2	die Selbsthaltung	auto-maintien
+C1	die steigende Flanke	front montant
+B1	der Öffner	contact à ouverture
+B1	der Schließer	contact à fermeture
+A2	der Taster	bouton-poussoir
+B1	der Wahlschalter	commutateur de sélection
+A2	der Handbetrieb	mode manuel
+B2	der Tippbetrieb	marche par à-coups
+B1	die Grundstellung	position initiale
+B1	die Endlage	position de fin de course
+B1	der Endschalter	interrupteur de fin de course
+B1	der Näherungssensor	capteur de proximité
+B2	der Näherungsschalter	détecteur de proximité
+B2	der induktive Sensor	capteur inductif
+B2	der kapazitive Sensor	capteur capacitif
+B1	der optische Sensor	capteur optique
+B1	die Lichtschranke	barrière lumineuse
+C1	der Reflexionslichttaster	détecteur photoélectrique à réflexion directe
+B1	der Reflektor	réflecteur
+B2	der Ultraschallsensor	capteur à ultrasons
+B1	der Drucksensor	capteur de pression
+A2	der Temperatursensor	capteur de température
+B1	der Füllstandssensor	capteur de niveau
+B2	der Drehgeber	codeur rotatif
+B2	der Inkrementalgeber	codeur incrémental
+B2	der Absolutwertgeber	codeur absolu
+B2	der Magnetschalter	capteur magnétique de vérin
+B2	die Schaltdistanz	portée de détection
+B1	das Magnetventil	électrovanne
+B2	das Wegeventil	distributeur
+B1	der Pneumatikzylinder	vérin pneumatique
+B2	das Regelventil	vanne de régulation
+C1	das Stellglied	organe de réglage
+B1	das Schütz	contacteur
+B1	das Relais	relais
+B1	der Regelkreis	boucle de régulation
+B1	der Regler	régulateur
+B1	der Sollwert	consigne
+B1	der Istwert	valeur réelle
+B2	die Regelgröße	grandeur réglée
+B2	die Stellgröße	grandeur de réglage
+C1	die Führungsgröße	grandeur de référence
+B2	die Störgröße	grandeur perturbatrice
+B2	die Regelabweichung	écart de réglage
+C1	die Regelstrecke	système réglé
+B2	der PID-Regler	régulateur PID
+C1	der Proportionalanteil	action proportionnelle
+B2	das Überschwingen	dépassement
+C1	die Sprungantwort	réponse indicielle
+B2	die Totzeit	temps mort
+B2	die Rückführung	rétroaction
+B2	der Zweipunktregler	régulateur tout ou rien
+B2	die Hysterese	hystérésis
+C1	die Kaskadenregelung	régulation en cascade
+B1	die Temperaturregelung	régulation de température
+B2	die Drehzahlregelung	régulation de vitesse
+B1	die Druckregelung	régulation de pression
+B2	die Füllstandsregelung	régulation de niveau
+C2	die Steuerkette	chaîne de commande
+C2	das Stabilitätsverhalten	comportement en stabilité
+C2	die Ausregelzeit	temps d'établissement
+B2	der Messumformer	transmetteur
+B1	der Fühler	sonde
+B2	das Thermoelement	thermocouple
+B2	das Widerstandsthermometer	thermomètre à résistance
+B1	der Durchflussmesser	débitmètre
+B2	der Druckmessumformer	transmetteur de pression
+B1	das Manometer	manomètre
+B2	die Messgenauigkeit	précision de mesure
+B1	das Messsignal	signal de mesure
+C1	das Normsignal	signal normalisé
+B1	die Messstelle	point de mesure
+C1	das Fließbild	schéma de procédé
+B1	der Schwellwert	valeur seuil
+C1	die Abtastrate	fréquence d'échantillonnage
+C1	der Analog-Digital-Wandler	convertisseur analogique-numérique
+B2	die Auflösung	résolution
+B1	die Steuerspannung	tension de commande
+B2	der Steuerstromkreis	circuit de commande
+B1	die Hutschiene	rail DIN
+B1	die Verdrahtung	câblage
+B2	die Ansteuerung	commande
+B2	die Ventilinsel	îlot de distributeurs
+B2	die Wartungseinheit	unité de conditionnement d'air
+A2	die Hydraulik	hydraulique
+B2	die Elektropneumatik	électropneumatique
+B2	einlesen	lire
+B1	verdrahten	câbler
+B2	verriegeln	verrouiller
+B2	ausregeln	compenser
+B2	nachregeln	réajuster
+B2	schwingen	osciller
+B2	kalibrieren	étalonner
+B1	justieren	ajuster
+B2	abfragen	interroger
+B2	rücksetzen	remettre à zéro
+B2	zurücksetzen	réinitialiser
+B1	verzögern	retarder
+B2	wandeln	convertir
+B1	betätigen	actionner
+B1	ausfahren	sortir (vérin)
+B1	einfahren	rentrer (vérin)
+B1	berührungslos	sans contact
+B2	speicherprogrammierbar	programmable (automate)
+B2	träge	lent
+B2	doppeltwirkend	à double effet
+B1	hydraulisch	hydraulique
+B2	der Servoantrieb	servo-entraînement
+C1	der Linearantrieb	entraînement linéaire
+B1	die Achse	axe
+B2	die Lageregelung	régulation de position
+B2	die Hochlaufzeit	temps d'accélération
+B2	die Haltebremse	frein de maintien
+B1	der Industrieroboter	robot industriel
+B1	der Roboterarm	bras robotisé
+B1	der Greifer	préhenseur
+B2	der Sauggreifer	ventouse de préhension
+C1	der Endeffektor	effecteur terminal
+C1	das Handhabungsgerät	manipulateur
+B2	der Portalroboter	robot portique
+B2	der kollaborative Roboter	robot collaboratif
+B2	das Bediengerät	console de commande
+B1	die Roboterzelle	cellule robotisée
+B2	der Arbeitsraum	espace de travail
+C1	die Bahnsteuerung	commande de trajectoire
+B2	die Bildverarbeitung	traitement d'images
+C1	das fahrerlose Transportsystem	système de transport sans conducteur
+A2	das Förderband	convoyeur à bande
+B2	die Fertigungsstraße	ligne de production
+B2	die Mechatronik	mécatronique
+A2	der Mechatroniker	mécatronicien
+B2	der Feldbus	bus de terrain
+B2	das Industrienetzwerk	réseau industriel
+B2	der Busteilnehmer	abonné du bus
+B2	der Abschlusswiderstand	résistance de terminaison
+B2	die Busleitung	câble de bus
+C2	die dezentrale Peripherie	périphérie décentralisée
+C1	der Koppler	coupleur
+B2	die Busadresse	adresse de bus
+C1	die Echtzeitfähigkeit	capacité temps réel
+B2	der Zyklus	cycle
+B2	die Fernwartung	télémaintenance
+B2	die Bedienoberfläche	interface opérateur
+B2	die Prozessvisualisierung	visualisation de processus
+C1	das Prozessleitsystem	système de contrôle-commande
+B2	die Leitwarte	salle de contrôle
+B2	der Leitstand	poste de conduite
+B2	das Bedienbild	vue opérateur
+B1	die Alarmmeldung	message d'alarme
+B2	die Quittierung	acquittement
+B2	die Trendkurve	courbe de tendance
+B2	die Rezeptur	recette
+B2	die Datenerfassung	acquisition de données
+B2	die Benutzerverwaltung	gestion des utilisateurs
+B2	die Maschinensicherheit	sécurité des machines
+A2	der Not-Halt	arrêt d'urgence
+B2	der Not-Halt-Taster	bouton d'arrêt d'urgence
+B2	der Lichtvorhang	rideau lumineux
+B2	das Sicherheitsrelais	relais de sécurité
+B2	die Sicherheitssteuerung	automate de sécurité
+B1	die Schutztür	porte de protection
+B2	der Sicherheitsschalter	interrupteur de sécurité
+C1	die Zuhaltung	interverrouillage
+B2	die Schutzeinrichtung	dispositif de protection
+B2	die Zweihandschaltung	commande bimanuelle
+C1	der Zustimmtaster	bouton de validation
+B2	der Einrichtbetrieb	mode réglage
+B1	der Schutzzaun	clôture de protection
+C1	die Risikobeurteilung	appréciation du risque
+C1	die Redundanz	redondance
+B2	die Sicherheitsfunktion	fonction de sécurité
+C2	der sichere Halt	arrêt sûr
+B2	die Fehlerdiagnose	diagnostic de défaut
+A2	die Fehlersuche	recherche de panne
+B1	die Fehlerursache	cause de la panne
+B2	der Fehlerspeicher	mémoire des défauts
+B1	der Fehlercode	code d'erreur
+B2	die Störmeldung	signalisation de défaut
+B2	die Stillstandszeit	temps d'arrêt
+C1	der Signaltest	test des signaux
+B2	die Statusanzeige	voyant d'état
+C1	der Drahtbruch	rupture de fil
+C1	die Zustandsüberwachung	surveillance d'état
+C1	die vorausschauende Wartung	maintenance prédictive
+B2	die Verfügbarkeit	disponibilité
+C1	die Prozessautomatisierung	automatisation des processus
+C1	die Fertigungsautomatisierung	automatisation de la production manufacturière
+C1	der Automatisierungsgrad	degré d'automatisation
+B2	die Anlagensteuerung	commande d'installation
+B2	die Taktzeit	temps de cycle (production)
+A2	die Stückzahl	nombre de pièces
+C1	die virtuelle Inbetriebnahme	mise en service virtuelle
+B2	positionieren	positionner
+C1	referenzieren	référencer
+B2	einlernen	apprendre (une position)
+B2	vernetzen	mettre en réseau
+C1	adressieren	adresser
+B2	visualisieren	visualiser
+B2	quittieren	acquitter
+B2	freigeben	valider
+B2	eingrenzen	circonscrire
+B1	beheben	éliminer
+B2	nachrüsten	équiper ultérieurement
+B2	automatisieren	automatiser
+B2	simulieren	simuler
+B1	aufzeichnen	enregistrer
+C1	takten	cadencer
+A2	automatisiert	automatisé
+A2	fehlerfrei	sans défaut
+B2	sicherheitsrelevant	pertinent pour la sécurité
+C1	redundant	redondant
+C1	ausfallsicher	à sécurité intégrée
+B2	dezentral	décentralisé
+C1	echtzeitfähig	capable de temps réel
+B2	programmierbar	programmable
+B1	störanfällig	sujet aux pannes
+C1	selbsttätig	automatique
+B2	drucklos	sans pression
+C1	kollaborativ	collaboratif
+A2	manuell	manuel
+C1	zyklisch	cycliquement
+B1	vollautomatisch	de manière entièrement automatique
+C1	das Feldgerät	appareil de terrain
+C1	die Feldebene	niveau terrain
+C1	die Automatisierungspyramide	pyramide de l'automatisation
+C1	die Steuerungsebene	niveau commande
+C1	die Prozessleittechnik	contrôle-commande de procédés
+C1	der Grenzwertschalter	détecteur de seuil
+B2	der Druckschalter	pressostat
+B2	der Schwimmerschalter	interrupteur à flotteur
+B2	der Kraftsensor	capteur de force
+C1	die Wägezelle	cellule de pesage
+C1	der Dehnungsmessstreifen	jauge de contrainte
+B2	der Farbsensor	capteur de couleur
+C1	der Lichtleiter	fibre optique
+B2	der Barcodeleser	lecteur de codes-barres
+C1	der Sensorkopf	tête de capteur
+C1	die Messabweichung	écart de mesure
+C2	der Messbereichsendwert	valeur de fin d'échelle
+C1	die Skalierung	mise à l'échelle
+C1	der Rohwert	valeur brute
+C1	die Glättung	lissage
+C1	die Regelgüte	qualité de régulation
+C1	die Reglereinstellung	réglage du régulateur
+C1	die Vorsteuerung	anticipation
+C1	der Begrenzer	limiteur
+B2	das Blockschaltbild	schéma fonctionnel
+C1	die Ablaufkette	séquence
+C2	die Weiterschaltbedingung	condition de transition
+C1	der Programmbaustein	bloc de programme
+C1	der Datenbaustein	bloc de données
+C1	der strukturierte Text	texte structuré
+B2	die Programmänderung	modification de programme
+B1	die Datensicherung	sauvegarde des données
+B1	der Servicetechniker	technicien de service
+B2	der Störungsfall	cas de défaut
+B2	die Ausfallzeit	temps d'indisponibilité
+B1	die Fehlerquelle	source d'erreur
+B2	die Betriebsart	mode de fonctionnement
+B2	der Schlüsselschalter	commutateur à clé
+B2	der Einrichter	régleur
+C1	skalieren	mettre à l'échelle
+B1	ausgeben	émettre
+B2	nachstellen	réajuster
+C1	sporadisch	sporadique
+A2	verschmutzt	encrassé
+C1	potenzialfrei	libre de potentiel
+C1	eigensicher	à sécurité intrinsèque

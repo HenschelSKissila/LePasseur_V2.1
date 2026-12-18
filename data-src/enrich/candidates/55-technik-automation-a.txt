@@ -1,0 +1,117 @@
+# Lot 3 — Technik · Automatisierungstechnik
+@src lot3-technik-2026-12
+@dom technik
+@sub automation
+n|der Durchfluss|débit|B1|b|Der Durchfluss im Kühlwasserkreis wird rund um die Uhr überwacht.|Le débit dans le circuit d'eau de refroidissement est surveillé jour et nuit.
+n|der Füllstand|niveau de remplissage; niveau|B1|b|Der Füllstand im Lagertank darf nicht unter zehn Prozent sinken.|Le niveau dans le réservoir de stockage ne doit pas descendre sous dix pour cent.
+n|die Dosierpumpe|pompe doseuse|B2|p|Die Dosierpumpe gibt pro Stunde genau zwei Liter Chlorlösung ins Becken.|La pompe doseuse injecte exactement deux litres de solution chlorée par heure dans le bassin.
+n|die Absperrklappe|vanne papillon|B2|p|Die Absperrklappe in der Hauptleitung wird pneumatisch betätigt.|La vanne papillon de la conduite principale est actionnée pneumatiquement.
+n|der Stellantrieb|actionneur; servomoteur de vanne|B2|p|Der elektrische Stellantrieb öffnet das Ventil innerhalb von dreißig Sekunden.|L'actionneur électrique ouvre la vanne en trente secondes.
+n|der Stellungsregler|positionneur|C1|a|Der Stellungsregler meldet die tatsächliche Ventilstellung an das Leitsystem zurück.|Le positionneur renvoie la position réelle de la vanne au système de conduite.
+n|das Rührwerk|agitateur|B2|p|Das Rührwerk mischt die beiden Komponenten im Behälter gleichmäßig.|L'agitateur mélange uniformément les deux composants dans la cuve.
+n|der Differenzdruck|pression différentielle|B2|p|Ein steigender Differenzdruck am Filter zeigt an, dass er verschmutzt ist.|Une pression différentielle croissante sur le filtre indique qu'il est encrassé.
+n|die Messblende|diaphragme de mesure|C1|a|Die Messblende erzeugt einen Druckabfall, aus dem der Durchfluss berechnet wird.|Le diaphragme de mesure crée une perte de charge à partir de laquelle on calcule le débit.
+n|der Schwimmer|flotteur|A2|b|Der Schwimmer steigt mit dem Wasserstand und schaltet die Pumpe ab.|Le flotteur monte avec le niveau d'eau et arrête la pompe.
+n|die Charge|lot; charge|B2|p|Jede Charge wird mit Datum und Rezeptnummer im System gespeichert.|Chaque lot est enregistré dans le système avec la date et le numéro de recette.
+n|die Prozessgröße|grandeur de processus|B2|p|Druck, Temperatur und Füllstand sind typische Prozessgrößen einer Chemieanlage.|La pression, la température et le niveau sont des grandeurs de processus typiques d'une usine chimique.
+n|der Kondensatableiter|purgeur de condensat|C1|a|Ein defekter Kondensatableiter lässt wertvollen Dampf ungenutzt entweichen.|Un purgeur de condensat défectueux laisse s'échapper de la vapeur précieuse inutilisée.
+n|die Leitfähigkeitsmessung|mesure de conductivité|C1|p|Die Leitfähigkeitsmessung erkennt sofort, wenn Reinigungsmittel ins Produkt gelangt.|La mesure de conductivité détecte immédiatement si du détergent passe dans le produit.
+n|der Absperrschieber|robinet-vanne|B2|p|Vor dem Filterwechsel werden beide Absperrschieber von Hand geschlossen.|Avant le changement de filtre, les deux robinets-vannes sont fermés à la main.
+n|der Trockenlauf|marche à sec|B2|p|Ein Niveauschalter schützt die Pumpe vor Trockenlauf.|Un détecteur de niveau protège la pompe contre la marche à sec.
+n|der Rücklauf|retour|B1|p|Im Rücklauf ist das Heizwasser etwa zwanzig Grad kälter.|Dans le retour, l'eau de chauffage est environ vingt degrés plus froide.
+n|der Vorlauf|départ (circuit de chauffage)|B1|p|Im Vorlauf hat das Heizwasser heute eine Temperatur von sechzig Grad.|Au départ, l'eau de chauffage a aujourd'hui une température de soixante degrés.
+n|die Gebäudeautomation|automatisation du bâtiment; GTB|B2|p|Die Gebäudeautomation steuert Heizung, Lüftung und Beleuchtung im ganzen Bürohaus.|L'automatisation du bâtiment pilote le chauffage, la ventilation et l'éclairage de tout l'immeuble de bureaux.
+n|die Gebäudeleittechnik|gestion technique centralisée; GTC|B2|p|Über die Gebäudeleittechnik sieht der Hausmeister alle Störungen auf einem Bildschirm.|Grâce à la gestion technique centralisée, le gardien voit tous les défauts sur un seul écran.
+n|der Raumtemperaturregler|régulateur de température ambiante|B1|p|Am Raumtemperaturregler kann jeder Mitarbeiter die Temperatur um zwei Grad verändern.|Sur le régulateur de température ambiante, chaque employé peut modifier la température de deux degrés.
+n|der Präsenzmelder|détecteur de présence|B1|p|Der Präsenzmelder schaltet das Licht aus, wenn niemand mehr im Raum ist.|Le détecteur de présence éteint la lumière quand plus personne n'est dans la pièce.
+n|die Jalousiesteuerung|commande de stores|B1|p|Bei starkem Wind fährt die Jalousiesteuerung alle Lamellen automatisch hoch.|En cas de vent fort, la commande de stores remonte automatiquement toutes les lamelles.
+n|der Stellmotor|servomoteur|B1|p|Der Stellmotor öffnet die Lüftungsklappe nur so weit wie nötig.|Le servomoteur n'ouvre le clapet de ventilation que dans la mesure nécessaire.
+n|die Heizkurve|courbe de chauffe|B1|p|Ist es in der Wohnung zu kalt, muss die Heizkurve angehoben werden.|S'il fait trop froid dans le logement, il faut relever la courbe de chauffe.
+n|der Außentemperaturfühler|sonde de température extérieure|B1|p|Der Außentemperaturfühler gehört an die Nordseite des Gebäudes.|La sonde de température extérieure se place sur la façade nord du bâtiment.
+n|die Einzelraumregelung|régulation pièce par pièce|B2|p|Mit der Einzelraumregelung lässt sich jedes Büro separat beheizen.|Avec la régulation pièce par pièce, chaque bureau peut être chauffé séparément.
+n|die Zeitschaltuhr|minuterie; horloge programmable|A2|b|Die Zeitschaltuhr schaltet die Außenbeleuchtung um 22 Uhr aus.|L'horloge programmable éteint l'éclairage extérieur à 22 heures.
+n|die Zutrittskontrolle|contrôle d'accès|B1|p|Die Zutrittskontrolle gibt die Tür zum Serverraum nur mit Ausweis frei.|Le contrôle d'accès ne déverrouille la porte de la salle des serveurs qu'avec un badge.
+n|die Nachtabsenkung|abaissement nocturne|B2|p|Durch die Nachtabsenkung spart die Schule im Winter viel Heizenergie.|Grâce à l'abaissement nocturne, l'école économise beaucoup d'énergie de chauffage en hiver.
+n|der Dämmerungsschalter|interrupteur crépusculaire|B1|p|Der Dämmerungsschalter schaltet die Parkplatzbeleuchtung bei Einbruch der Dunkelheit ein.|L'interrupteur crépusculaire allume l'éclairage du parking à la tombée de la nuit.
+n|das Drosselrückschlagventil|limiteur de débit unidirectionnel|C1|a|Mit dem Drosselrückschlagventil wird die Ausfahrgeschwindigkeit des Zylinders eingestellt.|Avec le limiteur de débit unidirectionnel, on règle la vitesse de sortie du vérin.
+n|der Hub|course|B1|p|Der Zylinder hat einen Hub von hundert Millimetern.|Le vérin a une course de cent millimètres.
+n|der Druckluftschlauch|tuyau d'air comprimé|A2|b|Der Druckluftschlauch ist geknickt, deshalb fährt der Zylinder nicht aus.|Le tuyau d'air comprimé est plié, c'est pourquoi le vérin ne sort pas.
+n|die Steckverschraubung|raccord instantané|B2|p|Der Schlauch wird einfach in die Steckverschraubung geschoben, bis er einrastet.|Le tuyau est simplement poussé dans le raccord instantané jusqu'à ce qu'il s'enclenche.
+n|der Vakuumerzeuger|générateur de vide|B2|p|Der Vakuumerzeuger versorgt die Saugnäpfe des Greifers mit Unterdruck.|Le générateur de vide alimente en dépression les ventouses du préhenseur.
+n|der Kompaktzylinder|vérin compact|B2|p|Wegen des engen Bauraums wird hier ein Kompaktzylinder eingesetzt.|En raison du manque de place, on utilise ici un vérin compact.
+n|der Schwenkantrieb|actionneur rotatif; vérin rotatif|B2|p|Der Schwenkantrieb dreht das Werkstück um neunzig Grad.|L'actionneur rotatif fait pivoter la pièce de quatre-vingt-dix degrés.
+n|die Endlagendämpfung|amortissement de fin de course|C1|a|Ohne Endlagendämpfung schlägt der Kolben hart gegen den Zylinderdeckel.|Sans amortissement de fin de course, le piston frappe violemment le fond du vérin.
+n|die Federrückstellung|rappel par ressort|B2|p|Bei Spannungsausfall bringt die Federrückstellung das Ventil in die Grundstellung.|En cas de coupure de tension, le rappel par ressort ramène le distributeur en position initiale.
+n|die Magnetspule|bobine magnétique|B1|p|Die Magnetspule des Ventils ist durchgebrannt und muss getauscht werden.|La bobine magnétique du distributeur a grillé et doit être remplacée.
+n|die Linearachse|axe linéaire|B1|p|Die Linearachse bewegt den Greifer zwischen den beiden Stationen hin und her.|L'axe linéaire déplace le préhenseur entre les deux postes.
+n|der Kugelgewindetrieb|vis à billes|C1|a|Der Kugelgewindetrieb wandelt die Drehbewegung des Motors in eine Linearbewegung um.|La vis à billes transforme le mouvement de rotation du moteur en mouvement linéaire.
+n|der Wegaufnehmer|capteur de déplacement|B2|p|Ein Wegaufnehmer misst die genaue Position der Presse.|Un capteur de déplacement mesure la position exacte de la presse.
+v|entleeren|vidanger|B1|b|Der Behälter wird vor der Reinigung vollständig entleert.|La cuve est entièrement vidangée avant le nettoyage.
+v|überlaufen|déborder|B1|b|Ein zweiter Sensor verhindert, dass der Tank beim Befüllen überläuft.|Un deuxième capteur empêche le réservoir de déborder pendant le remplissage.
+v|abfallen|retomber (relais)|B2|p|Bei Spannungsausfall fällt das Relais sofort ab.|En cas de coupure de tension, le relais retombe immédiatement.
+v|entlasten|décharger; soulager|B2|p|Vor dem Lösen der Verschraubung muss das System drucklos gemacht und entlastet werden.|Avant de desserrer le raccord, le système doit être mis hors pression et déchargé.
+v|einströmen|affluer; entrer|B1|p|Sobald das Ventil schaltet, kann die Druckluft in den Zylinder einströmen.|Dès que le distributeur commute, l'air comprimé peut entrer dans le vérin.
+v|ausströmen|s'échapper|B1|p|An der undichten Kupplung strömt hörbar Luft aus.|De l'air s'échappe de manière audible au raccord qui fuit.
+v|vereinzeln|séparer (une à une)|C1|a|Die Schrauben werden vor der Montage einzeln vereinzelt und ausgerichtet.|Les vis sont séparées une à une et orientées avant le montage.
+v|beheizen|chauffer|B1|b|Die Lagerhalle wird nur im Winter beheizt.|L'entrepôt n'est chauffé qu'en hiver.
+v|zirkulieren|circuler|B1|p|Das Heizwasser zirkuliert ständig zwischen Kessel und Heizkörpern.|L'eau de chauffage circule en permanence entre la chaudière et les radiateurs.
+a|elektropneumatisch|électropneumatique|B2|p|Die Presse wird elektropneumatisch gesteuert.|La presse est commandée de façon électropneumatique.
+a|mechatronisch|mécatronique|B2|p|Ein Antiblockiersystem ist ein typisches mechatronisches System.|Un système antiblocage est un système mécatronique typique.
+a|diskontinuierlich|discontinu|C1|a|Die Farbe wird in einem diskontinuierlichen Prozess chargenweise hergestellt.|La peinture est fabriquée par lots dans un procédé discontinu.
+a|zeitgesteuert|commandé par minuterie|B1|p|Die Bewässerung der Gewächshäuser läuft zeitgesteuert jeden Morgen um sechs.|L'arrosage des serres fonctionne par minuterie chaque matin à six heures.
+a|bedarfsgerecht|adapté aux besoins|B2|p|Die Lüftung arbeitet bedarfsgerecht und richtet sich nach dem CO2-Gehalt.|La ventilation fonctionne en fonction des besoins et se règle sur la teneur en CO2.
+a|vorgesteuert|piloté|C1|a|Große Magnetventile sind meistens vorgesteuert, damit die Spule klein bleibt.|Les grandes électrovannes sont le plus souvent pilotées pour que la bobine reste petite.
+a|federbelastet|à ressort; chargé par ressort|B2|p|Das federbelastete Ventil schließt von selbst, wenn die Druckluft ausfällt.|La vanne à ressort se ferme d'elle-même quand l'air comprimé fait défaut.
+a|beheizt|chauffé|B1|b|Der Messfühler sitzt in einem beheizten Gehäuse, damit er nicht einfriert.|La sonde se trouve dans un boîtier chauffé pour qu'elle ne gèle pas.
+n|der Schlauch|tuyau; flexible|A2|b|Der Schlauch zwischen Ventil und Zylinder ist zu lang verlegt.|Le tuyau entre le distributeur et le vérin a été posé trop long.
+n|der Behälter|réservoir; récipient; cuve|A2|b|Der Behälter fasst zweitausend Liter Kühlflüssigkeit.|Le réservoir contient deux mille litres de liquide de refroidissement.
+n|der Deckel|couvercle|A2|b|Erst wenn der Deckel geschlossen ist, darf das Rührwerk anlaufen.|Ce n'est qu'une fois le couvercle fermé que l'agitateur peut démarrer.
+n|die Heizungsanlage|installation de chauffage|A2|b|Die Heizungsanlage des Wohnhauses wird über das Internet überwacht.|L'installation de chauffage de l'immeuble est surveillée via Internet.
+n|der Rollladen|volet roulant|A2|b|Um sieben Uhr fahren alle Rollläden im Haus automatisch hoch; der Rollladen im Bad bleibt unten.|À sept heures, tous les volets roulants de la maison remontent automatiquement ; celui de la salle de bain reste en bas.
+n|die Markise|store banne|B1|b|Der Windsensor fährt die Markise bei Sturm sofort ein.|Le capteur de vent rentre immédiatement le store banne en cas de tempête.
+n|der Türöffner|gâche électrique; ouvre-porte|A2|b|Mit dem Türöffner kann der Pförtner das Tor von der Loge aus öffnen.|Avec l'ouvre-porte, le gardien peut ouvrir le portail depuis sa loge.
+n|die Türsprechanlage|interphone|B1|b|Über die Türsprechanlage meldet sich der Besucher beim Empfang an.|Par l'interphone, le visiteur s'annonce à l'accueil.
+n|der Feuermelder|détecteur d'incendie; avertisseur d'incendie|A2|b|Ein ausgelöster Feuermelder schließt automatisch alle Brandschutztüren im Flur.|Un détecteur d'incendie déclenché ferme automatiquement toutes les portes coupe-feu du couloir.
+n|die Brandmeldeanlage|système de détection incendie|B1|p|Die Brandmeldeanlage ist direkt mit der Feuerwehr verbunden.|Le système de détection incendie est relié directement aux pompiers.
+n|die Sprinkleranlage|installation de sprinklers|B1|b|In der Lagerhalle löst die Sprinkleranlage bei achtundsechzig Grad aus.|Dans l'entrepôt, l'installation de sprinklers se déclenche à soixante-huit degrés.
+n|die Videoüberwachung|vidéosurveillance|A2|b|Die Videoüberwachung zeichnet alle Bewegungen am Werkstor auf.|La vidéosurveillance enregistre tous les mouvements à l'entrée de l'usine.
+v|durchmischen|mélanger à fond|B1|p|Die Komponenten müssen zehn Minuten lang gründlich durchmischt werden.|Les composants doivent être mélangés à fond pendant dix minutes.
+v|eindicken|épaissir|B2|p|Der Saft wird im Verdampfer unter Vakuum eingedickt.|Le jus est épaissi sous vide dans l'évaporateur.
+v|entgasen|dégazer|C1|a|Vor dem Abfüllen muss das Harz im Vakuum entgast werden.|Avant le remplissage, la résine doit être dégazée sous vide.
+v|begasen|gazer; injecter du gaz|C1|a|Der Bioreaktor wird von unten mit Sauerstoff begast.|Le bioréacteur est alimenté en oxygène par le bas.
+v|überfüllen|trop remplir|B1|p|Eine Grenzstandsonde verhindert, dass der Silo überfüllt wird.|Une sonde de niveau limite empêche que le silo soit trop rempli.
+v|leerlaufen|se vider|B1|b|Wenn das Ventil offen bleibt, kann der Tank über Nacht leerlaufen.|Si la vanne reste ouverte, le réservoir peut se vider pendant la nuit.
+v|trockenlaufen|tourner à sec|B2|p|Eine Gleitringdichtung wird zerstört, wenn die Pumpe trockenläuft.|Une garniture mécanique est détruite quand la pompe tourne à sec.
+v|zurückfließen|refluer|B1|b|Ohne Rückschlagklappe würde das Abwasser in den Keller zurückfließen.|Sans clapet anti-retour, les eaux usées reflueraient dans la cave.
+v|nachströmen|affluer (pour remplacer)|C1|p|Beim Absaugen muss genügend Frischluft in die Halle nachströmen können.|Lors de l'aspiration, suffisamment d'air frais doit pouvoir affluer dans le hall.
+v|abdunkeln|obscurcir|B1|b|Für die Präsentation wird der Konferenzraum per Knopfdruck abgedunkelt.|Pour la présentation, la salle de conférence est obscurcie d'une simple pression sur un bouton.
+v|beschatten|ombrager|B1|p|Im Sommer beschatten die Außenjalousien die Südfassade ab elf Uhr.|En été, les stores extérieurs ombragent la façade sud à partir de onze heures.
+v|rühren|remuer; agiter|A2|b|Während der Reaktion muss der Behälterinhalt ständig gerührt werden.|Pendant la réaction, le contenu de la cuve doit être agité en permanence.
+v|abkühlen|refroidir|A2|b|Das Produkt muss auf vierzig Grad abkühlen, bevor es abgefüllt wird.|Le produit doit refroidir à quarante degrés avant d'être conditionné.
+v|temperieren|tempérer; maintenir à température|B2|p|Das Werkzeug wird mit Wasser auf achtzig Grad temperiert.|Le moule est maintenu à quatre-vingts degrés par de l'eau.
+v|umpumpen|transvaser (par pompage)|B2|p|Bei einer Leckage wird der Tankinhalt in einen Reservetank umgepumpt.|En cas de fuite, le contenu du réservoir est transvasé par pompage dans un réservoir de réserve.
+v|zudosieren|ajouter en dosant|C1|p|Das Härtemittel wird erst kurz vor der Düse zudosiert.|Le durcisseur n'est ajouté en dosant que juste avant la buse.
+v|nachdosieren|redoser; compléter le dosage|B1|p|Fällt der pH-Wert unter sieben, wird automatisch Lauge nachdosiert.|Si le pH descend sous sept, de la soude est automatiquement ajoutée.
+v|beimischen|ajouter (en mélangeant)|B1|p|Dem Kühlwasser wird ein Korrosionsschutzmittel beigemischt.|On ajoute un anticorrosion à l'eau de refroidissement.
+v|warmlaufen|chauffer (avant usage)|B1|b|Die Hydraulik muss im Winter einige Minuten warmlaufen.|En hiver, l'hydraulique doit chauffer quelques minutes.
+v|vorwärmen|préchauffer|A2|b|Das Öl wird vorgewärmt, damit es leichter durch die Leitung fließt.|L'huile est préchauffée pour qu'elle s'écoule plus facilement dans la conduite.
+v|rütteln|secouer; vibrer|B1|b|Der Vibrationsförderer rüttelt die Teile in die richtige Lage.|Le bol vibrant secoue les pièces jusqu'à la bonne position.
+v|palettieren|palettiser|B2|p|Am Ende der Linie werden die Säcke von einem Roboter palettiert.|En fin de ligne, les sacs sont palettisés par un robot.
+v|depalettieren|dépalettiser|C1|p|Die leeren Flaschen werden vor dem Waschen depalettiert.|Les bouteilles vides sont dépalettisées avant le lavage.
+v|spannen|serrer; brider|B1|b|Das Werkstück wird pneumatisch gespannt, bevor die Bearbeitung beginnt.|La pièce est bridée pneumatiquement avant que l'usinage ne commence.
+v|loslassen|lâcher|A2|b|Der Greifer darf das Teil erst loslassen, wenn es sicher abgelegt ist.|Le préhenseur ne doit lâcher la pièce que lorsqu'elle est déposée en sécurité.
+v|umgreifen|reprendre (une pièce)|C1|p|Der Roboter muss das Bauteil einmal umgreifen, um die Rückseite zu bearbeiten.|Le robot doit reprendre la pièce une fois pour usiner la face arrière.
+v|verketten|enchaîner; relier (des machines)|B2|p|Die drei Pressen werden über Förderbänder miteinander verkettet.|Les trois presses sont reliées entre elles par des convoyeurs.
+a|regelbar|réglable|B1|b|Die Lüfterdrehzahl ist stufenlos regelbar.|La vitesse du ventilateur est réglable en continu.
+a|verschleißarm|à faible usure|B2|p|Pneumatische Antriebe gelten als robust und verschleißarm.|Les entraînements pneumatiques passent pour robustes et peu sujets à l'usure.
+a|staubdicht|étanche à la poussière|B1|p|In der Mühle müssen alle Sensoren staubdicht gekapselt sein.|Dans le moulin, tous les capteurs doivent être enfermés de manière étanche à la poussière.
+a|spritzwassergeschützt|protégé contre les projections d'eau|B2|p|Der Taster ist spritzwassergeschützt und kann im Waschbereich montiert werden.|Le bouton est protégé contre les projections d'eau et peut être monté dans la zone de lavage.
+a|gekapselt|encapsulé; sous carter|B2|p|Der Antrieb ist vollständig gekapselt und daher sehr leise.|L'entraînement est entièrement sous carter et donc très silencieux.
+a|druckabhängig|dépendant de la pression|B2|p|Der Kompressor schaltet druckabhängig ein und aus.|Le compresseur s'enclenche et se coupe en fonction de la pression.
+a|lastabhängig|dépendant de la charge|B2|p|Die Pumpendrehzahl wird lastabhängig angepasst, um Energie zu sparen.|La vitesse de la pompe est adaptée en fonction de la charge pour économiser de l'énergie.
+a|vollautomatisiert|entièrement automatisé|B1|p|Die neue Abfüllanlage ist vollautomatisiert und braucht nur einen Bediener.|La nouvelle ligne de remplissage est entièrement automatisée et n'a besoin que d'un opérateur.
+a|teilautomatisiert|partiellement automatisé|B1|p|Die Montage ist nur teilautomatisiert, die Endkontrolle erfolgt von Hand.|Le montage n'est que partiellement automatisé, le contrôle final se fait à la main.
+a|halbautomatisch|semi-automatique|B1|b|An der halbautomatischen Station legt der Werker die Teile selbst ein.|Au poste semi-automatique, l'opérateur place lui-même les pièces.
+a|platzsparend|peu encombrant|B1|b|Der Ventilblock lässt sich platzsparend direkt am Zylinder montieren.|Le bloc de distributeurs peut être monté directement sur le vérin, ce qui fait gagner de la place.
+a|verstopft|bouché|A2|b|Der Filter ist verstopft, deshalb sinkt der Durchfluss.|Le filtre est bouché, c'est pourquoi le débit baisse.
+a|pulsierend|pulsé; pulsatoire|C1|p|Membranpumpen erzeugen einen pulsierenden Volumenstrom.|Les pompes à membrane produisent un débit volumique pulsé.

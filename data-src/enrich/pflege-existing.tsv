@@ -1,0 +1,583 @@
+30000	der Arzt	médecin	B1	noun	
+30001	die Ärztin	médecin	B1	noun	
+30002	der Oberarzt	médecin-chef adj.	B2	noun	
+30003	der Chefarzt	médecin-chef	B2	noun	
+30004	der Stationsarzt	médecin de service	B1	noun	
+30005	der Assistenzarzt	médecin assistant	B1	noun	
+30006	der Facharzt	spécialiste	B1	noun	
+30007	der Allgemeinmediziner	généraliste	B1	noun	
+30008	der Chirurg	chirurgien	B1	noun	
+30009	der Gynäkologe	gynécologue	B1	noun	
+30010	der Internist	interniste	B1	noun	
+30011	der Neurologe	neurologue	B2	noun	
+30012	der Orthopäde	orthopédiste	B1	noun	
+30013	der Psychiater	psychiatre	B2	noun	
+30014	der Radiologe	radiologue	B1	noun	
+30015	der Urologe	urologue	B1	noun	
+30016	der Kinderarzt	pédiatre	B1	noun	
+30017	der Hautarzt	dermato	B1	noun	
+30018	der Augenarzt	ophtalmo	B1	noun	
+30019	der HNO-Arzt	ORL	B1	noun	
+30020	der Zahnarzt	dentiste	B1	noun	
+30021	der Pflegedirektor	dir. des soins	B2	noun	
+30022	die Pflegedirektorin	dir. des soins	B2	noun	
+30023	die Pflegedienstleitung	dir. des soins	B2	noun	
+30024	die Stationsleitung	cadre	B2	noun	
+30025	die Bereichsleitung	resp. secteur	B2	noun	
+30026	die Pflegekraft	infirmier	B1	noun	
+30027	die Gesundheits- und Krankenpflegerin	infirmière	B1	noun	
+30028	der Gesundheits- und Krankenpfleger	infirmier	B1	noun	
+30029	die Fachpflegekraft	inf. spécialisé	B2	noun	
+30030	die Pflegehelferin	aide-soignante	B1	noun	
+30031	der Pflegehelfer	aide-soignant	B1	noun	
+30032	die Pflegeassistentin	assistant	B1	noun	
+30033	der Pflegeassistent	assistant	B1	noun	
+30034	der Krankenpflegehelfer	aide-soignant	B1	noun	
+30035	die Krankenschwester	infirmière	B1	noun	
+30036	der Krankenpfleger	infirmier	B1	noun	
+30037	der Medizinisch-technische Assistent	AMT	B2	noun	
+30038	der Physiotherapeut	physio	B1	noun	
+30039	der Logopäde	orthophoniste	B1	noun	
+30040	die Station	service	A1	noun	
+30041	die Abteilung	département	A1	noun	
+30042	die Aufnahme	admission	B1	noun	
+30043	die Ambulanz	consultation	B1	noun	
+30044	der Normalstationsbereich	service standard	B1	noun	
+30045	der Überwachungsbereich	unité de soins	B1	noun	
+30046	die Intensivstation	réanimation	B1	noun	
+30047	der OP (Operationssaal)	bloc	B1	noun	
+30048	die Röntgendiagnostik	radio	B1	noun	
+30049	die Blutbank	banque de sang	B2	noun	
+30050	die Rettungsstelle	urgences	B1	noun	
+30051	die Poliklinik	policlinique	B1	noun	
+30052	die Praxis	cabinet	A1	noun	
+30053	der Kreißsaal	salle d'acc.	B1	noun	
+30054	das Labor	labo	B1	noun	
+30055	das Krankenzimmer	chambre	A1	noun	
+30056	das Schwesternzimmer	office	A1	noun	
+30057	das Arztzimmer	bureau	A1	noun	
+30058	das Untersuchungszimmer	salle d'examen	A1	noun	
+30059	das Sekretariat	secrétariat	B1	noun	
+30060	der Seminarraum	salle de formation	B1	noun	
+30061	die Allgemeinmedizin	médecine générale	B1	noun	
+30062	die Augenheilkunde	ophtalmo	B1	noun	
+30063	die Kinderheilkunde (Pädiatrie)	pédiatrie	B1	noun	
+30064	die Akte	dossier	A1	noun	
+30065	die Ampulle	ampoule	A1	noun	
+30066	die Antidekubitusmatratze	matelas anti-escarre	B1	noun	
+30067	der Antithrombosestrumpf	bas de contention	B1	noun	
+30068	der Aufnahmebogen	formulaire	B1	noun	
+30069	die Augensalbe	pommade	B1	noun	
+30070	die Augentropfen	gouttes	A1	noun	
+30071	der Bademantel	peignoir	A1	noun	
+30072	das Bandmaß	mètre	A1	noun	
+30073	der Befund	résultat	B1	noun	
+30074	der Beipackzettel	notice	A1	noun	
+30075	das Bett	lit	A1	noun	
+30076	der Bettbezug	housse	A1	noun	
+30077	die Bettdecke	couverture	A1	noun	
+30078	das Bettgitter	barrière	A1	noun	
+30079	die Bettpfanne	bassin	A1	noun	
+30080	die Bettwäsche	linge	A1	noun	
+30081	die Binde	bande	A1	noun	
+30082	der Blasenkatheter	sonde urinaire	B1	noun	
+30083	der Blasendauerkatheter	sonde à demeure	B1	noun	
+30084	das Blutdruckmessgerät	tensiomètre	A1	noun	
+30085	das Blutentnahmeröhrchen	tube	A1	noun	
+30086	die Blutkonserve	poche de sang	B1	noun	
+30087	die Braunüle	cathéter	B1	noun	
+30088	die Brille	lunettes	A1	noun	
+30089	die Creme	crème	A1	noun	
+30090	das Desinfektionsmittel	désinfectant	A1	noun	
+30091	der Dienstplan	planning	A1	noun	
+30092	das Dragee	dragée	A1	noun	
+30093	die Elektrode	électrode	B1	noun	
+30094	das Endoskop	endoscope	B1	noun	
+30095	der Essenswagen	chariot	A1	noun	
+30096	das Fieberthermometer	thermomètre	A1	noun	
+30097	die Gehhilfe	aide à la marche	A1	noun	
+30098	der Gips	plâtre	A1	noun	
+30099	die Gipsschiene	attelle	A1	noun	
+30100	der Gipsverband	bandage	A1	noun	
+30101	die Gummienterlage	alèse	A1	noun	
+30102	die Halskrawatte	minerve	B1	noun	
+30103	der Handschuh	gant	A1	noun	
+30104	das Handtuch	serviette	A1	noun	
+30105	das Heftpflaster	sparadrap	A1	noun	
+30106	das Hörgerät	appareil auditif	A1	noun	
+30107	das Infusionsset	perfusion	B1	noun	
+30108	der Infusionsständer	potence	A1	noun	
+30109	der Inhalator	inhalateur	B1	noun	
+30110	die Insulinspritze	seringue	B1	noun	
+30111	die Insulinpumpe	pompe	B1	noun	
+30112	das Instrument	instrument	B1	noun	
+30113	der Kamm	peigne	A1	noun	
+30114	die Kanüle	aiguille	A1	noun	
+30115	der Katheter	cathéter	B1	noun	
+30116	der Kissenbezug	taie	A1	noun	
+30117	der Kittel	blouse	A1	noun	
+30118	die Klingel	sonnette	A1	noun	
+30119	die Kompresse	compresse	A1	noun	
+30120	die Kontaktlinse	lentille	A1	noun	
+30121	das Kopfkissen	oreiller	A1	noun	
+30122	das Kopfteil	tête de lit	A1	noun	
+30123	der Krankenwagen	ambulance	A1	noun	
+30124	die Krücke	béquille	A1	noun	
+30125	die Kulturtasche	trousse	A1	noun	
+30126	die Lampe	lampe	A1	noun	
+30127	das Laken	drap	A1	noun	
+30128	die Magensonde	sonde gastrique	B1	noun	
+30129	die Matratze	matelas	A1	noun	
+30130	das Medikamentenschälchen	coupelle	A1	noun	
+30131	die Milchpumpe	tire-lait	B1	noun	
+30132	der Mundschutz	masque	A1	noun	
+30133	die Mullbinde	bande	A1	noun	
+30134	der Müllsack	sac	A1	noun	
+30135	das Nachthemd	chemise	A1	noun	
+30136	der Nachtschrank	table	A1	noun	
+30137	die Nadel	aiguille	A1	noun	
+30138	das Namensschild	badge	A1	noun	
+30139	die Nasentropfen	gouttes	A1	noun	
+30140	die Nierenschale	bassin	A1	noun	
+30141	die Ohrentropfen	gouttes	A1	noun	
+30142	der Ohrstöpsel	bouchon	A1	noun	
+30143	das OP-Hemd	chemise	A1	noun	
+30144	der OP-Tisch	table	B1	noun	
+30145	die Papierunterlage	alèse	A1	noun	
+30146	der Perfusor	pompe	B1	noun	
+30147	das Pflaster	pansement	A1	noun	
+30148	die Pille	pilule	A1	noun	
+30149	die Pinzette	pince	A1	noun	
+30150	der Rasierer	rasoir	A1	noun	
+30151	der Rollstuhl	fauteuil	A1	noun	
+30152	das Röntgenbild	radio	A1	noun	
+30153	die Salbe	pommade	A1	noun	
+30154	die Schere	ciseaux	A1	noun	
+30155	der Schlafanzug	pyjama	A1	noun	
+30156	die Schnabeltasse	tasse	A1	noun	
+30157	die Sauerstoffmaske	masque O2	B1	noun	
+30158	die Seife	savon	A1	noun	
+30159	das Skalpell	scalpel	B1	noun	
+30160	der Spatel	abaisse-langue	A1	noun	
+30161	die Spritze	seringue	A1	noun	
+30162	das Stammblatt	feuille	B1	noun	
+30163	der Stauschlauch	garrot	A1	noun	
+30164	das Stecklaken	drap-housse	A1	noun	
+30165	das Stethoskop	stéthoscope	A1	noun	
+30166	das Tablett	plateau	A1	noun	
+30167	die Tablette	comprimé	A1	noun	
+30168	das Thermometer	thermomètre	A1	noun	
+30169	die Thoraxdrainage	drain	B1	noun	
+30170	die Toilette	toilettes	A1	noun	
+30171	der Toilettenstuhl	chaise percée	A1	noun	
+30172	der Tubus	tube	B1	noun	
+30173	der Tupfer	tampon	A1	noun	
+30174	die Untersuchungsliege	table	A1	noun	
+30175	die Urinflasche	urinal	A1	noun	
+30176	der Verband	pansement	A1	noun	
+30177	die Wärmflasche	bouillotte	A1	noun	
+30178	das Waschbecken	lavabo	A1	noun	
+30179	der Waschlappen	gant	A1	noun	
+30180	der Wäschesack	sac	A1	noun	
+30181	der Wäschewagen	chariot	A1	noun	
+30182	die Waschschüssel	cuvette	A1	noun	
+30183	das Wattestäbchen	coton-tige	A1	noun	
+30184	die Windel	couche	A1	noun	
+30185	die Zahnbürste	brosse	A1	noun	
+30186	der Zahnprothesenbecher	gobelet	A1	noun	
+30187	das Zäpfchen	suppositoire	B1	noun	
+30188	der zentrale Venenkatheter	CVC	B1	noun	
+30189	der Kopf	tête	A1	noun	
+30190	das Haar	cheveu	A1	noun	
+30191	das Auge	œil	A1	noun	
+30192	das Ohr	oreille	A1	noun	
+30193	die Nase	nez	A1	noun	
+30194	der Mund	bouche	A1	noun	
+30195	der Zahn	dent	A1	noun	
+30196	die Zunge	langue	A1	noun	
+30197	das Kinn	menton	A1	noun	
+30198	die Stirn	front	A1	noun	
+30199	die Wange	joue	A1	noun	
+30200	die Schläfe	tempe	A1	noun	
+30201	der Kiefer	mâchoire	A1	noun	
+30202	der Hals	cou	A1	noun	
+30203	der Nacken	nuque	A1	noun	
+30204	die Brust	thorax	A1	noun	
+30205	der Bauch	ventre	A1	noun	
+30206	der Nabel	nombril	A1	noun	
+30207	die Wirbelsäule	colonne	A1	noun	
+30208	das Becken	bassin	A1	noun	
+30209	das Gesäß	fesses	A1	noun	
+30210	das Zwerchfell	diaphragme	A1	noun	
+30211	die Schulter	épaule	A1	noun	
+30212	der Arm	bras	A1	noun	
+30213	der Ellbogen	coude	A1	noun	
+30214	die Hand	main	A1	noun	
+30215	der Finger	doigt	A1	noun	
+30216	der Nagel	ongle	A1	noun	
+30217	das Bein	jambe	A1	noun	
+30218	der Oberschenkel	cuisse	A1	noun	
+30219	das Knie	genou	A1	noun	
+30220	der Fuß	pied	A1	noun	
+30221	die Zehe	orteil	A1	noun	
+30222	die Ferse	talon	A1	noun	
+30223	das Gehirn	cerveau	B1	noun	
+30224	die Hypophyse	hypophyse	B1	noun	
+30225	das Rückenmark	moelle	B1	noun	
+30226	die Lunge	poumon	B1	noun	
+30227	das Herz	cœur	B1	noun	
+30228	die Leber	foie	B1	noun	
+30229	die Milz	rate	B1	noun	
+30230	der Magen	estomac	B1	noun	
+30231	der Darm	intestin	B1	noun	
+30232	der Dünndarm	grêle	B1	noun	
+30233	der Dickdarm	gros intestin	B1	noun	
+30234	der Mastdarm	rectum	B1	noun	
+30235	der After	anus	B1	noun	
+30236	die Niere	rein	B1	noun	
+30237	die Harnblase	vessie	B1	noun	
+30238	die Harnröhre	urètre	B1	noun	
+30239	die Gallenblase	vésicule	B1	noun	
+30240	die Bauchspeicheldrüse	pancréas	B1	noun	
+30241	die Nebenniere	surrénale	B1	noun	
+30242	die Gebärmutter	utérus	B1	noun	
+30243	der Eierstock	ovaire	B1	noun	
+30244	der Hoden	testicule	B1	noun	
+30245	die Prostata	prostate	B1	noun	
+30246	der Penis	pénis	B1	noun	
+30247	die Scheide	vagin	B1	noun	
+30248	die Aorta	aorte	B1	noun	
+30249	die Arterie	artère	B1	noun	
+30250	die Vene	veine	B1	noun	
+30251	die Kapillare	capillaire	B1	noun	
+30252	die Luftröhre	trachée	B1	noun	
+30253	der Bronchus	bronche	B1	noun	
+30254	die Lungenbläschen	alvéole	B1	noun	
+30255	die Speiseröhre	œsophage	B1	noun	
+30256	der Zwölffingerdarm	duodénum	B1	noun	
+30257	der Blinddarm	cæcum	B1	noun	
+30258	der Wurmfortsatz	appendice	B1	noun	
+30259	der Harnleiter	uretère	B1	noun	
+30260	die Haut	peau	B1	noun	
+30261	die Epidermis	épiderme	B1	noun	
+30262	die Lederhaut	derme	B1	noun	
+30263	die Unterhaut	hypoderme	B1	noun	
+30264	der Knochen	os	B1	noun	
+30265	das Gelenk	articulation	B1	noun	
+30266	der Muskel	muscle	B1	noun	
+30267	die Sehne	tendon	B1	noun	
+30268	der Nerv	nerf	B1	noun	
+30269	das Blutgefäß	vaisseau	B1	noun	
+30270	das Lymphgefäß	vaisseau lymph.	B1	noun	
+30271	der Lymphknoten	ganglion	B1	noun	
+30272	das Fieber	fièvre	B1	noun	
+30273	der Schüttelfrost	frissons	B1	noun	
+30274	der Schweiß	sueur	B1	noun	
+30275	die Blässe	pâleur	B1	noun	
+30276	die Zyanose	cyanose	B1	noun	
+30277	der Ikterus	ictère	B1	noun	
+30278	die Ödeme	œdèmes	B1	noun	
+30279	die Exsikkose	déshydratation	B1	noun	
+30280	die Dehydratation	déshydratation	B1	noun	
+30281	der Schmerz	douleur	A1	noun	
+30282	die Übelkeit	nausée	A1	noun	
+30283	das Erbrechen	vomissement	A1	noun	
+30284	die Atemnot (Dyspnoe)	dyspnée	B1	noun	
+30285	der Husten	toux	A1	noun	
+30286	der Auswurf	expectoration	A1	noun	
+30287	die Müdigkeit	fatigue	A1	noun	
+30288	die Schwäche	faiblesse	A1	noun	
+30289	der Schwindel	vertige	A1	noun	
+30290	die Kopfschmerzen	maux de tête	A1	noun	
+30291	die Rückenschmerzen	mal de dos	A1	noun	
+30292	die Gelenkschmerzen	douleurs articulaires	A1	noun	
+30293	die Appetitlosigkeit	anorexie	A1	noun	
+30294	der Gewichtsverlust	amaigrissement	A1	noun	
+30295	der Nachtschweiß	sueurs noct.	B1	noun	
+30296	die B-Symptomatik	symptômes B	B1	noun	
+30297	die Angina pectoris	angine	B1	noun	
+30298	der Herzinfarkt	infarctus	B1	noun	
+30299	die Herzinsuffizienz	insuffisance card.	B1	noun	
+30300	die Herzrhythmusstörung	arythmie	B1	noun	
+30301	die KHK (koronare Herzkrankheit)	coronaropathie	B1	noun	
+30302	die Hypertonie	hypertension	B1	noun	
+30303	die Hypotonie	hypotension	B1	noun	
+30304	die Thrombose	thrombose	B1	noun	
+30305	die Lungenembolie	embolie pulm.	B1	noun	
+30306	die pAVK (periphere arterielle Verschlusskrankheit)	AOMI	B1	noun	
+30307	das Aneurysma	anévrisme	B1	noun	
+30308	die Varikosis	varices	B1	noun	
+30309	die Thrombophlebitis	thrombophlébite	B1	noun	
+30310	die Pneumonie	pneumonie	B1	noun	
+30311	die COPD	BPCO	B1	noun	
+30312	das Asthma bronchiale	asthme	B1	noun	
+30313	die Bronchitis	bronchite	B1	noun	
+30314	die Mukoviszidose	mucoviscidose	B1	noun	
+30315	der Pneumothorax	pneumothorax	B1	noun	
+30316	das Lungenödem	œdème pulm.	B1	noun	
+30317	die Tuberkulose	tuberculose	B1	noun	
+30318	das Bronchialkarzinom	cancer du poumon	B1	noun	
+30319	die Gastritis	gastrite	B1	noun	
+30320	das Magengeschwür (Ulkus)	ulcère	B1	noun	
+30321	der Morbus Crohn	Crohn	B1	noun	
+30322	die Colitis ulcerosa	RCH	B1	noun	
+30323	der Ileus	iléus	B1	noun	
+30324	die Appendizitis	appendicite	B1	noun	
+30325	die Divertikulitis	diverticulite	B1	noun	
+30326	die Leberzirrhose	cirrhose	B1	noun	
+30327	die Hepatitis	hépatite	B1	noun	
+30328	die Pankreatitis	pancréatite	B1	noun	
+30329	die Gallensteine (Cholezystolithiasis)	calculs biliaires	B1	noun	
+30330	die Peritonitis	péritonite	B1	noun	
+30331	die Niereninsuffizienz	insuffisance rénale	B1	noun	
+30332	das Nierenversagen	IRA	B1	noun	
+30333	die Glomerulonephritis	glomérulonéphrite	B1	noun	
+30334	der Harnwegsinfekt	IU	B1	noun	
+30335	die Zystitis	cystite	B1	noun	
+30336	die Pyelonephritis	pyélonéphrite	B1	noun	
+30337	die Urolithiasis	calculs urinaires	B1	noun	
+30338	der Schlaganfall (Apoplex)	AVC	B1	noun	
+30339	die Demenz	démence	B1	noun	
+30340	der Morbus Alzheimer	Alzheimer	B1	noun	
+30341	der Morbus Parkinson	Parkinson	B1	noun	
+30342	die Multiple Sklerose	SEP	B1	noun	
+30343	die Epilepsie	épilepsie	B1	noun	
+30344	die Meningitis	méningite	B1	noun	
+30345	die Enzephalitis	encéphalite	B1	noun	
+30346	die Amyotrophe Lateralsklerose (ALS)	SLA	B1	noun	
+30347	die Depression	dépression	B1	noun	
+30348	die Manie	manie	B1	noun	
+30349	die Schizophrenie	schizophrénie	B1	noun	
+30350	die Angststörung	anxiété	B1	noun	
+30351	die Zwangsstörung	TOC	B1	noun	
+30352	die Essstörung	TCA	B1	noun	
+30353	die Anorexia nervosa	anorexie	B1	noun	
+30354	die Bulimie	boulimie	B1	noun	
+30355	die Sucht	addiction	B1	noun	
+30356	die Alkoholabhängigkeit	alcoolisme	B1	noun	
+30357	die Fraktur	fracture	B1	noun	
+30358	die Luxation	luxation	B1	noun	
+30359	die Distorsion	entorse	B1	noun	
+30360	die Arthrose	arthrose	B1	noun	
+30361	die Arthritis	arthrite	B1	noun	
+30362	die Osteoporose	ostéoporose	B1	noun	
+30363	die Osteomyelitis	ostéomyélite	B1	noun	
+30364	die Skoliose	scoliose	B1	noun	
+30365	der Bandscheibenvorfall	hernie discale	B1	noun	
+30366	der Diabetes mellitus	diabète	B1	noun	
+30367	die Hyperglykämie	hyperglycémie	B1	noun	
+30368	die Hypoglykämie	hypoglycémie	B1	noun	
+30369	die Hyperthyreose	hyperthyroïdie	B1	noun	
+30370	die Hypothyreose	hypothyroïdie	B1	noun	
+30371	die Struma	goitre	B1	noun	
+30372	die Adipositas	obésité	B1	noun	
+30373	die Mangelernährung	dénutrition	B1	noun	
+30374	die Anämie	anémie	B1	noun	
+30375	die Leukämie	leucémie	B1	noun	
+30376	die Sepsis	sepsis	B1	noun	
+30377	der Schock	choc	B1	noun	
+30378	der anaphylaktische Schock	choc anaphyl.	B1	noun	
+30379	die Allergie	allergie	B1	noun	
+30380	die Autoimmunerkrankung	auto-immunité	B1	noun	
+30381	der Tumor	tumeur	B1	noun	
+30382	das Karzinom	carcinome	B1	noun	
+30383	das Melanom	mélanome	B1	noun	
+30384	die Metastase	métastase	B1	noun	
+30385	die Wunde	plaie	B1	noun	
+30386	der Dekubitus	escarre	B1	noun	
+30387	die Intertrigo	intertrigo	B1	noun	
+30388	die Kontraktur	contracture	B1	noun	
+30389	die Parotitis	parotidite	B1	noun	
+30390	der Soor	muguet	B1	noun	
+30391	das Analgetikum	antalgique	B1	noun	
+30392	der ACE-Hemmer	IEC	B1	noun	
+30393	das Antiarrhythmikum	antiarythmique	B1	noun	
+30394	das Antibiotikum	antibiotique	B1	noun	
+30395	das Antidepressivum	antidépresseur	B1	noun	
+30396	das Antidiabetikum	antidiabétique	B1	noun	
+30397	das Antiemetikum	antiémétique	B1	noun	
+30398	das Antifibrinolyticum	antifibrinolytique	B1	noun	
+30399	das Antihistaminikum	antihistaminique	B1	noun	
+30400	das Antihypertonikum	antihypertenseur	B1	noun	
+30401	das Antikoagulans	anticoagulant	B1	noun	
+30402	das Antikonvulsivum	antiépileptique	B1	noun	
+30403	das Antimykotikum	antifongique	B1	noun	
+30404	das Antipyretikum	antipyrétique	B1	noun	
+30405	das Antitussivum	antitussif	B1	noun	
+30406	das Anxiolytikum	anxiolytique	B1	noun	
+30407	der AT1-Rezeptor-Antagonist	ARA-II	B1	noun	
+30408	das Barbiturat	barbiturique	B1	noun	
+30409	das Benzodiazepin	benzodiazépine	B1	noun	
+30410	der Betablocker	bêtabloquant	B1	noun	
+30411	das Bisphosphonat	bisphosphonate	B1	noun	
+30412	der Bronchodilatator	bronchodilatateur	B1	noun	
+30413	das Diuretikum	diurétique	B1	noun	
+30414	das Glukokortikoid	corticoïde	B1	noun	
+30415	das Herzglykosid	digitalique	B1	noun	
+30416	das Hypnotikum	hypnotique	B1	noun	
+30417	das Immunsuppressivum	immunosuppresseur	B1	noun	
+30418	der Kalziumantagonist	antagoniste calcique	B1	noun	
+30419	das Katecholamin	catécholamine	B1	noun	
+30420	das Kontrazeptivum	contraceptif	B1	noun	
+30421	das Laxans	laxatif	B1	noun	
+30422	der Lipidsenker	hypolipémiant	B1	noun	
+30423	das Neuroleptikum	neuroleptique	B1	noun	
+30424	das Opioid	opioïde	B1	noun	
+30425	das Muskelrelaxans	myorelaxant	B1	noun	
+30426	der Protonenpumpenhemmer	IPP	B1	noun	
+30427	das Sedativum	sédatif	B1	noun	
+30428	das Spasmolytikum	spasmolytique	B1	noun	
+30429	das Statin	statine	B1	noun	
+30430	der Thrombozytenaggregationshemmer	antiagrégant	B1	noun	
+30431	das Thyreostatikum	antithyroïdien	B1	noun	
+30432	das Urikostatikum	uricosostatique	B1	noun	
+30433	das Urikosurikum	uricosurique	B1	noun	
+30434	das Virustatikum	antiviral	B1	noun	
+30435	das Zytostatikum	cytostatique	B1	noun	
+30436	die Anamnese	anamnèse	B1	noun	
+30437	die körperliche Untersuchung	examen clinique	B1	noun	
+30438	die Blutentnahme	prise de sang	B1	noun	
+30439	die Blutgasanalyse (BGA)	gazométrie	B1	noun	
+30440	das EKG (Elektrokardiogramm)	ECG	B1	noun	
+30441	das Langzeit-EKG	Holter ECG	B1	noun	
+30442	das Belastungs-EKG	ECG d'effort	B1	noun	
+30443	die Echokardiographie	échocardiographie	B1	noun	
+30444	die Herzkatheteruntersuchung	cathétérisme	B1	noun	
+30445	die Koronarangiographie	coronarographie	B1	noun	
+30446	die Röntgenuntersuchung	radio	B1	noun	
+30447	die Computertomographie (CT)	scanner	B1	noun	
+30448	die Magnetresonanztomographie (MRT)	IRM	B1	noun	
+30449	die Sonographie	échographie	B1	noun	
+30450	die Endoskopie	endoscopie	B1	noun	
+30451	die Gastroskopie	gastroscopie	B1	noun	
+30452	die Koloskopie	coloscopie	B1	noun	
+30453	die Bronchoskopie	bronchoscopie	B1	noun	
+30454	die Lumbalpunktion	ponction lombaire	B1	noun	
+30455	die Pleurapunktion	ponction pleurale	B1	noun	
+30456	die Aszitespunktion	paracentèse	B1	noun	
+30457	die Knochenmarkspunktion	ponction de moelle	B1	noun	
+30458	die Biopsie	biopsie	B1	noun	
+30459	die Stanzbiopsie	biopsie	B1	noun	
+30460	die Exzisionsbiopsie	exérèse	B1	noun	
+30461	die Injektion	injection	B1	noun	
+30462	die Infusion	perfusion	B1	noun	
+30463	die Transfusion	transfusion	B1	noun	
+30464	die Intubation	intubation	B1	noun	
+30465	die Beatmung	ventilation	B1	noun	
+30466	die Absaugung	aspiration	B1	noun	
+30467	die Drainage	drainage	B1	noun	
+30468	die Katheterisierung	cathétérisme	B1	noun	
+30469	die PEG-Anlage	PEG	B1	noun	
+30470	die Wundversorgung	pansement	B1	noun	
+30471	das Débridement	parage	B1	noun	
+30472	der Verbandwechsel	pansement	B1	noun	
+30473	die Kompressionstherapie	compression	B1	noun	
+30474	die Physiotherapie	physio	B1	noun	
+30475	die Ergotherapie	ergothérapie	B1	noun	
+30476	die Logopädie	orthophonie	B1	noun	
+30477	die Psychotherapie	psychothérapie	B1	noun	
+30478	die Dialyse	dialyse	B1	noun	
+30479	die Transplantation	greffe	B1	noun	
+30480	die Körperpflege	toilette	A1	noun	
+30481	die Intimpflege	soins intimes	A1	noun	
+30482	die Mundpflege	brossage	A1	noun	
+30483	die Hautpflege	soins de peau	A1	noun	
+30484	die Nagelpflege	coupe des ongles	A1	noun	
+30485	die Haarpflege	lavage des cheveux	A1	noun	
+30486	die Augenpflege	soins des yeux	A1	noun	
+30487	die Ohrenpflege	nettoyage des oreilles	A1	noun	
+30488	die Nasenpflege	nettoyage du nez	A1	noun	
+30489	die Nabelpflege	soins du nombril	A1	noun	
+30490	die Mobilisation	mobilisation	B1	noun	
+30491	die Positionierung	positionnement	B1	noun	
+30492	die Lagerung	installation	B1	noun	
+30493	die Dekubitusprophylaxe	anti-escarre	B1	noun	
+30494	die Thromboseprophylaxe	anti-thrombose	B1	noun	
+30495	die Pneumonieprophylaxe	anti-pneumonie	B1	noun	
+30496	die Sturzprophylaxe	anti-chute	B1	noun	
+30497	die Obstipationsprophylaxe	anti-constipation	B1	noun	
+30498	die Kontrakturprophylaxe	anti-contracture	B1	noun	
+30499	die Intertrigoprophylaxe	anti-intertrigo	B1	noun	
+30500	die Harninkontinenzprophylaxe	anti-incontinence	B1	noun	
+30501	die Harnwegsinfektprophylaxe	anti- IU	B1	noun	
+30502	die Soorprophylaxe	anti-muguet	B1	noun	
+30503	die Parotitisprophylaxe	anti-parotidite	B1	noun	
+30504	die Deprivationsprophylaxe	anti-privation	B1	noun	
+30505	die Mangelernährungsprophylaxe	anti-dénutrition	B1	noun	
+30506	die Aspirationsprophylaxe	anti-aspiration	B1	noun	
+30507	die Basale Stimulation	stimulation basale	B1	noun	
+30508	die Kinästhetik	kinesthésie	B1	noun	
+30509	das Bobath-Konzept	Bobath	B1	noun	
+30510	die Schmerztherapie	antalgique	B1	noun	
+30511	die Schmerzerfassung	évaluation	B1	noun	
+30512	die Flüssigkeitsbilanz	bilan hydrique	B1	noun	
+30513	die Nahrungsaufnahme	alimentation	A1	noun	
+30514	die Sondenkost	sonde alimentaire	B1	noun	
+30515	die parenterale Ernährung	nutrition parentérale	B1	noun	
+30516	die Krankenkasse	caisse	B1	noun	
+30517	die gesetzliche Krankenversicherung (GKV)	AMO	B1	noun	
+30518	die private Krankenversicherung (PKV)	AMP	B1	noun	
+30519	die Pflegeversicherung	assurance dépendance	B1	noun	
+30520	die Unfallversicherung	assurance accident	B1	noun	
+30521	die Rentenversicherung	retraite	B1	noun	
+30522	die Arbeitslosenversicherung	assurance chômage	B1	noun	
+30523	der Pflegegrad	degré	B1	noun	
+30524	das Pflegegeld	allocation	B1	noun	
+30525	die Pflegesachleistung	prestation	B1	noun	
+30526	die Kurzzeitpflege	court séjour	B1	noun	
+30527	die Tagespflege	accueil de jour	B1	noun	
+30528	die vollstationäre Pflege	hébergement	B1	noun	
+30529	der MDK (Medizinischer Dienst der Krankenkassen)	MDK	B1	noun	
+30530	die Noteinweisung	urgence	B1	noun	
+30531	die Überweisung	ordonnance	B1	noun	
+30532	der Arztbrief	compte-rendu	B1	noun	
+30533	die Patientenverfügung	directives	B1	noun	
+30534	die Vorsorgevollmacht	procuration	B1	noun	
+30535	der Betreuer	tuteur	B1	noun	
+30536	die Einwilligung	consentement	B1	noun	
+30537	die Schweigepflicht	secret	B1	noun	
+30538	die Haftung	responsabilité	B1	noun	
+30539	die Delegation	délégation	B1	noun	
+30540	die Remonstration	droit de refus	B1	noun	
+30541	die Dokumentation	dossier	B1	noun	
+30542	die Pflegeplanung	plan de soins	B1	noun	
+30543	die Pflegedokumentation	dossier de soins	B1	noun	
+30544	die Kommunikation	communication	A1	noun	
+30545	die nonverbale Kommunikation	non verbal	B1	noun	
+30546	die verbale Kommunikation	verbal	B1	noun	
+30547	das aktive Zuhören	écoute active	B1	noun	
+30548	die Empathie	empathie	B1	noun	
+30549	die Validation	validation	B1	noun	
+30550	die Beratung	conseil	B1	noun	
+30551	die Anleitung	instruction	B1	noun	
+30552	die Schulung	formation	B1	noun	
+30553	das Informationsgespräch	entretien	B1	noun	
+30554	die Pflegebeziehung	relation	B1	noun	
+30555	der Beziehungsaufbau	établissement	B1	noun	
+30556	die Ethik	éthique	B1	noun	
+30557	der Ethikkodex	code	B1	noun	
+30558	die Prinzipienethik	principes	B1	noun	
+30559	die Autonomie	autonomie	B1	noun	
+30560	die Fürsorge	bienfaisance	B1	noun	
+30561	der Respekt	respect	B1	noun	
+30562	die Würde	dignité	B1	noun	
+30563	die Sterbehilfe	aide à mourir	B1	noun	
+30564	die Palliative Care	soins palliatifs	B1	noun	
+30565	pflegen	soigner	A1	verb	
+30566	waschen	laver	A1	verb	
+30567	messen	mesurer	A1	verb	
+30568	untersuchen	examiner	A1	verb	
+30569	behandeln	traiter	A1	verb	
+30570	operieren	opérer	A1	verb	
+30571	spritzen	injecter	A1	verb	
+30572	verabreichen	administrer	A1	verb	
+30573	atmen	respirer	A1	verb	
+30574	schlafen	dormir	A1	verb	
+30575	aufstehen	se lever	A1	verb	
+30576	gehen	marcher	A1	verb	
+30577	liegen	être allongé	A1	verb	
+30578	sitzen	être assis	A1	verb	
+30579	essen	manger	A1	verb	
+30580	trinken	boire	A1	verb	
+30581	dokumentieren	documenter	A1	verb	
+30582	übergeben	transmettre	A1	verb	

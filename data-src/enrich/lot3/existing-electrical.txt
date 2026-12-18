@@ -1,0 +1,412 @@
+B2	die elektrische Leitfähigkeit	conductivité
+B1	die Elektrotechnik	électrotechnique
+B1	der Stromkreis	circuit
+B2	die Spannungsquelle	source de tension
+B2	der Verbraucher	récepteur
+B2	die Leitung	ligne (électrique)
+B1	die Spannung	tension
+B1	die Stromstärke	intensité
+B1	der Widerstand	résistance
+B2	das Ohmsche Gesetz	loi d'Ohm
+B2	die Spule	bobine
+B2	der Schalter	interrupteur
+B2	die Batterie	batterie
+B2	der Leiter	conducteur
+B2	die Schaltung	circuit
+B2	der Schaltplan	schéma
+B2	das Schaltzeichen	symbole
+B2	das Messgerät	appareil de mesure
+B2	die Frequenz	fréquence
+B2	die Amplitude	amplitude
+B2	die Gleichspannung	tension continue
+B2	die Wechselspannung	tension alternative
+B2	der Phasenwinkel	angle de phase
+B2	die Primärenergie	énergie primaire
+B2	die Endenergie	énergie finale
+B2	die Nutzenergie	énergie utile
+B2	der Energieträger	vecteur d'énergie
+B2	die Kilowattstunde	kWh
+B1	das Watt	watt
+B2	die regenerative Energie	énergie renouvelable
+B2	die fossile Energie	énergie fossile
+B2	die Photovoltaik	photovoltaïque
+B2	die Windenergie	énergie éolienne
+B2	die Windkraftanlage	éolienne
+B2	die Nennleistung	puissance nominale
+B2	die Stromnachfrage	demande d'électricité
+B2	der Strombedarf	besoin en électricité
+B2	das Stromnetz	réseau
+B2	die Grundlast	charge de base
+B2	die Mittellast	charge intermédiaire
+B2	die Spitzenlast	charge de pointe
+B2	die Wasserkraft	hydraulique
+B2	das Wasserkraftwerk	centrale hydroélectrique
+B2	das Laufwasserkraftwerk	centrale au fil de l'eau
+B2	das Speicherkraftwerk	centrale de stockage
+B2	das Pumpspeicherwerk	pompage-turbinage
+B2	die Energieeffizienz	efficacité énergétique
+B2	erzeugen	produire
+B2	fließen	couler
+B2	leiten	conduire
+B2	schützen	protéger
+B2	übertragen	transmettre
+B2	umwandeln	convertir
+B2	verbinden	connecter
+B2	verbrauchen	consommer
+B2	elektrisch	électrique
+B2	fossil	fossile
+B2	isoliert	isolé
+B2	magnetisch	magnétique
+B2	regenerativ	renouvelable
+B2	die Netzspannung	tension secteur
+B1	der Gleichstrom	courant continu
+A2	das Volt	volt
+B1	das Ampere	ampère
+B1	das Ohm	ohm
+B2	das ohmsche Gesetz	loi d'Ohm
+B2	die Reihenschaltung	montage en série
+B2	die Parallelschaltung	montage en parallèle
+B2	der Außenleiter	conducteur de phase
+B2	der Neutralleiter	conducteur neutre
+B2	der Schutzleiter	conducteur de protection
+B1	der Isolator	isolant
+C1	die Stromdichte	densité de courant
+B1	die Ladung	charge
+C1	die Induktivität	inductance
+B1	das Hertz	hertz
+B2	der Drehstrom	courant triphasé
+C1	die Phasenverschiebung	déphasage
+C1	der Effektivwert	valeur efficace
+C1	der Scheitelwert	valeur de crête
+C1	die Wirkleistung	puissance active
+C1	die Blindleistung	puissance réactive
+C1	die Scheinleistung	puissance apparente
+C1	der Leistungsfaktor	facteur de puissance
+B2	die Überlast	surcharge
+B2	der Spannungsabfall	chute de tension
+B2	der Stromlaufplan	schéma électrique
+B2	der Knotenpunkt	nœud
+B2	der Spannungsteiler	diviseur de tension
+B2	der Gleichrichter	redresseur
+C1	die Leistungselektronik	électronique de puissance
+B2	der Wechselrichter	onduleur
+B1	das Netzteil	bloc d'alimentation
+B2	der Netzbetreiber	gestionnaire de réseau
+B2	die Hochspannung	haute tension
+B2	die Mittelspannung	moyenne tension
+B2	die Niederspannung	basse tension
+B2	die Freileitung	ligne aérienne
+B2	das Erdkabel	câble souterrain
+B1	der Strommast	pylône électrique
+C1	das Umspannwerk	poste de transformation
+C1	die Ortsnetzstation	poste de distribution publique
+C1	das Verteilnetz	réseau de distribution
+C1	das Übertragungsnetz	réseau de transport
+B1	der Stromausfall	panne de courant
+B2	der Blackout	black-out
+C1	die Lastspitze	pointe de consommation
+B2	die Einspeisung	injection
+B1	der Stromzähler	compteur électrique
+B2	der Hausanschluss	branchement
+C1	das intelligente Messsystem	compteur intelligent
+C1	die Netzfrequenz	fréquence du réseau
+B2	der Transformator	transformateur
+B2	die Primärwicklung	enroulement primaire
+B2	die Sekundärwicklung	enroulement secondaire
+C1	das Übersetzungsverhältnis	rapport de transformation
+B2	die Windung	spire
+B2	der Eisenkern	noyau de fer
+C1	der Wirbelstrom	courant de Foucault
+C1	der Trenntransformator	transformateur d'isolement
+C2	der Spartransformator	autotransformateur
+C1	der Stromwandler	transformateur de courant
+C1	die Kurzschlussspannung	tension de court-circuit
+C1	die galvanische Trennung	isolation galvanique
+B1	das Magnetfeld	champ magnétique
+B2	die Induktion	induction
+C2	die Gegeninduktion	induction mutuelle
+B2	die Kennlinie	courbe caractéristique
+B2	der Nennstrom	courant nominal
+B2	die Nennspannung	tension nominale
+B2	das Typenschild	plaque signalétique
+C2	die Schutzkleinspannung	très basse tension de sécurité
+C1	der Wechselstromkreis	circuit en courant alternatif
+C1	die Impedanz	impédance
+B1	die Elektrizität	électricité
+A2	der Elektriker	électricien
+B2	die Elektrofachkraft	électricien qualifié
+B2	der Elektroniker	électronicien
+C1	einspeisen	injecter
+C1	umspannen	transformer (la tension)
+C1	gleichrichten	redresser
+B2	glätten	lisser
+B2	herabsetzen	abaisser
+B2	entladen	décharger
+B2	überbrücken	ponter
+C1	induzieren	induire
+C1	kompensieren	compenser
+B2	stromlos	hors tension
+C1	spannungsführend	sous tension
+B2	einphasig	monophasé
+C1	induktiv	inductif
+C1	kapazitiv	capacitif
+C1	ohmsch	ohmique
+C1	verlustarm	à faibles pertes
+B1	der Stromverbrauch	consommation d'électricité
+B1	die Stromrechnung	facture d'électricité
+B1	die Stromversorgung	alimentation électrique
+B2	der Baustromverteiler	coffret de chantier
+B2	die Leistungsaufnahme	puissance absorbée
+B2	die Abwärme	chaleur perdue
+B2	die Stromquelle	source de courant
+B1	der Pluspol	pôle positif
+B1	der Minuspol	pôle négatif
+B2	die Polarität	polarité
+B1	die Hochspannungsleitung	ligne haute tension
+B1	das Stromkabel	câble électrique
+B1	der Netzstecker	fiche secteur
+C1	der Schutzkontaktstecker	fiche à contact de terre
+C1	der Kurzschlussstrom	courant de court-circuit
+B2	die Leerlaufspannung	tension à vide
+C1	die Klemmenspannung	tension aux bornes
+C1	der Innenwiderstand	résistance interne
+B2	der Elektrounfall	accident électrique
+C1	die Halbwelle	demi-onde
+B1	das Kilowatt	kilowatt
+B2	das Kilovolt	kilovolt
+B2	der Energieversorger	fournisseur d'énergie
+B1	der Starkstrom	courant fort
+B2	der Schwachstrom	courant faible
+B2	der Heizstab	résistance chauffante
+B1	der Stromfluss	passage du courant
+B1	die Stromrichtung	sens du courant
+B1	die Stromerzeugung	production d'électricité
+C1	die Spannungsebene	niveau de tension
+C1	die Netzstabilität	stabilité du réseau
+B2	der Netzanschluss	raccordement au réseau
+B1	umschalten	commuter
+B2	zuschalten	mettre en circuit
+B2	verdrillen	torsader
+B1	brummen	ronfler
+B2	funken	faire des étincelles
+B2	überlasten	surcharger
+C1	auftrennen	ouvrir (un circuit)
+B2	umrüsten	convertir
+B2	stromführend	parcouru par le courant
+B2	überlastet	surchargé
+C1	explosionsgeschützt	antidéflagrant
+C1	netzseitig	côté réseau
+B1	der Elektromotor	moteur électrique
+B2	der Drehstrommotor	moteur triphasé
+C1	der Asynchronmotor	moteur asynchrone
+C1	der Synchronmotor	moteur synchrone
+B2	der Gleichstrommotor	moteur à courant continu
+B2	der Schrittmotor	moteur pas à pas
+B2	der Servomotor	servomoteur
+C2	der Kurzschlussläufer	rotor à cage d'écureuil
+B2	der Stator	stator
+C1	der Läufer	rotor
+C1	das Drehfeld	champ tournant
+B2	die Drehrichtung	sens de rotation
+B2	das Drehmoment	couple
+C1	der Schlupf	glissement
+B2	der Anlaufstrom	courant de démarrage
+C1	die Stern-Dreieck-Schaltung	couplage étoile-triangle
+C1	der Sanftanlauf	démarrage progressif
+B2	der Frequenzumrichter	variateur de fréquence
+C2	der Zwischenkreis	circuit intermédiaire
+B2	der Antrieb	entraînement
+B2	die Wicklung	enroulement
+C1	der Kommutator	collecteur
+B2	die Kohlebürste	balai de charbon
+B2	die Lichtmaschine	alternateur
+C1	das Notstromaggregat	groupe électrogène de secours
+B2	der Motorschutzschalter	disjoncteur-moteur
+A2	die Sicherung	fusible
+B2	die Schmelzsicherung	fusible à fusion
+B2	der Leitungsschutzschalter	disjoncteur divisionnaire
+B2	der Sicherungsautomat	disjoncteur
+C1	der Leistungsschalter	disjoncteur de puissance
+C1	der Fehlerstrom-Schutzschalter	disjoncteur différentiel
+B2	der Fehlerstrom	courant de défaut
+C1	die Auslösecharakteristik	courbe de déclenchement
+B2	der Hauptschalter	interrupteur général
+B2	der Not-Aus-Schalter	bouton d'arrêt d'urgence
+C1	die Schutzerdung	mise à la terre de protection
+B2	die Erdung	mise à la terre
+C1	der Potentialausgleich	liaison équipotentielle
+C1	der Fundamenterder	prise de terre en fond de fouille
+C1	der Erdungswiderstand	résistance de terre
+C1	der Überspannungsschutz	protection contre les surtensions
+B2	der Blitzschutz	protection contre la foudre
+B1	der Blitzableiter	paratonnerre
+B2	die Überspannung	surtension
+C1	die Berührungsspannung	tension de contact
+C1	der Körperschluss	défaut à la masse
+B2	der Erdschluss	défaut à la terre
+B2	die Schutzklasse	classe de protection
+B2	die Schutzart	indice de protection
+B2	der Lichtbogen	arc électrique
+B2	die Sicherheitsregel	règle de sécurité
+C1	freischalten	consigner
+B2	die Spannungsfreiheit	absence de tension
+B2	erden	mettre à la terre
+C1	kurzschließen	court-circuiter
+C1	abschranken	baliser
+B2	absichern	protéger (par fusible)
+B1	durchbrennen	griller
+B1	das Multimeter	multimètre
+B2	der Spannungsprüfer	vérificateur d'absence de tension
+B1	der Phasenprüfer	tournevis testeur
+B2	die Stromzange	pince ampèremétrique
+B2	das Amperemeter	ampèremètre
+B2	das Voltmeter	voltmètre
+B2	die Isolationsmessung	mesure d'isolement
+C1	der Isolationswiderstand	résistance d'isolement
+C2	die Schleifenimpedanz	impédance de boucle
+B2	die Erstprüfung	vérification initiale
+B2	die Wiederholungsprüfung	vérification périodique
+B2	das Prüfprotokoll	procès-verbal d'essai
+B2	die Messspitze	pointe de touche
+B2	die Messleitung	cordon de mesure
+C1	die Messkategorie	catégorie de mesure
+B2	der Durchgangsprüfer	testeur de continuité
+B2	der Messfehler	erreur de mesure
+C1	das Drehfeldmessgerät	indicateur d'ordre des phases
+B2	die Wärmebildkamera	caméra thermique
+C1	der Funktionsgenerator	générateur de fonctions
+B2	nachmessen	remesurer
+B1	ablesen	relever
+B2	anklemmen	brancher (sur une borne)
+B2	anlaufen	démarrer
+C1	umpolen	inverser la polarité
+C1	parametrieren	paramétrer
+B2	überhitzen	surchauffer
+B2	stillsetzen	arrêter
+B2	geerdet	mis à la terre
+B2	spannungsfrei	hors tension
+B2	berührungssicher	protégé contre le contact
+C1	kurzschlussfest	résistant aux courts-circuits
+B2	schutzisoliert	à double isolation
+B2	drehzahlgeregelt	à vitesse régulée
+C1	ortsveränderlich	mobile
+C2	die Elektrofachkraft für festgelegte Tätigkeiten	électricien habilité pour des tâches définies
+C2	die elektrotechnisch unterwiesene Person	personne avertie en électricité
+B2	der Motorschutz	protection moteur
+B2	das Bimetall	bilame
+B2	der Überstrom	surintensité
+C1	der Kaltleiter	thermistance CTP
+C1	der Heißleiter	thermistance CTN
+B2	der Einschaltstrom	courant d'appel
+B1	die Kühlung	refroidissement
+B1	der Lüfter	ventilateur
+B2	der Klemmenkasten	boîte à bornes
+B2	die Sternschaltung	couplage en étoile
+B2	die Dreieckschaltung	couplage en triangle
+A2	einstecken	brancher
+B2	abklemmen	débrancher (d'une borne)
+B2	abfließen	s'écouler
+C1	hochlaufen	monter en vitesse
+B2	verkabeln	câbler
+B2	ausmessen	mesurer
+B1	nachladen	recharger
+B2	zweipolig	bipolaire
+B2	verschmort	brûlé
+B1	batteriebetrieben	à piles
+B2	netzbetrieben	alimenté sur secteur
+C1	witterungsbeständig	résistant aux intempéries
+C1	einschaltbereit	prêt à être mis en marche
+B2	die Elektroinstallation	installation électrique
+B2	der Leiterquerschnitt	section du conducteur
+B2	die Ader	conducteur (d'un câble)
+B2	die Aderendhülse	embout de câblage
+B2	die Abisolierzange	pince à dénuder
+B2	die Crimpzange	pince à sertir
+B2	der Kabelschuh	cosse de câble
+B1	die Klemme	borne
+B2	die Reihenklemme	borne sur rail
+B2	die Verbindungsklemme	borne de connexion
+B2	die Abzweigdose	boîte de dérivation
+B2	die Unterputzdose	boîte d'encastrement
+B2	das Leerrohr	gaine
+B2	der Kabelkanal	goulotte
+B2	die Kabeltrasse	chemin de câbles
+B1	die Kabeltrommel	enrouleur de câble
+B1	die Mehrfachsteckdose	multiprise
+B2	der Schutzkontakt	contact de terre
+B2	die Unterverteilung	tableau divisionnaire
+B1	der Sicherungskasten	tableau électrique
+C1	der Zählerschrank	armoire de comptage
+C1	die Stromschiene	barre conductrice
+C1	die Sammelschiene	jeu de barres
+C1	die Kabelverschraubung	presse-étoupe
+B2	die Mantelleitung	câble sous gaine
+B1	die Verlängerungsleitung	rallonge électrique
+A2	der Lichtschalter	interrupteur d'éclairage
+B2	die Wechselschaltung	montage va-et-vient
+B1	der Dimmer	variateur de lumière
+B1	der Bewegungsmelder	détecteur de mouvement
+C1	die Leitungsverlegung	pose des câbles
+C1	die Installationszone	zone d'installation
+C1	die Netzqualität	qualité du réseau
+C1	die Oberschwingung	harmonique
+C2	der Klirrfaktor	taux de distorsion harmonique
+B2	die Spannungsschwankung	fluctuation de tension
+C1	der Spannungseinbruch	creux de tension
+C2	die Blindleistungskompensation	compensation de l'énergie réactive
+C1	das Netzfilter	filtre secteur
+C1	die elektromagnetische Verträglichkeit	compatibilité électromagnétique
+C1	die Schirmung	blindage
+C1	die unterbrechungsfreie Stromversorgung	alimentation sans interruption
+B2	die Photovoltaikanlage	installation photovoltaïque
+B1	das Solarmodul	module solaire
+C1	der Modulstrang	chaîne de modules
+B2	der Batteriespeicher	batterie de stockage
+B2	der Stromspeicher	stockage d'électricité
+B2	der Lithium-Ionen-Akku	batterie lithium-ion
+B1	die Ladestation	borne de recharge
+B2	die Wallbox	borne de recharge murale
+B2	der Ladezustand	état de charge
+B2	der Eigenverbrauch	autoconsommation
+C1	die Einspeisevergütung	tarif de rachat
+B2	das Blockheizkraftwerk	centrale de cogénération
+C1	die Kraft-Wärme-Kopplung	cogénération
+B1	der Windpark	parc éolien
+B1	der Solarstrom	électricité solaire
+B2	der Netzausbau	développement du réseau
+C1	das Smart Grid	réseau intelligent
+B1	die Beleuchtung	éclairage
+B2	die Leuchte	luminaire
+B2	das Leuchtmittel	ampoule
+B2	das Vorschaltgerät	ballast
+B2	die Lichtfarbe	couleur de lumière
+B2	die Farbtemperatur	température de couleur
+B2	die Notbeleuchtung	éclairage de secours
+B2	die Lichtausbeute	efficacité lumineuse
+B2	die Steckverbindung	connexion enfichable
+B1	der Wackelkontakt	faux contact
+B2	der Kabelbrand	incendie de câble
+B1	das Isolierband	ruban isolant
+B2	abisolieren	dénuder
+B1	anschließen	raccorder
+B2	klemmen	serrer
+B1	beschriften	étiqueter
+B2	dimmen	varier l'intensité lumineuse
+B1	flackern	vaciller
+A2	leuchten	éclairer
+C1	tiefentladen	décharger profondément
+C2	abregeln	brider
+C1	verschatten	ombrager
+C1	speisen	alimenter
+C2	zurückspeisen	réinjecter
+C1	eindrähtig	monobrin
+B1	wasserdicht	étanche
+B2	netzgebunden	raccordé au réseau
+B2	netzunabhängig	autonome
+B2	blendfrei	non éblouissant
+B2	dimmbar	à intensité variable
+B1	stromsparend	économe en électricité
+B1	wiederaufladbar	rechargeable
+B2	leitend	conducteur
+B2	die Erdungsschiene	barre de terre
+B1	der Kabelbinder	collier de serrage

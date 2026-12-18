@@ -1,0 +1,106 @@
+# Lot 2 — Technik · Elektrotechnik
+@src lot2-technik-2026-12
+@dom technik
+@sub electrical
+n|die Elektroinstallation|installation électrique|B2|b|Die Elektroinstallation im Altbau entspricht nicht mehr den Normen.|L'installation électrique de l'immeuble ancien n'est plus conforme aux normes.
+n|der Leiterquerschnitt|section du conducteur|B2|p|Der Leiterquerschnitt richtet sich nach Strom und Leitungslänge.|La section du conducteur dépend du courant et de la longueur de ligne.
+n|die Ader|conducteur (d'un câble); brin|B2|p|Das Kabel hat fünf Adern mit je 2,5 Quadratmillimetern.|Le câble comporte cinq conducteurs de 2,5 millimètres carrés chacun.
+n|die Aderendhülse|embout de câblage|B2|p|Ohne Aderendhülse können sich einzelne Drähte aus der Klemme lösen.|Sans embout de câblage, certains brins peuvent se détacher de la borne.
+n|die Abisolierzange|pince à dénuder|B2|b|Mit der Abisolierzange wird die Isolierung sauber entfernt.|Avec la pince à dénuder, on retire proprement l'isolant.
+n|die Crimpzange|pince à sertir|B2|p|Die Kabelschuhe werden mit der Crimpzange fest verpresst.|Les cosses sont serties solidement avec la pince à sertir.
+n|der Kabelschuh|cosse de câble|B2|p|Der Kabelschuh wird an der Erdungsschiene verschraubt.|La cosse est vissée sur la barre de terre.
+n|die Klemme|borne|B1|b|Die Klemme muss nach einiger Zeit nachgezogen werden.|La borne doit être resserrée au bout d'un certain temps.
+n|die Reihenklemme|bornier; borne sur rail|B2|p|Alle Außenanschlüsse laufen im Schrank auf Reihenklemmen auf.|Toutes les connexions externes aboutissent sur des borniers dans l'armoire.
+n|die Verbindungsklemme|borne de connexion|B2|p|In der Abzweigdose werden die Adern mit Verbindungsklemmen verbunden.|Dans la boîte de dérivation, les conducteurs sont reliés par des bornes de connexion.
+n|die Abzweigdose|boîte de dérivation|B2|b|Die Abzweigdose sitzt knapp unter der Decke.|La boîte de dérivation se trouve juste sous le plafond.
+n|die Unterputzdose|boîte d'encastrement|B2|p|Für jeden Schalter wird eine Unterputzdose in die Wand gesetzt.|Pour chaque interrupteur, une boîte d'encastrement est posée dans le mur.
+n|das Leerrohr|gaine; conduit vide|B2|p|Durch das Leerrohr lässt sich später ein Netzwerkkabel ziehen.|Un câble réseau pourra être tiré plus tard dans la gaine.
+n|der Kabelkanal|goulotte|B2|b|Die Leitungen werden ordentlich im Kabelkanal verlegt.|Les câbles sont posés proprement dans la goulotte.
+n|die Kabeltrasse|chemin de câbles|B2|p|Über der Maschinenhalle verläuft eine breite Kabeltrasse.|Un large chemin de câbles court au-dessus du hall des machines.
+n|die Kabeltrommel|enrouleur de câble|B1|b|Die Kabeltrommel muss bei hoher Last vollständig abgewickelt werden.|L'enrouleur de câble doit être entièrement déroulé en cas de forte charge.
+n|die Mehrfachsteckdose|multiprise|B1|b|Hintereinander gesteckte Mehrfachsteckdosen sind eine Brandgefahr.|Des multiprises branchées les unes dans les autres présentent un risque d'incendie.
+n|der Schutzkontakt|contact de terre|B2|p|Der Schutzkontakt der Steckdose verbindet das Gerät mit dem Schutzleiter.|Le contact de terre de la prise relie l'appareil au conducteur de protection.
+n|die Unterverteilung|tableau divisionnaire|B2|p|Jede Etage erhält eine eigene Unterverteilung.|Chaque étage reçoit son propre tableau divisionnaire.
+n|der Sicherungskasten|tableau électrique; boîte à fusibles|B1|b|Der Sicherungskasten befindet sich im Flur neben der Wohnungstür.|Le tableau électrique se trouve dans le couloir à côté de la porte d'entrée.
+n|der Zählerschrank|armoire de comptage; tableau de comptage|C1|p|Im Zählerschrank ist kein Platz mehr für einen zweiten Zähler.|Il n'y a plus de place dans l'armoire de comptage pour un deuxième compteur.
+n|die Stromschiene|barre conductrice; jeu de barres|C1|p|Die Abgänge werden direkt auf die Stromschiene aufgesteckt.|Les départs sont enfichés directement sur le jeu de barres.
+n|die Sammelschiene|jeu de barres|C1|a|Die Sammelschiene verteilt den Strom auf alle Abgänge der Hauptverteilung.|Le jeu de barres répartit le courant sur tous les départs du tableau général.
+n|die Hauptverteilung|tableau général basse tension|B2|p|Die Hauptverteilung des Krankenhauses ist doppelt eingespeist.|Le tableau général du centre hospitalier est alimenté par deux arrivées.
+n|die Kabelverschraubung|presse-étoupe|C1|p|Die Kabelverschraubung dichtet die Leitung am Gehäuse ab.|Le presse-étoupe assure l'étanchéité du câble à l'entrée du boîtier.
+n|die Mantelleitung|câble sous gaine|B2|p|Für die Hausinstallation wird meist eine Mantelleitung verwendet.|Pour l'installation domestique, on utilise le plus souvent un câble sous gaine.
+n|die Verlängerungsleitung|rallonge électrique|B1|b|Die Verlängerungsleitung ist für den Außenbereich nicht geeignet.|La rallonge électrique n'est pas adaptée à l'extérieur.
+n|der Lichtschalter|interrupteur d'éclairage|A2|b|Der Lichtschalter neben der Tür funktioniert nicht mehr.|L'interrupteur à côté de la porte ne fonctionne plus.
+n|die Wechselschaltung|montage va-et-vient|B2|p|Mit einer Wechselschaltung lässt sich das Flurlicht von zwei Stellen schalten.|Avec un montage va-et-vient, on peut commander la lumière du couloir depuis deux endroits.
+n|der Dimmer|variateur de lumière|B1|b|Nicht jede LED-Lampe lässt sich mit einem Dimmer regeln.|Toutes les lampes LED ne peuvent pas être réglées avec un variateur.
+n|der Bewegungsmelder|détecteur de mouvement|B1|b|Der Bewegungsmelder schaltet die Außenbeleuchtung automatisch ein.|Le détecteur de mouvement allume automatiquement l'éclairage extérieur.
+n|der Stromlaufplan in aufgelöster Darstellung|schéma développé|C2|a|Für die Fehlersuche ist der Stromlaufplan in aufgelöster Darstellung am übersichtlichsten.|Pour la recherche de pannes, le schéma développé est le plus clair.
+n|die Leitungsverlegung|pose des câbles|C1|p|Die Leitungsverlegung erfolgt in den vorgeschriebenen Installationszonen.|La pose des câbles s'effectue dans les zones d'installation prescrites.
+n|die Installationszone|zone d'installation|C1|a|Außerhalb der Installationszone dürfen keine Leitungen in der Wand liegen.|Hors de la zone d'installation, aucun câble ne doit se trouver dans le mur.
+n|die Netzqualität|qualité du réseau; qualité de l'énergie|C1|a|Viele Schaltnetzteile verschlechtern die Netzqualität im Bürogebäude.|De nombreuses alimentations à découpage dégradent la qualité du réseau dans l'immeuble de bureaux.
+n|die Oberschwingung|harmonique|C1|a|Frequenzumrichter erzeugen Oberschwingungen, die den Neutralleiter belasten.|Les variateurs de fréquence produisent des harmoniques qui chargent le neutre.
+n|der Klirrfaktor|taux de distorsion harmonique|C2|a|Der Klirrfaktor der Spannung liegt im Werk bei fünf Prozent.|Le taux de distorsion harmonique de la tension atteint cinq pour cent dans l'usine.
+n|die Spannungsschwankung|fluctuation de tension|B2|p|Spannungsschwankungen lassen die Lampen in der Halle flackern.|Les fluctuations de tension font vaciller les lampes du hall.
+n|der Spannungseinbruch|creux de tension|C1|a|Ein kurzer Spannungseinbruch hat die Steuerung zum Neustart gezwungen.|Un bref creux de tension a forcé la commande à redémarrer.
+n|die Blindleistungskompensation|compensation de l'énergie réactive|C2|a|Durch die Blindleistungskompensation sinkt die Stromrechnung des Betriebs.|Grâce à la compensation de l'énergie réactive, la facture d'électricité de l'entreprise baisse.
+n|das Netzfilter|filtre secteur|C1|p|Ein Netzfilter verhindert, dass Störungen ins Netz zurückwirken.|Un filtre secteur empêche que les perturbations se propagent sur le réseau.
+n|die elektromagnetische Verträglichkeit|compatibilité électromagnétique|C1|a|Jedes Gerät muss die Anforderungen an die elektromagnetische Verträglichkeit erfüllen.|Chaque appareil doit satisfaire aux exigences de compatibilité électromagnétique.
+n|die Schirmung|blindage|C1|p|Die Schirmung des Kabels wird beidseitig aufgelegt.|Le blindage du câble est raccordé aux deux extrémités.
+n|die unterbrechungsfreie Stromversorgung|alimentation sans interruption; onduleur|C1|p|Die unterbrechungsfreie Stromversorgung hält die Server zehn Minuten am Laufen.|L'alimentation sans interruption maintient les serveurs en marche pendant dix minutes.
+n|die Photovoltaikanlage|installation photovoltaïque|B2|b|Die Photovoltaikanlage auf dem Hallendach liefert 100 Kilowatt Spitzenleistung.|L'installation photovoltaïque sur le toit du hall fournit 100 kilowatts-crête.
+n|das Solarmodul|module solaire; panneau solaire|B1|b|Jedes Solarmodul wird mit vier Klemmen auf der Schiene befestigt.|Chaque module solaire est fixé sur le rail avec quatre brides.
+n|der Modulstrang|chaîne de modules; string|C1|a|Ein verschatteter Modulstrang senkt den Ertrag der gesamten Anlage.|Une chaîne de modules ombragée réduit le rendement de toute l'installation.
+n|der Batteriespeicher|batterie de stockage|B2|p|Der Batteriespeicher im Keller speichert den Solarstrom für den Abend.|La batterie de stockage à la cave stocke l'électricité solaire pour le soir.
+n|der Stromspeicher|stockage d'électricité|B2|b|Ohne Stromspeicher wird mittags viel Solarstrom ins Netz abgegeben.|Sans stockage d'électricité, beaucoup d'électricité solaire est injectée sur le réseau à midi.
+n|der Lithium-Ionen-Akku|batterie lithium-ion|B2|b|Der Lithium-Ionen-Akku darf nicht tiefentladen werden.|La batterie lithium-ion ne doit pas subir de décharge profonde.
+n|die Ladestation|borne de recharge|B1|b|Auf dem Firmenparkplatz wurden sechs Ladestationen installiert.|Six bornes de recharge ont été installées sur le parking de l'entreprise.
+n|die Wallbox|borne de recharge murale|B2|b|Die Wallbox in der Garage lädt das Auto mit elf Kilowatt.|La borne murale du garage recharge la voiture à onze kilowatts.
+n|der Ladezustand|état de charge|B2|p|Das Batteriemanagement zeigt den Ladezustand jeder Zelle an.|Le système de gestion de batterie affiche l'état de charge de chaque cellule.
+n|der Eigenverbrauch|autoconsommation|B2|p|Mit einem Speicher lässt sich der Eigenverbrauch deutlich erhöhen.|Avec un stockage, on peut nettement augmenter l'autoconsommation.
+n|die Einspeisevergütung|tarif de rachat|C1|a|Die Einspeisevergütung für neue Anlagen ist stark gesunken.|Le tarif de rachat pour les nouvelles installations a fortement baissé.
+n|das Blockheizkraftwerk|centrale de cogénération|B2|p|Das Blockheizkraftwerk versorgt das Hallenbad mit Strom und Wärme.|La centrale de cogénération alimente la piscine en électricité et en chaleur.
+n|die Kraft-Wärme-Kopplung|cogénération|C1|a|Durch Kraft-Wärme-Kopplung wird der Brennstoff besser ausgenutzt.|Grâce à la cogénération, le combustible est mieux exploité.
+n|der Windpark|parc éolien|B1|b|Der neue Windpark vor der Küste versorgt 200 000 Haushalte.|Le nouveau parc éolien au large de la côte alimente 200 000 foyers.
+n|der Solarstrom|électricité solaire|B1|b|Der Solarstrom vom Dach deckt im Sommer den gesamten Bedarf der Werkstatt.|En été, l'électricité solaire du toit couvre tous les besoins de l'atelier.
+n|der Netzausbau|développement du réseau|B2|p|Ohne schnellen Netzausbau kann der Windstrom nicht abtransportiert werden.|Sans développement rapide du réseau, l'électricité éolienne ne peut pas être évacuée.
+n|das Smart Grid|réseau intelligent|C1|a|Im Smart Grid passen sich Verbraucher automatisch an das Angebot an.|Dans le réseau intelligent, les consommateurs s'adaptent automatiquement à l'offre.
+n|die Beleuchtung|éclairage|B1|b|Die Beleuchtung der Werkhalle wurde komplett auf LED umgestellt.|L'éclairage du hall de production a été entièrement converti aux LED.
+n|die Leuchte|luminaire|B2|b|Die Leuchte über der Werkbank ist blendfrei.|Le luminaire au-dessus de l'établi ne produit pas d'éblouissement.
+n|das Leuchtmittel|ampoule; source lumineuse|B2|b|Das defekte Leuchtmittel wird gegen eine LED ausgetauscht.|L'ampoule défectueuse est remplacée par une LED.
+n|das Vorschaltgerät|ballast|B2|p|Das elektronische Vorschaltgerät der Leuchte ist ausgefallen.|Le ballast électronique du luminaire est tombé en panne.
+n|der LED-Treiber|driver LED|B2|p|Der LED-Treiber liefert einen konstanten Strom für das Panel.|Le driver LED fournit un courant constant pour le panneau.
+n|die Lichtfarbe|température de couleur; teinte de lumière|B2|p|Für das Büro wird eine neutralweiße Lichtfarbe empfohlen.|Pour le bureau, une teinte de lumière blanc neutre est recommandée.
+n|die Farbtemperatur|température de couleur|B2|p|Die Farbtemperatur wird in Kelvin angegeben.|La température de couleur s'exprime en kelvins.
+n|die Notbeleuchtung|éclairage de secours|B2|p|Bei Stromausfall schaltet sich die Notbeleuchtung automatisch ein.|En cas de panne de courant, l'éclairage de secours s'allume automatiquement.
+n|die Lichtausbeute|efficacité lumineuse|B2|a|LEDs haben eine viel höhere Lichtausbeute als Glühlampen.|Les LED ont une efficacité lumineuse bien supérieure à celle des lampes à incandescence.
+n|der Lux|lux|B2|p|Am Arbeitsplatz sind mindestens 500 Lux vorgeschrieben.|Au poste de travail, au moins 500 lux sont exigés.
+n|die Steckverbindung|connexion enfichable; connecteur|B2|p|Eine korrodierte Steckverbindung verursacht den Wackelkontakt.|Un connecteur corrodé provoque le faux contact.
+n|der Wackelkontakt|faux contact|B1|b|Wegen eines Wackelkontakts geht das Licht immer wieder aus.|À cause d'un faux contact, la lumière s'éteint sans cesse.
+n|der Kabelbrand|incendie de câble|B2|b|Ein überlastetes Verlängerungskabel hat einen Kabelbrand ausgelöst.|Une rallonge surchargée a provoqué un incendie de câble.
+n|das Isolierband|ruban isolant|B1|b|Isolierband ist keine dauerhafte Reparatur für ein beschädigtes Kabel.|Le ruban isolant n'est pas une réparation durable pour un câble endommagé.
+v|abisolieren|dénuder|B2|p|Die Ader wird auf zehn Millimeter Länge abisoliert.|Le conducteur est dénudé sur dix millimètres.
+v|crimpen|sertir|C1|p|Die Kontakte müssen mit dem passenden Werkzeug gecrimpt werden.|Les contacts doivent être sertis avec l'outil adapté.
+v|anschließen|raccorder; brancher|B1|b|Einen Elektroherd darf nur eine Fachkraft anschließen.|Seul un spécialiste a le droit de raccorder une cuisinière électrique.
+v|klemmen|serrer; brancher sur borne|B2|p|Der Schutzleiter wird zuerst geklemmt und zuletzt gelöst.|Le conducteur de protection est branché en premier et débranché en dernier.
+v|beschriften|étiqueter; repérer|B1|b|Jeder Stromkreis im Verteiler muss eindeutig beschriftet sein.|Chaque circuit du tableau doit être clairement étiqueté.
+v|dimmen|varier l'intensité lumineuse|B2|b|Im Besprechungsraum kann man das Licht stufenlos dimmen.|Dans la salle de réunion, on peut varier l'intensité de la lumière en continu.
+v|flackern|vaciller; clignoter|B1|b|Die Deckenleuchte flackert, sobald der Kompressor anläuft.|Le plafonnier vacille dès que le compresseur démarre.
+v|leuchten|éclairer; s'allumer|A2|b|Die Kontrolllampe leuchtet rot, wenn eine Störung vorliegt.|Le voyant s'allume en rouge lorsqu'un défaut est présent.
+v|tiefentladen|décharger profondément|C1|a|Ein Bleiakku nimmt Schaden, wenn man ihn tiefentlädt.|Une batterie au plomb est endommagée si on la décharge profondément.
+v|abregeln|brider; limiter la puissance|C2|a|Bei Netzüberlastung muss der Betreiber die Windräder abregeln.|En cas de surcharge du réseau, l'exploitant doit brider les éoliennes.
+v|verschatten|ombrager|C1|a|Ein Baum verschattet am Nachmittag einen Teil der Module.|Un arbre ombrage une partie des modules l'après-midi.
+v|speisen|alimenter|C1|p|Der Generator speist im Notfall die wichtigsten Verbraucher.|En cas d'urgence, le générateur alimente les récepteurs les plus importants.
+v|zurückspeisen|réinjecter|C2|a|Beim Bremsen kann der Antrieb Energie ins Netz zurückspeisen.|Au freinage, l'entraînement peut réinjecter de l'énergie sur le réseau.
+a|unter Putz|encastré|B2|p|Die neuen Leitungen werden unter Putz verlegt.|Les nouveaux câbles sont posés encastrés.
+a|auf Putz|apparent|B2|p|Im Keller ist die Installation auf Putz ausgeführt.|À la cave, l'installation est réalisée en apparent.
+a|feindrähtig|multibrin; à fils fins|C1|a|Feindrähtige Leiter brauchen immer eine Aderendhülse.|Les conducteurs multibrins ont toujours besoin d'un embout de câblage.
+a|eindrähtig|monobrin; rigide|C1|a|Für die feste Installation verwendet man eindrähtige Leiter.|Pour l'installation fixe, on utilise des conducteurs rigides.
+a|wasserdicht|étanche|B1|b|Die Abzweigdose im Garten muss wasserdicht sein.|La boîte de dérivation du jardin doit être étanche.
+a|netzgebunden|raccordé au réseau|B2|p|Die meisten Photovoltaikanlagen sind netzgebunden.|La plupart des installations photovoltaïques sont raccordées au réseau.
+a|netzunabhängig|autonome; non raccordé au réseau|B2|p|Die Berghütte wird netzunabhängig mit Solarstrom versorgt.|Le refuge de montagne est alimenté de manière autonome en électricité solaire.
+a|blendfrei|non éblouissant|B2|p|Bildschirmarbeitsplätze brauchen eine blendfreie Beleuchtung.|Les postes de travail sur écran ont besoin d'un éclairage non éblouissant.
+a|dimmbar|à intensité variable; dimmable|B2|b|Achten Sie darauf, dass das Leuchtmittel dimmbar ist.|Veillez à ce que l'ampoule soit dimmable.
+a|stromsparend|économe en électricité|B1|b|Die neuen Pumpen sind deutlich stromsparender als die alten.|Les nouvelles pompes sont nettement plus économes en électricité que les anciennes.
+a|wiederaufladbar|rechargeable|B1|b|Die Messgeräte arbeiten mit wiederaufladbaren Akkus.|Les appareils de mesure fonctionnent avec des batteries rechargeables.
+a|leitend|conducteur|B2|b|Leitende Teile in der Nähe des Arbeitsplatzes müssen abgedeckt werden.|Les parties conductrices proches du poste de travail doivent être recouvertes.
+n|die Erdungsschiene|barre de terre|B2|p|Alle Schutzleiter werden auf der Erdungsschiene zusammengeführt.|Tous les conducteurs de protection sont regroupés sur la barre de terre.
+n|der Kabelbinder|collier de serrage; serre-câble|B1|b|Die Leitungen im Schrank werden mit Kabelbindern gebündelt.|Les câbles de l'armoire sont regroupés avec des colliers de serrage.

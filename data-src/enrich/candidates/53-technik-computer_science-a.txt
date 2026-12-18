@@ -1,0 +1,125 @@
+# Lot 3 — Technik · Informatik (bureautique, usage quotidien, support et administration IT)
+@src lot3-technik-2026-12
+@dom technik
+@sub computer_science
+n|die Computermaus|souris (d'ordinateur)|A2|b|Die kabellose Computermaus braucht alle paar Wochen neue Batterien.|La souris d'ordinateur sans fil a besoin de nouvelles piles toutes les quelques semaines.
+n|der Mausklick|clic de souris|A2|b|Mit einem Mausklick auf das Symbol öffnet sich das Programm.|D'un clic de souris sur l'icône, le programme s'ouvre.
+n|die Maustaste|bouton de la souris|A2|b|Halten Sie die linke Maustaste gedrückt und ziehen Sie die Datei in den Ordner.|Maintenez le bouton gauche de la souris enfoncé et faites glisser le fichier dans le dossier.
+n|das Mauspad|tapis de souris|A2|b|Auf dem glatten Tisch funktioniert die Maus nur mit einem Mauspad richtig.|Sur la table lisse, la souris ne fonctionne correctement qu'avec un tapis de souris.
+n|der PC|PC (ordinateur personnel)|A2|b|Jeder Auszubildende bekommt am ersten Tag einen eigenen PC im Büro.|Chaque apprenti reçoit le premier jour son propre PC au bureau.
+n|das Smartphone|smartphone|A2|b|Die Kollegen bestätigen ihre Anmeldung mit einem Code auf dem Smartphone.|Les collègues confirment leur connexion avec un code sur le smartphone.
+v|anschalten|allumer|A2|b|Morgens muss zuerst der Monitor angeschaltet werden, dann der Rechner.|Le matin, il faut d'abord allumer l'écran, puis l'ordinateur.
+v|eintippen|taper (saisir au clavier)|A2|b|Bitte die Rechnungsnummer ohne Leerzeichen in das Suchfeld eintippen.|Veuillez taper le numéro de facture sans espace dans le champ de recherche.
+v|abschicken|envoyer|A2|b|Das Formular kann erst abgeschickt werden, wenn alle Pflichtfelder ausgefüllt sind.|Le formulaire ne peut être envoyé que lorsque tous les champs obligatoires sont remplis.
+n|die Leertaste|barre d'espace|A2|b|Mit der Leertaste startet und stoppt man das Video im Player.|Avec la barre d'espace, on lance et on arrête la vidéo dans le lecteur.
+n|der Doppelklick|double-clic|A2|b|Ein Doppelklick auf die Tabelle öffnet sie direkt in der Tabellenkalkulation.|Un double-clic sur le tableau l'ouvre directement dans le tableur.
+n|der Download|téléchargement|A2|b|Der Download der Installationsdatei dauert über die langsame Leitung fast eine Stunde.|Le téléchargement du fichier d'installation prend presque une heure sur la ligne lente.
+n|der Scanner|scanner|A2|b|Der Scanner im Flur speichert alle Dokumente direkt als PDF im Netzlaufwerk.|Le scanner du couloir enregistre tous les documents directement en PDF sur le lecteur réseau.
+a|kabellos|sans fil|A2|b|Im Besprechungsraum gibt es jetzt eine kabellose Tastatur für den Beamer-PC.|Dans la salle de réunion, il y a maintenant un clavier sans fil pour le PC du vidéoprojecteur.
+n|der Desktop|bureau (écran d'accueil)|B1|b|Legen Sie keine wichtigen Dateien auf dem Desktop ab, sondern im Projektordner.|Ne déposez pas de fichiers importants sur le bureau, mais dans le dossier du projet.
+n|der Papierkorb|corbeille|B1|b|Gelöschte Dateien bleiben im Papierkorb, bis man ihn ausdrücklich leert.|Les fichiers supprimés restent dans la corbeille jusqu'à ce qu'on la vide explicitement.
+v|ausschneiden|couper|B1|b|Den Absatz kann man ausschneiden und am Ende des Berichts wieder einfügen.|On peut couper le paragraphe et le recoller à la fin du rapport.
+v|minimieren|réduire (une fenêtre)|B1|b|Minimieren Sie das Mailprogramm, damit Sie die Präsentation sehen können.|Réduisez le programme de messagerie pour pouvoir voir la présentation.
+v|maximieren|agrandir (une fenêtre)|B1|b|Das Fenster lässt sich mit einem Klick auf das Quadrat oben rechts maximieren.|La fenêtre peut être agrandie en cliquant sur le carré en haut à droite.
+n|die Taskleiste|barre des tâches|B1|b|Häufig genutzte Programme kann man an die Taskleiste anheften.|On peut épingler les programmes souvent utilisés à la barre des tâches.
+n|die Druckvorschau|aperçu avant impression|B1|b|In der Druckvorschau sieht man, dass die letzte Spalte abgeschnitten wird.|Dans l'aperçu avant impression, on voit que la dernière colonne est coupée.
+n|der Speicherort|emplacement d'enregistrement|B1|b|Beim ersten Speichern fragt das Programm nach dem gewünschten Speicherort.|Lors du premier enregistrement, le programme demande l'emplacement souhaité.
+n|der Bildschirmschoner|écran de veille|B1|b|Nach fünf Minuten ohne Eingabe startet der Bildschirmschoner und sperrt den Rechner.|Après cinq minutes sans saisie, l'écran de veille démarre et verrouille l'ordinateur.
+n|das Bildschirmfoto|capture d'écran|B1|b|Schicken Sie uns bitte ein Bildschirmfoto der Fehlermeldung an den Support.|Envoyez-nous s'il vous plaît une capture d'écran du message d'erreur au support.
+n|das Headset|casque-micro|B1|b|Für Videokonferenzen im Großraumbüro sollte immer ein Headset benutzt werden.|Pour les visioconférences dans l'open space, il faut toujours utiliser un casque-micro.
+n|der Rechtsklick|clic droit|B1|b|Mit einem Rechtsklick auf die Datei öffnet sich das Kontextmenü.|Un clic droit sur le fichier ouvre le menu contextuel.
+n|die Rücktaste|touche retour arrière|B1|b|Mit der Rücktaste löscht man das Zeichen links vom Cursor.|Avec la touche retour arrière, on efface le caractère à gauche du curseur.
+n|die Umschalttaste|touche Majuscule|B1|b|Großbuchstaben schreibt man, indem man die Umschalttaste gedrückt hält.|On écrit les majuscules en maintenant la touche Majuscule enfoncée.
+n|die Feststelltaste|touche de verrouillage des majuscules|B1|b|Das Kennwort wurde abgelehnt, weil die Feststelltaste aktiviert war.|Le mot de passe a été refusé parce que le verrouillage des majuscules était activé.
+n|das Touchpad|pavé tactile|B1|b|Wenn keine Maus da ist, scrollt man mit zwei Fingern auf dem Touchpad.|Quand il n'y a pas de souris, on fait défiler avec deux doigts sur le pavé tactile.
+n|der Netzwerkdrucker|imprimante réseau|B1|b|Der neue Netzwerkdrucker wird automatisch auf allen Rechnern der Abteilung eingerichtet.|La nouvelle imprimante réseau est installée automatiquement sur tous les ordinateurs du service.
+v|zoomen|zoomer|B1|b|Auf dem Tablet kann man mit zwei Fingern in den Bauplan zoomen.|Sur la tablette, on peut zoomer dans le plan avec deux doigts.
+v|navigieren|naviguer|B1|b|Mit der Tabulatortaste navigiert man von einem Eingabefeld zum nächsten.|Avec la touche de tabulation, on navigue d'un champ de saisie au suivant.
+n|das Lesezeichen|favori (marque-page)|B1|b|Die Seite mit den Zeiterfassungen sollte man als Lesezeichen im Browser speichern.|Il vaut mieux enregistrer la page de saisie des heures comme favori dans le navigateur.
+n|der Browserverlauf|historique de navigation|B1|b|Auf öffentlichen Rechnern wird der Browserverlauf beim Abmelden automatisch gelöscht.|Sur les ordinateurs publics, l'historique de navigation est effacé automatiquement à la déconnexion.
+v|sperren|verrouiller|B1|b|Wer den Arbeitsplatz verlässt, muss den Bildschirm sperren.|Quiconque quitte son poste doit verrouiller l'écran.
+v|entsperren|déverrouiller|B1|b|Das Diensthandy lässt sich mit einer sechsstelligen PIN entsperren.|Le téléphone professionnel se déverrouille avec un code PIN à six chiffres.
+a|tragbar|portable|B1|b|Für die Baustelle braucht der Bauleiter ein robustes, tragbares Gerät.|Pour le chantier, le conducteur de travaux a besoin d'un appareil portable et robuste.
+a|eingeloggt|connecté (session ouverte)|B1|b|Bleiben Sie nicht dauerhaft im Kundenportal eingeloggt, wenn Sie den Raum verlassen.|Ne restez pas connecté en permanence au portail client si vous quittez la pièce.
+a|erreichbar|accessible|B1|b|Der Webserver ist seit dem Stromausfall nicht mehr erreichbar.|Le serveur web n'est plus accessible depuis la coupure de courant.
+a|vorinstalliert|préinstallé|B1|b|Auf den neuen Laptops ist die Bürosoftware bereits vorinstalliert.|Sur les nouveaux ordinateurs portables, la suite bureautique est déjà préinstallée.
+a|werbefrei|sans publicité|B1|b|Die kostenpflichtige Version der App ist werbefrei und bietet mehr Speicher.|La version payante de l'application est sans publicité et offre plus de stockage.
+a|virenfrei|exempt de virus|B1|b|Der Scan hat bestätigt, dass der USB-Stick virenfrei ist.|L'analyse a confirmé que la clé USB est exempte de virus.
+a|internetfähig|connectable à Internet|B1|b|Fast jedes neue Messgerät ist heute internetfähig und sendet seine Werte selbstständig.|Presque chaque nouvel appareil de mesure est aujourd'hui connectable à Internet et envoie ses valeurs tout seul.
+a|herunterladbar|téléchargeable|B1|b|Die Bedienungsanleitung ist als PDF auf der Herstellerseite herunterladbar.|Le mode d'emploi est téléchargeable en PDF sur le site du fabricant.
+a|anklickbar|cliquable|B1|b|Im Inhaltsverzeichnis sind alle Kapitelüberschriften anklickbar.|Dans la table des matières, tous les titres de chapitre sont cliquables.
+n|die Dateigröße|taille du fichier|B1|b|Die Dateigröße der Fotos ist zu groß für den Versand per E-Mail.|La taille des fichiers photo est trop grande pour un envoi par e-mail.
+n|der Dateianhang|pièce jointe|B1|b|Öffnen Sie keinen Dateianhang von unbekannten Absendern.|N'ouvrez aucune pièce jointe d'expéditeurs inconnus.
+n|der Spam|spam (courrier indésirable)|B1|b|Der Filter sortiert den Spam aus, bevor er im Posteingang landet.|Le filtre trie le spam avant qu'il n'arrive dans la boîte de réception.
+n|das Textverarbeitungsprogramm|logiciel de traitement de texte|B1|b|Das Protokoll wird im Textverarbeitungsprogramm geschrieben und als PDF verschickt.|Le compte rendu est rédigé dans le logiciel de traitement de texte et envoyé en PDF.
+n|die Bildschirmfreigabe|partage d'écran|B1|b|Über die Bildschirmfreigabe zeigt der Kollege den Fehler direkt im Programm.|Grâce au partage d'écran, le collègue montre l'erreur directement dans le programme.
+n|der Papierstau|bourrage papier|B1|b|Bei einem Papierstau muss die hintere Klappe des Druckers geöffnet werden.|En cas de bourrage papier, il faut ouvrir le volet arrière de l'imprimante.
+n|der Toner|toner|B1|b|Der Toner reicht noch für etwa zweihundert Seiten.|Le toner suffit encore pour environ deux cents pages.
+n|die Tastenkombination|combinaison de touches|B1|b|Mit der Tastenkombination Strg und Z macht man den letzten Schritt rückgängig.|Avec la combinaison de touches Ctrl et Z, on annule la dernière étape.
+n|der Ziffernblock|pavé numérique|B1|b|Für die Eingabe langer Zahlenreihen ist der Ziffernblock rechts viel schneller.|Pour saisir de longues séries de chiffres, le pavé numérique à droite est beaucoup plus rapide.
+n|die Funktionstaste|touche de fonction|B1|b|Mit der Funktionstaste F5 wird die Webseite neu geladen.|Avec la touche de fonction F5, la page web est rechargée.
+n|die Pfeiltaste|touche fléchée|A2|b|Mit den Pfeiltasten bewegt man den Cursor Zeile für Zeile nach unten.|Avec les touches fléchées, on déplace le curseur ligne par ligne vers le bas.
+n|die Akkulaufzeit|autonomie de la batterie|B1|b|Die Akkulaufzeit des alten Laptops reicht kaum noch für eine Besprechung.|L'autonomie de la batterie du vieux portable suffit à peine pour une réunion.
+n|der Ruhezustand|veille prolongée|B1|b|Im Ruhezustand speichert der Rechner alle offenen Programme auf der Festplatte.|En veille prolongée, l'ordinateur enregistre tous les programmes ouverts sur le disque dur.
+n|die Zugangsdaten|identifiants (de connexion)|B1|b|Die Zugangsdaten für das WLAN hängen nicht mehr sichtbar an der Wand.|Les identifiants du wifi ne sont plus affichés au mur.
+n|der Benutzer|utilisateur|B1|b|Jeder Benutzer darf nur die Ordner seiner eigenen Abteilung sehen.|Chaque utilisateur ne peut voir que les dossiers de son propre service.
+v|durchsuchen|parcourir (en recherchant)|B1|b|Das Programm durchsucht alle Dokumente nach dem gesuchten Kundennamen.|Le programme parcourt tous les documents à la recherche du nom de client recherché.
+v|abtippen|recopier (au clavier)|B1|b|Statt die Liste abzutippen, kann man sie einfach einscannen.|Au lieu de recopier la liste au clavier, on peut simplement la scanner.
+v|streamen|diffuser en continu (streamer)|B1|b|Die Betriebsversammlung wird live für die Kollegen im Homeoffice gestreamt.|L'assemblée du personnel est diffusée en direct pour les collègues en télétravail.
+v|importieren|importer|B1|b|Die Adressen werden aus der alten Tabelle in das neue Programm importiert.|Les adresses sont importées de l'ancien tableau dans le nouveau programme.
+v|exportieren|exporter|B1|b|Der Bericht lässt sich als PDF oder als Tabelle exportieren.|Le rapport peut être exporté en PDF ou sous forme de tableau.
+adv|standardmäßig|par défaut|B1|b|Neue Dokumente werden standardmäßig im Ordner Eigene Dateien gespeichert.|Les nouveaux documents sont enregistrés par défaut dans le dossier Mes documents.
+a|lesbar|lisible|B1|b|Nach der Konvertierung ist die alte Datei wieder mit jedem Programm lesbar.|Après la conversion, l'ancien fichier est de nouveau lisible avec n'importe quel programme.
+n|der Endbenutzer|utilisateur final|B2|p|Die Anleitung ist für den Endbenutzer ohne Fachkenntnisse geschrieben.|Le guide est rédigé pour l'utilisateur final sans connaissances spécialisées.
+n|der Anwender|utilisateur|B2|p|Die meisten Anwender nutzen nur einen Bruchteil der Funktionen.|La plupart des utilisateurs n'utilisent qu'une fraction des fonctions.
+n|das Ticketsystem|système de tickets|B2|p|Jede Störung muss im Ticketsystem erfasst werden, auch wenn sie sofort behoben ist.|Chaque incident doit être saisi dans le système de tickets, même s'il est résolu immédiatement.
+n|die Fehlerbehebung|dépannage|B2|p|Die Fehlerbehebung dauerte länger, weil das Problem nur sporadisch auftrat.|Le dépannage a duré plus longtemps parce que le problème n'apparaissait que sporadiquement.
+v|eskalieren|faire remonter (un incident)|C1|p|Kann der First-Level-Support das Problem nicht lösen, wird es an die Spezialisten eskaliert.|Si le support de premier niveau ne peut pas résoudre le problème, il est remonté aux spécialistes.
+n|die Eskalationsstufe|niveau d'escalade|C1|p|Ab der zweiten Eskalationsstufe wird automatisch die Teamleitung informiert.|À partir du deuxième niveau d'escalade, la direction de l'équipe est informée automatiquement.
+n|die Gruppenrichtlinie|stratégie de groupe|C1|a|Über eine Gruppenrichtlinie werden USB-Speicher auf allen Firmenrechnern blockiert.|Une stratégie de groupe bloque les supports de stockage USB sur tous les ordinateurs de l'entreprise.
+n|die Rechtevergabe|attribution des droits|C1|p|Bei der Rechtevergabe gilt der Grundsatz, so wenig Zugriff wie möglich zu erlauben.|Pour l'attribution des droits, le principe est d'autoriser aussi peu d'accès que possible.
+n|die Neuinstallation|réinstallation|B2|p|Nach dem Virenbefall half nur noch eine komplette Neuinstallation des Systems.|Après l'infection virale, seule une réinstallation complète du système a pu aider.
+n|die Wiederherstellung|restauration|B2|p|Die Wiederherstellung der Datenbank aus dem Backup dauerte drei Stunden.|La restauration de la base de données à partir de la sauvegarde a duré trois heures.
+n|der Wiederherstellungspunkt|point de restauration|B2|p|Vor jedem Treiberupdate legt das System einen Wiederherstellungspunkt an.|Avant chaque mise à jour de pilote, le système crée un point de restauration.
+v|sichern|sauvegarder|B1|b|Die Projektdaten werden jede Nacht auf einen zweiten Server gesichert.|Les données du projet sont sauvegardées chaque nuit sur un deuxième serveur.
+n|die Inventarisierung|inventaire (du parc informatique)|C1|p|Bei der Inventarisierung wird jedes Gerät mit Seriennummer und Standort erfasst.|Lors de l'inventaire, chaque appareil est enregistré avec son numéro de série et son emplacement.
+n|die Softwareverteilung|déploiement de logiciels|C1|p|Über die zentrale Softwareverteilung erhalten alle Rechner gleichzeitig das neue Update.|Grâce au déploiement centralisé de logiciels, tous les ordinateurs reçoivent la nouvelle mise à jour en même temps.
+n|die Lizenz|licence|B2|b|Für jeden Arbeitsplatz muss eine eigene Lizenz des Konstruktionsprogramms gekauft werden.|Il faut acheter une licence propre du logiciel de conception pour chaque poste de travail.
+n|der Lizenzschlüssel|clé de licence|B2|p|Der Lizenzschlüssel wird bei der Installation abgefragt und online geprüft.|La clé de licence est demandée lors de l'installation et vérifiée en ligne.
+n|das Monitoring|supervision (monitoring)|B2|p|Das Monitoring meldet sofort, wenn die Festplatte eines Servers fast voll ist.|La supervision signale immédiatement quand le disque dur d'un serveur est presque plein.
+v|aufrüsten|mettre à niveau (le matériel)|B2|p|Die alten Arbeitsplatzrechner werden mit mehr Arbeitsspeicher aufgerüstet.|Les anciens postes de travail sont mis à niveau avec davantage de mémoire vive.
+n|das Upgrade|mise à niveau|B2|p|Das Upgrade auf die neue Hauptversion ist für Bestandskunden kostenlos.|La mise à niveau vers la nouvelle version majeure est gratuite pour les clients existants.
+v|patchen|corriger (appliquer un correctif)|C1|p|Die Sicherheitslücke wurde innerhalb von zwei Tagen gepatcht.|La faille de sécurité a été corrigée en deux jours.
+n|der Domänencontroller|contrôleur de domaine|C1|a|Fällt der Domänencontroller aus, kann sich niemand mehr am Netzwerk anmelden.|Si le contrôleur de domaine tombe en panne, plus personne ne peut se connecter au réseau.
+n|die Benutzergruppe|groupe d'utilisateurs|B2|p|Die Benutzergruppe Buchhaltung hat Lesezugriff auf das Rechnungsarchiv.|Le groupe d'utilisateurs Comptabilité a un accès en lecture aux archives des factures.
+n|der Administrator|administrateur|B2|p|Nur der Administrator darf neue Programme auf den Firmenrechnern installieren.|Seul l'administrateur a le droit d'installer de nouveaux programmes sur les ordinateurs de l'entreprise.
+v|administrieren|administrer|C1|p|Ein kleines Team administriert die Server an allen drei Standorten.|Une petite équipe administre les serveurs sur les trois sites.
+n|der Druckauftrag|tâche d'impression|B2|b|Der hängende Druckauftrag blockiert alle anderen Ausdrucke in der Warteschlange.|La tâche d'impression bloquée empêche toutes les autres impressions dans la file d'attente.
+n|die Tonerkartusche|cartouche de toner|B1|b|Leere Tonerkartuschen werden gesammelt und an den Hersteller zurückgeschickt.|Les cartouches de toner vides sont collectées et renvoyées au fabricant.
+n|der Druckertreiber|pilote d'imprimante|B2|p|Ohne passenden Druckertreiber druckt das Gerät nur unleserliche Zeichen.|Sans pilote d'imprimante adapté, l'appareil n'imprime que des caractères illisibles.
+n|die Freigabe|partage (de dossier)|B2|p|Die Freigabe des Projektordners gilt nur für die Mitglieder des Entwicklungsteams.|Le partage du dossier de projet n'est valable que pour les membres de l'équipe de développement.
+a|unbefugt|non autorisé|B2|p|Unbefugte Zugriffe auf das Lohnsystem werden protokolliert und gemeldet.|Les accès non autorisés au système de paie sont journalisés et signalés.
+a|vertraulich|confidentiel|B2|b|Vertrauliche Unterlagen dürfen nicht auf privaten Geräten gespeichert werden.|Les documents confidentiels ne doivent pas être enregistrés sur des appareils privés.
+a|netzwerkfähig|compatible réseau|B2|p|Der alte Plotter ist nicht netzwerkfähig und hängt deshalb an einem einzelnen Rechner.|Le vieux traceur n'est pas compatible réseau et est donc branché sur un seul ordinateur.
+a|lizenzfrei|libre de droits|B2|p|Für die Schulungsunterlagen werden nur lizenzfreie Bilder verwendet.|Pour les supports de formation, on n'utilise que des images libres de droits.
+a|editierbar|modifiable|B2|p|Die Vorlage ist schreibgeschützt, nur die gelben Felder sind editierbar.|Le modèle est protégé en écriture, seuls les champs jaunes sont modifiables.
+a|durchsuchbar|consultable par recherche|B2|p|Nach der Texterkennung ist das gescannte Dokument vollständig durchsuchbar.|Après la reconnaissance de texte, le document scanné est entièrement consultable par recherche.
+a|benutzerdefiniert|personnalisé (défini par l'utilisateur)|B2|p|In der Tabelle lassen sich benutzerdefinierte Spalten für eigene Kennzahlen anlegen.|Dans le tableau, on peut créer des colonnes personnalisées pour ses propres indicateurs.
+a|vordefiniert|prédéfini|B2|p|Für Standardbriefe gibt es vordefinierte Vorlagen mit dem Firmenlogo.|Pour les lettres types, il existe des modèles prédéfinis avec le logo de l'entreprise.
+a|optional|optionnel|B2|b|Das Feld für die zweite Telefonnummer ist optional.|Le champ pour le deuxième numéro de téléphone est optionnel.
+v|konvertieren|convertir|B2|p|Die alten Zeichnungen müssen in ein aktuelles Dateiformat konvertiert werden.|Les anciens dessins doivent être convertis dans un format de fichier actuel.
+v|archivieren|archiver|B2|p|Abgeschlossene Projekte werden nach einem Jahr automatisch archiviert.|Les projets terminés sont archivés automatiquement au bout d'un an.
+v|duplizieren|dupliquer|B2|p|Die Seite wird dupliziert und anschließend für das zweite Bauteil angepasst.|La page est dupliquée puis adaptée pour la deuxième pièce.
+v|hinterlegen|enregistrer (déposer)|B2|p|Im Benutzerprofil kann eine zweite E-Mail-Adresse hinterlegt werden.|Une deuxième adresse e-mail peut être enregistrée dans le profil utilisateur.
+v|einspielen|installer (une mise à jour)|B2|p|Das Sicherheitsupdate wird am Wochenende auf allen Servern eingespielt.|La mise à jour de sécurité est installée sur tous les serveurs le week-end.
+v|aufspielen|installer (un logiciel)|B2|p|Auf die Messrechner darf keine private Software aufgespielt werden.|Aucun logiciel privé ne doit être installé sur les ordinateurs de mesure.
+v|zugreifen|accéder|B2|b|Von zu Hause aus kann man nur über das VPN auf die Projektdaten zugreifen.|Depuis chez soi, on ne peut accéder aux données du projet que par le VPN.
+v|signieren|signer (électroniquement)|B2|p|Der Prüfbericht wird digital signiert, bevor er an den Kunden geht.|Le rapport d'essai est signé numériquement avant d'être envoyé au client.
+v|nachverfolgen|suivre (tracer)|B2|p|Im Ticketsystem lässt sich der Bearbeitungsstand jeder Anfrage nachverfolgen.|Dans le système de tickets, on peut suivre l'état de traitement de chaque demande.
+n|die Störungsmeldung|signalement d'incident|B2|p|Die Störungsmeldung ging um sieben Uhr ein, um acht lief das System wieder.|Le signalement d'incident est arrivé à sept heures, à huit heures le système refonctionnait.
+n|der Anmeldename|identifiant (de connexion)|B1|b|Der Anmeldename besteht aus dem ersten Buchstaben des Vornamens und dem Nachnamen.|L'identifiant de connexion se compose de la première lettre du prénom et du nom de famille.
+n|die Kennwortrichtlinie|politique de mots de passe|C1|p|Laut Kennwortrichtlinie muss das Passwort mindestens zwölf Zeichen enthalten.|Selon la politique de mots de passe, le mot de passe doit contenir au moins douze caractères.
+n|die Bildschirmtastatur|clavier virtuel|B1|b|Auf dem Bedienterminal erscheint beim Antippen eines Feldes die Bildschirmtastatur.|Sur le terminal de commande, le clavier virtuel apparaît quand on touche un champ.
+n|das Kontextmenü|menu contextuel|B2|b|Im Kontextmenü findet man den Befehl zum Umbenennen der Datei.|Dans le menu contextuel, on trouve la commande pour renommer le fichier.
+n|das Betriebssystemupdate|mise à jour du système d'exploitation|B2|b|Nach dem Betriebssystemupdate funktionierte der alte Scanner nicht mehr.|Après la mise à jour du système d'exploitation, l'ancien scanner ne fonctionnait plus.
+v|neu starten|redémarrer|A2|b|Nach der Installation muss der Rechner neu gestartet werden.|Après l'installation, l'ordinateur doit être redémarré.

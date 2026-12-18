@@ -1,0 +1,140 @@
+# Lot 2 — Technik · Elektronik (composants passifs, semi-conducteurs, amplificateurs, convertisseurs, circuits imprimés)
+@src lot2-technik-2026-12
+@dom technik
+@sub electronics
+n|der Festwiderstand|résistance fixe|B1|p|Auf der Platine sitzen vor allem Festwiderstände mit einer Toleranz von einem Prozent.|Sur la carte se trouvent surtout des résistances fixes avec une tolérance d'un pour cent.
+n|der Vorwiderstand|résistance série; résistance de limitation|B1|p|Ohne Vorwiderstand würde die Leuchtdiode sofort durchbrennen.|Sans résistance série, la LED grillerait immédiatement.
+n|das Potentiometer|potentiomètre|B1|b|Mit dem Potentiometer stellst du die Lautstärke des Verstärkers ein.|Avec le potentiomètre, tu règles le volume de l'amplificateur.
+n|das Trimmpotentiometer|potentiomètre d'ajustage|B2|p|Das Trimmpotentiometer wird nur einmal beim Abgleich der Schaltung verstellt.|Le potentiomètre d'ajustage n'est réglé qu'une seule fois lors de l'étalonnage du circuit.
+n|der Fotowiderstand|photorésistance|B1|p|Der Fotowiderstand schaltet die Gartenbeleuchtung bei Dämmerung automatisch ein.|La photorésistance allume automatiquement l'éclairage du jardin au crépuscule.
+n|der Farbcode|code couleur|B1|b|Den Wert eines bedrahteten Widerstands liest man am Farbcode der Ringe ab.|On lit la valeur d'une résistance à fils grâce au code couleur des anneaux.
+n|die Verlustleistung|puissance dissipée|B2|p|Die Verlustleistung des Reglers ist zu hoch, deshalb braucht er einen Kühlkörper.|La puissance dissipée du régulateur est trop élevée, c'est pourquoi il lui faut un dissipateur.
+n|der Elektrolytkondensator|condensateur électrolytique|B1|p|Beim Elektrolytkondensator muss man unbedingt auf die richtige Polung achten.|Avec un condensateur électrolytique, il faut absolument respecter la bonne polarité.
+n|der Keramikkondensator|condensateur céramique|B1|p|Direkt neben jedem Chip sitzt ein kleiner Keramikkondensator von hundert Nanofarad.|Juste à côté de chaque puce se trouve un petit condensateur céramique de cent nanofarads.
+n|der Folienkondensator|condensateur à film|B2|p|Für das Audiofilter verwenden wir einen Folienkondensator mit geringer Toleranz.|Pour le filtre audio, nous utilisons un condensateur à film à faible tolérance.
+n|der Entkopplungskondensator|condensateur de découplage|C1|a|Ein fehlender Entkopplungskondensator kann zu sporadischen Abstürzen des Prozessors führen.|Un condensateur de découplage manquant peut provoquer des plantages sporadiques du processeur.
+n|der Glättungskondensator|condensateur de lissage|B2|p|Hinter dem Gleichrichter glättet ein großer Glättungskondensator die pulsierende Spannung.|Derrière le redresseur, un gros condensateur de lissage lisse la tension pulsée.
+n|die Drossel|self; inductance de lissage|B2|p|Die Drossel im Schaltregler begrenzt den Anstieg des Stroms.|La self du régulateur à découpage limite la montée du courant.
+n|der Ferritkern|noyau de ferrite|B2|p|Durch den Ferritkern erhöht sich die Induktivität der Spule deutlich.|Grâce au noyau de ferrite, l'inductance de la bobine augmente nettement.
+n|der Schwingkreis|circuit oscillant|B2|p|Ein Schwingkreis aus Spule und Kondensator bestimmt die Empfangsfrequenz des Radios.|Un circuit oscillant composé d'une bobine et d'un condensateur détermine la fréquence de réception de la radio.
+n|die Resonanzfrequenz|fréquence de résonance|B2|p|Bei der Resonanzfrequenz wird die Impedanz des Parallelschwingkreises maximal.|À la fréquence de résonance, l'impédance du circuit oscillant parallèle devient maximale.
+n|der Blindwiderstand|réactance|C1|p|Der Blindwiderstand eines Kondensators sinkt mit steigender Frequenz.|La réactance d'un condensateur diminue quand la fréquence augmente.
+n|die Zeitkonstante|constante de temps|B2|p|Nach fünf Zeitkonstanten ist der Kondensator praktisch vollständig geladen.|Au bout de cinq constantes de temps, le condensateur est pratiquement complètement chargé.
+n|das RC-Glied|circuit RC; cellule RC|B2|p|Ein einfaches RC-Glied verzögert das Einschaltsignal um wenige Millisekunden.|Une simple cellule RC retarde le signal de mise en marche de quelques millisecondes.
+n|das Bauelement|composant (électronique)|B1|b|Passive Bauelemente wie Widerstände und Kondensatoren verstärken kein Signal.|Les composants passifs comme les résistances et les condensateurs n'amplifient aucun signal.
+n|das SMD-Bauteil|composant CMS|B2|p|Kleine SMD-Bauteile lötet man am besten mit einer feinen Spitze und Pinzette.|Les petits composants CMS se soudent de préférence avec une panne fine et une pince brucelles.
+n|das Datenblatt|fiche technique|B1|b|Schau im Datenblatt nach, welche maximale Spannung der Kondensator verträgt.|Regarde dans la fiche technique quelle tension maximale le condensateur supporte.
+n|die Leuchtdiode|diode électroluminescente; LED|A2|b|Die grüne Leuchtdiode zeigt an, dass das Gerät betriebsbereit ist.|La diode électroluminescente verte indique que l'appareil est prêt à fonctionner.
+n|die Z-Diode|diode Zener|B1|p|Die Z-Diode begrenzt die Spannung am Eingang auf 5,1 Volt.|La diode Zener limite la tension à l'entrée à 5,1 volts.
+n|die Schottky-Diode|diode Schottky|B2|p|Wegen ihrer geringen Durchlassspannung setzen wir hier eine Schottky-Diode ein.|En raison de sa faible tension directe, nous utilisons ici une diode Schottky.
+n|die Fotodiode|photodiode|B1|p|Die Fotodiode im Empfänger erkennt die Lichtimpulse der Fernbedienung.|La photodiode du récepteur détecte les impulsions lumineuses de la télécommande.
+n|die Freilaufdiode|diode de roue libre|B2|p|Parallel zur Relaisspule gehört immer eine Freilaufdiode gegen Spannungsspitzen.|En parallèle de la bobine du relais, il faut toujours une diode de roue libre contre les pics de tension.
+n|der Brückengleichrichter|pont redresseur|B2|p|Im Netzteil ist ein Brückengleichrichter mit vier Dioden verbaut.|Un pont redresseur à quatre diodes est intégré dans le bloc d'alimentation.
+n|die Durchlassspannung|tension directe; tension de seuil|B2|p|Eine Siliziumdiode hat eine Durchlassspannung von etwa 0,7 Volt.|Une diode au silicium a une tension directe d'environ 0,7 volt.
+n|die Sperrspannung|tension inverse|B2|p|Die maximale Sperrspannung der Diode darf im Betrieb nie überschritten werden.|La tension inverse maximale de la diode ne doit jamais être dépassée en fonctionnement.
+n|die Durchlassrichtung|sens passant|B2|p|In Durchlassrichtung leitet die Diode, in Gegenrichtung sperrt sie.|Dans le sens passant la diode conduit, dans le sens inverse elle bloque.
+n|die Sperrrichtung|sens bloquant; polarisation inverse|B2|p|Die Z-Diode wird bewusst in Sperrrichtung betrieben.|La diode Zener est volontairement utilisée en polarisation inverse.
+n|der pn-Übergang|jonction PN|C1|p|Am pn-Übergang entsteht eine Zone ohne freie Ladungsträger.|À la jonction PN se forme une zone sans porteurs de charge libres.
+n|die Sperrschicht|zone de charge d'espace; zone de déplétion|C1|a|Mit steigender Sperrspannung wird die Sperrschicht der Diode breiter.|Quand la tension inverse augmente, la zone de charge d'espace de la diode s'élargit.
+n|der Bipolartransistor|transistor bipolaire|B2|p|Der Bipolartransistor wird über einen kleinen Basisstrom gesteuert.|Le transistor bipolaire est commandé par un faible courant de base.
+n|der Feldeffekttransistor|transistor à effet de champ|B2|p|Ein Feldeffekttransistor wird fast leistungslos über die Spannung am Gate gesteuert.|Un transistor à effet de champ est commandé presque sans puissance par la tension sur la grille.
+n|der MOSFET|MOSFET|B2|p|Der MOSFET schaltet den Lüfter, sobald der Mikrocontroller einen High-Pegel ausgibt.|Le MOSFET commute le ventilateur dès que le microcontrôleur délivre un niveau haut.
+n|der IGBT|IGBT; transistor bipolaire à grille isolée|C1|a|Im Umrichter schalten IGBTs Ströme von mehreren hundert Ampere.|Dans le convertisseur, des IGBT commutent des courants de plusieurs centaines d'ampères.
+n|der Kollektor|collecteur|B2|p|Der Lastwiderstand liegt zwischen Kollektor und Versorgungsspannung.|La résistance de charge se trouve entre le collecteur et la tension d'alimentation.
+n|der Emitter|émetteur|B2|p|Bei der Emitterschaltung liegt der Emitter direkt an Masse.|Dans le montage émetteur commun, l'émetteur est directement relié à la masse.
+n|die Emitterschaltung|montage émetteur commun|C1|a|Die Emitterschaltung liefert eine hohe Spannungsverstärkung, dreht aber die Phase um.|Le montage émetteur commun fournit un gain en tension élevé, mais inverse la phase.
+n|der Thyristor|thyristor|B2|p|Einmal gezündet, leitet der Thyristor so lange, bis der Strom unter den Haltestrom fällt.|Une fois amorcé, le thyristor conduit jusqu'à ce que le courant passe sous le courant de maintien.
+n|der Triac|triac|B2|p|Der Dimmer regelt die Helligkeit der Lampe mit einem Triac.|Le variateur règle la luminosité de la lampe à l'aide d'un triac.
+n|die Stromverstärkung|gain en courant|B2|p|Laut Datenblatt liegt die Stromverstärkung des Transistors bei etwa zweihundert.|D'après la fiche technique, le gain en courant du transistor est d'environ deux cents.
+n|der Arbeitspunkt|point de fonctionnement; point de repos|B2|p|Der Arbeitspunkt des Transistors wird über den Basisspannungsteiler eingestellt.|Le point de fonctionnement du transistor est réglé par le diviseur de tension de base.
+n|der Kühlkörper|dissipateur thermique; radiateur|B1|b|Ohne Kühlkörper wird der Leistungstransistor in wenigen Sekunden zu heiß.|Sans dissipateur, le transistor de puissance devient trop chaud en quelques secondes.
+n|die Wärmeleitpaste|pâte thermique|B1|b|Zwischen Transistor und Kühlkörper trägst du eine dünne Schicht Wärmeleitpaste auf.|Entre le transistor et le dissipateur, tu appliques une fine couche de pâte thermique.
+n|die Sperrschichttemperatur|température de jonction|C2|a|Die Sperrschichttemperatur des Chips darf 150 Grad Celsius nicht überschreiten.|La température de jonction de la puce ne doit pas dépasser 150 degrés Celsius.
+n|der Leckstrom|courant de fuite|B2|p|Ein alter Elektrolytkondensator zeigt oft einen erhöhten Leckstrom.|Un vieux condensateur électrolytique présente souvent un courant de fuite accru.
+n|die Durchbruchspannung|tension de claquage|C1|a|Oberhalb der Durchbruchspannung steigt der Strom durch die Diode schlagartig an.|Au-delà de la tension de claquage, le courant dans la diode augmente brusquement.
+n|der Optokoppler|optocoupleur|B2|p|Der Optokoppler trennt den Steuerteil sicher vom Leistungsteil.|L'optocoupleur sépare de façon sûre la partie commande de la partie puissance.
+n|die integrierte Schaltung|circuit intégré|B2|b|Eine integrierte Schaltung vereint tausende Transistoren auf einem einzigen Chip.|Un circuit intégré réunit des milliers de transistors sur une seule puce.
+n|der Spannungsregler|régulateur de tension|B1|b|Der Spannungsregler liefert konstante fünf Volt für die Logikbausteine.|Le régulateur de tension fournit cinq volts constants aux circuits logiques.
+n|der Linearregler|régulateur linéaire|B2|p|Ein Linearregler ist einfach und rauscharm, verheizt aber viel Energie.|Un régulateur linéaire est simple et peu bruyant, mais il gaspille beaucoup d'énergie en chaleur.
+n|der Operationsverstärker|amplificateur opérationnel|B2|p|Der Operationsverstärker verstärkt das schwache Signal des Mikrofons.|L'amplificateur opérationnel amplifie le faible signal du microphone.
+n|der Verstärker|amplificateur|A2|b|Der Verstärker brummt, weil die Masse nicht sauber angeschlossen ist.|L'amplificateur ronfle parce que la masse n'est pas correctement raccordée.
+n|der Verstärkungsfaktor|facteur d'amplification; gain|B2|p|Der Verstärkungsfaktor ergibt sich aus dem Verhältnis der beiden Widerstände.|Le facteur d'amplification résulte du rapport entre les deux résistances.
+n|die Rückkopplung|rétroaction|B2|p|Durch eine ungewollte Rückkopplung beginnt die Schaltung zu pfeifen.|À cause d'une rétroaction involontaire, le circuit se met à siffler.
+n|die Gegenkopplung|contre-réaction|B2|p|Die Gegenkopplung stabilisiert die Verstärkung und verringert die Verzerrungen.|La contre-réaction stabilise le gain et réduit les distorsions.
+n|die Mitkopplung|réaction positive|C1|a|Beim Komparator mit Hysterese sorgt eine Mitkopplung für sauberes Umschalten.|Dans le comparateur à hystérésis, une réaction positive assure une commutation nette.
+n|der Impedanzwandler|adaptateur d'impédance; suiveur de tension|C1|a|Der Impedanzwandler entkoppelt den hochohmigen Sensor vom nachfolgenden Filter.|L'adaptateur d'impédance découple le capteur à haute impédance du filtre qui suit.
+n|der Komparator|comparateur|B2|p|Der Komparator vergleicht die Sensorspannung mit einer festen Referenz.|Le comparateur compare la tension du capteur à une référence fixe.
+n|der Eingangswiderstand|résistance d'entrée|B2|p|Ein hoher Eingangswiderstand belastet die Signalquelle kaum.|Une résistance d'entrée élevée charge à peine la source du signal.
+n|der Ausgangswiderstand|résistance de sortie|B2|p|Der geringe Ausgangswiderstand erlaubt es, auch lange Leitungen zu treiben.|La faible résistance de sortie permet d'attaquer aussi de longues lignes.
+n|die Offsetspannung|tension de décalage; tension d'offset|C1|a|Die Offsetspannung des Verstärkers muss vor der Messung kompensiert werden.|La tension de décalage de l'amplificateur doit être compensée avant la mesure.
+n|der Differenzverstärker|amplificateur différentiel|B2|p|Der Differenzverstärker unterdrückt Störungen, die auf beiden Leitungen gleich auftreten.|L'amplificateur différentiel supprime les perturbations qui apparaissent de la même façon sur les deux lignes.
+n|die Übersteuerung|saturation; écrêtage|B2|p|Bei Übersteuerung werden die Spitzen des Sinussignals abgeschnitten.|En cas de saturation, les crêtes du signal sinusoïdal sont écrêtées.
+n|die Endstufe|étage de sortie; étage de puissance|B2|p|Die Endstufe des Audioverstärkers liefert zweimal fünfzig Watt.|L'étage de sortie de l'amplificateur audio fournit deux fois cinquante watts.
+n|die Versorgungsspannung|tension d'alimentation|B1|b|Bevor du die Platine anschließt, prüfe die Versorgungsspannung mit dem Multimeter.|Avant de brancher la carte, vérifie la tension d'alimentation avec le multimètre.
+n|die Betriebsspannung|tension de service; tension de fonctionnement|B1|b|Die Betriebsspannung des Sensors liegt zwischen drei und fünf Volt.|La tension de fonctionnement du capteur se situe entre trois et cinq volts.
+n|das Schaltnetzteil|alimentation à découpage|B2|p|Ein Schaltnetzteil ist viel kleiner und leichter als ein Netzteil mit Trafo.|Une alimentation à découpage est beaucoup plus petite et légère qu'une alimentation à transformateur.
+n|der Gleichspannungswandler|convertisseur continu-continu; convertisseur DC-DC|B2|p|Ein Gleichspannungswandler erzeugt aus zwölf Volt die benötigten 3,3 Volt.|Un convertisseur continu-continu produit les 3,3 volts nécessaires à partir de douze volts.
+n|der Abwärtswandler|convertisseur abaisseur; convertisseur buck|C1|a|Der Abwärtswandler erreicht einen Wirkungsgrad von über neunzig Prozent.|Le convertisseur abaisseur atteint un rendement de plus de quatre-vingt-dix pour cent.
+n|der Aufwärtswandler|convertisseur élévateur; convertisseur boost|C1|a|Mit einem Aufwärtswandler läuft die Schaltung auch an einer einzelnen Akkuzelle.|Avec un convertisseur élévateur, le circuit fonctionne même sur un seul élément d'accumulateur.
+n|die Pulsweitenmodulation|modulation de largeur d'impulsion; MLI|B2|p|Die Helligkeit der LED-Leiste wird per Pulsweitenmodulation geregelt.|La luminosité du bandeau LED est réglée par modulation de largeur d'impulsion.
+n|das Tastverhältnis|rapport cyclique|B2|p|Bei einem Tastverhältnis von fünfzig Prozent ist der Ausgang genauso lange ein wie aus.|Avec un rapport cyclique de cinquante pour cent, la sortie est active aussi longtemps qu'inactive.
+n|die Schaltfrequenz|fréquence de découpage|B2|p|Eine höhere Schaltfrequenz erlaubt kleinere Spulen, erhöht aber die Schaltverluste.|Une fréquence de découpage plus élevée permet des bobines plus petites, mais augmente les pertes de commutation.
+n|die Restwelligkeit|ondulation résiduelle|C1|a|Die Restwelligkeit am Ausgang des Netzteils beträgt weniger als zehn Millivolt.|L'ondulation résiduelle en sortie de l'alimentation est inférieure à dix millivolts.
+n|die Strombegrenzung|limitation de courant|B1|p|Stell am Labornetzteil eine Strombegrenzung ein, bevor du die neue Schaltung testest.|Règle une limitation de courant sur l'alimentation de laboratoire avant de tester le nouveau circuit.
+n|die Leiterplatte|circuit imprimé|B2|b|Die Leiterplatte wurde in zwei Lagen mit durchkontaktierten Bohrungen gefertigt.|Le circuit imprimé a été fabriqué en deux couches avec des trous métallisés.
+n|die Platine|carte électronique; platine|B1|b|Auf der Platine ist ein Kondensator aufgebläht, deshalb startet das Gerät nicht mehr.|Sur la carte, un condensateur a gonflé, c'est pourquoi l'appareil ne démarre plus.
+n|die Leiterbahn|piste (conductrice)|B2|p|Eine gerissene Leiterbahn lässt sich mit einem dünnen Draht überbrücken.|Une piste coupée peut être pontée avec un fil fin.
+n|die Lötstelle|soudure; point de soudure|B2|b|Eine kalte Lötstelle erkennt man an ihrer matten, rissigen Oberfläche.|On reconnaît une soudure froide à sa surface mate et fissurée.
+n|das Lötzinn|étain à souder; fil de soudure|B1|b|Für Elektronik verwenden wir dünnes Lötzinn mit Flussmittelseele.|Pour l'électronique, nous utilisons du fil de soudure fin avec âme décapante.
+n|die Entlötlitze|tresse à dessouder|B2|p|Mit der Entlötlitze saugst du das überschüssige Zinn von den Pads ab.|Avec la tresse à dessouder, tu absorbes l'étain en excès sur les pastilles.
+n|die Entlötpumpe|pompe à dessouder|B1|p|Die Entlötpumpe saugt das flüssige Zinn aus der Bohrung.|La pompe à dessouder aspire l'étain liquide hors du trou.
+n|das Flussmittel|flux (de brasage)|B2|p|Etwas Flussmittel sorgt dafür, dass das Zinn besser fließt.|Un peu de flux permet à l'étain de mieux couler.
+n|die Lötstation|station de soudage|B1|b|An der Lötstation stellst du die Temperatur auf etwa 350 Grad ein.|Sur la station de soudage, tu règles la température à environ 350 degrés.
+n|die Lötpaste|pâte à braser|B2|p|Die Lötpaste wird mit einer Schablone auf die Pads gedruckt.|La pâte à braser est imprimée sur les pastilles à l'aide d'un pochoir.
+n|die Lötbrücke|pont de soudure|B2|p|Eine winzige Lötbrücke zwischen zwei Pins hat den Kurzschluss verursacht.|Un minuscule pont de soudure entre deux broches a provoqué le court-circuit.
+n|das Lötauge|pastille (de soudure)|B2|p|Beim Auslöten hat sich das Lötauge von der Platine gelöst.|Lors du dessoudage, la pastille s'est décollée de la carte.
+n|die Durchkontaktierung|via; trou métallisé|B2|p|Die Durchkontaktierung verbindet die Leiterbahn auf der Oberseite mit der Unterseite.|Le via relie la piste de la face supérieure à la face inférieure.
+n|die Bestückung|implantation des composants; assemblage|B2|p|Die Bestückung der Platinen erfolgt vollautomatisch.|L'implantation des composants sur les cartes se fait de manière entièrement automatique.
+n|das Wellenlöten|brasage à la vague|C1|a|Bedrahtete Bauteile werden in der Serie meist durch Wellenlöten verbunden.|En série, les composants à fils sont généralement assemblés par brasage à la vague.
+n|der Lötstopplack|vernis épargne; vernis de protection de soudure|C2|a|Der grüne Lötstopplack verhindert, dass das Zinn zwischen den Leiterbahnen verläuft.|Le vernis épargne vert empêche l'étain de couler entre les pistes.
+n|die Massefläche|plan de masse|B2|p|Eine durchgehende Massefläche auf der Unterseite verbessert die Störfestigkeit.|Un plan de masse continu sur la face inférieure améliore l'immunité aux perturbations.
+n|der Steckverbinder|connecteur|B2|p|Der Steckverbinder ist verpolungssicher, damit niemand das Kabel falsch herum einsteckt.|Le connecteur est détrompé pour que personne ne branche le câble à l'envers.
+n|die Stiftleiste|barrette à broches|B2|p|Über die Stiftleiste wird der Programmieradapter angeschlossen.|L'adaptateur de programmation est raccordé par la barrette à broches.
+n|die Lochrasterplatine|plaque à trous; carte de prototypage|B1|p|Den Prototyp haben wir zuerst auf einer Lochrasterplatine aufgebaut.|Nous avons d'abord monté le prototype sur une plaque à trous.
+n|das Steckbrett|plaque d'essai; breadboard|B1|b|Auf dem Steckbrett lässt sich die Schaltung ohne Löten ausprobieren.|Sur la plaque d'essai, on peut essayer le circuit sans soudure.
+n|der Schrumpfschlauch|gaine thermorétractable|B1|b|Über die Lötstelle schiebst du ein Stück Schrumpfschlauch und erwärmst es mit dem Föhn.|Tu glisses un morceau de gaine thermorétractable sur la soudure et tu la chauffes au décapeur.
+n|die Litze|fil multibrin|B2|p|Für bewegliche Verbindungen ist flexible Litze besser geeignet als starrer Draht.|Pour les liaisons mobiles, le fil multibrin souple convient mieux que le fil rigide.
+n|die Mehrlagenleiterplatte|circuit imprimé multicouche|C1|a|Für das schnelle Speicherinterface brauchen wir eine Mehrlagenleiterplatte mit sechs Lagen.|Pour l'interface mémoire rapide, il nous faut un circuit imprimé multicouche à six couches.
+n|die elektrostatische Entladung|décharge électrostatique|B2|p|Eine elektrostatische Entladung kann empfindliche Chips zerstören, ohne dass man etwas merkt.|Une décharge électrostatique peut détruire des puces sensibles sans qu'on s'en aperçoive.
+n|das Erdungsarmband|bracelet antistatique|B1|b|Vor der Arbeit an offenen Baugruppen legst du das Erdungsarmband an.|Avant de travailler sur des modules ouverts, tu mets le bracelet antistatique.
+n|der Bestückungsautomat|machine de placement de composants|C1|a|Der Bestückungsautomat setzt mehrere tausend Bauteile pro Stunde auf die Platinen.|La machine de placement pose plusieurs milliers de composants par heure sur les cartes.
+v|einlöten|souder (en place)|B1|p|Der neue Kondensator muss mit der richtigen Polung eingelötet werden.|Le nouveau condensateur doit être soudé en respectant la bonne polarité.
+v|auslöten|dessouder|B1|p|Um den Chip zu tauschen, musst du ihn zuerst vorsichtig auslöten.|Pour remplacer la puce, tu dois d'abord la dessouder avec précaution.
+v|verzinnen|étamer|B2|p|Die Enden der Litze werden vor dem Anschrauben verzinnt.|Les extrémités du fil multibrin sont étamées avant d'être vissées.
+v|bestücken|équiper; implanter (des composants)|B2|p|Die Platine wird zuerst mit den flachen Bauteilen bestückt.|On implante d'abord les composants plats sur la carte.
+v|ätzen|graver (chimiquement)|B2|p|Früher haben wir die Leiterplatten im Labor selbst mit Eisenchlorid geätzt.|Autrefois, nous gravions nous-mêmes les circuits imprimés au perchlorure de fer au laboratoire.
+v|dotieren|doper|C1|a|Das Silizium wird gezielt mit Phosphor dotiert, um freie Elektronen zu erzeugen.|Le silicium est dopé de façon ciblée au phosphore pour créer des électrons libres.
+v|übersteuern|saturer; surmoduler|B2|p|Dreh die Verstärkung zurück, sonst übersteuerst du den Eingang des Wandlers.|Baisse le gain, sinon tu satures l'entrée du convertisseur.
+v|invertieren|inverser|B2|p|Diese Stufe invertiert das Signal und verstärkt es gleichzeitig um den Faktor zehn.|Cet étage inverse le signal et l'amplifie en même temps d'un facteur dix.
+v|durchschalten|devenir passant; commuter|B2|p|Sobald die Gatespannung hoch genug ist, schaltet der MOSFET vollständig durch.|Dès que la tension de grille est assez élevée, le MOSFET devient complètement passant.
+v|ansteuern|piloter; commander|B1|p|Der Mikrocontroller kann den Motor nur über einen Treiberbaustein ansteuern.|Le microcontrôleur ne peut piloter le moteur que par l'intermédiaire d'un circuit de commande.
+v|verpolen|inverser la polarité|B2|p|Wer den Akku verpolt, kann die Elektronik des Geräts zerstören.|Celui qui inverse la polarité de la batterie peut détruire l'électronique de l'appareil.
+v|bestromen|alimenter en courant|C1|a|Die Spule wird nur kurz bestromt, damit sie sich nicht überhitzt.|La bobine n'est alimentée en courant que brièvement afin qu'elle ne surchauffe pas.
+v|koppeln|coupler|B2|p|Die beiden Verstärkerstufen sind über einen Kondensator gekoppelt.|Les deux étages amplificateurs sont couplés par un condensateur.
+v|entkoppeln|découpler|C1|p|Jeder Logikbaustein wird mit einem eigenen Kondensator von der Versorgung entkoppelt.|Chaque circuit logique est découplé de l'alimentation par son propre condensateur.
+v|abgreifen|prélever (une tension)|C1|p|Am Schleifer des Potentiometers kann man jede beliebige Teilspannung abgreifen.|Sur le curseur du potentiomètre, on peut prélever n'importe quelle tension partielle.
+v|dimensionieren|dimensionner|B2|p|Der Kühlkörper muss für die volle Verlustleistung dimensioniert werden.|Le dissipateur doit être dimensionné pour la pleine puissance dissipée.
+a|hochohmig|à haute impédance; à forte résistance|B2|p|Der Eingang des Messverstärkers ist sehr hochohmig.|L'entrée de l'amplificateur de mesure est à très haute impédance.
+a|niederohmig|à faible impédance; à faible résistance|B2|p|Die Masseverbindung muss möglichst niederohmig ausgeführt werden.|La liaison de masse doit être réalisée avec une résistance aussi faible que possible.
+a|rauscharm|à faible bruit|B2|p|Für das Mikrofon brauchen wir einen besonders rauscharmen Vorverstärker.|Pour le microphone, il nous faut un préamplificateur à particulièrement faible bruit.
+a|invertierend|inverseur|C1|p|Am invertierenden Eingang des Operationsverstärkers liegt die Rückführung.|La boucle de retour est reliée à l'entrée inverseuse de l'amplificateur opérationnel.
+a|verpolungssicher|protégé contre l'inversion de polarité; détrompé|B2|p|Die Eingangsstufe ist dank einer Diode verpolungssicher ausgelegt.|Grâce à une diode, l'étage d'entrée est protégé contre l'inversion de polarité.
+a|bedrahtet|à fils; traversant|B2|p|Für Anfänger sind bedrahtete Bauteile leichter zu löten als SMD-Teile.|Pour les débutants, les composants à fils sont plus faciles à souder que les composants CMS.
+a|bleifrei|sans plomb|B1|b|Seit Jahren wird in der Industrie fast nur noch bleifrei gelötet.|Depuis des années, l'industrie soude presque exclusivement sans plomb.
+a|antistatisch|antistatique|B1|b|Die Platinen werden in antistatischen Beuteln verschickt.|Les cartes sont expédiées dans des sachets antistatiques.
+a|galvanisch|galvanique|C1|p|Ein- und Ausgang des Messmoduls sind galvanisch voneinander getrennt.|L'entrée et la sortie du module de mesure sont isolées galvaniquement l'une de l'autre.
+a|temperaturabhängig|dépendant de la température|B1|b|Der Widerstandswert eines Heißleiters ist stark temperaturabhängig.|La valeur de résistance d'une thermistance CTN dépend fortement de la température.
+a|lichtempfindlich|photosensible; sensible à la lumière|B1|b|Die lichtempfindliche Schicht der Platine darf nicht ins Sonnenlicht gelangen.|La couche photosensible de la carte ne doit pas être exposée au soleil.
+a|steckbar|enfichable|B1|p|Das Funkmodul ist steckbar und lässt sich ohne Werkzeug austauschen.|Le module radio est enfichable et peut être remplacé sans outil.
+a|verlustbehaftet|avec pertes|C1|a|Jede reale Spule ist verlustbehaftet, weil ihr Draht einen Widerstand hat.|Toute bobine réelle présente des pertes, car son fil a une résistance.
+a|nichtlinear|non linéaire|C1|p|Die Kennlinie einer Diode ist stark nichtlinear.|La courbe caractéristique d'une diode est fortement non linéaire.

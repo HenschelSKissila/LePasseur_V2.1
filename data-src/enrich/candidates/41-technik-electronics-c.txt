@@ -1,0 +1,65 @@
+# Lot 2 — Technik · Elektronik (compléments)
+@src lot2-technik-2026-12
+@dom technik
+@sub electronics
+n|das Ladekabel|câble de charge|A2|b|Das Ladekabel ist am Stecker gebrochen und lädt das Handy nicht mehr.|Le câble de charge est cassé au niveau de la fiche et ne charge plus le téléphone.
+n|das Mikrofon|microphone|A2|b|Das Mikrofon wandelt den Schall in eine kleine elektrische Spannung um.|Le microphone convertit le son en une petite tension électrique.
+n|der Ein-Aus-Schalter|interrupteur marche-arrêt|A2|b|Der Ein-Aus-Schalter befindet sich auf der Rückseite des Gehäuses.|L'interrupteur marche-arrêt se trouve à l'arrière du boîtier.
+n|die Kontrollleuchte|voyant lumineux; témoin|A2|b|Die rote Kontrollleuchte zeigt an, dass der Akku fast leer ist.|Le voyant rouge indique que la batterie est presque vide.
+n|die Knopfzelle|pile bouton|B1|b|Die Knopfzelle auf dem Mainboard versorgt die Uhr, wenn der Rechner ausgeschaltet ist.|La pile bouton de la carte mère alimente l'horloge quand l'ordinateur est éteint.
+n|der Summer|buzzer; ronfleur|B1|b|Ein Summer gibt einen Warnton aus, wenn die Temperatur zu hoch steigt.|Un buzzer émet un signal d'alerte quand la température monte trop.
+n|der Lötdraht|fil à souder|B1|b|Halte den Lötdraht an die Lötstelle und nicht an die Spitze des Kolbens.|Tiens le fil à souder contre le point de soudure et non contre la panne du fer.
+n|die Lötspitze|panne (de fer à souder)|B1|p|Eine verzunderte Lötspitze nimmt kaum noch Zinn an und muss gewechselt werden.|Une panne oxydée n'accepte presque plus d'étain et doit être changée.
+n|die Heißluftstation|station à air chaud|B1|p|Mit der Heißluftstation lassen sich auch Chips mit vielen Pins auslöten.|Avec la station à air chaud, on peut dessouder aussi des puces à nombreuses broches.
+n|der Prüfpunkt|point de test|B1|p|An den Prüfpunkten der Platine kann man alle wichtigen Spannungen messen.|Aux points de test de la carte, on peut mesurer toutes les tensions importantes.
+n|der Schaltungsentwurf|conception de circuit|B2|p|Beim Schaltungsentwurf muss man die spätere Wärmeentwicklung schon mitdenken.|Lors de la conception du circuit, il faut déjà penser au dégagement de chaleur futur.
+n|die Schaltungssimulation|simulation de circuit|B2|p|Die Schaltungssimulation zeigte, dass der Filter bei hohen Frequenzen schwingt.|La simulation du circuit a montré que le filtre oscille aux hautes fréquences.
+n|die Siebensegmentanzeige|afficheur sept segments|B1|p|Die Siebensegmentanzeige zeigt die gemessene Temperatur in Grad Celsius an.|L'afficheur sept segments indique la température mesurée en degrés Celsius.
+n|der Schaltregler|régulateur à découpage|B2|p|Der Schaltregler wird im Gegensatz zum Linearregler kaum warm.|Contrairement au régulateur linéaire, le régulateur à découpage chauffe à peine.
+n|der Leistungstransistor|transistor de puissance|B2|p|Der Leistungstransistor ist mit einer Isolierscheibe auf den Kühlkörper geschraubt.|Le transistor de puissance est vissé sur le dissipateur avec une rondelle isolante.
+n|der Basisstrom|courant de base|B2|p|Schon ein kleiner Basisstrom steuert einen viel größeren Kollektorstrom.|Un faible courant de base suffit à commander un courant de collecteur bien plus important.
+n|die Gatespannung|tension de grille|C1|a|Die Gatespannung muss mindestens zehn Volt betragen, damit der Transistor voll leitet.|La tension de grille doit être d'au moins dix volts pour que le transistor conduise pleinement.
+n|der Motortreiber|circuit de commande de moteur; driver moteur|C1|p|Der Motortreiber liefert den Strom, den der Mikrocontroller selbst nicht bereitstellen kann.|Le driver moteur fournit le courant que le microcontrôleur ne peut pas fournir lui-même.
+n|die Kapazitätsdiode|diode varicap|C2|a|Mit der Kapazitätsdiode wird der Schwingkreis elektronisch abgestimmt.|Avec la diode varicap, le circuit oscillant est accordé électroniquement.
+n|die Referenzspannung|tension de référence|B2|p|Der Wandler vergleicht jedes Eingangssignal mit einer stabilen Referenzspannung.|Le convertisseur compare chaque signal d'entrée à une tension de référence stable.
+n|der Spannungsfolger|suiveur de tension|C1|a|Ein Spannungsfolger verstärkt nicht, sondern entlastet nur die Signalquelle.|Un suiveur de tension n'amplifie pas, il décharge seulement la source du signal.
+n|der Integrator|intégrateur|C1|a|Der Integrator erzeugt aus einem Rechtecksignal eine Dreieckspannung.|L'intégrateur produit une tension triangulaire à partir d'un signal carré.
+n|der Volladdierer|additionneur complet|C1|a|Mehrere Volladdierer hintereinander ergeben ein Rechenwerk für ganze Bytes.|Plusieurs additionneurs complets en cascade forment une unité de calcul pour des octets entiers.
+n|der Vorverstärker|préamplificateur|B1|p|Der Vorverstärker hebt das Signal des Plattenspielers auf Line-Pegel an.|Le préamplificateur élève le signal de la platine vinyle au niveau ligne.
+n|der Leistungsverstärker|amplificateur de puissance|B1|p|Der Leistungsverstärker treibt die großen Lautsprecher im Saal.|L'amplificateur de puissance alimente les grands haut-parleurs de la salle.
+n|die Gegentaktendstufe|étage de sortie push-pull|C2|a|In der Gegentaktendstufe übernimmt jeder Transistor eine Halbwelle des Signals.|Dans l'étage de sortie push-pull, chaque transistor prend en charge une demi-onde du signal.
+n|die Spannungsverstärkung|gain en tension|B2|p|Die Spannungsverstärkung dieser Stufe beträgt etwa vierzig Dezibel.|Le gain en tension de cet étage est d'environ quarante décibels.
+n|die Gleichtaktunterdrückung|réjection de mode commun|C2|a|Eine hohe Gleichtaktunterdrückung ist bei langen Sensorleitungen entscheidend.|Une forte réjection de mode commun est décisive pour les longues lignes de capteur.
+n|der Binärzähler|compteur binaire|B2|p|Der Binärzähler zählt die Impulse des Drehgebers bis 255.|Le compteur binaire compte les impulsions du codeur rotatif jusqu'à 255.
+n|der Speicherbaustein|circuit mémoire; puce mémoire|B2|p|Der Speicherbaustein auf dem Modul fasst acht Gigabyte.|La puce mémoire du module a une capacité de huit gigaoctets.
+n|die Elektronenröhre|tube électronique|B2|p|Manche Gitarrenverstärker arbeiten noch heute mit Elektronenröhren.|Certains amplificateurs de guitare fonctionnent encore aujourd'hui avec des tubes électroniques.
+n|die Trägerfrequenz|fréquence porteuse|B2|p|Der Sender arbeitet mit einer Trägerfrequenz von 433 Megahertz.|L'émetteur fonctionne avec une fréquence porteuse de 433 mégahertz.
+n|der Spitzenwert|valeur de crête|B2|p|Der Spitzenwert der Netzspannung liegt bei etwa 325 Volt.|La valeur de crête de la tension secteur est d'environ 325 volts.
+n|der Spitze-Spitze-Wert|valeur crête à crête|C1|p|Am Oszilloskop lesen wir einen Spitze-Spitze-Wert von vier Volt ab.|Sur l'oscilloscope, nous lisons une valeur crête à crête de quatre volts.
+n|der Gleichanteil|composante continue|B2|p|Ein Koppelkondensator trennt den Gleichanteil vom eigentlichen Audiosignal.|Un condensateur de liaison sépare la composante continue du signal audio proprement dit.
+n|das Abtast-Halte-Glied|échantillonneur-bloqueur|C2|a|Das Abtast-Halte-Glied hält die Spannung konstant, während der Wandler rechnet.|L'échantillonneur-bloqueur maintient la tension constante pendant que le convertisseur calcule.
+n|der Abtastwert|échantillon; valeur échantillonnée|B2|p|Jeder Abtastwert wird als Zahl mit sechzehn Bit gespeichert.|Chaque échantillon est enregistré sous forme d'un nombre de seize bits.
+n|die Messbrücke|pont de mesure|C1|p|Kleine Widerstandsänderungen lassen sich mit einer Messbrücke sehr genau erfassen.|De petites variations de résistance peuvent être saisies très précisément avec un pont de mesure.
+n|der Messverstärker|amplificateur de mesure|B2|p|Der Messverstärker hebt das Millivoltsignal der Waage auf einen auswertbaren Pegel.|L'amplificateur de mesure élève le signal en millivolts de la balance à un niveau exploitable.
+n|der Helligkeitssensor|capteur de luminosité|B1|b|Der Helligkeitssensor passt die Displayhelligkeit automatisch an das Umgebungslicht an.|Le capteur de luminosité adapte automatiquement la luminosité de l'écran à la lumière ambiante.
+n|der Feuchtesensor|capteur d'humidité|B1|p|Der Feuchtesensor im Gewächshaus meldet alle zehn Minuten einen neuen Wert.|Le capteur d'humidité de la serre transmet une nouvelle valeur toutes les dix minutes.
+n|der Gassensor|capteur de gaz|B1|p|Der Gassensor braucht nach dem Einschalten einige Minuten zum Aufheizen.|Le capteur de gaz a besoin de quelques minutes pour chauffer après la mise sous tension.
+n|das Piezoelement|élément piézoélectrique|C1|p|Das Piezoelement erzeugt bei Druck eine messbare Spannung.|L'élément piézoélectrique produit une tension mesurable lorsqu'on le comprime.
+n|die Brummspannung|tension de ronflement; ondulation|C1|a|Eine zu große Brummspannung am Ausgang deutet auf einen trockenen Elko hin.|Une tension de ronflement trop élevée en sortie indique un condensateur électrolytique desséché.
+n|die Störspannung|tension perturbatrice|C1|p|Die Störspannung auf der Masseleitung verfälscht die Messung um mehrere Millivolt.|La tension perturbatrice sur le fil de masse fausse la mesure de plusieurs millivolts.
+n|die Ferritperle|perle de ferrite|C1|a|Eine Ferritperle in der Versorgungsleitung filtert hochfrequente Störungen heraus.|Une perle de ferrite dans la ligne d'alimentation filtre les perturbations haute fréquence.
+v|blinken|clignoter|A2|b|Die LED blinkt dreimal, wenn die Verbindung hergestellt ist.|La LED clignote trois fois quand la connexion est établie.
+v|nachlöten|ressouder; reprendre une soudure|B1|p|Die wackelige Buchse muss nachgelötet werden, sonst fällt der Ton aus.|La prise branlante doit être ressoudée, sinon le son se coupe.
+v|zünden|amorcer|C1|p|Ein kurzer Impuls am Gate genügt, um den Thyristor zu zünden.|Une brève impulsion sur la gâchette suffit pour amorcer le thyristor.
+v|quantisieren|quantifier|C2|a|Der Wandler quantisiert das Signal in 4096 Stufen.|Le convertisseur quantifie le signal en 4096 niveaux.
+a|differenziell|différentiel|C1|p|Die differenzielle Übertragung macht die Datenleitung unempfindlich gegen Störungen.|La transmission différentielle rend la ligne de données insensible aux perturbations.
+a|unbestückt|nu; non équipé (carte)|B2|p|Die unbestückten Platinen kommen in Paketen zu fünfzig Stück vom Hersteller.|Les cartes nues arrivent du fabricant en lots de cinquante.
+a|doppelseitig|double face|B1|p|Für den Verstärker reicht eine doppelseitige Leiterplatte völlig aus.|Pour l'amplificateur, un circuit imprimé double face suffit largement.
+a|spannungsfest|résistant à la tension|C1|a|Die Kondensatoren im Netzteil müssen bis vierhundert Volt spannungsfest sein.|Les condensateurs de l'alimentation doivent résister à des tensions allant jusqu'à quatre cents volts.
+a|oberflächenmontierbar|montable en surface; CMS|C2|a|Fast alle modernen Bauteile sind nur noch oberflächenmontierbar erhältlich.|Presque tous les composants modernes ne sont plus disponibles qu'en version montable en surface.
+a|quarzgesteuert|piloté par quartz|B2|p|Die quarzgesteuerte Uhr weicht im Monat nur wenige Sekunden ab.|L'horloge pilotée par quartz ne dérive que de quelques secondes par mois.
+a|spannungsgesteuert|commandé en tension|C1|a|Ein spannungsgesteuerter Oszillator ändert seine Frequenz mit der Eingangsspannung.|Un oscillateur commandé en tension modifie sa fréquence en fonction de la tension d'entrée.
+a|potentialfrei|libre de potentiel; sans potentiel|C1|p|Der Kontakt des Relais ist potentialfrei und kann beliebige Lasten schalten.|Le contact du relais est libre de potentiel et peut commuter n'importe quelle charge.
+a|schmalbandig|à bande étroite|B2|p|Ein schmalbandiges Filter lässt nur einen kleinen Frequenzbereich passieren.|Un filtre à bande étroite ne laisse passer qu'une petite plage de fréquences.
+a|breitbandig|à large bande|B2|p|Die Antenne ist breitbandig und deckt mehrere Funkbänder ab.|L'antenne est à large bande et couvre plusieurs bandes radio.
+a|elektrostatisch|électrostatique|B2|b|Kunststoffverpackungen laden sich leicht elektrostatisch auf.|Les emballages en plastique se chargent facilement en électricité statique.

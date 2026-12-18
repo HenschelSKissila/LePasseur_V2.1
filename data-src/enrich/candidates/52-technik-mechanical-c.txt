@@ -1,0 +1,141 @@
+# Lot 3 — Technik · Maschinenbau / Mechanik (Technische Mechanik, Produktentwicklung, Kunststofftechnik, Werkstatt)
+@src lot3-technik-2026-12
+@dom technik
+@sub mechanical
+n|die Statik|statique|B2|p|In der Statik untersucht man Körper, die sich im Gleichgewicht befinden.|En statique, on étudie les corps qui sont en équilibre.
+n|die Kinematik|cinématique|C1|a|Die Kinematik beschreibt Bewegungen, ohne nach ihren Ursachen zu fragen.|La cinématique décrit les mouvements sans s'interroger sur leurs causes.
+n|die Kinetik|cinétique|C1|a|In der Kinetik werden Bewegungen aus den wirkenden Kräften berechnet.|En cinétique, les mouvements sont calculés à partir des forces qui agissent.
+n|die technische Mechanik|mécanique appliquée; mécanique de l'ingénieur|B2|p|Im ersten Semester ist die technische Mechanik das schwierigste Fach.|Au premier semestre, la mécanique appliquée est la matière la plus difficile.
+n|das Kräftegleichgewicht|équilibre des forces|B2|p|Aus dem Kräftegleichgewicht ergeben sich die beiden unbekannten Lagerkräfte.|L'équilibre des forces permet de déterminer les deux réactions d'appui inconnues.
+n|die Querkraft|effort tranchant|C1|a|Im Querkraftverlauf erkennt man sofort, wo die Querkraft ihr Vorzeichen wechselt.|Sur le diagramme, on voit tout de suite où l'effort tranchant change de signe.
+n|der Hebelarm|bras de levier|B2|p|Mit einem längeren Hebelarm braucht man weniger Kraft, um die Mutter zu lösen.|Avec un bras de levier plus long, il faut moins de force pour desserrer l'écrou.
+n|die Auflagerkraft|réaction d'appui|C1|a|Die Auflagerkraft am rechten Lager ist doppelt so groß wie am linken.|La réaction d'appui de l'appui droit est deux fois plus grande que celle de gauche.
+n|das Auflager|appui|C1|p|Der Träger liegt auf zwei Auflagern, von denen eines verschiebbar ist.|La poutre repose sur deux appuis, dont l'un est mobile.
+n|der Freiheitsgrad|degré de liberté|C1|a|Ein starrer Körper im Raum hat sechs Freiheitsgrade.|Un corps rigide dans l'espace a six degrés de liberté.
+n|das Freikörperbild|diagramme du corps libre|C2|a|Zuerst zeichnet man ein sauberes Freikörperbild mit allen äußeren Kräften.|On commence par dessiner un diagramme du corps libre propre avec toutes les forces extérieures.
+n|die Rollreibung|frottement de roulement|C1|p|Die Rollreibung ist viel kleiner als die Gleitreibung.|Le frottement de roulement est beaucoup plus faible que le frottement de glissement.
+n|der Reibungskoeffizient|coefficient de frottement|C1|p|Der Reibungskoeffizient von Stahl auf Stahl sinkt mit Schmierung stark.|Le coefficient de frottement acier sur acier baisse fortement avec la lubrification.
+n|die Zentrifugalkraft|force centrifuge|B2|p|Bei hoher Drehzahl reißt die Zentrifugalkraft lose Teile von der Scheibe.|À haute vitesse, la force centrifuge arrache les pièces mal fixées du disque.
+n|das Fachwerk|treillis|C1|p|Das Dach der Halle wird von einem Fachwerk aus Stahlprofilen getragen.|Le toit du hall est porté par un treillis en profilés d'acier.
+n|der Fachwerkträger|poutre en treillis|C1|a|In einem idealen Fachwerkträger werden die Stäbe nur auf Zug oder Druck belastet.|Dans une poutre en treillis idéale, les barres ne sont sollicitées qu'en traction ou en compression.
+n|der Balken|poutre|B1|b|Der Balken biegt sich unter der Last in der Mitte leicht durch.|La poutre fléchit légèrement au milieu sous la charge.
+n|der Träger|poutre; support|B1|b|Der Träger aus Stahl trägt die gesamte Zwischendecke.|La poutre en acier supporte tout le plancher intermédiaire.
+n|das Spannungs-Dehnungs-Diagramm|diagramme contrainte-déformation|C1|a|Im Spannungs-Dehnungs-Diagramm liest man die Streckgrenze direkt ab.|Sur le diagramme contrainte-déformation, on lit directement la limite d'élasticité.
+n|die Produktentwicklung|développement de produit|B2|p|In der Produktentwicklung arbeiten Konstrukteure eng mit dem Vertrieb zusammen.|Dans le développement de produit, les concepteurs travaillent étroitement avec le service commercial.
+n|die Konstruktionsmethodik|méthodologie de conception|C2|a|Die Konstruktionsmethodik gliedert die Entwicklung in klare Phasen.|La méthodologie de conception divise le développement en phases claires.
+n|die Anforderungsliste|liste des exigences|C1|p|Jede Lösung wird an der Anforderungsliste gemessen.|Chaque solution est évaluée au regard de la liste des exigences.
+n|der Prototyp|prototype|B2|b|Der erste Prototyp wurde mit einem 3D-Drucker hergestellt.|Le premier prototype a été fabriqué avec une imprimante 3D.
+n|das Funktionsmuster|maquette fonctionnelle|C2|a|Mit dem Funktionsmuster wird nur geprüft, ob das Prinzip funktioniert.|La maquette fonctionnelle sert uniquement à vérifier si le principe fonctionne.
+n|die Variante|variante|B1|b|Wir haben drei Varianten der Halterung entworfen.|Nous avons conçu trois variantes du support.
+n|das Lösungsprinzip|principe de solution|C2|a|Für die Kraftübertragung kommen mehrere Lösungsprinzipien in Frage.|Plusieurs principes de solution sont envisageables pour la transmission de l'effort.
+n|der morphologische Kasten|tableau morphologique; matrice morphologique|C2|a|Im morphologischen Kasten werden Teillösungen zu Gesamtkonzepten kombiniert.|Dans le tableau morphologique, les solutions partielles sont combinées en concepts globaux.
+n|die Nutzwertanalyse|analyse de la valeur d'usage; analyse multicritère|C2|a|Die Nutzwertanalyse ergab einen klaren Vorteil für den Zahnriementrieb.|L'analyse multicritère a montré un net avantage pour la transmission par courroie crantée.
+n|die Machbarkeitsstudie|étude de faisabilité|B2|p|Vor dem Projektstart wurde eine Machbarkeitsstudie in Auftrag gegeben.|Une étude de faisabilité a été commandée avant le lancement du projet.
+n|die Fertigungszeichnung|dessin de fabrication|B2|p|Die Fertigungszeichnung enthält alle Maße, Toleranzen und Oberflächenangaben.|Le dessin de fabrication contient toutes les cotes, tolérances et indications de surface.
+n|die Dimensionierung|dimensionnement|C1|p|Bei der Dimensionierung der Welle wurde ein Sicherheitsfaktor von zwei angesetzt.|Pour le dimensionnement de l'arbre, on a appliqué un coefficient de sécurité de deux.
+n|der Lebenszyklus|cycle de vie|B2|p|Die Kosten werden über den gesamten Lebenszyklus der Maschine betrachtet.|Les coûts sont considérés sur tout le cycle de vie de la machine.
+n|der Spritzguss|moulage par injection|B2|p|Im Spritzguss werden Millionen gleicher Kunststoffteile hergestellt.|Le moulage par injection permet de produire des millions de pièces plastiques identiques.
+n|der Extruder|extrudeuse|C1|p|Der Extruder presst die Kunststoffschmelze durch eine formgebende Düse.|L'extrudeuse presse la matière plastique fondue à travers une filière.
+n|das Blasformen|moulage par soufflage; extrusion-soufflage|C1|a|Durch Blasformen werden Flaschen und Kanister hergestellt.|Les bouteilles et les bidons sont fabriqués par moulage par soufflage.
+n|das Granulat|granulé; granulés|B2|p|Das Granulat muss vor der Verarbeitung getrocknet werden.|Les granulés doivent être séchés avant la transformation.
+n|die Glasfaser|fibre de verre|B2|b|Glasfasern erhöhen die Steifigkeit des Kunststoffs erheblich.|Les fibres de verre augmentent considérablement la rigidité du plastique.
+n|das Epoxidharz|résine époxy|B2|p|Das Epoxidharz härtet bei Raumtemperatur in vierundzwanzig Stunden aus.|La résine époxy durcit en vingt-quatre heures à température ambiante.
+n|das Polyethylen|polyéthylène|B2|p|Rohre aus Polyethylen werden für Trinkwasserleitungen verwendet.|Les tubes en polyéthylène sont utilisés pour les conduites d'eau potable.
+n|das Polypropylen|polypropylène|B2|p|Viele Behälter im Labor bestehen aus Polypropylen.|Beaucoup de récipients du laboratoire sont en polypropylène.
+n|das Polycarbonat|polycarbonate|C1|p|Die Schutzhaube der Maschine ist aus schlagfestem Polycarbonat.|Le capot de protection de la machine est en polycarbonate résistant aux chocs.
+n|das Acrylglas|verre acrylique; plexiglas|B2|b|Die Abdeckung aus Acrylglas lässt sich leicht sägen und bohren.|Le capot en verre acrylique se scie et se perce facilement.
+n|das Gummi|caoutchouc|A2|b|Die Füße der Maschine sind aus Gummi.|Les pieds de la machine sont en caoutchouc.
+n|der Schaumstoff|mousse|A2|b|Die Messgeräte liegen im Koffer auf weichem Schaumstoff.|Les instruments de mesure reposent sur de la mousse souple dans la mallette.
+n|die Schwindung|retrait|C1|a|Wegen der Schwindung wird die Form etwas größer als das Teil gebaut.|En raison du retrait, le moule est construit un peu plus grand que la pièce.
+n|der Anguss|carotte; système d'alimentation|C1|a|Der Anguss wird nach dem Spritzen abgetrennt und wieder gemahlen.|La carotte est séparée après l'injection puis rebroyée.
+n|die Glasübergangstemperatur|température de transition vitreuse|C2|a|Oberhalb der Glasübergangstemperatur wird der Kunststoff weich und gummiartig.|Au-dessus de la température de transition vitreuse, le plastique devient mou et caoutchouteux.
+v|schrauben|visser|A2|b|Wir schrauben das Schild an die Tür.|Nous vissons la plaque sur la porte.
+v|hämmern|marteler; taper au marteau|A2|b|Hinten in der Werkstatt hämmert jemand auf ein Blech.|Au fond de l'atelier, quelqu'un tape au marteau sur une tôle.
+v|aufschrauben|dévisser; ouvrir (en dévissant)|A2|b|Man muss den Deckel aufschrauben, um den Filter zu sehen.|Il faut dévisser le couvercle pour voir le filtre.
+v|zuschrauben|refermer (en vissant)|A2|b|Nach dem Nachfüllen den Tank wieder fest zuschrauben.|Après le remplissage, revisser fermement le bouchon du réservoir.
+v|abschneiden|couper|A2|b|Mit der Zange kann man das Ende des Drahtes abschneiden.|Avec la pince, on peut couper le bout du fil.
+v|abbrechen|casser; se casser|A2|b|Bei zu viel Druck kann der dünne Bohrer abbrechen.|Avec trop de pression, le foret fin peut se casser.
+v|wackeln|bouger; branler|A2|b|Der Tisch wackelt, weil ein Fuß zu kurz ist.|La table branle parce qu'un pied est trop court.
+v|hochheben|soulever|A2|b|Den schweren Motor darf man nicht allein hochheben.|On ne doit pas soulever seul le moteur lourd.
+v|verbiegen|tordre; se tordre|B1|b|Wenn man zu fest zieht, kann man den Schlüssel verbiegen.|Si l'on tire trop fort, on peut tordre la clé.
+v|aufpumpen|gonfler|A2|b|Vor der Fahrt muss man den Reifen aufpumpen.|Avant de partir, il faut gonfler le pneu.
+v|einschrauben|visser (dans)|B1|b|Die Zündkerze wird von Hand eingeschraubt und dann mit Drehmoment angezogen.|La bougie est vissée à la main puis serrée au couple.
+v|vorbohren|pré-percer; avant-trou|B1|b|Bei Hartholz sollte man die Löcher vorbohren, damit nichts reißt.|Dans le bois dur, il faut pré-percer les trous pour que rien ne se fende.
+v|absägen|scier; couper à la scie|B1|b|Das überstehende Rohrende wird mit der Bügelsäge abgesägt.|L'extrémité du tube qui dépasse est coupée à la scie à métaux.
+v|abschleifen|poncer; meuler|B1|b|Vor dem Streichen muss man den alten Lack gründlich abschleifen.|Avant de repeindre, il faut bien poncer l'ancienne peinture.
+v|grundieren|appliquer une couche d'apprêt|B2|b|Blankes Metall wird vor dem Lackieren grundiert.|Le métal nu reçoit une couche d'apprêt avant d'être peint.
+v|entrosten|dérouiller|B2|b|Das Geländer wurde mit der Drahtbürste entrostet.|La rambarde a été dérouillée avec la brosse métallique.
+v|anzeichnen|tracer; marquer|B1|b|Die Bohrlöcher werden mit Bleistift und Winkel angezeichnet.|Les trous à percer sont tracés au crayon et à l'équerre.
+v|ablängen|mettre à longueur; tronçonner|B2|p|Die Profile werden auf der Kappsäge auf zwei Meter abgelängt.|Les profilés sont mis à longueur de deux mètres sur la scie à onglet.
+v|verkeilen|caler; bloquer avec des cales|B2|b|Die Kiste wird auf der Ladefläche verkeilt, damit sie nicht rutscht.|La caisse est calée sur le plateau pour qu'elle ne glisse pas.
+v|überdrehen|foirer (un filetage); trop serrer|B2|b|Wer die Schraube zu fest anzieht, kann das Gewinde überdrehen.|Celui qui serre trop la vis peut foirer le filetage.
+v|ausbeulen|débosseler|B2|b|Die Delle im Kotflügel lässt sich mit Spezialwerkzeug ausbeulen.|La bosse de l'aile peut être débosselée avec un outil spécial.
+v|konzipieren|concevoir|B2|p|Die Anlage wurde für einen Dreischichtbetrieb konzipiert.|L'installation a été conçue pour un fonctionnement en trois équipes.
+v|skizzieren|esquisser; faire un croquis|B1|b|Der Meister skizziert die Halterung schnell auf einem Zettel.|Le chef d'atelier esquisse rapidement le support sur un bout de papier.
+v|optimieren|optimiser|B2|b|Der Greifarm wurde so optimiert, dass er jetzt dreißig Prozent leichter ist.|Le bras de préhension a été optimisé de sorte qu'il est maintenant trente pour cent plus léger.
+v|modellieren|modéliser|B2|p|Das Gehäuse wird zuerst im CAD-System modelliert.|Le carter est d'abord modélisé dans le système de CAO.
+v|überarbeiten|retravailler; réviser|B1|b|Nach dem Test musste die Konstruktion noch einmal überarbeitet werden.|Après l'essai, la conception a dû être retravaillée une nouvelle fois.
+v|bewerten|évaluer|B1|b|Alle Konzepte werden nach Kosten, Gewicht und Montage bewertet.|Tous les concepts sont évalués selon le coût, le poids et le montage.
+v|gewichten|pondérer|C1|p|Die Kriterien werden je nach Bedeutung unterschiedlich gewichtet.|Les critères sont pondérés différemment selon leur importance.
+v|spezifizieren|spécifier|C1|p|Der Kunde hat die maximale Geräuschentwicklung genau spezifiziert.|Le client a spécifié précisément le niveau de bruit maximal.
+v|bemessen|dimensionner|C1|p|Die Schraube ist für die doppelte Betriebslast bemessen.|La vis est dimensionnée pour le double de la charge de service.
+v|erproben|tester; éprouver|B2|p|Das neue Getriebe wird ein halbes Jahr auf dem Prüfstand erprobt.|La nouvelle boîte de vitesses est testée pendant six mois sur le banc d'essai.
+v|umkonstruieren|reconcevoir; modifier la conception|C1|p|Weil das Teil nicht montierbar war, musste es umkonstruiert werden.|Comme la pièce n'était pas montable, elle a dû être reconçue.
+v|versteifen|rigidifier; raidir|B2|p|Zusätzliche Rippen versteifen die Wand des Gehäuses.|Des nervures supplémentaires rigidifient la paroi du carter.
+v|freischneiden|isoler (un système en mécanique)|C2|a|Um die Lagerkräfte zu finden, muss man den Balken zuerst freischneiden.|Pour trouver les réactions d'appui, il faut d'abord isoler la poutre.
+v|idealisieren|idéaliser|C2|a|Für die Rechnung wird das Seil als masselos idealisiert.|Pour le calcul, le câble est idéalisé comme sans masse.
+v|angreifen|s'appliquer (force)|C1|a|Am Ende des Hebels soll die Kraft senkrecht angreifen.|À l'extrémité du levier, la force doit s'appliquer perpendiculairement.
+v|gleiten|glisser|B1|b|Der Schlitten gleitet auf zwei geschliffenen Führungsschienen.|Le chariot glisse sur deux rails de guidage rectifiés.
+v|rutschen|glisser; patiner|A2|b|Der Riemen rutscht, wenn er nicht genug gespannt ist.|La courroie patine quand elle n'est pas assez tendue.
+v|pendeln|osciller|B2|b|Die Last am Kranhaken pendelt nach dem Anhalten noch einige Sekunden.|La charge au crochet de la grue oscille encore quelques secondes après l'arrêt.
+v|einknicken|flamber; plier|B2|p|Eine schlanke Stütze kann unter Druck seitlich einknicken.|Un poteau élancé peut flamber latéralement sous compression.
+v|stauchen|écraser; refouler|C1|p|Beim Druckversuch wird die Probe auf die Hälfte ihrer Höhe gestaucht.|Lors de l'essai de compression, l'éprouvette est écrasée à la moitié de sa hauteur.
+v|extrudieren|extruder|C1|p|Fensterprofile aus PVC werden endlos extrudiert.|Les profilés de fenêtre en PVC sont extrudés en continu.
+v|aushärten|durcir; polymériser|B2|p|Der Kleber muss mindestens zwölf Stunden aushärten.|La colle doit durcir pendant au moins douze heures.
+v|entformen|démouler|C1|p|Das Teil wird erst entformt, wenn es ausreichend abgekühlt ist.|La pièce n'est démoulée que lorsqu'elle a suffisamment refroidi.
+v|aufschäumen|expanser; faire mousser|C1|p|Der Montageschaum wird in die Fuge gespritzt und soll dort aufschäumen.|La mousse de montage est injectée dans le joint et doit y expanser.
+v|einfärben|teinter; colorer dans la masse|B2|p|Das Granulat wird vor dem Spritzgießen mit Farbpigmenten eingefärbt.|Le granulé est coloré avec des pigments avant l'injection.
+v|schrumpfen|rétrécir; se rétracter|B1|b|Kunststoffteile schrumpfen beim Abkühlen um einige Zehntelmillimeter.|Les pièces en plastique rétrécissent de quelques dixièmes de millimètre en refroidissant.
+v|vergilben|jaunir|B2|b|Unter UV-Licht vergilben viele helle Kunststoffe mit der Zeit.|Sous la lumière UV, beaucoup de plastiques clairs jaunissent avec le temps.
+v|verkratzen|rayer; se rayer|B1|b|Die Scheibe aus Acrylglas verkratzt schneller als Glas.|La vitre en verre acrylique se raye plus vite que le verre.
+a|statisch|statique|B2|p|Bei statischer Belastung hält die Schraube deutlich mehr aus als bei Wechsellast.|En charge statique, la vis supporte nettement plus qu'en charge alternée.
+a|kinematisch|cinématique|C1|a|Die kinematische Kette des Roboters besteht aus sechs Gelenken.|La chaîne cinématique du robot se compose de six articulations.
+a|statisch bestimmt|isostatique|C2|a|Ein Balken auf zwei Lagern ist statisch bestimmt.|Une poutre sur deux appuis est isostatique.
+a|statisch unbestimmt|hyperstatique|C2|a|Statisch unbestimmte Systeme lassen sich nicht allein mit den Gleichgewichtsbedingungen lösen.|Les systèmes hyperstatiques ne peuvent pas être résolus uniquement avec les conditions d'équilibre.
+a|drehbar|rotatif; tournant|B1|b|Der Bürostuhl ist drehbar und höhenverstellbar.|La chaise de bureau est pivotante et réglable en hauteur.
+a|klappbar|pliable; rabattable|B1|b|Der klappbare Tritt passt unter die Werkbank.|Le marchepied pliable se range sous l'établi.
+a|hitzebeständig|résistant à la chaleur|B1|b|Für den Ofen braucht man hitzebeständige Handschuhe.|Pour le four, il faut des gants résistants à la chaleur.
+a|kältebeständig|résistant au froid|B2|p|Die Dichtung ist bis minus vierzig Grad kältebeständig.|Le joint résiste au froid jusqu'à moins quarante degrés.
+a|selbsttragend|autoporteur|C1|a|Die selbsttragende Karosserie ersetzt den früheren Leiterrahmen.|La carrosserie autoporteuse remplace l'ancien châssis à échelle.
+a|thermoplastisch|thermoplastique|C1|p|Thermoplastische Kunststoffe lassen sich wieder einschmelzen und neu formen.|Les plastiques thermoplastiques peuvent être refondus et remis en forme.
+a|duroplastisch|thermodurcissable|C1|a|Duroplastische Werkstoffe zersetzen sich beim Erhitzen, statt zu schmelzen.|Les matériaux thermodurcissables se décomposent à la chaleur au lieu de fondre.
+a|transparent|transparent|B1|b|Durch den transparenten Deckel sieht man den Ölstand.|À travers le couvercle transparent, on voit le niveau d'huile.
+a|schlagzäh|résistant aux chocs; résilient|C1|p|Für Schutzhelme verwendet man einen besonders schlagzähen Kunststoff.|Pour les casques de protection, on utilise un plastique particulièrement résistant aux chocs.
+a|defekt|défectueux; en panne|A2|b|Die Bohrmaschine ist defekt und muss repariert werden.|La perceuse est en panne et doit être réparée.
+a|gebrochen|cassé|A2|b|Der gebrochene Griff wird durch einen neuen ersetzt.|La poignée cassée est remplacée par une neuve.
+a|hohl|creux|A2|b|Das Rohr ist innen hohl und deshalb leicht.|Le tube est creux à l'intérieur et donc léger.
+a|massiv|massif; plein|B1|b|Die Welle ist nicht hohl, sondern aus massivem Stahl.|L'arbre n'est pas creux mais en acier massif.
+a|porös|poreux|B2|b|Die alte Gummidichtung ist porös geworden und hält nicht mehr dicht.|Le vieux joint en caoutchouc est devenu poreux et n'est plus étanche.
+a|zylindrisch|cylindrique|B2|p|Der Bolzen hat einen zylindrischen Schaft und einen flachen Kopf.|L'axe a une tige cylindrique et une tête plate.
+a|konisch|conique|B2|p|Der konische Sitz zentriert das Werkzeug in der Spindel.|Le logement conique centre l'outil dans la broche.
+a|symmetrisch|symétrique|B1|b|Das Bauteil ist symmetrisch, deshalb reicht eine halbe Ansicht.|La pièce est symétrique, c'est pourquoi une demi-vue suffit.
+a|konzentrisch|concentrique|C1|p|Die beiden Bohrungen müssen genau konzentrisch zueinander liegen.|Les deux alésages doivent être parfaitement concentriques.
+a|gleichmäßig|régulier; uniforme|B1|b|Die Schrauben am Deckel werden über Kreuz gleichmäßig angezogen.|Les vis du couvercle sont serrées régulièrement en croix.
+a|zulässig|admissible; autorisé|B2|p|Die zulässige Last steht auf dem Typenschild des Krans.|La charge admissible figure sur la plaque signalétique de la grue.
+a|serienreif|prêt pour la série|C1|p|Nach zwei Jahren Entwicklung ist das Getriebe endlich serienreif.|Après deux ans de développement, la boîte de vitesses est enfin prête pour la série.
+a|passgenau|ajusté avec précision|B2|b|Das Ersatzteil sitzt passgenau in der Aufnahme.|La pièce de rechange s'ajuste avec précision dans son logement.
+a|eben|plan; plat|B1|b|Die Maschine muss auf einem ebenen Boden stehen.|La machine doit être posée sur un sol plat.
+v|losdrehen|dévisser; desserrer|A2|b|Die Mutter sitzt so fest, dass man sie nur mit dem langen Schlüssel losdrehen kann.|L'écrou est si serré qu'on ne peut le desserrer qu'avec la longue clé.
+v|festdrehen|serrer; visser à fond|A2|b|Die Schraube nur von Hand festdrehen, nicht mit der Zange.|Serrer la vis seulement à la main, pas avec la pince.
+v|anbohren|amorcer un trou; percer partiellement|B1|b|Zuerst wird die Stelle mit einem kleinen Bohrer angebohrt.|On amorce d'abord le trou avec un petit foret.
+v|schmirgeln|poncer (au papier abrasif)|B1|b|Die Kanten werden mit feinem Papier glatt geschmirgelt.|Les arêtes sont poncées au papier fin jusqu'à être lisses.
+v|nachrechnen|recalculer; vérifier par le calcul|B1|b|Bevor die Zeichnung freigegeben wird, muss jemand die Festigkeit nachrechnen.|Avant que le plan soit validé, quelqu'un doit vérifier la résistance par le calcul.
+v|verdrehen|tordre; faire tourner|B2|b|Unter dem Drehmoment verdreht sich die lange Welle um einige Grad.|Sous le couple, l'arbre long se tord de quelques degrés.
+v|dehnen|étirer; allonger|B1|b|Der Gummiriemen dehnt sich mit der Zeit und muss nachgespannt werden.|La courroie en caoutchouc s'allonge avec le temps et doit être retendue.
+v|auswerfen|éjecter|C1|p|Nach dem Öffnen der Form sollen Stifte das Teil sauber auswerfen.|Après l'ouverture du moule, des éjecteurs doivent éjecter proprement la pièce.
+v|mahlen|broyer|B1|b|Fehlerhafte Kunststoffteile werden gemahlen und wieder verarbeitet.|Les pièces plastiques défectueuses sont broyées puis retransformées.
+v|kombinieren|combiner|B1|b|Im Konzept werden Zahnrad und Riemen miteinander kombiniert.|Dans le concept, engrenage et courroie sont combinés.
+a|rechtwinklig|perpendiculaire; à angle droit|B1|b|Die beiden Bleche müssen genau rechtwinklig zueinander stehen.|Les deux tôles doivent être exactement à angle droit.
+a|kegelförmig|conique; en forme de cône|B1|b|Die kegelförmige Spitze des Körners hinterlässt eine kleine Mulde.|La pointe conique du pointeau laisse un petit creux.
+a|ungleichmäßig|irrégulier; inégal|B1|b|Ungleichmäßig abgefahrene Reifen deuten auf eine falsche Spur hin.|Des pneus usés de façon irrégulière indiquent un mauvais parallélisme.
+a|koaxial|coaxial|C1|a|Die Motorwelle und die Pumpenwelle müssen koaxial ausgerichtet sein.|L'arbre du moteur et celui de la pompe doivent être alignés de façon coaxiale.

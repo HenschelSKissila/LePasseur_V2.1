@@ -1,0 +1,931 @@
+{
+  "technik|die Signalstärke": {
+    "decision": "ok"
+  },
+  "technik|die Industriekamera": {
+    "decision": "ok"
+  },
+  "technik|der Bildsensor": {
+    "decision": "ok"
+  },
+  "technik|das Durchlicht": {
+    "decision": "ok"
+  },
+  "technik|die Belichtungszeit": {
+    "decision": "ok"
+  },
+  "technik|der Bildausschnitt": {
+    "decision": "ok"
+  },
+  "technik|die Objekterkennung": {
+    "decision": "ok"
+  },
+  "technik|die Lageerkennung": {
+    "decision": "ok"
+  },
+  "technik|die Oberflächeninspektion": {
+    "decision": "ok"
+  },
+  "technik|die Vollständigkeitsprüfung": {
+    "decision": "ok"
+  },
+  "technik|die Bildauswertung": {
+    "decision": "ok"
+  },
+  "technik|das Prüfmerkmal": {
+    "decision": "ok"
+  },
+  "technik|das Schlechtteil": {
+    "decision": "ok"
+  },
+  "technik|das Gutteil": {
+    "decision": "ok"
+  },
+  "technik|der Messtaster": {
+    "decision": "ok"
+  },
+  "technik|stabilisieren": {
+    "decision": "ok"
+  },
+  "technik|aufschwingen": {
+    "decision": "ok"
+  },
+  "technik|einschwingen": {
+    "decision": "ok"
+  },
+  "technik|nachlaufen": {
+    "decision": "ok"
+  },
+  "technik|linearisieren": {
+    "decision": "ok"
+  },
+  "technik|begrenzen": {
+    "decision": "ok"
+  },
+  "technik|antasten": {
+    "decision": "ok"
+  },
+  "technik|fokussieren": {
+    "decision": "ok"
+  },
+  "technik|ausschleusen": {
+    "decision": "ok"
+  },
+  "technik|umsteuern": {
+    "decision": "fix",
+    "fr": "commuter ; inverser (le sens)",
+    "note": "pour un distributeur, « commuter » est le terme usuel"
+  },
+  "technik|nachsteuern": {
+    "decision": "ok"
+  },
+  "technik|gegensteuern": {
+    "decision": "ok"
+  },
+  "technik|aufschalten": {
+    "decision": "ok"
+  },
+  "technik|einregeln": {
+    "decision": "ok"
+  },
+  "technik|vorgeben": {
+    "decision": "ok"
+  },
+  "technik|überlagern": {
+    "decision": "ok"
+  },
+  "technik|nachführen": {
+    "decision": "ok"
+  },
+  "technik|einmessen": {
+    "decision": "ok"
+  },
+  "technik|überspielen": {
+    "decision": "ok"
+  },
+  "technik|schwingungsfähig": {
+    "decision": "ok"
+  },
+  "technik|störsicher": {
+    "decision": "ok"
+  },
+  "technik|abgeschirmt": {
+    "decision": "ok"
+  },
+  "technik|spiegelnd": {
+    "decision": "ok"
+  },
+  "technik|unstetig": {
+    "decision": "ok"
+  },
+  "technik|sprunghaft": {
+    "decision": "ok"
+  },
+  "technik|verzögert": {
+    "decision": "ok"
+  },
+  "technik|sensorlos": {
+    "decision": "ok"
+  },
+  "technik|adressierbar": {
+    "decision": "ok"
+  },
+  "technik|steuerbar": {
+    "decision": "ok"
+  },
+  "technik|einstellbar": {
+    "decision": "ok"
+  },
+  "technik|die funktionale Sicherheit": {
+    "decision": "ok"
+  },
+  "technik|die Gefahrstelle": {
+    "decision": "ok"
+  },
+  "technik|der Gefahrenbereich": {
+    "decision": "ok"
+  },
+  "technik|das Restrisiko": {
+    "decision": "ok"
+  },
+  "technik|die Schutzmaßnahme": {
+    "decision": "ok"
+  },
+  "technik|die Ausfallwahrscheinlichkeit": {
+    "decision": "ok"
+  },
+  "technik|die Sicherheitsabschaltung": {
+    "decision": "ok"
+  },
+  "technik|die Notabschaltung": {
+    "decision": "ok"
+  },
+  "technik|der Fehlerausschluss": {
+    "decision": "ok"
+  },
+  "technik|die Diagnosedeckung": {
+    "decision": "ok"
+  },
+  "technik|der Sicherheitslaserscanner": {
+    "decision": "ok"
+  },
+  "technik|das Schutzfeld": {
+    "decision": "ok"
+  },
+  "technik|das Warnfeld": {
+    "decision": "ok"
+  },
+  "technik|das Schichtbuch": {
+    "decision": "ok"
+  },
+  "technik|der Bediener": {
+    "decision": "ok"
+  },
+  "technik|das Alarmmanagement": {
+    "decision": "ok"
+  },
+  "technik|die Alarmflut": {
+    "decision": "ok"
+  },
+  "technik|die Alarmpriorität": {
+    "decision": "ok"
+  },
+  "technik|die Alarmliste": {
+    "decision": "ok"
+  },
+  "technik|die Alarmgrenze": {
+    "decision": "ok"
+  },
+  "technik|die Warnmeldung": {
+    "decision": "ok"
+  },
+  "technik|der Betriebszustand": {
+    "decision": "ok"
+  },
+  "technik|der Normalbetrieb": {
+    "decision": "ok"
+  },
+  "technik|der Teillastbetrieb": {
+    "decision": "ok"
+  },
+  "technik|das Betriebshandbuch": {
+    "decision": "ok"
+  },
+  "technik|der Schichtführer": {
+    "decision": "ok"
+  },
+  "technik|die Prozessführung": {
+    "decision": "ok"
+  },
+  "technik|die Handeingabe": {
+    "decision": "ok"
+  },
+  "technik|die Sollwertvorgabe": {
+    "decision": "fix",
+    "fr": "consigne ; spécification de la consigne",
+    "note": "« consigne prescrite » peu idiomatique ; la phrase traduit par « consigne »"
+  },
+  "technik|die Wiederinbetriebnahme": {
+    "decision": "ok"
+  },
+  "technik|die Funktionsprüfung": {
+    "decision": "ok"
+  },
+  "technik|das Bedienpult": {
+    "decision": "ok"
+  },
+  "technik|die Signalsäule": {
+    "decision": "ok"
+  },
+  "technik|die UND-Verknüpfung": {
+    "decision": "ok"
+  },
+  "technik|die ODER-Verknüpfung": {
+    "decision": "ok"
+  },
+  "technik|der Vorwahlwert": {
+    "decision": "ok"
+  },
+  "technik|der Zählerstand": {
+    "decision": "ok"
+  },
+  "technik|die Einschaltverzögerung": {
+    "decision": "ok"
+  },
+  "technik|die Ausschaltverzögerung": {
+    "decision": "ok"
+  },
+  "technik|unterdrücken": {
+    "decision": "ok"
+  },
+  "technik|instandsetzen": {
+    "decision": "ok"
+  },
+  "technik|mindern": {
+    "decision": "ok"
+  },
+  "technik|zurückmelden": {
+    "decision": "ok"
+  },
+  "technik|weiterschalten": {
+    "decision": "ok"
+  },
+  "technik|plausibilisieren": {
+    "decision": "ok"
+  },
+  "technik|zuhalten": {
+    "decision": "ok"
+  },
+  "technik|hochzählen": {
+    "decision": "ok"
+  },
+  "technik|herunterzählen": {
+    "decision": "ok"
+  },
+  "technik|negieren": {
+    "decision": "ok"
+  },
+  "technik|zusammenschalten": {
+    "decision": "ok"
+  },
+  "technik|auflegen": {
+    "decision": "ok"
+  },
+  "technik|nachvollziehen": {
+    "decision": "ok"
+  },
+  "technik|zurückstellen": {
+    "decision": "ok"
+  },
+  "technik|anstehen": {
+    "decision": "ok"
+  },
+  "technik|sich aufschaukeln": {
+    "decision": "ok"
+  },
+  "technik|sich einpendeln": {
+    "decision": "ok"
+  },
+  "technik|nachkalibrieren": {
+    "decision": "ok"
+  },
+  "technik|stocken": {
+    "decision": "fix",
+    "fr": "s'interrompre ; stagner ; se bloquer",
+    "note": "« s'arrêter par moments » approximatif"
+  },
+  "technik|einfehlersicher": {
+    "decision": "ok"
+  },
+  "technik|manipulationssicher": {
+    "decision": "ok"
+  },
+  "technik|verschleißfrei": {
+    "decision": "ok"
+  },
+  "technik|ausgefallen": {
+    "decision": "ok"
+  },
+  "technik|ferngesteuert": {
+    "decision": "ok"
+  },
+  "technik|bedienerfreundlich": {
+    "decision": "ok"
+  },
+  "technik|gestört": {
+    "decision": "ok"
+  },
+  "technik|überwacht": {
+    "decision": "ok"
+  },
+  "technik|unbeaufsichtigt": {
+    "decision": "ok"
+  },
+  "technik|autark": {
+    "decision": "ok"
+  },
+  "technik|kurzzeitig": {
+    "decision": "ok"
+  },
+  "technik|schaltbar": {
+    "decision": "ok"
+  },
+  "technik|parametrierbar": {
+    "decision": "ok"
+  },
+  "technik|der Schichtwechsel": {
+    "decision": "ok"
+  },
+  "technik|die Spätschicht": {
+    "decision": "ok"
+  },
+  "technik|der Werksausweis": {
+    "decision": "ok"
+  },
+  "technik|das Werkstor": {
+    "decision": "ok"
+  },
+  "technik|die Arbeitskleidung": {
+    "decision": "ok"
+  },
+  "technik|der Lieferschein": {
+    "decision": "ok"
+  },
+  "technik|anlernen": {
+    "decision": "ok"
+  },
+  "technik|der Maschinenbediener": {
+    "decision": "ok"
+  },
+  "technik|anliefern": {
+    "decision": "ok"
+  },
+  "technik|die Spedition": {
+    "decision": "ok"
+  },
+  "technik|beladen": {
+    "decision": "ok"
+  },
+  "technik|etikettieren": {
+    "decision": "ok"
+  },
+  "technik|der Handscanner": {
+    "decision": "ok"
+  },
+  "technik|der Lagerarbeiter": {
+    "decision": "ok"
+  },
+  "technik|der Warenausgang": {
+    "decision": "ok"
+  },
+  "technik|der Meldebestand": {
+    "decision": "ok"
+  },
+  "technik|der Mindestbestand": {
+    "decision": "ok"
+  },
+  "technik|das Palettenregal": {
+    "decision": "ok"
+  },
+  "technik|die Lagerlogistik": {
+    "decision": "ok"
+  },
+  "technik|die Lieferzeit": {
+    "decision": "ok"
+  },
+  "technik|der Lieferverzug": {
+    "decision": "ok"
+  },
+  "technik|nachbestellen": {
+    "decision": "fix",
+    "fr": "commander à nouveau ; réapprovisionner ; recommander",
+    "note": "« recommander » ambigu en principal"
+  },
+  "technik|disponieren": {
+    "decision": "ok"
+  },
+  "technik|die Bedarfsermittlung": {
+    "decision": "ok"
+  },
+  "technik|der Abruf": {
+    "decision": "ok"
+  },
+  "technik|die Lieferantenbewertung": {
+    "decision": "ok"
+  },
+  "technik|die Kommissionierliste": {
+    "decision": "ok"
+  },
+  "technik|stapelbar": {
+    "decision": "ok"
+  },
+  "technik|das Flurförderzeug": {
+    "decision": "ok"
+  },
+  "technik|der Kommissionierer": {
+    "decision": "ok"
+  },
+  "technik|anschlagen": {
+    "decision": "ok"
+  },
+  "technik|das Anschlagmittel": {
+    "decision": "ok"
+  },
+  "technik|die Traglast": {
+    "decision": "ok"
+  },
+  "technik|die Ladungssicherung": {
+    "decision": "ok"
+  },
+  "technik|der Zurrgurt": {
+    "decision": "ok"
+  },
+  "technik|zurücksenden": {
+    "decision": "ok"
+  },
+  "technik|einbuchen": {
+    "decision": "ok"
+  },
+  "technik|ausbuchen": {
+    "decision": "ok"
+  },
+  "technik|nachliefern": {
+    "decision": "ok"
+  },
+  "technik|die Teillieferung": {
+    "decision": "ok"
+  },
+  "technik|abwiegen": {
+    "decision": "ok"
+  },
+  "technik|abfüllen": {
+    "decision": "fix",
+    "fr": "conditionner ; transvaser ; remplir",
+    "note": "« mettre en bouteille » trop étroit ; la phrase emploie « transvaser »"
+  },
+  "technik|einräumen": {
+    "decision": "ok"
+  },
+  "technik|bereitlegen": {
+    "decision": "ok"
+  },
+  "technik|stillstehen": {
+    "decision": "ok"
+  },
+  "technik|einsatzbereit": {
+    "decision": "ok"
+  },
+  "technik|versandfertig": {
+    "decision": "ok"
+  },
+  "technik|lagerfähig": {
+    "decision": "ok"
+  },
+  "technik|staubig": {
+    "decision": "ok"
+  },
+  "technik|verbogen": {
+    "decision": "ok"
+  },
+  "technik|zertifiziert": {
+    "decision": "ok"
+  },
+  "technik|der Qualitätsprüfer": {
+    "decision": "ok"
+  },
+  "technik|die Prüfanweisung": {
+    "decision": "ok"
+  },
+  "technik|die Chargennummer": {
+    "decision": "ok"
+  },
+  "technik|das Qualitätshandbuch": {
+    "decision": "ok"
+  },
+  "technik|die Kundenzufriedenheit": {
+    "decision": "ok"
+  },
+  "technik|der Prüfbericht": {
+    "decision": "ok"
+  },
+  "technik|normgerecht": {
+    "decision": "ok"
+  },
+  "technik|qualitätsrelevant": {
+    "decision": "ok"
+  },
+  "technik|beanstanden": {
+    "decision": "ok"
+  },
+  "technik|verschrotten": {
+    "decision": "ok"
+  },
+  "technik|die Maschinenfähigkeit": {
+    "decision": "ok"
+  },
+  "technik|die Messsystemanalyse": {
+    "decision": "ok"
+  },
+  "technik|die Kundenanforderung": {
+    "decision": "ok"
+  },
+  "technik|rückverfolgbar": {
+    "decision": "ok"
+  },
+  "technik|prozesssicher": {
+    "decision": "ok"
+  },
+  "technik|unbrauchbar": {
+    "decision": "ok"
+  },
+  "technik|funktionstüchtig": {
+    "decision": "ok"
+  },
+  "technik|die Zeitaufnahme": {
+    "decision": "ok"
+  },
+  "technik|die Zeitstudie": {
+    "decision": "ok"
+  },
+  "technik|der Engpass": {
+    "decision": "ok"
+  },
+  "technik|die Arbeitsplatzgestaltung": {
+    "decision": "ok"
+  },
+  "technik|die Stückkosten": {
+    "decision": "ok"
+  },
+  "technik|die Fertigungstiefe": {
+    "decision": "ok"
+  },
+  "technik|die Fertigungssteuerung": {
+    "decision": "ok"
+  },
+  "technik|die Feinplanung": {
+    "decision": "ok"
+  },
+  "technik|das Zwischenlager": {
+    "decision": "ok"
+  },
+  "technik|rationalisieren": {
+    "decision": "ok"
+  },
+  "technik|ausgelastet": {
+    "decision": "ok"
+  },
+  "technik|verlagern": {
+    "decision": "ok"
+  },
+  "technik|hochrechnen": {
+    "decision": "ok"
+  },
+  "technik|rückmelden": {
+    "decision": "ok"
+  },
+  "technik|das Wartungsprotokoll": {
+    "decision": "ok"
+  },
+  "technik|das Maschinenbuch": {
+    "decision": "ok"
+  },
+  "technik|die Konformitätserklärung": {
+    "decision": "ok"
+  },
+  "technik|die Maschinenrichtlinie": {
+    "decision": "ok"
+  },
+  "technik|die Ersatzteilliste": {
+    "decision": "ok"
+  },
+  "technik|der Störungsbericht": {
+    "decision": "ok"
+  },
+  "technik|abzeichnen": {
+    "decision": "ok"
+  },
+  "technik|die Artikelnummer": {
+    "decision": "ok"
+  },
+  "technik|der Stundenzettel": {
+    "decision": "ok"
+  },
+  "technik|die Betriebsversammlung": {
+    "decision": "ok"
+  },
+  "technik|das Schwarze Brett": {
+    "decision": "ok"
+  },
+  "technik|die Unfallmeldung": {
+    "decision": "ok"
+  },
+  "technik|die Unfallverhütungsvorschrift": {
+    "decision": "ok"
+  },
+  "technik|die Berufsgenossenschaft": {
+    "decision": "ok"
+  },
+  "technik|die Betriebsanweisung": {
+    "decision": "ok"
+  },
+  "technik|der Augenschutz": {
+    "decision": "ok"
+  },
+  "technik|die Absturzsicherung": {
+    "decision": "ok"
+  },
+  "technik|die Absperrung": {
+    "decision": "ok"
+  },
+  "technik|unfallfrei": {
+    "decision": "ok"
+  },
+  "technik|kennzeichnungspflichtig": {
+    "decision": "ok"
+  },
+  "technik|meldepflichtig": {
+    "decision": "ok"
+  },
+  "technik|einklemmen": {
+    "decision": "ok"
+  },
+  "technik|quetschen": {
+    "decision": "ok"
+  },
+  "technik|die Stolperfalle": {
+    "decision": "ok"
+  },
+  "technik|energiesparend": {
+    "decision": "ok"
+  },
+  "technik|umweltschonend": {
+    "decision": "ok"
+  },
+  "technik|ressourcenschonend": {
+    "decision": "ok"
+  },
+  "technik|die Auffangwanne": {
+    "decision": "ok"
+  },
+  "technik|das Ölbindemittel": {
+    "decision": "ok"
+  },
+  "technik|das Altöl": {
+    "decision": "ok"
+  },
+  "technik|austreten": {
+    "decision": "ok"
+  },
+  "technik|auffangen": {
+    "decision": "ok"
+  },
+  "technik|abhaken": {
+    "decision": "ok"
+  },
+  "technik|abwischen": {
+    "decision": "ok"
+  },
+  "technik|der Putzlappen": {
+    "decision": "ok"
+  },
+  "technik|die Arbeitshose": {
+    "decision": "ok"
+  },
+  "technik|der Werkzeugwagen": {
+    "decision": "ok"
+  },
+  "technik|anstreichen": {
+    "decision": "ok"
+  },
+  "technik|festschrauben": {
+    "decision": "ok"
+  },
+  "technik|fliesen": {
+    "decision": "ok"
+  },
+  "technik|mauern": {
+    "decision": "ok"
+  },
+  "technik|abkleben": {
+    "decision": "ok"
+  },
+  "technik|ausbessern": {
+    "decision": "ok"
+  },
+  "technik|lochen": {
+    "decision": "ok"
+  },
+  "technik|abtragen": {
+    "decision": "ok"
+  },
+  "technik|spachteln": {
+    "decision": "ok"
+  },
+  "technik|verleimen": {
+    "decision": "ok"
+  },
+  "technik|dübeln": {
+    "decision": "ok"
+  },
+  "technik|imprägnieren": {
+    "decision": "ok"
+  },
+  "technik|splittern": {
+    "decision": "ok"
+  },
+  "technik|nachbessern": {
+    "decision": "ok"
+  },
+  "technik|heften": {
+    "decision": "ok"
+  },
+  "technik|einrüsten": {
+    "decision": "ok"
+  },
+  "technik|ausschalen": {
+    "decision": "ok"
+  },
+  "technik|verfugen": {
+    "decision": "ok"
+  },
+  "technik|pulverbeschichten": {
+    "decision": "ok"
+  },
+  "technik|eloxieren": {
+    "decision": "ok"
+  },
+  "technik|beizen": {
+    "decision": "ok"
+  },
+  "technik|rundbiegen": {
+    "decision": "ok"
+  },
+  "technik|zurückfedern": {
+    "decision": "reject",
+    "note": "traduction de la phrase incorrecte : « revenir plus élastiquement » n'est pas du français correct (attendu : présenter un retour élastique plus important)"
+  },
+  "technik|furnieren": {
+    "decision": "ok"
+  },
+  "technik|phosphatieren": {
+    "decision": "ok"
+  },
+  "technik|brünieren": {
+    "decision": "ok"
+  },
+  "technik|feuerverzinken": {
+    "decision": "ok"
+  },
+  "technik|bördeln": {
+    "decision": "ok"
+  },
+  "technik|wetterfest": {
+    "decision": "ok"
+  },
+  "technik|uneben": {
+    "decision": "ok"
+  },
+  "technik|gehobelt": {
+    "decision": "ok"
+  },
+  "technik|kratzfest": {
+    "decision": "ok"
+  },
+  "technik|verzinkt": {
+    "decision": "ok"
+  },
+  "technik|deckend": {
+    "decision": "ok"
+  },
+  "technik|hochglänzend": {
+    "decision": "ok"
+  },
+  "technik|tragend": {
+    "decision": "ok"
+  },
+  "technik|feuerfest": {
+    "decision": "ok"
+  },
+  "technik|astig": {
+    "decision": "ok"
+  },
+  "technik|seidenmatt": {
+    "decision": "ok"
+  },
+  "technik|ortsfest": {
+    "decision": "ok"
+  },
+  "technik|werkseitig": {
+    "decision": "ok"
+  },
+  "technik|bündig": {
+    "decision": "ok"
+  },
+  "technik|sägerau": {
+    "decision": "ok"
+  },
+  "technik|bauseits": {
+    "decision": "ok"
+  },
+  "technik|die Farbrolle": {
+    "decision": "ok"
+  },
+  "technik|die Arbeitsjacke": {
+    "decision": "ok"
+  },
+  "technik|die Maserung": {
+    "decision": "ok"
+  },
+  "technik|der Innenausbau": {
+    "decision": "ok"
+  },
+  "technik|die Pulverbeschichtung": {
+    "decision": "ok"
+  },
+  "technik|die Schichtdicke": {
+    "decision": "ok"
+  },
+  "technik|die Blechbearbeitung": {
+    "decision": "ok"
+  },
+  "technik|der Verschnitt": {
+    "decision": "ok"
+  },
+  "technik|die Bewehrung": {
+    "decision": "ok"
+  },
+  "technik|die Abwicklung": {
+    "decision": "ok"
+  },
+  "technik|die Rückfederung": {
+    "decision": "ok"
+  },
+  "technik|nachzählen": {
+    "decision": "ok"
+  },
+  "technik|umpacken": {
+    "decision": "ok"
+  },
+  "technik|aufstapeln": {
+    "decision": "ok"
+  },
+  "technik|ausräumen": {
+    "decision": "ok"
+  },
+  "technik|einsortieren": {
+    "decision": "ok"
+  },
+  "technik|durcharbeiten": {
+    "decision": "ok"
+  },
+  "technik|unterschreiten": {
+    "decision": "ok"
+  },
+  "technik|schreddern": {
+    "decision": "ok"
+  },
+  "technik|abpacken": {
+    "decision": "ok"
+  },
+  "technik|zwischenlagern": {
+    "decision": "ok"
+  },
+  "technik|abfertigen": {
+    "decision": "ok"
+  },
+  "technik|unleserlich": {
+    "decision": "ok"
+  },
+  "technik|die Prüfschärfe": {
+    "decision": "ok"
+  },
+  "technik|die Fehlersammelkarte": {
+    "decision": "ok"
+  },
+  "technik|der Staplerschein": {
+    "decision": "ok"
+  },
+  "technik|die Ladeeinheit": {
+    "decision": "ok"
+  }
+}

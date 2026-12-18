@@ -1,0 +1,345 @@
+B2	die Destillation	distillation
+B2	die Filtration	filtration
+B2	der Stahlschrott	ferraille
+B2	die Polymerisation	polymérisation
+B2	die Beschichtung	revêtement
+B2	der Stahlhersteller	producteur d'acier
+B2	der Hochofen	haut-fourneau
+B2	der Konverter	convertisseur
+B2	die Sekundärmetallurgie	métallurgie secondaire
+B2	die DIN-Norm	norme DIN
+B2	die Ultraschallprüfung	contrôle par ultrasons
+B2	die zerstörungsfreie Prüfung	contrôle non destructif
+B2	der Top-Down-Prozess	processus descendant
+B2	der Bottom-Up-Prozess	processus ascendant
+B2	die Normung	normalisation
+B2	die Qualitätssicherung	assurance qualité
+B2	die Homogenisierung	homogénéisation
+B2	die Optimierung	optimisation
+B2	die Validierung	validation
+B2	die Verfahrenstechnik	génie des procédés
+B2	die Forschung	recherche
+B2	die Entwicklung	développement
+B2	die Produktion	production
+B2	die Instandhaltung	maintenance
+B2	die Montage	montage
+B2	die Inbetriebnahme	mise en service
+B2	der Vertrieb	vente
+B2	der Kundendienst	SAV
+B1	die Hochschule	université
+B1	die Universität	université
+B1	die Fachhochschule	école d'ingénieurs
+B1	das Studium	études
+B1	der Studiengang	filière
+B2	die Fakultät	faculté
+B2	die Promotion	doctorat
+B2	der Absolvent	diplômé
+B2	das Praktikum	stage
+B2	der DAAD	DAAD
+B2	das Stipendium	bourse
+B2	die Studiengebühren	frais d'inscription
+B2	der Semesterbeitrag	contribution
+B2	die Lebenshaltungskosten	coût de la vie
+B2	das Studienkolleg	cours préparatoire
+B2	die Abschlussarbeit	mémoire
+B2	der Verein	association
+B2	der VDI	VDI
+B2	die Berufsausbildung	formation professionnelle
+B2	der Werkstudent	étudiant salarié
+B2	der Azubi (Auszubildender)	apprenti
+B2	der Trainee	trainee
+B2	das Motivationsschreiben	lettre de motivation
+B2	der Lebenslauf	CV
+B2	durchführen	effectuer
+B2	entwickeln	développer
+B2	erfinden	inventer
+B2	festlegen	fixer
+B2	gewinnen	extraire
+B2	herstellen	fabriquer
+B2	kontrollieren	contrôler
+B2	planen	planifier
+B2	prüfen	tester
+B2	recyceln	recycler
+B2	steigern	augmenter
+B2	verwenden	utiliser
+B2	wählen	choisir
+B2	gebräuchlich	courant
+B2	genormt	normalisé
+B2	hochwertig	de qualité
+B2	innovativ	innovant
+B2	interdisziplinär	interdisciplinaire
+B2	konventionell	conventionnel
+B2	maßgeschneidert	sur mesure
+B2	nachhaltig	durable
+B2	neuartig	nouveau
+B2	normalisiert	normalisé
+B2	optimal	optimal
+B2	praxisorientiert	pratique
+B2	qualitativ	qualitatif
+B2	quantitativ	quantitatif
+B2	standardisiert	standardisé
+B2	universell	universel
+B2	verlässlich	fiable
+B2	zerstörungsfrei	non destructif
+B1	die Drehmaschine	tour
+C1	der Drehmeißel	outil de tournage
+B1	die Fräsmaschine	fraiseuse
+B2	der Fräser	fraise
+B2	fräsen	fraiser
+A2	die Bohrmaschine	perceuse
+A2	der Bohrer	foret
+B1	bohren	percer
+B2	die Bohrung	perçage
+C1	die Reibahle	alésoir
+B2	der Körner	pointeau
+B2	die Schleifmaschine	rectifieuse
+B1	schleifen	meuler
+B2	die Schleifscheibe	meule
+B1	der Winkelschleifer	meuleuse d'angle
+B1	schweißen	souder
+B1	der Schweißer	soudeur
+B2	die Schweißnaht	cordon de soudure
+B1	das Schweißgerät	poste à souder
+C1	das Schutzgas	gaz de protection
+C1	das Lichtbogenschweißen	soudage à l'arc
+B2	löten	braser
+B1	der Lötkolben	fer à souder
+B2	die Gießerei	fonderie
+B2	die Gussform	moule
+B2	das Gussteil	pièce moulée
+C1	der Druckguss	moulage sous pression
+C2	der Lunker	retassure
+C1	das Spritzgießen	moulage par injection
+C1	die Spritzgießmaschine	presse à injecter
+B2	schmieden	forger
+B2	die Schmiede	forge
+C1	das Tiefziehen	emboutissage
+B2	die Abkantpresse	presse plieuse
+C1	abkanten	plier (une tôle)
+B2	das Stanzen	poinçonnage
+C1	das Walzen	laminage
+C1	das Walzwerk	laminoir
+B1	das Blech	tôle
+C1	das Strangpressen	extrusion
+C1	die additive Fertigung	fabrication additive
+B1	der 3D-Drucker	imprimante 3D
+C1	die Stützstruktur	structure de support
+B2	das Laserschneiden	découpe laser
+B2	das Wasserstrahlschneiden	découpe au jet d'eau
+C1	das Brennschneiden	oxycoupage
+A2	die Säge	scie
+B1	sägen	scier
+B2	die Bandsäge	scie à ruban
+B1	die Feile	lime
+B1	feilen	limer
+C1	entgraten	ébavurer
+B2	der Grat	bavure
+C1	das Gewindeschneiden	filetage
+C1	der Gewindebohrer	taraud
+C2	das Honen	honage
+C2	das Läppen	rodage
+B2	der Span	copeau
+C1	die Zerspanung	usinage par enlèvement de copeaux
+C1	zerspanen	usiner (par enlèvement de copeaux)
+C1	spanend	par enlèvement de copeaux
+B2	die Schnittgeschwindigkeit	vitesse de coupe
+B2	der Vorschub	avance
+B2	die Schnitttiefe	profondeur de coupe
+B2	der Kühlschmierstoff	liquide de coupe
+C1	die Wendeschneidplatte	plaquette réversible
+B1	das Werkstück	pièce à usiner
+B2	der Rohling	ébauche
+C1	das Halbzeug	demi-produit
+B1	die CNC-Maschine	machine CNC
+B2	das Bearbeitungszentrum	centre d'usinage
+B2	das Spannfutter	mandrin
+B2	einspannen	serrer
+B2	die Vorrichtung	dispositif
+B2	der Zerspanungsmechaniker	mécanicien d'usinage
+B2	der Industriemechaniker	mécanicien industriel
+B2	härten	tremper
+C1	das Anlassen	revenu
+C1	das Glühen	recuit
+B2	die Wärmebehandlung	traitement thermique
+B1	lackieren	peindre
+B2	beschichten	revêtir
+C1	verzinken	galvaniser
+B2	das Sandstrahlen	sablage
+B1	polieren	polir
+B2	zuschneiden	découper
+C1	anfasen	chanfreiner
+B2	schweißbar	soudable
+B2	verzogen	déformé
+B1	das Fließband	chaîne de montage
+B2	die Baugruppe	sous-ensemble
+B1	das Einzelteil	pièce détachée
+A2	zusammenbauen	assembler
+B2	demontieren	démonter
+B1	die Montageanleitung	notice de montage
+B2	verschrauben	visser
+B2	nieten	riveter
+B2	verkleben	coller
+B2	der Drehmomentschlüssel	clé dynamométrique
+A2	der Schraubenschlüssel	clé de serrage
+A2	der Schraubendreher	tournevis
+B1	der Akkuschrauber	visseuse sans fil
+B2	die Druckluft	air comprimé
+B1	die Werkbank	établi
+B1	festziehen	serrer
+B2	ausrichten	aligner
+B2	die Endmontage	montage final
+C1	die Vormontage	prémontage
+C1	das Fügen	assemblage
+C1	einpressen	emmancher à la presse
+B2	die Messschraube	micromètre
+B2	die Messuhr	comparateur
+B2	die Fühlerlehre	jauge d'épaisseur
+C1	die Gewindelehre	jauge de filetage
+C2	der Grenzlehrdorn	tampon lisse entre/n'entre pas
+C2	die Rachenlehre	calibre à mâchoires
+B2	vermessen	mesurer (avec précision)
+B2	der Messraum	salle de métrologie
+C1	die Koordinatenmessmaschine	machine à mesurer tridimensionnelle
+B2	das Prüfmittel	moyen de contrôle
+C2	die Prüfmittelüberwachung	gestion des moyens de contrôle
+B2	der Prüfplan	plan de contrôle
+B2	die Stichprobe	échantillon
+C1	die Erstmusterprüfung	contrôle du premier article
+B2	die Endprüfung	contrôle final
+B2	die Sichtprüfung	contrôle visuel
+B2	das Messprotokoll	rapport de mesure
+C1	die Maßhaltigkeit	précision dimensionnelle
+C1	maßhaltig	conforme aux cotes
+C1	das Nennmaß	cote nominale
+C1	das Istmaß	cote réelle
+C1	die Oberflächenrauheit	rugosité de surface
+B2	der Ausschuss	rebut
+B2	die Nacharbeit	retouche
+B2	nacharbeiten	retoucher
+B1	fehlerhaft	défectueux
+C1	die Prozessfähigkeit	capabilité du processus
+C1	die Regelkarte	carte de contrôle
+C1	die Rückverfolgbarkeit	traçabilité
+B2	die Werkstoffprüfung	essai des matériaux
+B2	der Schmierstoff	lubrifiant
+B2	der Schmierplan	plan de lubrification
+B2	die Schmierstelle	point de graissage
+B2	abschmieren	graisser
+B1	der Ölwechsel	vidange
+B1	der Ölstand	niveau d'huile
+B1	nachfüllen	remplir
+B2	ablassen	vidanger
+B2	die vorbeugende Instandhaltung	maintenance préventive
+C1	die vorausschauende Instandhaltung	maintenance prédictive
+B2	die Instandsetzung	remise en état
+B2	der Instandhalter	technicien de maintenance
+B2	der Wartungsplan	plan de maintenance
+B2	das Wartungsintervall	intervalle de maintenance
+B1	die Inspektion	inspection
+B2	inspizieren	inspecter
+B2	die Betriebsstunde	heure de fonctionnement
+C1	der Betriebsstundenzähler	compteur horaire
+B2	der Maschinenausfall	panne de machine
+B2	die Störungsbehebung	dépannage
+C1	die Ursachenanalyse	analyse des causes
+B2	die Abnutzung	usure
+B1	abgenutzt	usé
+B2	verschlissen	usé
+B1	das Ersatzteil	pièce de rechange
+B2	das Ersatzteillager	magasin de pièces de rechange
+B1	auswechseln	remplacer
+B2	die Leckage	fuite
+B2	undicht	qui fuit
+B1	rosten	rouiller
+A2	rostig	rouillé
+B2	entfetten	dégraisser
+B2	entlüften	purger
+C1	die Schwingungsanalyse	analyse vibratoire
+C1	die Thermografie	thermographie
+B2	die Generalüberholung	révision générale
+C1	stilllegen	mettre à l'arrêt
+B2	wartungsfrei	sans entretien
+C1	wartungsfreundlich	facile à entretenir
+B2	störungsfrei	sans panne
+B2	betriebsbereit	opérationnel
+B2	funktionsfähig	en état de marche
+B1	die Betriebsanleitung	notice d'utilisation
+B2	der Probelauf	marche d'essai
+C1	das Abnahmeprotokoll	procès-verbal de réception
+C1	die Werksabnahme	réception en usine
+B1	der Funktionstest	test de fonctionnement
+B2	die Anlaufphase	phase de démarrage
+C1	die Nullserie	présérie
+B2	die Serienfertigung	fabrication en série
+B2	die Einzelfertigung	fabrication à l'unité
+B2	der Arbeitsschutz	protection au travail
+B2	die Arbeitssicherheit	sécurité au travail
+B2	die persönliche Schutzausrüstung	équipement de protection individuelle
+B1	der Schutzhelm	casque de protection
+B1	der Gehörschutz	protection auditive
+B1	der Sicherheitsschuh	chaussure de sécurité
+B1	der Schutzhandschuh	gant de protection
+C1	schnittfest	résistant aux coupures
+B1	die Warnweste	gilet de sécurité
+B2	die Atemschutzmaske	masque respiratoire
+B2	der Auffanggurt	harnais antichute
+C1	die Gefährdungsbeurteilung	évaluation des risques
+B2	die Sicherheitsunterweisung	formation à la sécurité
+B2	der Sicherheitsbeauftragte	délégué à la sécurité
+B1	der Arbeitsunfall	accident du travail
+C1	der Beinaheunfall	presque-accident
+B2	der Not-Aus	arrêt d'urgence
+B2	die Schutzhaube	capot de protection
+B2	das Schutzgitter	grille de protection
+C1	das Gebotszeichen	signal d'obligation
+B2	das Verbotszeichen	signal d'interdiction
+B1	der Fluchtweg	voie d'évacuation
+B2	der Gefahrstoff	substance dangereuse
+C1	das Sicherheitsdatenblatt	fiche de données de sécurité
+B2	rutschfest	antidérapant
+B1	der Gabelstapler	chariot élévateur
+B2	der Staplerfahrer	cariste
+B1	der Hubwagen	transpalette
+A2	die Palette	palette
+B1	stapeln	empiler
+C1	der Materialfluss	flux de matières
+C1	die Materialbereitstellung	mise à disposition des matériaux
+B2	der Lagerbestand	stock
+B2	die Lagerhaltung	gestion des stocks
+B2	einlagern	stocker
+B2	der Wareneingang	réception des marchandises
+B2	die Kommissionierung	préparation de commandes
+C1	kommissionieren	préparer (des commandes)
+C2	der Kleinladungsträger	bac de manutention
+C1	die schlanke Produktion	production allégée
+C1	der kontinuierliche Verbesserungsprozess	processus d'amélioration continue
+B2	der Verbesserungsvorschlag	suggestion d'amélioration
+C1	der Wertstrom	flux de valeur
+C2	die Wertstromanalyse	cartographie de la chaîne de valeur
+B2	die Durchlaufzeit	délai de traversée
+B2	die Rüstzeit	temps de changement de série
+C1	die Fließfertigung	production en ligne
+C1	die Werkstattfertigung	production en ateliers
+C1	die Fertigungsinsel	îlot de production
+C2	die Gesamtanlageneffektivität	taux de rendement synthétique
+B2	der Schichtleiter	chef de poste
+B2	der Schichtplan	planning des équipes
+B1	die Frühschicht	équipe du matin
+B1	die Nachtschicht	équipe de nuit
+B2	der Vorarbeiter	chef d'équipe
+C1	der Akkordlohn	salaire aux pièces
+B2	die Losgröße	taille de lot
+B2	die Produktionsplanung	planification de la production
+C1	die Kapazitätsplanung	planification des capacités
+B2	die Auslastung	taux de charge
+B2	der Fertigungsauftrag	ordre de fabrication
+C1	der Arbeitsplan	gamme de fabrication
+B2	die Stückliste	nomenclature
+B2	der Arbeitsgang	opération
+C1	die Vorgabezeit	temps alloué
+C1	die Arbeitsvorbereitung	préparation du travail
+B2	die Termintreue	respect des délais
+B2	termingerecht	dans les délais
+B2	der Produktionsleiter	directeur de production
+B2	fertigen	fabriquer
+B2	einplanen	prévoir

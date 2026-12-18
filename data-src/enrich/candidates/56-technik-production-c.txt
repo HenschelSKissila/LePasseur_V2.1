@@ -1,0 +1,147 @@
+# Lot 3 — Technik · Produktion und Instandhaltung (Oberflächentechnik, Blechbearbeitung, Holzbearbeitung, Baustelle)
+@src lot3-technik-2026-12
+@dom technik
+@sub production
+v|nageln|clouer|A2|b|Die Bretter für die Transportkiste werden einfach zusammengenagelt.|Les planches de la caisse de transport sont simplement clouées ensemble.
+v|anstreichen|peindre|A2|b|Nächste Woche wollen wir die Geländer an der Rampe neu anstreichen.|La semaine prochaine, nous voulons repeindre les garde-corps du quai.
+v|festschrauben|visser à fond; fixer avec des vis|A2|b|Die Werkbank muss am Boden festgeschraubt werden, damit sie nicht wackelt.|L'établi doit être vissé au sol pour qu'il ne branle pas.
+v|abreißen|démolir; arracher|B1|b|Die Firma will die alte Lagerhalle im Sommer abreißen.|L'entreprise veut démolir l'ancien entrepôt cet été.
+v|fliesen|carreler|B1|b|Der Boden im Waschraum wird nächste Woche neu gefliest.|Le sol de la salle d'eau sera recarrelé la semaine prochaine.
+v|mauern|maçonner|B1|b|Für das neue Trafohaus muss zuerst eine Wand gemauert werden.|Pour le nouveau poste de transformation, il faut d'abord maçonner un mur.
+v|betonieren|bétonner|B1|b|Das Fundament für die Presse wird am Montag betoniert.|La fondation de la presse sera bétonnée lundi.
+v|leimen|coller (à la colle à bois)|B1|b|Die Leisten werden geleimt und über Nacht in Zwingen gespannt.|Les baguettes sont collées et serrées dans des serre-joints pendant la nuit.
+v|hobeln|raboter|B1|b|Die Bretter müssen auf beiden Seiten glatt gehobelt werden.|Les planches doivent être rabotées lisses des deux côtés.
+v|abkleben|masquer (au ruban adhésif)|B1|b|Die Gewinde müssen vor dem Pulverbeschichten sorgfältig abgeklebt werden.|Les filetages doivent être soigneusement masqués avant le thermolaquage.
+v|ausbessern|réparer; retoucher|B1|b|Kleine Kratzer im Lack können mit einem Stift ausgebessert werden.|Les petites rayures dans la peinture peuvent être retouchées avec un stylo.
+v|lochen|poinçonner; perforer|B1|b|Die Montageschienen werden vor dem Biegen gelocht.|Les rails de montage sont perforés avant le pliage.
+v|verputzen|enduire; crépir|B2|b|Nach dem Einbau der Leitungen wird die Wand verputzt.|Après la pose des conduites, le mur est enduit.
+v|verankern|ancrer|B2|p|Die Regale werden mit Schwerlastdübeln im Hallenboden verankert.|Les rayonnages sont ancrés dans le sol du hall avec des chevilles pour charges lourdes.
+v|abtragen|enlever; retirer (une couche)|B2|b|Die Rostschicht wird mit der Drahtbürste vollständig abgetragen.|La couche de rouille est entièrement enlevée à la brosse métallique.
+v|spachteln|enduire à la spatule; reboucher|B2|b|Die Dellen in der Blechverkleidung werden gespachtelt und geschliffen.|Les bosses du carénage en tôle sont rebouchées à l'enduit puis poncées.
+v|verleimen|assembler par collage|B2|p|Die Rahmenteile werden verleimt und zusätzlich verschraubt.|Les éléments du cadre sont assemblés par collage et en plus vissés.
+v|dübeln|cheviller|B2|p|Die Holzteile werden nicht verschraubt, sondern gedübelt.|Les pièces en bois ne sont pas vissées mais chevillées.
+v|imprägnieren|imprégner|B2|p|Die Balken für den Außenbereich werden gegen Fäulnis imprägniert.|Les poutres destinées à l'extérieur sont imprégnées contre la pourriture.
+v|quellen|gonfler|B2|b|Feuchtes Holz kann stark quellen, deshalb klemmen die Türen im Winter.|Le bois humide peut beaucoup gonfler, c'est pourquoi les portes coincent en hiver.
+v|splittern|éclater; se fendre|B2|b|Beim Sägen ohne Klebeband splittert die Furnierkante leicht.|En sciant sans ruban adhésif, le chant plaqué éclate facilement.
+v|verchromen|chromer|B2|p|Die Kolbenstangen werden hart verchromt, damit sie nicht verschleißen.|Les tiges de piston sont chromées dur pour qu'elles ne s'usent pas.
+v|abblättern|s'écailler|B2|b|An der Unterseite der Maschine blättert die Farbe schon ab.|Sur le dessous de la machine, la peinture s'écaille déjà.
+v|nachbessern|retoucher; corriger|B2|b|Die Schweißnaht muss an zwei Stellen nachgebessert werden.|La soudure doit être retouchée à deux endroits.
+v|heften|pointer (en soudage)|B2|p|Die Bleche werden zuerst geheftet und dann durchgehend verschweißt.|Les tôles sont d'abord pointées puis soudées en continu.
+v|einrüsten|échafauder|C1|p|Für die Sanierung der Fassade muss das ganze Gebäude eingerüstet werden.|Pour la rénovation de la façade, tout le bâtiment doit être échafaudé.
+v|einschalen|coffrer|C1|p|Die Fundamente für die Stützen werden heute eingeschalt.|Les fondations des poteaux sont coffrées aujourd'hui.
+v|ausschalen|décoffrer|C1|p|Die Wand darf frühestens nach drei Tagen ausgeschalt werden.|Le mur ne peut être décoffré qu'au bout de trois jours au plus tôt.
+v|nivellieren|niveler; mettre de niveau|C1|p|Die Maschine wird mit Stellfüßen genau nivelliert.|La machine est mise exactement de niveau à l'aide de pieds réglables.
+v|verfugen|jointoyer|C1|p|Nach dem Fliesen wird der Boden mit grauem Mörtel verfugt.|Après le carrelage, le sol est jointoyé avec un mortier gris.
+v|lasieren|lasurer|C1|p|Die Holzverkleidung wird alle drei Jahre neu lasiert.|Le bardage en bois est relasuré tous les trois ans.
+v|pulverbeschichten|thermolaquer|C1|p|Die Gehäuse werden in RAL 7035 pulverbeschichtet.|Les boîtiers sont thermolaqués en RAL 7035.
+v|eloxieren|anodiser|C1|p|Die Aluminiumblenden werden schwarz eloxiert.|Les caches en aluminium sont anodisés en noir.
+v|beizen|décaper (chimiquement); teinter (le bois)|C1|p|Edelstahlnähte werden nach dem Schweißen gebeizt, um die Anlauffarben zu entfernen.|Les soudures inox sont décapées après le soudage pour enlever les colorations thermiques.
+v|falzen|agrafer; plier (tôle)|C1|p|Die Kanten des Lüftungskanals werden gefalzt statt geschweißt.|Les bords de la gaine de ventilation sont agrafés au lieu d'être soudés.
+v|rundbiegen|cintrer; rouler|C1|p|Auf der Walze lässt sich das Blech zu einem Zylinder rundbiegen.|Sur la rouleuse, on peut rouler la tôle en cylindre.
+v|zurückfedern|revenir élastiquement|C1|a|Hochfester Stahl kann nach dem Biegen stärker zurückfedern als Baustahl.|Après pliage, l'acier à haute résistance peut revenir plus élastiquement que l'acier de construction.
+v|furnieren|plaquer|C2|a|Die Spanplatten werden mit Eiche furniert.|Les panneaux de particules sont plaqués en chêne.
+v|phosphatieren|phosphater|C2|a|Vor dem Lackieren werden die Stahlteile phosphatiert, um die Haftung zu verbessern.|Avant la peinture, les pièces en acier sont phosphatées pour améliorer l'adhérence.
+v|brünieren|brunir|C2|a|Die Spannelemente werden brüniert und anschließend eingeölt.|Les éléments de serrage sont brunis puis huilés.
+v|feuerverzinken|galvaniser à chaud|C2|a|Alle Stahlteile für den Außenbereich werden feuerverzinkt.|Toutes les pièces en acier destinées à l'extérieur sont galvanisées à chaud.
+v|bördeln|border; sertir (un bord)|C2|a|Der Rand des Deckels wird gebördelt, damit er nicht scharfkantig ist.|Le bord du couvercle est bordé pour qu'il ne soit pas coupant.
+a|krumm|tordu; courbé|A2|b|Mit einem krummen Nagel solltest du nicht weiterarbeiten.|Tu ne devrais pas continuer avec un clou tordu.
+a|rutschig|glissant|A2|b|Nach dem Regen ist die Laderampe sehr rutschig.|Après la pluie, le quai de chargement est très glissant.
+a|wetterfest|résistant aux intempéries|B1|b|Für die Beschilderung im Hof brauchen wir wetterfeste Schilder.|Pour la signalisation dans la cour, il nous faut des panneaux résistants aux intempéries.
+a|glänzend|brillant|B1|b|Nach dem Polieren ist die Oberfläche glänzend wie ein Spiegel.|Après le polissage, la surface est brillante comme un miroir.
+a|uneben|irrégulier; inégal|B1|b|Der Hallenboden ist an dieser Stelle uneben, der Stapler wackelt.|Le sol du hall est irrégulier à cet endroit, le chariot tangue.
+a|gehobelt|raboté|B2|p|Für den Innenausbau werden nur gehobelte Bretter verwendet.|Pour l'aménagement intérieur, on n'utilise que des planches rabotées.
+a|kratzfest|résistant aux rayures|B2|b|Die Bedienfront ist mit einer kratzfesten Folie geschützt.|La face avant de commande est protégée par un film résistant aux rayures.
+a|blank|nu; brillant (métal)|B2|p|Blanke Stellen am Rahmen müssen sofort gegen Rost geschützt werden.|Les endroits à nu sur le châssis doivent être protégés immédiatement contre la rouille.
+a|verzinkt|galvanisé; zingué|B2|b|Für die Außenmontage nehmen wir nur verzinkte Schrauben.|Pour le montage extérieur, nous n'utilisons que des vis galvanisées.
+a|deckend|couvrant|B2|p|Der neue Lack ist schon nach einer Schicht deckend.|La nouvelle peinture est couvrante dès la première couche.
+a|hochglänzend|très brillant; brillant miroir|B2|p|Die Edelstahlbleche werden hochglänzend poliert.|Les tôles inox sont polies brillant miroir.
+a|mehrschichtig|multicouche|B2|p|Der Korrosionsschutz ist mehrschichtig aufgebaut.|La protection anticorrosion est constituée de plusieurs couches.
+a|unbehandelt|brut; non traité|B2|b|Unbehandeltes Holz wird im Freien schnell grau.|Le bois non traité grisaille vite en extérieur.
+a|gebrauchsfertig|prêt à l'emploi|B2|b|Der Mörtel wird gebrauchsfertig im Eimer geliefert.|Le mortier est livré prêt à l'emploi dans un seau.
+a|tragend|porteur|B2|p|In tragende Wände dürfen keine Durchbrüche ohne Statiker gemacht werden.|Aucune ouverture ne doit être faite dans les murs porteurs sans ingénieur en structure.
+a|feuerfest|réfractaire; ignifuge|B2|p|Der Schmelzofen ist innen mit feuerfesten Steinen ausgekleidet.|Le four de fusion est revêtu à l'intérieur de briques réfractaires.
+a|astig|noueux|C1|p|Astiges Holz ist für sichtbare Möbelteile weniger geeignet.|Le bois noueux convient moins aux parties visibles des meubles.
+a|seidenmatt|satiné|C1|p|Der Kunde wünscht die Schaltschränke in seidenmattem Grau.|Le client souhaite les armoires électriques dans un gris satiné.
+a|ortsfest|fixe; stationnaire|C1|p|Ortsfeste Anlagen werden seltener geprüft als tragbare Geräte.|Les installations fixes sont contrôlées moins souvent que les appareils portatifs.
+a|werkseitig|en usine; d'usine|C1|p|Die Maschine wird werkseitig vormontiert und in drei Teilen geliefert.|La machine est prémontée en usine et livrée en trois parties.
+a|bündig|à fleur; affleurant|C1|p|Die Schraubenköpfe müssen bündig mit der Oberfläche abschließen.|Les têtes de vis doivent affleurer la surface.
+a|sägerau|brut de sciage|C2|a|Für die Schalung reichen sägeraue Bretter völlig aus.|Pour le coffrage, des planches brutes de sciage suffisent largement.
+adv|bauseits|à la charge du client (sur chantier)|C2|a|Der Stromanschluss für die Anlage ist bauseits zu stellen.|Le raccordement électrique de l'installation est à la charge du client.
+n|der Zollstock|mètre pliant|A2|b|Mit dem Zollstock misst er schnell die Breite der Tür nach.|Avec le mètre pliant, il vérifie rapidement la largeur de la porte.
+n|die Schubkarre|brouette|A2|b|Der Bauschutt wird mit der Schubkarre zum Container gefahren.|Les gravats sont transportés à la brouette jusqu'à la benne.
+n|das Schleifpapier|papier abrasif; papier de verre|A2|b|Für den letzten Schliff nimmt man feines Schleifpapier mit Körnung 240.|Pour la finition, on prend un papier abrasif fin de grain 240.
+n|die Farbrolle|rouleau à peinture|A2|b|Große Flächen streicht man schneller mit der Farbrolle als mit dem Pinsel.|On peint les grandes surfaces plus vite au rouleau qu'au pinceau.
+n|der Farbeimer|pot de peinture; seau de peinture|A2|b|Leere Farbeimer kommen nicht in den normalen Müll.|Les pots de peinture vides ne vont pas dans les ordures ordinaires.
+n|die Arbeitsjacke|veste de travail|A2|b|In der Arbeitsjacke steckt immer ein Bleistift und ein Messer.|Il y a toujours un crayon et un cutter dans la veste de travail.
+n|der Bauarbeiter|ouvrier du bâtiment|A2|b|Die Bauarbeiter fangen im Sommer schon um sechs Uhr an.|En été, les ouvriers du bâtiment commencent dès six heures.
+n|die Fliese|carreau|A2|b|In der Werkstatt ist eine Fliese gesprungen und muss ersetzt werden.|Dans l'atelier, un carreau s'est fendu et doit être remplacé.
+n|der Beton|béton|A2|b|Der Beton muss mindestens eine Woche aushärten, bevor die Maschine daraufkommt.|Le béton doit durcir au moins une semaine avant qu'on y pose la machine.
+n|der Kies|gravier|A2|b|Unter der Bodenplatte liegt eine Schicht aus grobem Kies.|Sous le radier se trouve une couche de gros gravier.
+n|der Leim|colle à bois|A2|b|Überschüssiger Leim wird sofort mit einem feuchten Tuch entfernt.|La colle en excès est enlevée immédiatement avec un chiffon humide.
+n|die Kreissäge|scie circulaire|A2|b|An der Kreissäge muss immer der Spaltkeil montiert sein.|Sur la scie circulaire, le couteau diviseur doit toujours être monté.
+n|der Hobel|rabot|A2|b|Mit dem Hobel nimmt er an der klemmenden Tür ein paar Millimeter weg.|Avec le rabot, il enlève quelques millimètres sur la porte qui coince.
+n|der Dübel|cheville|A2|b|Für die schwere Konsole brauchst du längere Dübel.|Pour la console lourde, tu as besoin de chevilles plus longues.
+n|die Stichsäge|scie sauteuse|B1|b|Die Aussparung für die Steckdose wird mit der Stichsäge ausgeschnitten.|L'évidement pour la prise est découpé à la scie sauteuse.
+n|der Schreiner|menuisier|B1|b|Der Schreiner baut die Holzverkleidung für den Empfang nach Maß.|Le menuisier fabrique sur mesure le lambris de l'accueil.
+n|die Tischlerei|menuiserie|B1|b|Die Tischlerei im Nachbarort fertigt unsere Transportkisten.|La menuiserie du village voisin fabrique nos caisses de transport.
+n|der Mörtel|mortier|B1|b|Der Mörtel muss gleichmäßig angerührt werden, sonst hält die Wand nicht.|Le mortier doit être gâché de manière homogène, sinon le mur ne tient pas.
+n|der Putz|enduit; crépi|B1|b|An der Außenwand bröckelt schon der Putz.|Sur le mur extérieur, l'enduit s'effrite déjà.
+n|das Gerüst|échafaudage|B1|b|Das Gerüst darf erst nach der Freigabe durch den Gerüstbauer betreten werden.|L'échafaudage ne peut être utilisé qu'après validation par l'échafaudeur.
+n|der Bauleiter|conducteur de travaux|B1|b|Der Bauleiter kontrolliert jeden Morgen den Fortschritt der Arbeiten.|Le conducteur de travaux contrôle chaque matin l'avancement des travaux.
+n|das Bauunternehmen|entreprise de construction|B1|b|Ein regionales Bauunternehmen errichtet die neue Logistikhalle.|Une entreprise de construction régionale construit le nouveau hall logistique.
+n|der Bauzaun|clôture de chantier|B1|b|Der Bauzaun verhindert, dass Unbefugte die Baustelle betreten.|La clôture de chantier empêche les personnes non autorisées d'entrer sur le chantier.
+n|der Presslufthammer|marteau-piqueur|B1|b|Mit dem Presslufthammer wird der alte Hallenboden aufgebrochen.|L'ancien sol du hall est cassé au marteau-piqueur.
+n|der Zimmermann|charpentier|B1|b|Der Zimmermann setzt die Dachbalken für das neue Vordach.|Le charpentier pose les poutres de toit du nouvel auvent.
+n|die Spanplatte|panneau de particules; aggloméré|B2|b|Die Schranktüren bestehen aus beschichteten Spanplatten.|Les portes d'armoire sont en panneaux de particules mélaminés.
+n|das Sperrholz|contreplaqué|B2|b|Der Boden der Transportkiste ist aus wasserfestem Sperrholz.|Le fond de la caisse de transport est en contreplaqué résistant à l'eau.
+n|die Maserung|veinage; veines du bois|B2|b|Bei Eiche ist die Maserung besonders deutlich zu sehen.|Sur le chêne, le veinage est particulièrement visible.
+n|die Lasur|lasure|B2|b|Eine farblose Lasur schützt das Holz und lässt die Struktur sichtbar.|Une lasure incolore protège le bois et laisse la structure visible.
+n|der Rohbau|gros œuvre|B2|p|Der Rohbau der neuen Halle soll bis Ende Oktober stehen.|Le gros œuvre du nouveau hall doit être terminé fin octobre.
+n|der Innenausbau|second œuvre; aménagement intérieur|B2|p|Im Innenausbau arbeiten gerade Elektriker und Trockenbauer gleichzeitig.|Dans le second œuvre, électriciens et plaquistes travaillent en ce moment simultanément.
+n|der Estrich|chape|B2|p|Der Estrich muss vollständig trocken sein, bevor die Beschichtung kommt.|La chape doit être complètement sèche avant l'application du revêtement.
+n|die Wärmedämmung|isolation thermique|B2|p|Durch die neue Wärmedämmung sanken die Heizkosten der Halle deutlich.|Grâce à la nouvelle isolation thermique, les frais de chauffage du hall ont nettement baissé.
+n|die Baugrube|fouille|B2|p|Die Baugrube ist mit Grundwasser vollgelaufen.|La fouille s'est remplie d'eau souterraine.
+n|der Bauherr|maître d'ouvrage|B2|p|Der Bauherr verlangt eine Fertigstellung noch vor dem Winter.|Le maître d'ouvrage exige un achèvement avant l'hiver.
+n|die Pulverbeschichtung|thermolaquage; revêtement par poudre|B2|p|Die Pulverbeschichtung ist robuster als ein normaler Nasslack.|Le thermolaquage est plus résistant qu'une peinture liquide classique.
+n|die Grundierung|apprêt; couche de fond|B2|p|Ohne Grundierung haftet der Decklack auf Aluminium schlecht.|Sans apprêt, la peinture de finition adhère mal sur l'aluminium.
+n|die Lackierkabine|cabine de peinture|B2|p|In der Lackierkabine sorgt eine Absaugung für saubere Luft.|Dans la cabine de peinture, une aspiration assure un air propre.
+n|die Spritzpistole|pistolet à peinture|B2|p|Nach jedem Farbwechsel wird die Spritzpistole gründlich gereinigt.|Après chaque changement de couleur, le pistolet à peinture est nettoyé à fond.
+n|die Schichtdicke|épaisseur de couche|B2|p|Die Schichtdicke des Lacks wird mit einem Messgerät an zehn Punkten geprüft.|L'épaisseur de couche de la peinture est contrôlée en dix points avec un appareil de mesure.
+n|die Blechbearbeitung|travail de la tôle; tôlerie|B2|p|In der Blechbearbeitung stehen zwei Laseranlagen und drei Abkantpressen.|Dans l'atelier de tôlerie, il y a deux installations laser et trois presses plieuses.
+n|das Lochblech|tôle perforée|B2|p|Die Schutzabdeckung des Lüfters besteht aus Lochblech.|Le capot de protection du ventilateur est en tôle perforée.
+n|der Amboss|enclume|B2|b|In der Lehrwerkstatt steht noch ein alter Amboss aus der Schmiede.|Dans l'atelier d'apprentissage se trouve encore une vieille enclume de la forge.
+n|die Gipskartonplatte|plaque de plâtre|B2|p|Die Trennwand im Büro besteht aus Gipskartonplatten auf einem Metallständer.|La cloison du bureau est en plaques de plâtre sur une ossature métallique.
+n|das Massivholz|bois massif|B2|b|Die Werkbänke sind aus Massivholz und halten Jahrzehnte.|Les établis sont en bois massif et durent des décennies.
+n|der Verschnitt|chutes; perte de coupe|B2|p|Durch bessere Planung konnte der Verschnitt beim Zuschneiden halbiert werden.|Grâce à une meilleure planification, les chutes lors de la découpe ont pu être réduites de moitié.
+n|das Furnier|placage|C1|p|Das Furnier wird mit einer Presse auf die Trägerplatte geklebt.|Le placage est collé sur le panneau support à l'aide d'une presse.
+n|die Bewehrung|armature|C1|p|Vor dem Betonieren prüft der Statiker die Bewehrung.|Avant le bétonnage, l'ingénieur structure vérifie l'armature.
+n|die Dampfsperre|pare-vapeur|C1|p|Ohne Dampfsperre bildet sich Kondenswasser in der Dämmung.|Sans pare-vapeur, de la condensation se forme dans l'isolant.
+n|der Polier|chef de chantier|C1|p|Der Polier teilt die Arbeiter morgens auf die Baustellenabschnitte auf.|Le chef de chantier répartit le matin les ouvriers sur les sections du chantier.
+n|die Abwicklung|développé (de tôlerie)|C1|a|Das CAD-Programm berechnet die Abwicklung des gebogenen Blechteils automatisch.|Le logiciel de CAO calcule automatiquement le développé de la pièce de tôle pliée.
+n|die Sicke|nervure|C2|a|Durch eine Sicke wird das dünne Blech deutlich steifer.|Grâce à une nervure, la tôle mince devient nettement plus rigide.
+n|die Rückfederung|retour élastique|C2|a|Beim Abkanten muss die Rückfederung des Materials einkalkuliert werden.|Lors du pliage, il faut tenir compte du retour élastique du matériau.
+v|nachzählen|recompter|B1|b|Bei der Inventur muss jedes Fach zweimal nachgezählt werden.|Lors de l'inventaire, chaque casier doit être recompté deux fois.
+v|umpacken|reconditionner; remballer|B1|b|Die beschädigten Kartons müssen vor dem Versand umgepackt werden.|Les cartons endommagés doivent être reconditionnés avant l'expédition.
+v|aufstapeln|empiler|B1|b|Mehr als vier Gitterboxen darf man nicht aufeinander aufstapeln.|On ne doit pas empiler plus de quatre caisses grillagées les unes sur les autres.
+v|abladen|décharger|A2|b|Die Stahlträger werden direkt neben der Halle abgeladen.|Les poutrelles en acier sont déchargées juste à côté du hall.
+v|ausräumen|vider|A2|b|Vor der Reparatur müssen wir den Schaltschrank komplett ausräumen.|Avant la réparation, nous devons vider entièrement l'armoire électrique.
+v|einsortieren|ranger (en triant)|B1|b|Die neuen Bohrer werden nach Durchmesser in die Kassette einsortiert.|Les nouveaux forets sont rangés par diamètre dans le coffret.
+v|kennzeichnen|marquer; identifier|B2|p|Gesperrte Teile werden mit einem roten Anhänger gekennzeichnet.|Les pièces bloquées sont marquées d'une étiquette rouge.
+v|versiegeln|sceller|B2|p|Der Container wird nach dem Beladen vom Zoll versiegelt.|Le conteneur est scellé par la douane après le chargement.
+v|einteilen|affecter; répartir|B1|b|Der Schichtleiter hat mich diese Woche für die Verpackung eingeteilt.|Le chef d'équipe m'a affecté à l'emballage cette semaine.
+v|durcharbeiten|travailler sans interruption|B1|b|Um den Auftrag fertigzubekommen, mussten wir am Wochenende durcharbeiten.|Pour terminer la commande, nous avons dû travailler sans interruption le week-end.
+v|unterschreiten|passer sous; être inférieur à|B2|p|Die Wandstärke darf an keiner Stelle zwei Millimeter unterschreiten.|L'épaisseur de paroi ne doit être inférieure à deux millimètres en aucun point.
+v|schreddern|déchiqueter; broyer|B2|b|Fehlerhafte Kunststoffteile werden geschreddert und wieder eingeschmolzen.|Les pièces plastiques défectueuses sont broyées puis refondues.
+v|abpacken|conditionner; emballer|B1|b|Die Schrauben werden in Beutel zu je hundert Stück abgepackt.|Les vis sont conditionnées en sachets de cent pièces.
+v|zwischenlagern|stocker temporairement|B2|p|Bis zur Bearbeitung müssen wir die Rohteile im Außenlager zwischenlagern.|Jusqu'à l'usinage, nous devons stocker temporairement les pièces brutes en extérieur.
+v|abfertigen|traiter (l'expédition); dédouaner|C1|p|Eilsendungen werden noch am selben Tag abgefertigt.|Les envois urgents sont traités le jour même.
+a|unvollständig|incomplet|B1|b|Die Lieferung war unvollständig, es fehlten zwei Kartons.|La livraison était incomplète, il manquait deux cartons.
+a|beschädigt|endommagé|B1|b|Beschädigte Verpackungen werden schon beim Wareneingang fotografiert.|Les emballages endommagés sont photographiés dès la réception des marchandises.
+a|abgelaufen|périmé; expiré|B1|b|Der Kleber ist abgelaufen und darf nicht mehr verwendet werden.|La colle est périmée et ne doit plus être utilisée.
+a|unleserlich|illisible|B2|b|Das Typenschild ist durch Farbe völlig unleserlich geworden.|La plaque signalétique est devenue complètement illisible à cause de la peinture.
+a|verbindlich|ferme; contraignant|B2|b|Der Lieferant hat uns einen verbindlichen Termin für Montag zugesagt.|Le fournisseur nous a promis une date ferme pour lundi.
+a|stündlich|toutes les heures; horaire|B1|b|Die Temperatur im Härteofen wird stündlich ins Protokoll eingetragen.|La température du four de trempe est notée toutes les heures dans le registre.
+n|die Prüfschärfe|sévérité du contrôle|C2|a|Nach drei schlechten Losen wird die Prüfschärfe für diesen Lieferanten erhöht.|Après trois mauvais lots, la sévérité du contrôle est renforcée pour ce fournisseur.
+n|die Fehlersammelkarte|feuille de relevé des défauts|C2|a|Auf der Fehlersammelkarte macht der Prüfer für jeden gefundenen Fehler einen Strich.|Sur la feuille de relevé des défauts, le contrôleur fait un trait pour chaque défaut trouvé.
+n|der Staplerschein|permis cariste|B2|b|Ohne Staplerschein darfst du den Gabelstapler nicht fahren.|Sans permis cariste, tu n'as pas le droit de conduire le chariot élévateur.
+n|die Ladeeinheit|unité de charge|B2|p|Eine Palette mit Stretchfolie gilt im Lager als eine Ladeeinheit.|Une palette filmée compte comme une unité de charge dans l'entrepôt.

@@ -1,0 +1,473 @@
+B2	das Metall	métal
+B2	die Legierung	alliage
+B2	die Festigkeit	résistance
+B2	die Werkstoffkunde	science des matériaux
+B2	der Werkstoff	matériau
+B2	der Konstruktionswerkstoff	matériau de structure
+B2	der Funktionswerkstoff	matériau fonctionnel
+B2	der Verbundwerkstoff	composite
+B2	die Korrosion	corrosion
+B2	die Korrosionsbeständigkeit	anticorrosion
+B2	der Verschleiß	usure
+B2	die Zähigkeit	ténacité
+B2	die Verformbarkeit	déformabilité
+B2	die Sprödigkeit	fragilité
+B2	die Härte	dureté
+B1	das Kupfer	cuivre
+B1	das Eisen	fer
+B1	der Stahl	acier
+B2	der Kohlenstoff	carbone
+B2	die Bronze	bronze
+B2	das Gusseisen	fonte
+B2	die Keramik	céramique
+B2	das Porzellan	porcelaine
+B2	das Glas	verre
+B2	das Aluminiumoxid	oxyde d'aluminium
+B2	der Kunststoff	plastique
+B2	das Polymer	polymère
+B2	das Makromolekül	macromolécule
+B2	das Monomer	monomère
+B2	der Thermoplast	thermoplastique
+B2	der Duroplast	thermodurcissable
+B2	das Elastomer	élastomère
+B2	der Weichmacher	plastifiant
+C1	das Smart Material	matériau intelligent
+B2	die Oberfläche	surface
+B2	die Haltbarkeit	durabilité
+B2	die Temperaturbeständigkeit	résistance thermique
+B2	die Oxidkeramik	céramique oxydée
+B2	die Nichtoxidkeramik	céramique non-oxyde
+B2	die Pferdestärke	CV
+B2	der Wirkungsgrad	rendement
+B2	die Solarthermie	solaire thermique
+B2	der Solarkollektor	capteur solaire
+B2	die Wärmepumpe	pompe à chaleur
+B2	der Pufferspeicher	tampon
+B2	das Rotorblatt	pale
+B2	der Rotor	rotor
+B2	die Gondel	nacelle
+B2	der Turm	mât
+B2	das Fundament	fondation
+B2	das Getriebe	boîte de vitesses
+B2	die Turbine	turbine
+B2	die Pelton-Turbine	turbine Pelton
+B2	die Kaplan-Turbine	turbine Kaplan
+B2	die Francis-Turbine	turbine Francis
+B2	der Staudamm	barrage
+B2	die Fallhöhe	hauteur de chute
+B2	der Volumenstrom	débit
+B2	die Bionik	bionique
+B2	die Selbstreinigung	auto-nettoyage
+B2	die Mikrostruktur	microstructure
+C1	die Funktionsintegration	intégration fonctionnelle
+C1	der Leichtbau	construction légère
+B2	die CAD-Programmierung	programmation CAO
+B2	die Toleranz	tolérance
+B2	das Ingenieurwesen	ingénierie
+B2	die Fachrichtung	spécialité
+B2	der Maschinenbau	construction mécanique
+B2	die Architektur	architecture
+B2	schmelzen	fondre
+B2	schneiden	couper
+B2	senken	baisser
+B2	versetzen	déplacer
+B2	zeichnen	dessiner
+B2	zerlegen	décomposer
+B2	zusammensetzen	composer
+B2	beständig	résistant
+B2	beweglich	mobile
+B2	dehnbar	ductile
+B2	dünn	mince
+B2	elastisch	élastique
+B2	formbar	malléable
+B2	formstabil	stable
+B2	glatt	lisse
+B2	hart	dur
+B2	hybrid	hybride
+B2	konstruktiv	constructif
+B2	korrosionsbeständig	anticorrosion
+B2	mechanisch	mécanique
+B2	plastisch	plastique
+B2	rotativ	rotatif
+B2	schmelzbar	fusible
+B2	schmiedbar	forgeable
+B2	spröde	fragile
+B2	technisch	technique
+B2	verformbar	déformable
+B2	verschleißfest	anti-usure
+B2	zäh	tenace
+B1	die Kupplung	accouplement
+B1	das Zahnrad	roue dentée
+B2	das Wälzlager	roulement
+B2	das Gleitlager	palier lisse
+B1	das Kugellager	roulement à billes
+B2	das Rollenlager	roulement à rouleaux
+C1	das Kegelrollenlager	roulement à rouleaux coniques
+B2	das Nadellager	roulement à aiguilles
+C1	der Lagersitz	portée de roulement
+B2	der Innenring	bague intérieure
+B2	der Außenring	bague extérieure
+C1	der Wälzkörper	élément roulant
+C1	das Stirnradgetriebe	réducteur à engrenages cylindriques
+C1	das Schneckengetriebe	réducteur à roue et vis sans fin
+C1	das Planetengetriebe	réducteur planétaire
+C1	das Kegelradgetriebe	réducteur à engrenages coniques
+C1	die Verzahnung	denture
+B2	das Ritzel	pignon
+B2	die Zahnstange	crémaillère
+B1	der Zahnriemen	courroie crantée
+B1	der Keilriemen	courroie trapézoïdale
+B1	die Riemenscheibe	poulie
+B2	der Riementrieb	transmission par courroie
+B2	der Kettentrieb	transmission par chaîne
+B2	das Kettenrad	pignon de chaîne
+B2	die Rollenkette	chaîne à rouleaux
+B1	die Unterlegscheibe	rondelle
+B2	der Federring	rondelle élastique
+B1	die Sechskantschraube	vis à tête hexagonale
+B2	die Zylinderschraube	vis à tête cylindrique
+B2	die Senkschraube	vis à tête fraisée
+B2	der Gewindestift	vis sans tête
+B1	das Gewinde	filetage
+B2	das Innengewinde	taraudage
+B2	das Außengewinde	filetage extérieur
+C1	die Schraubensicherung	freinage de vis
+B2	die Kontermutter	contre-écrou
+B2	die Sicherungsmutter	écrou de sécurité
+B1	die Flügelmutter	écrou papillon
+B2	der Niet	rivet
+C1	die Nietverbindung	assemblage riveté
+B2	der Blindniet	rivet aveugle
+B2	die Passfeder	clavette parallèle
+B2	die Keilwelle	arbre cannelé
+B2	die Nut	rainure
+B2	der Sicherungsring	circlip
+B2	der Spannstift	goupille élastique
+B2	der Splint	goupille fendue
+B1	der Bolzen	axe
+A2	die Feder	ressort
+B2	die Druckfeder	ressort de compression
+B2	die Zugfeder	ressort de traction
+C1	die Tellerfeder	rondelle Belleville
+B1	die Dichtung	joint
+B1	der O-Ring	joint torique
+C1	der Radialwellendichtring	bague d'étanchéité radiale
+B2	die Flachdichtung	joint plat
+C1	die Stopfbuchse	presse-étoupe
+C1	die Gleitringdichtung	garniture mécanique
+C1	die Klauenkupplung	accouplement à crabots
+C1	die Lamellenkupplung	embrayage multidisque
+C1	die Rutschkupplung	limiteur de couple à friction
+B2	die Nenndrehzahl	vitesse nominale
+B2	die Antriebsleistung	puissance d'entraînement
+B2	die Antriebswelle	arbre d'entraînement
+B2	die Gelenkwelle	arbre à cardan
+C1	das Kreuzgelenk	joint de cardan
+B2	das Schwungrad	volant d'inertie
+B2	die Kurbelwelle	vilebrequin
+B2	die Nockenwelle	arbre à cames
+B2	der Nocken	came
+B2	das Pleuel	bielle
+B2	die Linearführung	guidage linéaire
+C1	die Kugelumlaufspindel	vis à billes
+C1	die Fluchtung	alignement
+C1	der Fluchtungsfehler	défaut d'alignement
+C1	der Rundlauf	battement radial
+C1	der Rundlauffehler	faux-rond
+B2	die Unwucht	balourd
+C1	das Lagerspiel	jeu de roulement
+B2	die Schmierung	lubrification
+B1	das Schmierfett	graisse lubrifiante
+B2	der Schmiernippel	graisseur
+B2	die Fettpresse	pompe à graisse
+B2	das Verschleißteil	pièce d'usure
+C1	die Welle-Nabe-Verbindung	liaison arbre-moyeu
+B2	die Nabe	moyeu
+B2	der Flansch	bride
+C1	die Flanschverbindung	assemblage à brides
+B2	die Schraubenverbindung	assemblage vissé
+C1	die Vorspannkraft	force de précontrainte
+B2	das Anziehdrehmoment	couple de serrage
+C1	die Festigkeitsklasse	classe de résistance
+B2	das Maschinenelement	élément de machine
+B1	das Bauteil	composant
+B1	das Gehäuse	carter
+C1	das Festlager	palier fixe
+C1	das Loslager	palier libre
+C1	der Freilauf	roue libre
+B2	das Differenzial	différentiel
+B1	schmieren	lubrifier
+B2	abdichten	étancher
+C1	auswuchten	équilibrer
+B2	kuppeln	accoupler
+C1	kontern	bloquer avec un contre-écrou
+B1	antreiben	entraîner
+B2	einrasten	s'enclencher
+B2	verschleißen	s'user
+C1	nachschmieren	regraisser
+B2	nachziehen	resserrer
+C1	vorspannen	précontraindre
+C1	untersetzen	démultiplier
+C1	aufschrumpfen	fretter
+C1	einlaufen	se roder
+C1	festfressen	gripper
+C1	spielfrei	sans jeu
+B2	axial	axial
+B2	radial	radial
+C1	drehfest	solidaire en rotation
+B2	leichtgängig	qui tourne librement
+B2	schwergängig	dur à manœuvrer
+C1	linksgängig	à pas à gauche
+B1	quietschen	grincer
+B1	klappern	cliqueter
+B1	vibrieren	vibrer
+B1	einfetten	graisser
+B2	heißlaufen	chauffer anormalement
+B2	umlenken	renvoyer
+B2	durchrutschen	patiner
+B2	abfedern	amortir
+B1	zusammenstecken	emboîter
+B1	aufstecken	emmancher
+C1	verkanten	se mettre en biais
+B2	geräuscharm	silencieux
+B2	starr	rigide
+C1	die Festigkeitslehre	résistance des matériaux
+B2	die Druckfestigkeit	résistance à la compression
+C1	die Streckgrenze	limite d'élasticité
+C1	die Bruchdehnung	allongement à la rupture
+B2	die Zugspannung	contrainte de traction
+B2	die Druckspannung	contrainte de compression
+C1	die Biegespannung	contrainte de flexion
+C1	die Schubspannung	contrainte de cisaillement
+B2	die Torsion	torsion
+B2	die Biegung	flexion
+B2	die Durchbiegung	flèche
+B2	die Materialermüdung	fatigue du matériau
+C1	der Dauerbruch	rupture par fatigue
+C1	die Dauerfestigkeit	limite d'endurance
+C2	die Wöhlerkurve	courbe de Wöhler
+C1	die Kerbwirkung	effet d'entaille
+B2	die Kerbe	entaille
+B2	der Sicherheitsfaktor	coefficient de sécurité
+C1	die Beanspruchung	sollicitation
+C1	das Biegemoment	moment fléchissant
+C1	die Knickung	flambage
+C1	die Flächenpressung	pression de contact
+C2	das Flächenträgheitsmoment	moment quadratique
+C2	das Widerstandsmoment	module de résistance à la flexion
+C1	die zulässige Spannung	contrainte admissible
+C1	die Festigkeitsberechnung	calcul de résistance
+B2	die Steifigkeit	rigidité
+B2	die Rissbildung	fissuration
+B2	der Zugversuch	essai de traction
+C2	der Kerbschlagbiegeversuch	essai de résilience Charpy
+B2	der Baustahl	acier de construction
+B1	der Edelstahl	acier inoxydable
+B2	der Werkzeugstahl	acier à outils
+C1	der Vergütungsstahl	acier pour trempe et revenu
+C1	der Einsatzstahl	acier de cémentation
+C1	der Federstahl	acier à ressort
+B2	der Kohlenstoffstahl	acier au carbone
+C1	der Stahlguss	acier moulé
+C1	der Grauguss	fonte grise
+C1	das Legierungselement	élément d'alliage
+B2	die Aluminiumlegierung	alliage d'aluminium
+B2	das Leichtmetall	métal léger
+B2	das Nichteisenmetall	métal non ferreux
+B2	das Messing	laiton
+C1	das Polyamid	polyamide
+B2	die Kohlenstofffaser	fibre de carbone
+B2	der Kohlenstoffgehalt	teneur en carbone
+C1	das Gefüge	microstructure
+C2	der Martensit	martensite
+C2	der Austenit	austénite
+B2	der Korrosionsschutz	protection anticorrosion
+C1	das Vergüten	trempe et revenu
+C2	das Spannungsarmglühen	recuit de détente
+C1	das Einsatzhärten	cémentation
+C1	das Nitrieren	nitruration
+C1	das Abschrecken	trempe (refroidissement rapide)
+C1	die Randschicht	couche superficielle
+B2	die Spielpassung	ajustement avec jeu
+B2	die Presspassung	ajustement serré
+C1	die Übergangspassung	ajustement incertain
+C1	das Toleranzfeld	zone de tolérance
+C1	die Allgemeintoleranz	tolérance générale
+C1	die Ebenheit	planéité
+C1	die Rechtwinkligkeit	perpendicularité
+C1	die Rundheit	circularité
+C2	der Mittenrauwert	rugosité moyenne arithmétique (Ra)
+C1	die Oberflächengüte	état de surface
+B1	die technische Zeichnung	dessin technique
+C1	die Einzelteilzeichnung	dessin de définition
+C1	die Zusammenbauzeichnung	dessin d'ensemble
+B2	die Explosionsdarstellung	vue éclatée
+B2	das Schriftfeld	cartouche
+B2	die Zeichnungsnummer	numéro de plan
+B2	die Bemaßung	cotation
+B2	die Schnittdarstellung	vue en coupe
+B2	die Draufsicht	vue de dessus
+B1	die Vorderansicht	vue de face
+B1	die Seitenansicht	vue de côté
+B2	die Schraffur	hachures
+B2	die Mittellinie	axe
+B2	die verdeckte Kante	arête cachée
+B2	die Fase	chanfrein
+B2	die Rundung	arrondi
+B2	das Normteil	pièce normalisée
+C1	das Volumenmodell	modèle volumique
+C1	die Finite-Elemente-Methode	méthode des éléments finis
+B2	der Konstrukteur	concepteur
+B2	das Konstruktionsbüro	bureau d'études
+B2	das Lastenheft	cahier des charges
+C1	der Bauraum	encombrement
+C1	die Schwingungsdämpfung	amortissement des vibrations
+B2	der Schwingungsdämpfer	amortisseur de vibrations
+C1	die Schwingungsisolierung	isolation vibratoire
+B2	das Gummilager	support élastique
+C2	die Erregerfrequenz	fréquence d'excitation
+C1	die kritische Drehzahl	vitesse critique
+C1	die Laufruhe	régularité de fonctionnement
+B2	der Lagerschaden	dommage de roulement
+C2	aufkohlen	cémenter
+B2	bemaßen	coter
+B2	schraffieren	hachurer
+B2	korrodieren	se corroder
+C1	legieren	allier
+C1	beanspruchen	solliciter
+B2	konstruieren	concevoir
+B2	sich durchbiegen	fléchir
+C2	verspröden	se fragiliser
+C1	aussteifen	raidir
+C1	duktil	ductile
+B1	rostfrei	inoxydable
+C1	hochfest	à haute résistance
+C1	warmfest	résistant à chaud
+B2	temperaturbeständig	résistant à la température
+B2	gehärtet	trempé
+C1	legiert	allié
+C1	glasfaserverstärkt	renforcé de fibres de verre
+C1	schwingungsarm	à faibles vibrations
+C1	biegesteif	rigide en flexion
+C1	verwindungssteif	rigide en torsion
+B2	maßstabsgetreu	à l'échelle
+B2	steif	rigide
+B2	bruchfest	résistant à la rupture
+B2	schlagfest	résistant aux chocs
+C1	abriebfest	résistant à l'abrasion
+C1	planparallel	à faces parallèles
+B2	lotrecht	d'aplomb
+B2	der Hydraulikzylinder	vérin hydraulique
+B1	der Kolben	piston
+B2	die Kolbenstange	tige de piston
+B1	das Ventil	vanne
+B2	das Rückschlagventil	clapet anti-retour
+C1	das Druckbegrenzungsventil	limiteur de pression
+C1	das Drosselventil	valve d'étranglement
+C1	das Druckminderventil	réducteur de pression
+C2	das Proportionalventil	distributeur proportionnel
+B2	das Sicherheitsventil	soupape de sécurité
+B2	der Kugelhahn	robinet à boisseau sphérique
+B1	der Absperrhahn	robinet d'arrêt
+A2	die Pumpe	pompe
+B2	die Zahnradpumpe	pompe à engrenages
+B2	die Kolbenpumpe	pompe à pistons
+B2	die Kreiselpumpe	pompe centrifuge
+C1	die Flügelzellenpumpe	pompe à palettes
+B2	der Hydraulikmotor	moteur hydraulique
+C1	das Hydraulikaggregat	groupe hydraulique
+B2	die Hydraulikpresse	presse hydraulique
+B1	der Kompressor	compresseur
+C1	der Verdichter	compresseur
+B2	das Druckluftnetz	réseau d'air comprimé
+B2	das Hydrauliköl	huile hydraulique
+B2	der Hydraulikschlauch	flexible hydraulique
+C1	der Druckspeicher	accumulateur hydraulique
+B2	der Druckregler	régulateur de pression
+B2	der Systemdruck	pression du système
+C1	der Druckverlust	perte de charge
+C1	die Kavitation	cavitation
+B2	die Schnellkupplung	raccord rapide
+B2	die Verschraubung	raccord vissé
+B1	die Schlauchschelle	collier de serrage
+B1	die Rohrleitung	tuyauterie
+B2	die Saugleitung	conduite d'aspiration
+B2	die Druckleitung	conduite de refoulement
+C1	die Förderhöhe	hauteur manométrique
+C1	das Schauglas	voyant de niveau
+C1	die Dichtheitsprüfung	essai d'étanchéité
+B2	die Undichtigkeit	défaut d'étanchéité
+B1	die Hebebühne	pont élévateur
+B2	der Wärmetauscher	échangeur de chaleur
+B2	der Ölkühler	refroidisseur d'huile
+B2	der Kühlkreislauf	circuit de refroidissement
+B2	das Kühlmittel	liquide de refroidissement
+B2	die Betriebstemperatur	température de service
+B2	der Verbrennungsmotor	moteur à combustion interne
+B2	der Hubraum	cylindrée
+B2	der Kolbenring	segment de piston
+B2	der Zylinderkopf	culasse
+B2	die Zylinderkopfdichtung	joint de culasse
+B2	der Turbolader	turbocompresseur
+C1	die Dampfturbine	turbine à vapeur
+C1	die Gasturbine	turbine à gaz
+C1	das Laufrad	roue (de pompe)
+B2	das Lüfterrad	hélice de ventilateur
+B1	die Kreuzschlitzschraube	vis cruciforme
+B1	der Maulschlüssel	clé plate
+B1	der Ringschlüssel	clé polygonale
+B1	der Rollgabelschlüssel	clé à molette
+B1	die Ratsche	clé à cliquet
+B1	der Steckschlüssel	clé à douille
+B2	der Innensechskantschlüssel	clé six pans
+B2	der Schlagschrauber	clé à chocs
+B1	die Kombizange	pince universelle
+B1	die Wasserpumpenzange	pince multiprise
+B1	der Seitenschneider	pince coupante
+B1	die Spitzzange	pince à bec long
+B2	die Rohrzange	clé serre-tube
+B2	die Sicherungsringzange	pince à circlips
+B1	der Gummihammer	maillet en caoutchouc
+B2	der Fäustel	massette
+B2	der Meißel	burin
+C1	der Splinttreiber	chasse-goupille
+B1	die Bügelsäge	scie à métaux
+B2	die Blechschere	cisaille à tôle
+B2	der Anschlagwinkel	équerre à chapeau
+A2	die Wasserwaage	niveau à bulle
+C1	das Windeisen	tourne-à-gauche
+B2	der Abzieher	extracteur
+B2	die Reißnadel	pointe à tracer
+A2	der Werkzeugkasten	boîte à outils
+B2	der Werkstattwagen	servante d'atelier
+B1	die Schraubzwinge	serre-joint
+A2	die Drahtbürste	brosse métallique
+B1	der Gliedermaßstab	mètre pliant
+A2	das Maßband	mètre ruban
+B1	die Ölkanne	burette d'huile
+C1	verdichten	comprimer
+B2	ansaugen	aspirer
+C1	drosseln	étrangler
+B2	absperren	fermer
+C1	ankörnen	pointer
+C1	anreißen	tracer
+B1	lockern	desserrer
+C1	instand setzen	remettre en état
+B1	einölen	huiler
+B2	zentrieren	centrer
+B2	festklemmen	bloquer
+A2	abschrauben	dévisser
+A2	anschrauben	visser
+C1	aufhebeln	forcer avec un levier
+C1	druckfest	résistant à la pression
+B2	wassergekühlt	refroidi par eau
+B2	luftgekühlt	refroidi par air
+B1	verstellbar	réglable
+C1	ausgeschlagen	ovalisé
+B2	zweistufig	à deux étages
+B2	mehrstufig	à plusieurs étages
+B2	handfest	serré à la main
+B2	abgedichtet	étanche
+B1	auseinanderbauen	démonter
+B1	einhängen	accrocher
+B1	ölig	huileux

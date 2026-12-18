@@ -13,7 +13,7 @@ const btnCls: Record<BtnVariant, string> = {
 };
 export function Button({ variant = 'primary', className = '', size = 'md', ...p }: ButtonHTMLAttributes<HTMLButtonElement> & { variant?: BtnVariant; size?: 'sm' | 'md' | 'lg' }) {
   const s = size === 'sm' ? 'px-3 py-2 text-sm' : size === 'lg' ? 'px-5 py-4 text-base' : 'px-4 py-3 text-[15px]';
-  return <button {...p} className={`inline-flex items-center justify-center gap-2 rounded-2xl font-semibold transition disabled:opacity-40 ${s} ${btnCls[variant]} ${className}`} />;
+  return <button {...p} className={`inline-flex items-center justify-center gap-2.5 rounded-2xl font-semibold transition disabled:opacity-40 ${s} ${btnCls[variant]} ${className}`} />;
 }
 
 export function Segmented<T extends string>({ value, options, onChange, label }: { value: T; options: { k: T; label: ReactNode }[]; onChange: (v: T) => void; label: string }) {
@@ -32,7 +32,7 @@ export function Segmented<T extends string>({ value, options, onChange, label }:
 export function Chip({ on, children, onClick, title }: { on?: boolean; children: ReactNode; onClick?: () => void; title?: string }) {
   return (
     <button onClick={onClick} title={title} aria-pressed={on}
-      className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm font-semibold transition ${on ? 'bg-brand-600 text-white' : 'bg-white text-slate-700 ring-1 ring-slate-200 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-700'}`}>
+      className={`shrink-0 rounded-full px-3 py-2 text-sm font-semibold transition ${on ? 'bg-brand-600 text-white' : 'bg-white text-slate-700 ring-1 ring-slate-200 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-700'}`}>
       {children}
     </button>
   );

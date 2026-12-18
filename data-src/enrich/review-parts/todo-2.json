@@ -1,0 +1,3119 @@
+[
+ {
+  "key": "technik|die Fotodiode",
+  "de": "die Fotodiode",
+  "kind": "n",
+  "fr": "photodiode",
+  "niv": "B1",
+  "exDe": "Die Fotodiode im Empfänger erkennt die Lichtimpulse der Fernbedienung.",
+  "exFr": "La photodiode du récepteur détecte les impulsions lumineuses de la télécommande.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Freilaufdiode",
+  "de": "die Freilaufdiode",
+  "kind": "n",
+  "fr": "diode de roue libre",
+  "niv": "B2",
+  "exDe": "Parallel zur Relaisspule gehört immer eine Freilaufdiode gegen Spannungsspitzen.",
+  "exFr": "En parallèle de la bobine du relais, il faut toujours une diode de roue libre contre les pics de tension.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Brückengleichrichter",
+  "de": "der Brückengleichrichter",
+  "kind": "n",
+  "fr": "pont redresseur",
+  "niv": "B2",
+  "exDe": "Im Netzteil ist ein Brückengleichrichter mit vier Dioden verbaut.",
+  "exFr": "Un pont redresseur à quatre diodes est intégré dans le bloc d'alimentation.",
+  "sourcesFr": [
+   "pont de diodes",
+   "pont de Graetz"
+  ]
+ },
+ {
+  "key": "technik|die Durchlassspannung",
+  "de": "die Durchlassspannung",
+  "kind": "n",
+  "fr": "tension directe ; tension de seuil",
+  "niv": "B2",
+  "exDe": "Eine Siliziumdiode hat eine Durchlassspannung von etwa 0,7 Volt.",
+  "exFr": "Une diode au silicium a une tension directe d'environ 0,7 volt.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Sperrspannung",
+  "de": "die Sperrspannung",
+  "kind": "n",
+  "fr": "tension inverse",
+  "niv": "B2",
+  "exDe": "Die maximale Sperrspannung der Diode darf im Betrieb nie überschritten werden.",
+  "exFr": "La tension inverse maximale de la diode ne doit jamais être dépassée en fonctionnement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Durchlassrichtung",
+  "de": "die Durchlassrichtung",
+  "kind": "n",
+  "fr": "sens passant",
+  "niv": "B2",
+  "exDe": "In Durchlassrichtung leitet die Diode, in Gegenrichtung sperrt sie.",
+  "exFr": "Dans le sens passant la diode conduit, dans le sens inverse elle bloque.",
+  "sourcesFr": [
+   "Durchlassrichtung"
+  ]
+ },
+ {
+  "key": "technik|die Sperrschicht",
+  "de": "die Sperrschicht",
+  "kind": "n",
+  "fr": "zone de charge d'espace ; zone de déplétion",
+  "niv": "C1",
+  "exDe": "Mit steigender Sperrspannung wird die Sperrschicht der Diode breiter.",
+  "exFr": "Quand la tension inverse augmente, la zone de charge d'espace de la diode s'élargit.",
+  "sourcesFr": [
+   "Sperrschicht"
+  ]
+ },
+ {
+  "key": "technik|der Emitter",
+  "de": "der Emitter",
+  "kind": "n",
+  "fr": "émetteur",
+  "niv": "B2",
+  "exDe": "Bei der Emitterschaltung liegt der Emitter direkt an Masse.",
+  "exFr": "Dans le montage émetteur commun, l'émetteur est directement relié à la masse.",
+  "sourcesFr": [
+   "Emitter"
+  ]
+ },
+ {
+  "key": "technik|die Emitterschaltung",
+  "de": "die Emitterschaltung",
+  "kind": "n",
+  "fr": "montage émetteur commun",
+  "niv": "C1",
+  "exDe": "Die Emitterschaltung liefert eine hohe Spannungsverstärkung, dreht aber die Phase um.",
+  "exFr": "Le montage émetteur commun fournit un gain en tension élevé, mais inverse la phase.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Stromverstärkung",
+  "de": "die Stromverstärkung",
+  "kind": "n",
+  "fr": "gain en courant",
+  "niv": "B2",
+  "exDe": "Laut Datenblatt liegt die Stromverstärkung des Transistors bei etwa zweihundert.",
+  "exFr": "D'après la fiche technique, le gain en courant du transistor est d'environ deux cents.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Durchbruchspannung",
+  "de": "die Durchbruchspannung",
+  "kind": "n",
+  "fr": "tension de claquage",
+  "niv": "C1",
+  "exDe": "Oberhalb der Durchbruchspannung steigt der Strom durch die Diode schlagartig an.",
+  "exFr": "Au-delà de la tension de claquage, le courant dans la diode augmente brusquement.",
+  "sourcesFr": [
+   "Durchbruchspannung"
+  ]
+ },
+ {
+  "key": "technik|der Linearregler",
+  "de": "der Linearregler",
+  "kind": "n",
+  "fr": "régulateur linéaire",
+  "niv": "B2",
+  "exDe": "Ein Linearregler ist einfach und rauscharm, verheizt aber viel Energie.",
+  "exFr": "Un régulateur linéaire est simple et peu bruyant, mais il gaspille beaucoup d'énergie en chaleur.",
+  "sourcesFr": [
+   "régulateur de tension",
+   "Regulateur de tension"
+  ]
+ },
+ {
+  "key": "technik|die Mitkopplung",
+  "de": "die Mitkopplung",
+  "kind": "n",
+  "fr": "réaction positive",
+  "niv": "C1",
+  "exDe": "Beim Komparator mit Hysterese sorgt eine Mitkopplung für sauberes Umschalten.",
+  "exFr": "Dans le comparateur à hystérésis, une réaction positive assure une commutation nette.",
+  "sourcesFr": [
+   "rétroaction positive"
+  ]
+ },
+ {
+  "key": "technik|der Impedanzwandler",
+  "de": "der Impedanzwandler",
+  "kind": "n",
+  "fr": "adaptateur d'impédance ; suiveur de tension",
+  "niv": "C1",
+  "exDe": "Der Impedanzwandler entkoppelt den hochohmigen Sensor vom nachfolgenden Filter.",
+  "exFr": "L'adaptateur d'impédance découple le capteur à haute impédance du filtre qui suit.",
+  "sourcesFr": [
+   "Buffer"
+  ]
+ },
+ {
+  "key": "technik|der Eingangswiderstand",
+  "de": "der Eingangswiderstand",
+  "kind": "n",
+  "fr": "résistance d'entrée",
+  "niv": "B2",
+  "exDe": "Ein hoher Eingangswiderstand belastet die Signalquelle kaum.",
+  "exFr": "Une résistance d'entrée élevée charge à peine la source du signal.",
+  "sourcesFr": [
+   "impédance du circuit d'entrée"
+  ]
+ },
+ {
+  "key": "technik|der Ausgangswiderstand",
+  "de": "der Ausgangswiderstand",
+  "kind": "n",
+  "fr": "résistance de sortie",
+  "niv": "B2",
+  "exDe": "Der geringe Ausgangswiderstand erlaubt es, auch lange Leitungen zu treiben.",
+  "exFr": "La faible résistance de sortie permet d'attaquer aussi de longues lignes.",
+  "sourcesFr": [
+   "impédance du circuit de sortie"
+  ]
+ },
+ {
+  "key": "technik|die Offsetspannung",
+  "de": "die Offsetspannung",
+  "kind": "n",
+  "fr": "tension de décalage ; tension d'offset",
+  "niv": "C1",
+  "exDe": "Die Offsetspannung des Verstärkers muss vor der Messung kompensiert werden.",
+  "exFr": "La tension de décalage de l'amplificateur doit être compensée avant la mesure.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Übersteuerung",
+  "de": "die Übersteuerung",
+  "kind": "n",
+  "fr": "saturation ; écrêtage",
+  "niv": "B2",
+  "exDe": "Bei Übersteuerung werden die Spitzen des Sinussignals abgeschnitten.",
+  "exFr": "En cas de saturation, les crêtes du signal sinusoïdal sont écrêtées.",
+  "sourcesFr": [
+   "clipping (audio)"
+  ]
+ },
+ {
+  "key": "technik|die Endstufe",
+  "de": "die Endstufe",
+  "kind": "n",
+  "fr": "étage de sortie ; étage de puissance",
+  "niv": "B2",
+  "exDe": "Die Endstufe des Audioverstärkers liefert zweimal fünfzig Watt.",
+  "exFr": "L'étage de sortie de l'amplificateur audio fournit deux fois cinquante watts.",
+  "sourcesFr": [
+   "Endstufe"
+  ]
+ },
+ {
+  "key": "technik|die Versorgungsspannung",
+  "de": "die Versorgungsspannung",
+  "kind": "n",
+  "fr": "tension d'alimentation",
+  "niv": "B1",
+  "exDe": "Bevor du die Platine anschließt, prüfe die Versorgungsspannung mit dem Multimeter.",
+  "exFr": "Avant de brancher la carte, vérifie la tension d'alimentation avec le multimètre.",
+  "sourcesFr": [
+   "source de tension"
+  ]
+ },
+ {
+  "key": "technik|der Gleichspannungswandler",
+  "de": "der Gleichspannungswandler",
+  "kind": "n",
+  "fr": "convertisseur continu-continu ; convertisseur DC-DC",
+  "niv": "B2",
+  "exDe": "Ein Gleichspannungswandler erzeugt aus zwölf Volt die benötigten 3,3 Volt.",
+  "exFr": "Un convertisseur continu-continu produit les 3,3 volts nécessaires à partir de douze volts.",
+  "sourcesFr": [
+   "convertisseur de tension continue",
+   "transformateur de tension",
+   "transformateur de tension monophasé"
+  ]
+ },
+ {
+  "key": "technik|die Schaltfrequenz",
+  "de": "die Schaltfrequenz",
+  "kind": "n",
+  "fr": "fréquence de découpage",
+  "niv": "B2",
+  "exDe": "Eine höhere Schaltfrequenz erlaubt kleinere Spulen, erhöht aber die Schaltverluste.",
+  "exFr": "Une fréquence de découpage plus élevée permet des bobines plus petites, mais augmente les pertes de commutation.",
+  "sourcesFr": [
+   "fréquence d'horloge",
+   "fréquence du processeur"
+  ]
+ },
+ {
+  "key": "technik|die Strombegrenzung",
+  "de": "die Strombegrenzung",
+  "kind": "n",
+  "fr": "limitation de courant",
+  "niv": "B1",
+  "exDe": "Stell am Labornetzteil eine Strombegrenzung ein, bevor du die neue Schaltung testest.",
+  "exFr": "Règle une limitation de courant sur l'alimentation de laboratoire avant de tester le nouveau circuit.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Leiterbahn",
+  "de": "die Leiterbahn",
+  "kind": "n",
+  "fr": "piste (conductrice)",
+  "niv": "B2",
+  "exDe": "Eine gerissene Leiterbahn lässt sich mit einem dünnen Draht überbrücken.",
+  "exFr": "Une piste coupée peut être pontée avec un fil fin.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Lötstelle",
+  "de": "die Lötstelle",
+  "kind": "n",
+  "fr": "soudure ; point de soudure",
+  "niv": "B2",
+  "exDe": "Eine kalte Lötstelle erkennt man an ihrer matten, rissigen Oberfläche.",
+  "exFr": "On reconnaît une soudure froide à sa surface mate et fissurée.",
+  "sourcesFr": [
+   "brasage",
+   "brasure"
+  ]
+ },
+ {
+  "key": "technik|die Entlötlitze",
+  "de": "die Entlötlitze",
+  "kind": "n",
+  "fr": "tresse à dessouder",
+  "niv": "B2",
+  "exDe": "Mit der Entlötlitze saugst du das überschüssige Zinn von den Pads ab.",
+  "exFr": "Avec la tresse à dessouder, tu absorbes l'étain en excès sur les pastilles.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Entlötpumpe",
+  "de": "die Entlötpumpe",
+  "kind": "n",
+  "fr": "pompe à dessouder",
+  "niv": "B1",
+  "exDe": "Die Entlötpumpe saugt das flüssige Zinn aus der Bohrung.",
+  "exFr": "La pompe à dessouder aspire l'étain liquide hors du trou.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Flussmittel",
+  "de": "das Flussmittel",
+  "kind": "n",
+  "fr": "flux (de brasage)",
+  "niv": "B2",
+  "exDe": "Etwas Flussmittel sorgt dafür, dass das Zinn besser fließt.",
+  "exFr": "Un peu de flux permet à l'étain de mieux couler.",
+  "sourcesFr": [
+   "flux de brasage",
+   "Flussmittel"
+  ]
+ },
+ {
+  "key": "technik|die Lötstation",
+  "de": "die Lötstation",
+  "kind": "n",
+  "fr": "station de soudage",
+  "niv": "B1",
+  "exDe": "An der Lötstation stellst du die Temperatur auf etwa 350 Grad ein.",
+  "exFr": "Sur la station de soudage, tu règles la température à environ 350 degrés.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Lötpaste",
+  "de": "die Lötpaste",
+  "kind": "n",
+  "fr": "pâte à braser",
+  "niv": "B2",
+  "exDe": "Die Lötpaste wird mit einer Schablone auf die Pads gedruckt.",
+  "exFr": "La pâte à braser est imprimée sur les pastilles à l'aide d'un pochoir.",
+  "sourcesFr": [
+   "Crème à braser"
+  ]
+ },
+ {
+  "key": "technik|das Lötauge",
+  "de": "das Lötauge",
+  "kind": "n",
+  "fr": "pastille (de soudure)",
+  "niv": "B2",
+  "exDe": "Beim Auslöten hat sich das Lötauge von der Platine gelöst.",
+  "exFr": "Lors du dessoudage, la pastille s'est décollée de la carte.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Bestückung",
+  "de": "die Bestückung",
+  "kind": "n",
+  "fr": "implantation des composants ; assemblage",
+  "niv": "B2",
+  "exDe": "Die Bestückung der Platinen erfolgt vollautomatisch.",
+  "exFr": "L'implantation des composants sur les cartes se fait de manière entièrement automatique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Wellenlöten",
+  "de": "das Wellenlöten",
+  "kind": "n",
+  "fr": "brasage à la vague",
+  "niv": "C1",
+  "exDe": "Bedrahtete Bauteile werden in der Serie meist durch Wellenlöten verbunden.",
+  "exFr": "En série, les composants à fils sont généralement assemblés par brasage à la vague.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Lötstopplack",
+  "de": "der Lötstopplack",
+  "kind": "n",
+  "fr": "vernis épargne ; vernis de protection de soudure",
+  "niv": "C2",
+  "exDe": "Der grüne Lötstopplack verhindert, dass das Zinn zwischen den Leiterbahnen verläuft.",
+  "exFr": "Le vernis épargne vert empêche l'étain de couler entre les pistes.",
+  "sourcesFr": [
+   "vernis-épargne",
+   "masque de soudure"
+  ]
+ },
+ {
+  "key": "technik|die Massefläche",
+  "de": "die Massefläche",
+  "kind": "n",
+  "fr": "plan de masse",
+  "niv": "B2",
+  "exDe": "Eine durchgehende Massefläche auf der Unterseite verbessert die Störfestigkeit.",
+  "exFr": "Un plan de masse continu sur la face inférieure améliore l'immunité aux perturbations.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Stiftleiste",
+  "de": "die Stiftleiste",
+  "kind": "n",
+  "fr": "barrette à broches",
+  "niv": "B2",
+  "exDe": "Über die Stiftleiste wird der Programmieradapter angeschlossen.",
+  "exFr": "L'adaptateur de programmation est raccordé par la barrette à broches.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Lochrasterplatine",
+  "de": "die Lochrasterplatine",
+  "kind": "n",
+  "fr": "plaque à trous ; carte de prototypage",
+  "niv": "B1",
+  "exDe": "Den Prototyp haben wir zuerst auf einer Lochrasterplatine aufgebaut.",
+  "exFr": "Nous avons d'abord monté le prototype sur une plaque à trous.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Steckbrett",
+  "de": "das Steckbrett",
+  "kind": "n",
+  "fr": "plaque d'essai ; breadboard",
+  "niv": "B1",
+  "exDe": "Auf dem Steckbrett lässt sich die Schaltung ohne Löten ausprobieren.",
+  "exFr": "Sur la plaque d'essai, on peut essayer le circuit sans soudure.",
+  "sourcesFr": [
+   "Platine Labdec"
+  ]
+ },
+ {
+  "key": "technik|die Litze",
+  "de": "die Litze",
+  "kind": "n",
+  "fr": "fil multibrin",
+  "niv": "B2",
+  "exDe": "Für bewegliche Verbindungen ist flexible Litze besser geeignet als starrer Draht.",
+  "exFr": "Pour les liaisons mobiles, le fil multibrin souple convient mieux que le fil rigide.",
+  "sourcesFr": [
+   "Lice",
+   "lame",
+   "maille",
+   "Lizo",
+   "Litze",
+   "Toron (textile)"
+  ]
+ },
+ {
+  "key": "technik|der Bestückungsautomat",
+  "de": "der Bestückungsautomat",
+  "kind": "n",
+  "fr": "machine de placement de composants",
+  "niv": "C1",
+  "exDe": "Der Bestückungsautomat setzt mehrere tausend Bauteile pro Stunde auf die Platinen.",
+  "exFr": "La machine de placement pose plusieurs milliers de composants par heure sur les cartes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|einlöten",
+  "de": "einlöten",
+  "kind": "v",
+  "fr": "souder (en place)",
+  "niv": "B1",
+  "exDe": "Der neue Kondensator muss mit der richtigen Polung eingelötet werden.",
+  "exFr": "Le nouveau condensateur doit être soudé en respectant la bonne polarité.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|auslöten",
+  "de": "auslöten",
+  "kind": "v",
+  "fr": "dessouder",
+  "niv": "B1",
+  "exDe": "Um den Chip zu tauschen, musst du ihn zuerst vorsichtig auslöten.",
+  "exFr": "Pour remplacer la puce, tu dois d'abord la dessouder avec précaution.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|ätzen",
+  "de": "ätzen",
+  "kind": "v",
+  "fr": "graver (chimiquement)",
+  "niv": "B2",
+  "exDe": "Früher haben wir die Leiterplatten im Labor selbst mit Eisenchlorid geätzt.",
+  "exFr": "Autrefois, nous gravions nous-mêmes les circuits imprimés au perchlorure de fer au laboratoire.",
+  "sourcesFr": [
+   "cautériser",
+   "corroder"
+  ]
+ },
+ {
+  "key": "technik|dotieren",
+  "de": "dotieren",
+  "kind": "v",
+  "fr": "doper",
+  "niv": "C1",
+  "exDe": "Das Silizium wird gezielt mit Phosphor dotiert, um freie Elektronen zu erzeugen.",
+  "exFr": "Le silicium est dopé de façon ciblée au phosphore pour créer des électrons libres.",
+  "sourcesFr": [
+   "doter"
+  ]
+ },
+ {
+  "key": "technik|invertieren",
+  "de": "invertieren",
+  "kind": "v",
+  "fr": "inverser",
+  "niv": "B2",
+  "exDe": "Diese Stufe invertiert das Signal und verstärkt es gleichzeitig um den Faktor zehn.",
+  "exFr": "Cet étage inverse le signal et l'amplifie en même temps d'un facteur dix.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|durchschalten",
+  "de": "durchschalten",
+  "kind": "v",
+  "fr": "devenir passant ; commuter",
+  "niv": "B2",
+  "exDe": "Sobald die Gatespannung hoch genug ist, schaltet der MOSFET vollständig durch.",
+  "exFr": "Dès que la tension de grille est assez élevée, le MOSFET devient complètement passant.",
+  "sourcesFr": [
+   "relier",
+   "connecter",
+   "transmettre"
+  ]
+ },
+ {
+  "key": "technik|ansteuern",
+  "de": "ansteuern",
+  "kind": "v",
+  "fr": "piloter ; commander",
+  "niv": "B1",
+  "exDe": "Der Mikrocontroller kann den Motor nur über einen Treiberbaustein ansteuern.",
+  "exFr": "Le microcontrôleur ne peut piloter le moteur que par l'intermédiaire d'un circuit de commande.",
+  "sourcesFr": [
+   "se diriger",
+   "mettre le cap"
+  ]
+ },
+ {
+  "key": "technik|entkoppeln",
+  "de": "entkoppeln",
+  "kind": "v",
+  "fr": "découpler",
+  "niv": "C1",
+  "exDe": "Jeder Logikbaustein wird mit einem eigenen Kondensator von der Versorgung entkoppelt.",
+  "exFr": "Chaque circuit logique est découplé de l'alimentation par son propre condensateur.",
+  "sourcesFr": [
+   "désaccoupler"
+  ]
+ },
+ {
+  "key": "technik|abgreifen",
+  "de": "abgreifen",
+  "kind": "v",
+  "fr": "prélever (une tension)",
+  "niv": "C1",
+  "exDe": "Am Schleifer des Potentiometers kann man jede beliebige Teilspannung abgreifen.",
+  "exFr": "Sur le curseur du potentiomètre, on peut prélever n'importe quelle tension partielle.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|hochohmig",
+  "de": "hochohmig",
+  "kind": "a",
+  "fr": "à haute impédance ; à forte résistance",
+  "niv": "B2",
+  "exDe": "Der Eingang des Messverstärkers ist sehr hochohmig.",
+  "exFr": "L'entrée de l'amplificateur de mesure est à très haute impédance.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|niederohmig",
+  "de": "niederohmig",
+  "kind": "a",
+  "fr": "à faible impédance ; à faible résistance",
+  "niv": "B2",
+  "exDe": "Die Masseverbindung muss möglichst niederohmig ausgeführt werden.",
+  "exFr": "La liaison de masse doit être réalisée avec une résistance aussi faible que possible.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|rauscharm",
+  "de": "rauscharm",
+  "kind": "a",
+  "fr": "à faible bruit",
+  "niv": "B2",
+  "exDe": "Für das Mikrofon brauchen wir einen besonders rauscharmen Vorverstärker.",
+  "exFr": "Pour le microphone, il nous faut un préamplificateur à particulièrement faible bruit.",
+  "sourcesFr": [
+   "à faible niveau sonore"
+  ]
+ },
+ {
+  "key": "technik|invertierend",
+  "de": "invertierend",
+  "kind": "a",
+  "fr": "inverseur",
+  "niv": "C1",
+  "exDe": "Am invertierenden Eingang des Operationsverstärkers liegt die Rückführung.",
+  "exFr": "La boucle de retour est reliée à l'entrée inverseuse de l'amplificateur opérationnel.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|temperaturabhängig",
+  "de": "temperaturabhängig",
+  "kind": "a",
+  "fr": "dépendant de la température",
+  "niv": "B1",
+  "exDe": "Der Widerstandswert eines Heißleiters ist stark temperaturabhängig.",
+  "exFr": "La valeur de résistance d'une thermistance CTN dépend fortement de la température.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|lichtempfindlich",
+  "de": "lichtempfindlich",
+  "kind": "a",
+  "fr": "photosensible ; sensible à la lumière",
+  "niv": "B1",
+  "exDe": "Die lichtempfindliche Schicht der Platine darf nicht ins Sonnenlicht gelangen.",
+  "exFr": "La couche photosensible de la carte ne doit pas être exposée au soleil.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|steckbar",
+  "de": "steckbar",
+  "kind": "a",
+  "fr": "enfichable",
+  "niv": "B1",
+  "exDe": "Das Funkmodul ist steckbar und lässt sich ohne Werkzeug austauschen.",
+  "exFr": "Le module radio est enfichable et peut être remplacé sans outil.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verlustbehaftet",
+  "de": "verlustbehaftet",
+  "kind": "a",
+  "fr": "avec pertes",
+  "niv": "C1",
+  "exDe": "Jede reale Spule ist verlustbehaftet, weil ihr Draht einen Widerstand hat.",
+  "exFr": "Toute bobine réelle présente des pertes, car son fil a une résistance.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das eingebettete System",
+  "de": "das eingebettete System",
+  "kind": "n",
+  "fr": "système embarqué",
+  "niv": "B2",
+  "exDe": "In jeder Waschmaschine steckt heute ein eingebettetes System.",
+  "exFr": "Aujourd'hui, chaque lave-linge contient un système embarqué.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Stromsparmodus",
+  "de": "der Stromsparmodus",
+  "kind": "n",
+  "fr": "mode économie d'énergie",
+  "niv": "B1",
+  "exDe": "Im Stromsparmodus hält die Batterie des Funksensors mehrere Jahre.",
+  "exFr": "En mode économie d'énergie, la pile du capteur radio dure plusieurs années.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Ruhestrom",
+  "de": "der Ruhestrom",
+  "kind": "n",
+  "fr": "courant de repos",
+  "niv": "B2",
+  "exDe": "Der Ruhestrom der gesamten Schaltung liegt unter zehn Mikroampere.",
+  "exFr": "Le courant de repos de l'ensemble du circuit est inférieur à dix microampères.",
+  "sourcesFr": [
+   "Tension de polarisation"
+  ]
+ },
+ {
+  "key": "technik|der Logikpegel",
+  "de": "der Logikpegel",
+  "kind": "n",
+  "fr": "niveau logique",
+  "niv": "B2",
+  "exDe": "Der Sensor arbeitet mit 3,3-Volt-Logikpegeln und verträgt keine fünf Volt.",
+  "exFr": "Le capteur fonctionne avec des niveaux logiques de 3,3 volts et ne supporte pas cinq volts.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Pegelwandler",
+  "de": "der Pegelwandler",
+  "kind": "n",
+  "fr": "convertisseur de niveau ; adaptateur de niveau",
+  "niv": "C1",
+  "exDe": "Zwischen dem Fünf-Volt-Display und dem Controller sitzt ein Pegelwandler.",
+  "exFr": "Un convertisseur de niveau est placé entre l'afficheur cinq volts et le contrôleur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Flanke",
+  "de": "die Flanke",
+  "kind": "n",
+  "fr": "front (d'un signal)",
+  "niv": "C1",
+  "exDe": "Der Zähler reagiert nur auf die steigende Flanke des Eingangssignals.",
+  "exFr": "Le compteur ne réagit qu'au front montant du signal d'entrée.",
+  "sourcesFr": [
+   "flanc",
+   "Flanke",
+   "Cross",
+   "flanc dextre",
+   "adextré",
+   "oldal",
+   "Position union de l'aigle",
+   "Position union de l’aigle",
+   "Position vignes enlacées",
+   "Union de l'aigle"
+  ]
+ },
+ {
+  "key": "technik|der Halbaddierer",
+  "de": "der Halbaddierer",
+  "kind": "n",
+  "fr": "demi-additionneur",
+  "niv": "C1",
+  "exDe": "Ein Halbaddierer lässt sich aus einem XOR- und einem UND-Gatter aufbauen.",
+  "exFr": "Un demi-additionneur peut être réalisé avec une porte XOR et une porte ET.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Signallaufzeit",
+  "de": "die Signallaufzeit",
+  "kind": "n",
+  "fr": "temps de propagation (du signal)",
+  "niv": "C1",
+  "exDe": "Bei hohen Frequenzen spielt die Signallaufzeit auf den Leiterbahnen eine Rolle.",
+  "exFr": "Aux fréquences élevées, le temps de propagation sur les pistes joue un rôle.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Störsignal",
+  "de": "das Störsignal",
+  "kind": "n",
+  "fr": "signal parasite",
+  "niv": "B1",
+  "exDe": "Auf dem Oszilloskop sieht man ein Störsignal mit genau fünfzig Hertz.",
+  "exFr": "Sur l'oscilloscope, on voit un signal parasite d'exactement cinquante hertz.",
+  "sourcesFr": [
+   "Interférence",
+   "Interference (communication)"
+  ]
+ },
+ {
+  "key": "technik|das Nutzsignal",
+  "de": "das Nutzsignal",
+  "kind": "n",
+  "fr": "signal utile",
+  "niv": "B2",
+  "exDe": "Das Nutzsignal geht fast im Rauschen unter.",
+  "exFr": "Le signal utile est presque noyé dans le bruit.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Fourier-Transformation",
+  "de": "die Fourier-Transformation",
+  "kind": "n",
+  "fr": "transformée de Fourier",
+  "niv": "C1",
+  "exDe": "Mit einer schnellen Fourier-Transformation zerlegen wir das Signal in seine Frequenzanteile.",
+  "exFr": "Avec une transformée de Fourier rapide, nous décomposons le signal en ses composantes fréquentielles.",
+  "sourcesFr": [
+   "transformation de Fourier"
+  ]
+ },
+ {
+  "key": "technik|der Quantisierungsfehler",
+  "de": "der Quantisierungsfehler",
+  "kind": "n",
+  "fr": "erreur de quantification",
+  "niv": "C2",
+  "exDe": "Ein Wandler mit mehr Bit verringert den Quantisierungsfehler.",
+  "exFr": "Un convertisseur avec plus de bits réduit l'erreur de quantification.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Rechtecksignal",
+  "de": "das Rechtecksignal",
+  "kind": "n",
+  "fr": "signal carré",
+  "niv": "B1",
+  "exDe": "Der Ausgang des Timers liefert ein sauberes Rechtecksignal.",
+  "exFr": "La sortie du temporisateur fournit un signal carré propre.",
+  "sourcesFr": [
+   "Rechtecksignal"
+  ]
+ },
+ {
+  "key": "technik|das Dreiecksignal",
+  "de": "das Dreiecksignal",
+  "kind": "n",
+  "fr": "signal triangulaire",
+  "niv": "B1",
+  "exDe": "Der Funktionsgenerator kann neben Sinus auch ein Dreiecksignal erzeugen.",
+  "exFr": "En plus du sinus, le générateur de fonctions peut produire un signal triangulaire.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Spannungsspitze",
+  "de": "die Spannungsspitze",
+  "kind": "n",
+  "fr": "pic de tension",
+  "niv": "B1",
+  "exDe": "Beim Abschalten des Relais entsteht eine hohe Spannungsspitze.",
+  "exFr": "À la coupure du relais, un pic de tension élevé apparaît.",
+  "sourcesFr": [
+   "surtension"
+  ]
+ },
+ {
+  "key": "technik|die Kippstufe",
+  "de": "die Kippstufe",
+  "kind": "n",
+  "fr": "multivibrateur ; bascule",
+  "niv": "C1",
+  "exDe": "Die astabile Kippstufe lässt die beiden LEDs abwechselnd blinken.",
+  "exFr": "Le multivibrateur astable fait clignoter les deux LED en alternance.",
+  "sourcesFr": [
+   "Kippstufe"
+  ]
+ },
+ {
+  "key": "technik|der Frequenzteiler",
+  "de": "der Frequenzteiler",
+  "kind": "n",
+  "fr": "diviseur de fréquence",
+  "niv": "C1",
+  "exDe": "Ein Frequenzteiler macht aus dem schnellen Quarztakt einen Sekundentakt.",
+  "exFr": "Un diviseur de fréquence transforme l'horloge rapide du quartz en une impulsion par seconde.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Schwingbedingung",
+  "de": "die Schwingbedingung",
+  "kind": "n",
+  "fr": "condition d'oscillation",
+  "niv": "C1",
+  "exDe": "Ist die Schwingbedingung nicht erfüllt, klingt die Schwingung sofort ab.",
+  "exFr": "Si la condition d'oscillation n'est pas remplie, l'oscillation s'amortit immédiatement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Labornetzteil",
+  "de": "das Labornetzteil",
+  "kind": "n",
+  "fr": "alimentation de laboratoire",
+  "niv": "B1",
+  "exDe": "Das Labornetzteil liefert einstellbare Spannungen bis dreißig Volt.",
+  "exFr": "L'alimentation de laboratoire fournit des tensions réglables jusqu'à trente volts.",
+  "sourcesFr": [
+   "alimentation électrique",
+   "alimentation electrique",
+   "alimentation éléctrique"
+  ]
+ },
+ {
+  "key": "technik|die Durchgangsprüfung",
+  "de": "die Durchgangsprüfung",
+  "kind": "n",
+  "fr": "test de continuité",
+  "niv": "B1",
+  "exDe": "Bei der Durchgangsprüfung piept das Multimeter, wenn die Verbindung in Ordnung ist.",
+  "exFr": "Lors du test de continuité, le multimètre bipe si la liaison est bonne.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Messwiderstand",
+  "de": "der Messwiderstand",
+  "kind": "n",
+  "fr": "résistance de mesure ; shunt",
+  "niv": "C1",
+  "exDe": "Der Strom wird über den Spannungsabfall an einem kleinen Messwiderstand bestimmt.",
+  "exFr": "Le courant est déterminé à partir de la chute de tension aux bornes d'une petite résistance de mesure.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Störaussendung",
+  "de": "die Störaussendung",
+  "kind": "n",
+  "fr": "émission de perturbations",
+  "niv": "C1",
+  "exDe": "Die Störaussendung des Netzteils lag bei der Prüfung über dem Grenzwert.",
+  "exFr": "Lors de l'essai, l'émission de perturbations de l'alimentation dépassait la valeur limite.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Störfestigkeit",
+  "de": "die Störfestigkeit",
+  "kind": "n",
+  "fr": "immunité aux perturbations",
+  "niv": "C1",
+  "exDe": "Zur Störfestigkeit gehört auch die Prüfung mit elektrostatischen Entladungen.",
+  "exFr": "L'immunité aux perturbations comprend aussi l'essai aux décharges électrostatiques.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Entstörung",
+  "de": "die Entstörung",
+  "kind": "n",
+  "fr": "antiparasitage",
+  "niv": "C1",
+  "exDe": "Zur Entstörung des Motors werden Kondensatoren direkt an die Bürsten gelötet.",
+  "exFr": "Pour l'antiparasitage du moteur, des condensateurs sont soudés directement sur les balais.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Störimpuls",
+  "de": "der Störimpuls",
+  "kind": "n",
+  "fr": "impulsion parasite",
+  "niv": "B2",
+  "exDe": "Ein kurzer Störimpuls auf der Resetleitung hat den Controller neu gestartet.",
+  "exFr": "Une brève impulsion parasite sur la ligne de réinitialisation a redémarré le contrôleur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Störquelle",
+  "de": "die Störquelle",
+  "kind": "n",
+  "fr": "source de perturbations",
+  "niv": "B2",
+  "exDe": "Als Störquelle haben wir schließlich das Schaltnetzteil der Beleuchtung identifiziert.",
+  "exFr": "Nous avons finalement identifié l'alimentation à découpage de l'éclairage comme source de perturbations.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Abstrahlung",
+  "de": "die Abstrahlung",
+  "kind": "n",
+  "fr": "rayonnement ; émission rayonnée",
+  "niv": "C1",
+  "exDe": "Lange Leiterbahnen wirken wie Antennen und erhöhen die Abstrahlung.",
+  "exFr": "De longues pistes agissent comme des antennes et augmentent le rayonnement.",
+  "sourcesFr": [
+   "Abstrahlung"
+  ]
+ },
+ {
+  "key": "technik|die EMV-Prüfung",
+  "de": "die EMV-Prüfung",
+  "kind": "n",
+  "fr": "essai CEM",
+  "niv": "B2",
+  "exDe": "Die EMV-Prüfung findet in einer geschirmten Messkammer statt.",
+  "exFr": "L'essai CEM a lieu dans une chambre de mesure blindée.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Funkstörung",
+  "de": "die Funkstörung",
+  "kind": "n",
+  "fr": "perturbation radioélectrique",
+  "niv": "C1",
+  "exDe": "Defekte Schaltnetzteile verursachen häufig Funkstörungen im Kurzwellenbereich.",
+  "exFr": "Les alimentations à découpage défectueuses provoquent souvent des perturbations radioélectriques dans les ondes courtes.",
+  "sourcesFr": [
+   "Funkstörung",
+   "Interférence électromagnétique"
+  ]
+ },
+ {
+  "key": "technik|die Kriechstrecke",
+  "de": "die Kriechstrecke",
+  "kind": "n",
+  "fr": "ligne de fuite",
+  "niv": "C1",
+  "exDe": "Zwischen Netz- und Kleinspannungsseite muss die Kriechstrecke mindestens sechs Millimeter betragen.",
+  "exFr": "Entre le côté secteur et le côté très basse tension, la ligne de fuite doit être d'au moins six millimètres.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Luftstrecke",
+  "de": "die Luftstrecke",
+  "kind": "n",
+  "fr": "distance d'isolement dans l'air",
+  "niv": "C1",
+  "exDe": "Eine Fräsung in der Platine vergrößert die Luftstrecke zwischen den Kontakten.",
+  "exFr": "Une fente fraisée dans la carte augmente la distance d'isolement dans l'air entre les contacts.",
+  "sourcesFr": [
+   "rigidité diélectrique",
+   "champ disruptif",
+   "règle des 300000V par centimètre",
+   "rigidite dielectrique"
+  ]
+ },
+ {
+  "key": "technik|prellen",
+  "de": "prellen",
+  "kind": "v",
+  "fr": "rebondir (contact)",
+  "niv": "C1",
+  "exDe": "Billige Schalter prellen oft mehrere Millisekunden lang.",
+  "exFr": "Les interrupteurs bon marché rebondissent souvent pendant plusieurs millisecondes.",
+  "sourcesFr": [
+   "escroquer"
+  ]
+ },
+ {
+  "key": "technik|abgleichen",
+  "de": "abgleichen",
+  "kind": "v",
+  "fr": "ajuster ; compenser",
+  "niv": "C1",
+  "exDe": "Vor der Messung musst du den Tastkopf am Oszilloskop sorgfältig abgleichen.",
+  "exFr": "Avant la mesure, tu dois soigneusement compenser la sonde sur l'oscilloscope.",
+  "sourcesFr": [
+   "réconcilier",
+   "rapprocher",
+   "synchroniser"
+  ]
+ },
+ {
+  "key": "technik|triggern",
+  "de": "triggern",
+  "kind": "v",
+  "fr": "déclencher",
+  "niv": "B2",
+  "exDe": "Das Oszilloskop soll auf die fallende Flanke des Signals triggern.",
+  "exFr": "L'oscilloscope doit se déclencher sur le front descendant du signal.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|durchmessen",
+  "de": "durchmessen",
+  "kind": "v",
+  "fr": "contrôler la continuité ; vérifier à l'ohmmètre",
+  "niv": "B2",
+  "exDe": "Wir haben das Kabel durchgemessen und eine unterbrochene Ader gefunden.",
+  "exFr": "Nous avons contrôlé la continuité du câble et trouvé un conducteur coupé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|entstören",
+  "de": "entstören",
+  "kind": "v",
+  "fr": "antiparasiter",
+  "niv": "C1",
+  "exDe": "Der alte Bohrmaschinenmotor muss mit einem Kondensator entstört werden.",
+  "exFr": "L'ancien moteur de perceuse doit être antiparasité avec un condensateur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|demodulieren",
+  "de": "demodulieren",
+  "kind": "v",
+  "fr": "démoduler",
+  "niv": "C1",
+  "exDe": "Im Empfänger wird das Signal demoduliert und anschließend verstärkt.",
+  "exFr": "Dans le récepteur, le signal est démodulé puis amplifié.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|auslesen",
+  "de": "auslesen",
+  "kind": "v",
+  "fr": "lire (des données)",
+  "niv": "B1",
+  "exDe": "Der Fehlerspeicher wird mit einem Diagnosegerät ausgelesen.",
+  "exFr": "La mémoire des défauts est lue avec un appareil de diagnostic.",
+  "sourcesFr": [
+   "choisir",
+   "trier",
+   "lire jusqu'au bout",
+   "achever de lire"
+  ]
+ },
+ {
+  "key": "technik|übertakten",
+  "de": "übertakten",
+  "kind": "v",
+  "fr": "surcadencer ; overclocker",
+  "niv": "B2",
+  "exDe": "Wer den Prozessor übertaktet, muss für eine bessere Kühlung sorgen.",
+  "exFr": "Celui qui surcadence le processeur doit prévoir un meilleur refroidissement.",
+  "sourcesFr": [
+   "overclocking",
+   "o/c",
+   "overclock",
+   "overclockage",
+   "overcloking",
+   "surcadençage",
+   "surcadencement",
+   "surfrequencage",
+   "surfréquençage"
+  ]
+ },
+ {
+  "key": "technik|puffern",
+  "de": "puffern",
+  "kind": "v",
+  "fr": "tamponner ; mettre en mémoire tampon",
+  "niv": "C1",
+  "exDe": "Die eingehenden Daten werden im Arbeitsspeicher gepuffert, bis der Prozessor Zeit hat.",
+  "exFr": "Les données entrantes sont mises en mémoire tampon jusqu'à ce que le processeur soit disponible.",
+  "sourcesFr": [
+   "amortir"
+  ]
+ },
+ {
+  "key": "technik|digitalisieren",
+  "de": "digitalisieren",
+  "kind": "v",
+  "fr": "numériser",
+  "niv": "B1",
+  "exDe": "Der Wandler digitalisiert das Sensorsignal, bevor es gespeichert wird.",
+  "exFr": "Le convertisseur numérise le signal du capteur avant qu'il soit enregistré.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|filtern",
+  "de": "filtern",
+  "kind": "v",
+  "fr": "filtrer",
+  "niv": "B1",
+  "exDe": "Das Brummen lässt sich mit einem schmalbandigen Filter herausfiltern.",
+  "exFr": "Le ronflement peut être éliminé par un filtre à bande étroite.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|einkoppeln",
+  "de": "einkoppeln",
+  "kind": "v",
+  "fr": "injecter (par couplage)",
+  "niv": "C1",
+  "exDe": "Über das ungeschirmte Kabel werden Störungen in die Messleitung eingekoppelt.",
+  "exFr": "Par le câble non blindé, des perturbations sont injectées dans la ligne de mesure.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|anschwingen",
+  "de": "anschwingen",
+  "kind": "v",
+  "fr": "entrer en oscillation ; démarrer (oscillateur)",
+  "niv": "C1",
+  "exDe": "Der Quarzoszillator braucht einige Millisekunden, um sicher anzuschwingen.",
+  "exFr": "L'oscillateur à quartz a besoin de quelques millisecondes pour démarrer de façon sûre.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|sinusförmig",
+  "de": "sinusförmig",
+  "kind": "a",
+  "fr": "sinusoïdal",
+  "niv": "B2",
+  "exDe": "Am Ausgang des Filters erhält man eine nahezu sinusförmige Spannung.",
+  "exFr": "À la sortie du filtre, on obtient une tension presque sinusoïdale.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|frequenzabhängig",
+  "de": "frequenzabhängig",
+  "kind": "a",
+  "fr": "dépendant de la fréquence",
+  "niv": "B2",
+  "exDe": "Der Widerstand eines Kondensators ist frequenzabhängig.",
+  "exFr": "La résistance d'un condensateur dépend de la fréquence.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|hochfrequent",
+  "de": "hochfrequent",
+  "kind": "a",
+  "fr": "à haute fréquence",
+  "niv": "B2",
+  "exDe": "Hochfrequente Störungen lassen sich gut mit Ferriten unterdrücken.",
+  "exFr": "Les perturbations à haute fréquence peuvent être bien supprimées avec des ferrites.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|niederfrequent",
+  "de": "niederfrequent",
+  "kind": "a",
+  "fr": "à basse fréquence",
+  "niv": "B2",
+  "exDe": "Das niederfrequente Brummen stammt vom Netztransformator.",
+  "exFr": "Le ronflement basse fréquence provient du transformateur secteur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|störfest",
+  "de": "störfest",
+  "kind": "a",
+  "fr": "résistant aux perturbations",
+  "niv": "C1",
+  "exDe": "Durch die differenzielle Übertragung ist der Bus sehr störfest.",
+  "exFr": "Grâce à la transmission différentielle, le bus est très résistant aux perturbations.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|geschirmt",
+  "de": "geschirmt",
+  "kind": "a",
+  "fr": "blindé",
+  "niv": "B1",
+  "exDe": "Für das Mikrofon verwendest du ausschließlich geschirmtes Kabel.",
+  "exFr": "Pour le microphone, tu utilises exclusivement du câble blindé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verdrillt",
+  "de": "verdrillt",
+  "kind": "a",
+  "fr": "torsadé",
+  "niv": "B1",
+  "exDe": "Die beiden Datenleitungen sind miteinander verdrillt, um Störungen zu verringern.",
+  "exFr": "Les deux lignes de données sont torsadées ensemble pour réduire les perturbations.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|messtechnisch",
+  "de": "messtechnisch",
+  "kind": "a",
+  "fr": "métrologique ; par la mesure",
+  "niv": "C1",
+  "exDe": "Der Fehler ließ sich messtechnisch eindeutig nachweisen.",
+  "exFr": "Le défaut a pu être démontré sans ambiguïté par la mesure.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|hochintegriert",
+  "de": "hochintegriert",
+  "kind": "a",
+  "fr": "à haute intégration",
+  "niv": "C2",
+  "exDe": "Hochintegrierte Bausteine vereinen Prozessor, Speicher und Funk auf einem Chip.",
+  "exFr": "Les circuits à haute intégration réunissent processeur, mémoire et radio sur une seule puce.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|synchron",
+  "de": "synchron",
+  "kind": "a",
+  "fr": "synchrone",
+  "niv": "B2",
+  "exDe": "Alle Zähler im Baustein arbeiten synchron mit demselben Takt.",
+  "exFr": "Tous les compteurs du circuit fonctionnent de manière synchrone avec la même horloge.",
+  "sourcesFr": [
+   "synchronisme",
+   "synchronie"
+  ]
+ },
+ {
+  "key": "technik|das Ladekabel",
+  "de": "das Ladekabel",
+  "kind": "n",
+  "fr": "câble de charge",
+  "niv": "A2",
+  "exDe": "Das Ladekabel ist am Stecker gebrochen und lädt das Handy nicht mehr.",
+  "exFr": "Le câble de charge est cassé au niveau de la fiche et ne charge plus le téléphone.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Ein-Aus-Schalter",
+  "de": "der Ein-Aus-Schalter",
+  "kind": "n",
+  "fr": "interrupteur marche-arrêt",
+  "niv": "A2",
+  "exDe": "Der Ein-Aus-Schalter befindet sich auf der Rückseite des Gehäuses.",
+  "exFr": "L'interrupteur marche-arrêt se trouve à l'arrière du boîtier.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Kontrollleuchte",
+  "de": "die Kontrollleuchte",
+  "kind": "n",
+  "fr": "voyant lumineux ; témoin",
+  "niv": "A2",
+  "exDe": "Die rote Kontrollleuchte zeigt an, dass der Akku fast leer ist.",
+  "exFr": "Le voyant rouge indique que la batterie est presque vide.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Lötdraht",
+  "de": "der Lötdraht",
+  "kind": "n",
+  "fr": "fil à souder",
+  "niv": "B1",
+  "exDe": "Halte den Lötdraht an die Lötstelle und nicht an die Spitze des Kolbens.",
+  "exFr": "Tiens le fil à souder contre le point de soudure et non contre la panne du fer.",
+  "sourcesFr": [
+   "métal d'apport"
+  ]
+ },
+ {
+  "key": "technik|die Lötspitze",
+  "de": "die Lötspitze",
+  "kind": "n",
+  "fr": "panne (de fer à souder)",
+  "niv": "B1",
+  "exDe": "Eine verzunderte Lötspitze nimmt kaum noch Zinn an und muss gewechselt werden.",
+  "exFr": "Une panne oxydée n'accepte presque plus d'étain et doit être changée.",
+  "sourcesFr": [
+   "fer à souder",
+   "fer a souder"
+  ]
+ },
+ {
+  "key": "technik|die Heißluftstation",
+  "de": "die Heißluftstation",
+  "kind": "n",
+  "fr": "station à air chaud",
+  "niv": "B1",
+  "exDe": "Mit der Heißluftstation lassen sich auch Chips mit vielen Pins auslöten.",
+  "exFr": "Avec la station à air chaud, on peut dessouder aussi des puces à nombreuses broches.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Prüfpunkt",
+  "de": "der Prüfpunkt",
+  "kind": "n",
+  "fr": "point de test",
+  "niv": "B1",
+  "exDe": "An den Prüfpunkten der Platine kann man alle wichtigen Spannungen messen.",
+  "exFr": "Aux points de test de la carte, on peut mesurer toutes les tensions importantes.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Schaltungsentwurf",
+  "de": "der Schaltungsentwurf",
+  "kind": "n",
+  "fr": "conception de circuit",
+  "niv": "B2",
+  "exDe": "Beim Schaltungsentwurf muss man die spätere Wärmeentwicklung schon mitdenken.",
+  "exFr": "Lors de la conception du circuit, il faut déjà penser au dégagement de chaleur futur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Schaltregler",
+  "de": "der Schaltregler",
+  "kind": "n",
+  "fr": "régulateur à découpage",
+  "niv": "B2",
+  "exDe": "Der Schaltregler wird im Gegensatz zum Linearregler kaum warm.",
+  "exFr": "Contrairement au régulateur linéaire, le régulateur à découpage chauffe à peine.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Leistungstransistor",
+  "de": "der Leistungstransistor",
+  "kind": "n",
+  "fr": "transistor de puissance",
+  "niv": "B2",
+  "exDe": "Der Leistungstransistor ist mit einer Isolierscheibe auf den Kühlkörper geschraubt.",
+  "exFr": "Le transistor de puissance est vissé sur le dissipateur avec une rondelle isolante.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Basisstrom",
+  "de": "der Basisstrom",
+  "kind": "n",
+  "fr": "courant de base",
+  "niv": "B2",
+  "exDe": "Schon ein kleiner Basisstrom steuert einen viel größeren Kollektorstrom.",
+  "exFr": "Un faible courant de base suffit à commander un courant de collecteur bien plus important.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Motortreiber",
+  "de": "der Motortreiber",
+  "kind": "n",
+  "fr": "circuit de commande de moteur ; driver moteur",
+  "niv": "C1",
+  "exDe": "Der Motortreiber liefert den Strom, den der Mikrocontroller selbst nicht bereitstellen kann.",
+  "exFr": "Le driver moteur fournit le courant que le microcontrôleur ne peut pas fournir lui-même.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Spannungsfolger",
+  "de": "der Spannungsfolger",
+  "kind": "n",
+  "fr": "suiveur de tension",
+  "niv": "C1",
+  "exDe": "Ein Spannungsfolger verstärkt nicht, sondern entlastet nur die Signalquelle.",
+  "exFr": "Un suiveur de tension n'amplifie pas, il décharge seulement la source du signal.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Integrator",
+  "de": "der Integrator",
+  "kind": "n",
+  "fr": "intégrateur",
+  "niv": "C1",
+  "exDe": "Der Integrator erzeugt aus einem Rechtecksignal eine Dreieckspannung.",
+  "exFr": "L'intégrateur produit une tension triangulaire à partir d'un signal carré.",
+  "sourcesFr": [
+   "Integrator"
+  ]
+ },
+ {
+  "key": "technik|der Leistungsverstärker",
+  "de": "der Leistungsverstärker",
+  "kind": "n",
+  "fr": "amplificateur de puissance",
+  "niv": "B1",
+  "exDe": "Der Leistungsverstärker treibt die großen Lautsprecher im Saal.",
+  "exFr": "L'amplificateur de puissance alimente les grands haut-parleurs de la salle.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Spannungsverstärkung",
+  "de": "die Spannungsverstärkung",
+  "kind": "n",
+  "fr": "gain en tension",
+  "niv": "B2",
+  "exDe": "Die Spannungsverstärkung dieser Stufe beträgt etwa vierzig Dezibel.",
+  "exFr": "Le gain en tension de cet étage est d'environ quarante décibels.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Binärzähler",
+  "de": "der Binärzähler",
+  "kind": "n",
+  "fr": "compteur binaire",
+  "niv": "B2",
+  "exDe": "Der Binärzähler zählt die Impulse des Drehgebers bis 255.",
+  "exFr": "Le compteur binaire compte les impulsions du codeur rotatif jusqu'à 255.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Speicherbaustein",
+  "de": "der Speicherbaustein",
+  "kind": "n",
+  "fr": "circuit mémoire ; puce mémoire",
+  "niv": "B2",
+  "exDe": "Der Speicherbaustein auf dem Modul fasst acht Gigabyte.",
+  "exFr": "La puce mémoire du module a une capacité de huit gigaoctets.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Spitzenwert",
+  "de": "der Spitzenwert",
+  "kind": "n",
+  "fr": "valeur de crête",
+  "niv": "B2",
+  "exDe": "Der Spitzenwert der Netzspannung liegt bei etwa 325 Volt.",
+  "exFr": "La valeur de crête de la tension secteur est d'environ 325 volts.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Spitze-Spitze-Wert",
+  "de": "der Spitze-Spitze-Wert",
+  "kind": "n",
+  "fr": "valeur crête à crête",
+  "niv": "C1",
+  "exDe": "Am Oszilloskop lesen wir einen Spitze-Spitze-Wert von vier Volt ab.",
+  "exFr": "Sur l'oscilloscope, nous lisons une valeur crête à crête de quatre volts.",
+  "sourcesFr": [
+   "valeur de crête à creux",
+   "valeur de crête à crête"
+  ]
+ },
+ {
+  "key": "technik|der Gleichanteil",
+  "de": "der Gleichanteil",
+  "kind": "n",
+  "fr": "composante continue",
+  "niv": "B2",
+  "exDe": "Ein Koppelkondensator trennt den Gleichanteil vom eigentlichen Audiosignal.",
+  "exFr": "Un condensateur de liaison sépare la composante continue du signal audio proprement dit.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Abtastwert",
+  "de": "der Abtastwert",
+  "kind": "n",
+  "fr": "échantillon ; valeur échantillonnée",
+  "niv": "B2",
+  "exDe": "Jeder Abtastwert wird als Zahl mit sechzehn Bit gespeichert.",
+  "exFr": "Chaque échantillon est enregistré sous forme d'un nombre de seize bits.",
+  "sourcesFr": [
+   "échantillonnage",
+   "echantillonnage",
+   "taux d'échantillonnage"
+  ]
+ },
+ {
+  "key": "technik|die Messbrücke",
+  "de": "die Messbrücke",
+  "kind": "n",
+  "fr": "pont de mesure",
+  "niv": "C1",
+  "exDe": "Kleine Widerstandsänderungen lassen sich mit einer Messbrücke sehr genau erfassen.",
+  "exFr": "De petites variations de résistance peuvent être saisies très précisément avec un pont de mesure.",
+  "sourcesFr": [
+   "Montage en pont",
+   "Montage En Pont"
+  ]
+ },
+ {
+  "key": "technik|der Messverstärker",
+  "de": "der Messverstärker",
+  "kind": "n",
+  "fr": "amplificateur de mesure",
+  "niv": "B2",
+  "exDe": "Der Messverstärker hebt das Millivoltsignal der Waage auf einen auswertbaren Pegel.",
+  "exFr": "L'amplificateur de mesure élève le signal en millivolts de la balance à un niveau exploitable.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Feuchtesensor",
+  "de": "der Feuchtesensor",
+  "kind": "n",
+  "fr": "capteur d'humidité",
+  "niv": "B1",
+  "exDe": "Der Feuchtesensor im Gewächshaus meldet alle zehn Minuten einen neuen Wert.",
+  "exFr": "Le capteur d'humidité de la serre transmet une nouvelle valeur toutes les dix minutes.",
+  "sourcesFr": [
+   "humidimètre"
+  ]
+ },
+ {
+  "key": "technik|der Gassensor",
+  "de": "der Gassensor",
+  "kind": "n",
+  "fr": "capteur de gaz",
+  "niv": "B1",
+  "exDe": "Der Gassensor braucht nach dem Einschalten einige Minuten zum Aufheizen.",
+  "exFr": "Le capteur de gaz a besoin de quelques minutes pour chauffer après la mise sous tension.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Piezoelement",
+  "de": "das Piezoelement",
+  "kind": "n",
+  "fr": "élément piézoélectrique",
+  "niv": "C1",
+  "exDe": "Das Piezoelement erzeugt bei Druck eine messbare Spannung.",
+  "exFr": "L'élément piézoélectrique produit une tension mesurable lorsqu'on le comprime.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Brummspannung",
+  "de": "die Brummspannung",
+  "kind": "n",
+  "fr": "tension de ronflement ; ondulation",
+  "niv": "C1",
+  "exDe": "Eine zu große Brummspannung am Ausgang deutet auf einen trockenen Elko hin.",
+  "exFr": "Une tension de ronflement trop élevée en sortie indique un condensateur électrolytique desséché.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Störspannung",
+  "de": "die Störspannung",
+  "kind": "n",
+  "fr": "tension perturbatrice",
+  "niv": "C1",
+  "exDe": "Die Störspannung auf der Masseleitung verfälscht die Messung um mehrere Millivolt.",
+  "exFr": "La tension perturbatrice sur le fil de masse fausse la mesure de plusieurs millivolts.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Ferritperle",
+  "de": "die Ferritperle",
+  "kind": "n",
+  "fr": "perle de ferrite",
+  "niv": "C1",
+  "exDe": "Eine Ferritperle in der Versorgungsleitung filtert hochfrequente Störungen heraus.",
+  "exFr": "Une perle de ferrite dans la ligne d'alimentation filtre les perturbations haute fréquence.",
+  "sourcesFr": [
+   "noyau de ferrite"
+  ]
+ },
+ {
+  "key": "technik|nachlöten",
+  "de": "nachlöten",
+  "kind": "v",
+  "fr": "ressouder ; reprendre une soudure",
+  "niv": "B1",
+  "exDe": "Die wackelige Buchse muss nachgelötet werden, sonst fällt der Ton aus.",
+  "exFr": "La prise branlante doit être ressoudée, sinon le son se coupe.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|zünden",
+  "de": "zünden",
+  "kind": "v",
+  "fr": "amorcer",
+  "niv": "C1",
+  "exDe": "Ein kurzer Impuls am Gate genügt, um den Thyristor zu zünden.",
+  "exFr": "Une brève impulsion sur la gâchette suffit pour amorcer le thyristor.",
+  "sourcesFr": [
+   "allumer"
+  ]
+ },
+ {
+  "key": "technik|quantisieren",
+  "de": "quantisieren",
+  "kind": "v",
+  "fr": "quantifier",
+  "niv": "C2",
+  "exDe": "Der Wandler quantisiert das Signal in 4096 Stufen.",
+  "exFr": "Le convertisseur quantifie le signal en 4096 niveaux.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|differenziell",
+  "de": "differenziell",
+  "kind": "a",
+  "fr": "différentiel",
+  "niv": "C1",
+  "exDe": "Die differenzielle Übertragung macht die Datenleitung unempfindlich gegen Störungen.",
+  "exFr": "La transmission différentielle rend la ligne de données insensible aux perturbations.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|doppelseitig",
+  "de": "doppelseitig",
+  "kind": "a",
+  "fr": "double face",
+  "niv": "B1",
+  "exDe": "Für den Verstärker reicht eine doppelseitige Leiterplatte völlig aus.",
+  "exFr": "Pour l'amplificateur, un circuit imprimé double face suffit largement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|spannungsfest",
+  "de": "spannungsfest",
+  "kind": "a",
+  "fr": "résistant à la tension",
+  "niv": "C1",
+  "exDe": "Die Kondensatoren im Netzteil müssen bis vierhundert Volt spannungsfest sein.",
+  "exFr": "Les condensateurs de l'alimentation doivent résister à des tensions allant jusqu'à quatre cents volts.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|spannungsgesteuert",
+  "de": "spannungsgesteuert",
+  "kind": "a",
+  "fr": "commandé en tension",
+  "niv": "C1",
+  "exDe": "Ein spannungsgesteuerter Oszillator ändert seine Frequenz mit der Eingangsspannung.",
+  "exFr": "Un oscillateur commandé en tension modifie sa fréquence en fonction de la tension d'entrée.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|breitbandig",
+  "de": "breitbandig",
+  "kind": "a",
+  "fr": "à large bande",
+  "niv": "B2",
+  "exDe": "Die Antenne ist breitbandig und deckt mehrere Funkbänder ab.",
+  "exFr": "L'antenne est à large bande et couvre plusieurs bandes radio.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Kegelrollenlager",
+  "de": "das Kegelrollenlager",
+  "kind": "n",
+  "fr": "roulement à rouleaux coniques",
+  "niv": "C1",
+  "exDe": "Kegelrollenlager nehmen gleichzeitig radiale und axiale Kräfte auf.",
+  "exFr": "Les roulements à rouleaux coniques reprennent simultanément des efforts radiaux et axiaux.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Nadellager",
+  "de": "das Nadellager",
+  "kind": "n",
+  "fr": "roulement à aiguilles",
+  "niv": "B2",
+  "exDe": "Wegen des geringen Bauraums wurde ein Nadellager eingesetzt.",
+  "exFr": "En raison du faible encombrement disponible, on a monté un roulement à aiguilles.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Lagersitz",
+  "de": "der Lagersitz",
+  "kind": "n",
+  "fr": "portée de roulement",
+  "niv": "C1",
+  "exDe": "Der Lagersitz auf der Welle ist eingelaufen und muss nachgearbeitet werden.",
+  "exFr": "La portée de roulement sur l'arbre est marquée et doit être reprise.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Innenring",
+  "de": "der Innenring",
+  "kind": "n",
+  "fr": "bague intérieure",
+  "niv": "B2",
+  "exDe": "Der Innenring des Lagers wird auf die Welle aufgepresst.",
+  "exFr": "La bague intérieure du roulement est emmanchée à la presse sur l'arbre.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Außenring",
+  "de": "der Außenring",
+  "kind": "n",
+  "fr": "bague extérieure",
+  "niv": "B2",
+  "exDe": "Am Außenring erkennt man deutliche Laufspuren und Rost.",
+  "exFr": "On voit sur la bague extérieure des traces de roulement nettes et de la rouille.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Wälzkörper",
+  "de": "der Wälzkörper",
+  "kind": "n",
+  "fr": "élément roulant",
+  "niv": "C1",
+  "exDe": "Beschädigte Wälzkörper führen schnell zum Ausfall des ganzen Lagers.",
+  "exFr": "Des éléments roulants endommagés entraînent rapidement la défaillance de tout le roulement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Stirnradgetriebe",
+  "de": "das Stirnradgetriebe",
+  "kind": "n",
+  "fr": "réducteur à engrenages cylindriques",
+  "niv": "C1",
+  "exDe": "Das Stirnradgetriebe arbeitet mit einem Wirkungsgrad von über 95 Prozent.",
+  "exFr": "Le réducteur à engrenages cylindriques fonctionne avec un rendement de plus de 95 pour cent.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Kegelradgetriebe",
+  "de": "das Kegelradgetriebe",
+  "kind": "n",
+  "fr": "réducteur à engrenages coniques ; renvoi d'angle",
+  "niv": "C1",
+  "exDe": "Das Kegelradgetriebe lenkt die Drehbewegung um 90 Grad um.",
+  "exFr": "Le renvoi d'angle à engrenages coniques dévie le mouvement de rotation de 90 degrés.",
+  "sourcesFr": [
+   "Couple conique"
+  ]
+ },
+ {
+  "key": "technik|die Verzahnung",
+  "de": "die Verzahnung",
+  "kind": "n",
+  "fr": "denture",
+  "niv": "C1",
+  "exDe": "Die Verzahnung zeigt nach drei Jahren kaum Verschleiß.",
+  "exFr": "La denture ne montre presque pas d'usure après trois ans.",
+  "sourcesFr": [
+   "Verzahnung"
+  ]
+ },
+ {
+  "key": "technik|der Zahnriemen",
+  "de": "der Zahnriemen",
+  "kind": "n",
+  "fr": "courroie crantée",
+  "niv": "B1",
+  "exDe": "Der Zahnriemen sollte nach Herstellerangabe alle 60000 Kilometer gewechselt werden.",
+  "exFr": "Selon le constructeur, la courroie crantée doit être changée tous les 60 000 kilomètres.",
+  "sourcesFr": [
+   "courroie synchrone"
+  ]
+ },
+ {
+  "key": "technik|die Riemenscheibe",
+  "de": "die Riemenscheibe",
+  "kind": "n",
+  "fr": "poulie",
+  "niv": "B1",
+  "exDe": "Die Riemenscheibe sitzt mit einer Passfeder fest auf der Motorwelle.",
+  "exFr": "La poulie est fixée sur l'arbre moteur au moyen d'une clavette.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Riementrieb",
+  "de": "der Riementrieb",
+  "kind": "n",
+  "fr": "transmission par courroie",
+  "niv": "B2",
+  "exDe": "Ein Riementrieb dämpft Stöße und läuft angenehm leise.",
+  "exFr": "Une transmission par courroie amortit les chocs et fonctionne silencieusement.",
+  "sourcesFr": [
+   "entraînement par courroie"
+  ]
+ },
+ {
+  "key": "technik|der Kettentrieb",
+  "de": "der Kettentrieb",
+  "kind": "n",
+  "fr": "transmission par chaîne",
+  "niv": "B2",
+  "exDe": "Der Kettentrieb des Förderbands muss regelmäßig geschmiert werden.",
+  "exFr": "La transmission par chaîne du convoyeur doit être lubrifiée régulièrement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Federring",
+  "de": "der Federring",
+  "kind": "n",
+  "fr": "rondelle élastique ; rondelle Grower",
+  "niv": "B2",
+  "exDe": "Der Federring soll verhindern, dass sich die Mutter durch Vibrationen löst.",
+  "exFr": "La rondelle élastique doit empêcher que l'écrou se desserre sous l'effet des vibrations.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Zylinderschraube",
+  "de": "die Zylinderschraube",
+  "kind": "n",
+  "fr": "vis à tête cylindrique",
+  "niv": "B2",
+  "exDe": "Für den versenkten Einbau nehmen wir eine Zylinderschraube mit Innensechskant.",
+  "exFr": "Pour le montage noyé, nous prenons une vis à tête cylindrique à six pans creux.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Senkschraube",
+  "de": "die Senkschraube",
+  "kind": "n",
+  "fr": "vis à tête fraisée",
+  "niv": "B2",
+  "exDe": "Die Senkschraube schließt bündig mit der Oberfläche der Platte ab.",
+  "exFr": "La vis à tête fraisée affleure la surface de la plaque.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Schraubensicherung",
+  "de": "die Schraubensicherung",
+  "kind": "n",
+  "fr": "freinage de vis ; frein-filet",
+  "niv": "C1",
+  "exDe": "Ohne Schraubensicherung lockern sich die Befestigungsschrauben am Rüttler sehr schnell.",
+  "exFr": "Sans freinage de vis, les vis de fixation du vibreur se desserrent très vite.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Sicherungsmutter",
+  "de": "die Sicherungsmutter",
+  "kind": "n",
+  "fr": "écrou de sécurité ; écrou autofreiné",
+  "niv": "B2",
+  "exDe": "Eine selbstsichernde Sicherungsmutter darf nur einmal verwendet werden.",
+  "exFr": "Un écrou autofreiné ne doit être utilisé qu'une seule fois.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Nietverbindung",
+  "de": "die Nietverbindung",
+  "kind": "n",
+  "fr": "assemblage riveté",
+  "niv": "C1",
+  "exDe": "Nietverbindungen sind nicht lösbar, aber sehr widerstandsfähig gegen Schwingungen.",
+  "exFr": "Les assemblages rivetés ne sont pas démontables, mais très résistants aux vibrations.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Blindniet",
+  "de": "der Blindniet",
+  "kind": "n",
+  "fr": "rivet aveugle ; rivet pop",
+  "niv": "B2",
+  "exDe": "Blindniete setzt man ein, wenn das Bauteil nur von einer Seite zugänglich ist.",
+  "exFr": "On utilise des rivets aveugles quand la pièce n'est accessible que d'un côté.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Keilwelle",
+  "de": "die Keilwelle",
+  "kind": "n",
+  "fr": "arbre cannelé",
+  "niv": "B2",
+  "exDe": "Auf der Keilwelle kann das Schieberad axial verschoben werden.",
+  "exFr": "Sur l'arbre cannelé, le baladeur peut être déplacé axialement.",
+  "sourcesFr": [
+   "cannelure"
+  ]
+ },
+ {
+  "key": "technik|die Zugfeder",
+  "de": "die Zugfeder",
+  "kind": "n",
+  "fr": "ressort de traction",
+  "niv": "B2",
+  "exDe": "Eine Zugfeder zieht den Hebel in die Ausgangsstellung zurück.",
+  "exFr": "Un ressort de traction ramène le levier dans sa position initiale.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Flachdichtung",
+  "de": "die Flachdichtung",
+  "kind": "n",
+  "fr": "joint plat",
+  "niv": "B2",
+  "exDe": "Zwischen den beiden Flanschen liegt eine Flachdichtung aus Faserstoff.",
+  "exFr": "Un joint plat en matière fibreuse est placé entre les deux brides.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Klauenkupplung",
+  "de": "die Klauenkupplung",
+  "kind": "n",
+  "fr": "accouplement à crabots",
+  "niv": "C1",
+  "exDe": "Die Klauenkupplung gleicht kleine Fluchtungsfehler durch einen Elastomerstern aus.",
+  "exFr": "L'accouplement à crabots compense de petits défauts d'alignement grâce à une étoile en élastomère.",
+  "sourcesFr": [
+   "crabot"
+  ]
+ },
+ {
+  "key": "technik|die Lamellenkupplung",
+  "de": "die Lamellenkupplung",
+  "kind": "n",
+  "fr": "embrayage multidisque",
+  "niv": "C1",
+  "exDe": "Die Lamellenkupplung wird hydraulisch geschaltet und überträgt hohe Momente.",
+  "exFr": "L'embrayage multidisque est commandé hydrauliquement et transmet des couples élevés.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Nenndrehzahl",
+  "de": "die Nenndrehzahl",
+  "kind": "n",
+  "fr": "vitesse nominale",
+  "niv": "B2",
+  "exDe": "Laut Typenschild liegt die Nenndrehzahl des Motors bei 1450 Umdrehungen pro Minute.",
+  "exFr": "D'après la plaque signalétique, la vitesse nominale du moteur est de 1450 tours par minute.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Antriebsleistung",
+  "de": "die Antriebsleistung",
+  "kind": "n",
+  "fr": "puissance d'entraînement",
+  "niv": "B2",
+  "exDe": "Für das neue Rührwerk braucht man eine Antriebsleistung von etwa 15 Kilowatt.",
+  "exFr": "Pour le nouvel agitateur, il faut une puissance d'entraînement d'environ 15 kilowatts.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Antriebswelle",
+  "de": "die Antriebswelle",
+  "kind": "n",
+  "fr": "arbre d'entraînement ; arbre moteur",
+  "niv": "B2",
+  "exDe": "Die Antriebswelle wird über zwei Rillenkugellager gelagert.",
+  "exFr": "L'arbre d'entraînement est guidé par deux roulements rigides à billes.",
+  "sourcesFr": [
+   "Drive Shaft",
+   "arbre de transmission"
+  ]
+ },
+ {
+  "key": "technik|die Gelenkwelle",
+  "de": "die Gelenkwelle",
+  "kind": "n",
+  "fr": "arbre à cardan",
+  "niv": "B2",
+  "exDe": "Die Gelenkwelle verbindet den Traktor mit dem Anbaugerät.",
+  "exFr": "L'arbre à cardan relie le tracteur à l'outil attelé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Nocken",
+  "de": "der Nocken",
+  "kind": "n",
+  "fr": "came",
+  "niv": "B2",
+  "exDe": "Der Nocken hebt den Stößel bei jeder Umdrehung einmal an.",
+  "exFr": "La came soulève le poussoir une fois à chaque tour.",
+  "sourcesFr": [
+   "dumpling",
+   "Nocken",
+   "gnocchi"
+  ]
+ },
+ {
+  "key": "technik|die Fluchtung",
+  "de": "die Fluchtung",
+  "kind": "n",
+  "fr": "alignement",
+  "niv": "C1",
+  "exDe": "Nach dem Tausch des Motors wurde die Fluchtung mit einem Laser überprüft.",
+  "exFr": "Après le remplacement du moteur, l'alignement a été vérifié au laser.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Fluchtungsfehler",
+  "de": "der Fluchtungsfehler",
+  "kind": "n",
+  "fr": "défaut d'alignement",
+  "niv": "C1",
+  "exDe": "Ein Fluchtungsfehler zwischen Motor und Pumpe zerstört die Lager innerhalb weniger Wochen.",
+  "exFr": "Un défaut d'alignement entre moteur et pompe détruit les roulements en quelques semaines.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Rundlauf",
+  "de": "der Rundlauf",
+  "kind": "n",
+  "fr": "battement radial ; concentricité de rotation",
+  "niv": "C1",
+  "exDe": "Der Rundlauf der Welle wird mit einer Messuhr zwischen Spitzen geprüft.",
+  "exFr": "Le battement radial de l'arbre est contrôlé au comparateur entre pointes.",
+  "sourcesFr": [
+   "Rundlauf"
+  ]
+ },
+ {
+  "key": "technik|der Rundlauffehler",
+  "de": "der Rundlauffehler",
+  "kind": "n",
+  "fr": "faux-rond",
+  "niv": "C1",
+  "exDe": "Ein Rundlauffehler von 0,1 Millimetern ist für diese Spindel nicht zulässig.",
+  "exFr": "Un faux-rond de 0,1 millimètre n'est pas admissible pour cette broche.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Lagerspiel",
+  "de": "das Lagerspiel",
+  "kind": "n",
+  "fr": "jeu de roulement",
+  "niv": "C1",
+  "exDe": "Zu kleines Lagerspiel lässt das Lager im Betrieb heiß laufen.",
+  "exFr": "Un jeu de roulement trop faible fait chauffer le roulement en service.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Schmiernippel",
+  "de": "der Schmiernippel",
+  "kind": "n",
+  "fr": "graisseur",
+  "niv": "B2",
+  "exDe": "Über den Schmiernippel wird alle 500 Betriebsstunden Fett nachgedrückt.",
+  "exFr": "On réinjecte de la graisse par le graisseur toutes les 500 heures de service.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Fettpresse",
+  "de": "die Fettpresse",
+  "kind": "n",
+  "fr": "pompe à graisse",
+  "niv": "B2",
+  "exDe": "Setz die Fettpresse gerade auf den Nippel, sonst tritt das Fett seitlich aus.",
+  "exFr": "Place la pompe à graisse bien droite sur le graisseur, sinon la graisse sort sur le côté.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Verschleißteil",
+  "de": "das Verschleißteil",
+  "kind": "n",
+  "fr": "pièce d'usure",
+  "niv": "B2",
+  "exDe": "Keilriemen und Dichtungen gelten als typische Verschleißteile.",
+  "exFr": "Les courroies trapézoïdales et les joints sont des pièces d'usure typiques.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Welle-Nabe-Verbindung",
+  "de": "die Welle-Nabe-Verbindung",
+  "kind": "n",
+  "fr": "liaison arbre-moyeu",
+  "niv": "C1",
+  "exDe": "Eine Welle-Nabe-Verbindung kann form- oder kraftschlüssig ausgeführt werden.",
+  "exFr": "Une liaison arbre-moyeu peut être réalisée par obstacle ou par adhérence.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Flanschverbindung",
+  "de": "die Flanschverbindung",
+  "kind": "n",
+  "fr": "assemblage à brides",
+  "niv": "C1",
+  "exDe": "Die Flanschverbindung der Rohrleitung muss kreuzweise angezogen werden.",
+  "exFr": "L'assemblage à brides de la conduite doit être serré en croix.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Schraubenverbindung",
+  "de": "die Schraubenverbindung",
+  "kind": "n",
+  "fr": "assemblage vissé",
+  "niv": "B2",
+  "exDe": "Eine Schraubenverbindung lässt sich bei der Wartung problemlos lösen.",
+  "exFr": "Un assemblage vissé peut être démonté sans problème lors de la maintenance.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Vorspannkraft",
+  "de": "die Vorspannkraft",
+  "kind": "n",
+  "fr": "force de précontrainte",
+  "niv": "C1",
+  "exDe": "Die Vorspannkraft der Schraube hängt stark von der Reibung im Gewinde ab.",
+  "exFr": "La force de précontrainte de la vis dépend fortement du frottement dans le filetage.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Anziehdrehmoment",
+  "de": "das Anziehdrehmoment",
+  "kind": "n",
+  "fr": "couple de serrage",
+  "niv": "B2",
+  "exDe": "Das Anziehdrehmoment für die Radmuttern steht in der Betriebsanleitung.",
+  "exFr": "Le couple de serrage des écrous de roue figure dans la notice d'utilisation.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Festigkeitsklasse",
+  "de": "die Festigkeitsklasse",
+  "kind": "n",
+  "fr": "classe de résistance",
+  "niv": "C1",
+  "exDe": "Auf dem Schraubenkopf ist die Festigkeitsklasse 8.8 eingeprägt.",
+  "exFr": "La classe de résistance 8.8 est frappée sur la tête de la vis.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Festlager",
+  "de": "das Festlager",
+  "kind": "n",
+  "fr": "palier fixe",
+  "niv": "C1",
+  "exDe": "Das Festlager nimmt die Axialkräfte in beiden Richtungen auf.",
+  "exFr": "Le palier fixe reprend les efforts axiaux dans les deux sens.",
+  "sourcesFr": [
+   "élément structurel vertical"
+  ]
+ },
+ {
+  "key": "technik|das Loslager",
+  "de": "das Loslager",
+  "kind": "n",
+  "fr": "palier libre",
+  "niv": "C1",
+  "exDe": "Das Loslager erlaubt die Wärmeausdehnung der Welle ohne Verspannung.",
+  "exFr": "Le palier libre permet la dilatation thermique de l'arbre sans contrainte.",
+  "sourcesFr": [
+   "élément structurel vertical"
+  ]
+ },
+ {
+  "key": "technik|kontern",
+  "de": "kontern",
+  "kind": "v",
+  "fr": "bloquer avec un contre-écrou",
+  "niv": "C1",
+  "exDe": "Nach dem Einstellen des Spiels wird die Mutter gekontert.",
+  "exFr": "Après le réglage du jeu, l'écrou est bloqué par un contre-écrou.",
+  "sourcesFr": [
+   "contre-attaquer"
+  ]
+ },
+ {
+  "key": "technik|antreiben",
+  "de": "antreiben",
+  "kind": "v",
+  "fr": "entraîner",
+  "niv": "B1",
+  "exDe": "Ein Elektromotor treibt die Pumpe über eine Kupplung an.",
+  "exFr": "Un moteur électrique entraîne la pompe par l'intermédiaire d'un accouplement.",
+  "sourcesFr": [
+   "exhorter"
+  ]
+ },
+ {
+  "key": "technik|einrasten",
+  "de": "einrasten",
+  "kind": "v",
+  "fr": "s'enclencher",
+  "niv": "B2",
+  "exDe": "Der Hebel muss hörbar einrasten, bevor die Maschine startet.",
+  "exFr": "Le levier doit s'enclencher de façon audible avant que la machine démarre.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verschleißen",
+  "de": "verschleißen",
+  "kind": "v",
+  "fr": "s'user",
+  "niv": "B2",
+  "exDe": "Ohne Schmierung verschleißen die Zahnflanken in kurzer Zeit.",
+  "exFr": "Sans lubrification, les flancs des dents s'usent en peu de temps.",
+  "sourcesFr": [
+   "vendre"
+  ]
+ },
+ {
+  "key": "technik|nachschmieren",
+  "de": "nachschmieren",
+  "kind": "v",
+  "fr": "regraisser",
+  "niv": "C1",
+  "exDe": "Die Lager des Lüfters sollten alle drei Monate nachgeschmiert werden.",
+  "exFr": "Les roulements du ventilateur doivent être regraissés tous les trois mois.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|nachziehen",
+  "de": "nachziehen",
+  "kind": "v",
+  "fr": "resserrer",
+  "niv": "B2",
+  "exDe": "Nach 50 Betriebsstunden sollte man alle Flanschschrauben nachziehen.",
+  "exFr": "Après 50 heures de service, il faut resserrer toutes les vis de bride.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|vorspannen",
+  "de": "vorspannen",
+  "kind": "v",
+  "fr": "précontraindre",
+  "niv": "C1",
+  "exDe": "Die Lager werden leicht vorgespannt, um das Spiel zu beseitigen.",
+  "exFr": "Les roulements sont légèrement précontraints pour supprimer le jeu.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|untersetzen",
+  "de": "untersetzen",
+  "kind": "v",
+  "fr": "démultiplier",
+  "niv": "C1",
+  "exDe": "Das Getriebe untersetzt die Motordrehzahl im Verhältnis 20 zu 1.",
+  "exFr": "Le réducteur démultiplie la vitesse du moteur dans un rapport de 20 à 1.",
+  "sourcesFr": [
+   "placer en dessous"
+  ]
+ },
+ {
+  "key": "technik|aufschrumpfen",
+  "de": "aufschrumpfen",
+  "kind": "v",
+  "fr": "fretter",
+  "niv": "C1",
+  "exDe": "Der Zahnkranz wird erwärmt und anschließend auf die Nabe aufgeschrumpft.",
+  "exFr": "La couronne dentée est chauffée puis frettée sur le moyeu.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|einlaufen",
+  "de": "einlaufen",
+  "kind": "v",
+  "fr": "se roder",
+  "niv": "C1",
+  "exDe": "Neue Zahnräder sollten zunächst unter geringer Last einlaufen.",
+  "exFr": "Les engrenages neufs doivent d'abord se roder sous faible charge.",
+  "sourcesFr": [
+   "rétrécir",
+   "entrer au port",
+   "échauffer",
+   "Échauffement",
+   "Echauffement"
+  ]
+ },
+ {
+  "key": "technik|festfressen",
+  "de": "festfressen",
+  "kind": "v",
+  "fr": "gripper",
+  "niv": "C1",
+  "exDe": "Ohne Öl kann sich der Kolben im Zylinder festfressen.",
+  "exFr": "Sans huile, le piston peut gripper dans le cylindre.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|spielfrei",
+  "de": "spielfrei",
+  "kind": "a",
+  "fr": "sans jeu",
+  "niv": "C1",
+  "exDe": "Für die Positionierachse brauchen wir ein spielfreies Getriebe.",
+  "exFr": "Pour l'axe de positionnement, nous avons besoin d'un réducteur sans jeu.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|radial",
+  "de": "radial",
+  "kind": "a",
+  "fr": "radial",
+  "niv": "B2",
+  "exDe": "Das Rillenkugellager nimmt vor allem radiale Kräfte auf.",
+  "exFr": "Le roulement rigide à billes reprend surtout des efforts radiaux.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|drehfest",
+  "de": "drehfest",
+  "kind": "a",
+  "fr": "solidaire en rotation",
+  "niv": "C1",
+  "exDe": "Das Zahnrad ist über eine Passfeder drehfest mit der Welle verbunden.",
+  "exFr": "La roue dentée est solidaire en rotation de l'arbre grâce à une clavette.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|leichtgängig",
+  "de": "leichtgängig",
+  "kind": "a",
+  "fr": "qui tourne librement ; souple",
+  "niv": "B2",
+  "exDe": "Nach dem Schmieren ist die Spindel wieder leichtgängig.",
+  "exFr": "Après le graissage, la vis tourne de nouveau librement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|schwergängig",
+  "de": "schwergängig",
+  "kind": "a",
+  "fr": "dur à manœuvrer ; qui force",
+  "niv": "B2",
+  "exDe": "Das Handrad ist schwergängig, vermutlich ist die Führung verschmutzt.",
+  "exFr": "Le volant de manœuvre est dur à tourner, le guidage est probablement encrassé.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|linksgängig",
+  "de": "linksgängig",
+  "kind": "a",
+  "fr": "à pas à gauche",
+  "niv": "C1",
+  "exDe": "Die Mutter am linken Pedal ist linksgängig.",
+  "exFr": "L'écrou de la pédale gauche est à pas à gauche.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|einfetten",
+  "de": "einfetten",
+  "kind": "v",
+  "fr": "graisser ; enduire de graisse",
+  "niv": "B1",
+  "exDe": "Die Führungsbolzen werden vor dem Einbau dünn eingefettet.",
+  "exFr": "Les axes de guidage sont légèrement graissés avant le montage.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|heißlaufen",
+  "de": "heißlaufen",
+  "kind": "v",
+  "fr": "chauffer anormalement",
+  "niv": "B2",
+  "exDe": "Ohne ausreichendes Lagerspiel kann das Lager heißlaufen.",
+  "exFr": "Sans jeu suffisant, le roulement peut chauffer anormalement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|umlenken",
+  "de": "umlenken",
+  "kind": "v",
+  "fr": "renvoyer ; dévier",
+  "niv": "B2",
+  "exDe": "Eine Umlenkrolle lenkt den Riemen um 90 Grad um.",
+  "exFr": "Une poulie de renvoi dévie la courroie de 90 degrés.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|durchrutschen",
+  "de": "durchrutschen",
+  "kind": "v",
+  "fr": "patiner",
+  "niv": "B2",
+  "exDe": "Bei zu geringer Riemenspannung rutscht der Riemen auf der Scheibe durch.",
+  "exFr": "Si la tension est trop faible, la courroie patine sur la poulie.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|zusammenstecken",
+  "de": "zusammenstecken",
+  "kind": "v",
+  "fr": "emboîter ; assembler",
+  "niv": "B1",
+  "exDe": "Die beiden Rohrstücke lassen sich ohne Werkzeug zusammenstecken.",
+  "exFr": "Les deux morceaux de tube s'emboîtent sans outil.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|aufstecken",
+  "de": "aufstecken",
+  "kind": "v",
+  "fr": "emmancher ; enfiler",
+  "niv": "B1",
+  "exDe": "Das Zahnrad wird auf die Welle aufgesteckt und mit einem Sicherungsring gesichert.",
+  "exFr": "La roue dentée est enfilée sur l'arbre et bloquée par un circlip.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|verkanten",
+  "de": "verkanten",
+  "kind": "v",
+  "fr": "se mettre en biais ; coincer de travers",
+  "niv": "C1",
+  "exDe": "Beim Einpressen darf das Lager nicht verkanten.",
+  "exFr": "Lors de l'emmanchement, le roulement ne doit pas se mettre en biais.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|starr",
+  "de": "starr",
+  "kind": "a",
+  "fr": "rigide ; fixe",
+  "niv": "B2",
+  "exDe": "Eine starre Kupplung kann keine Fluchtungsfehler ausgleichen.",
+  "exFr": "Un accouplement rigide ne peut pas compenser les défauts d'alignement.",
+  "sourcesFr": [
+   "figé"
+  ]
+ },
+ {
+  "key": "technik|die Streckgrenze",
+  "de": "die Streckgrenze",
+  "kind": "n",
+  "fr": "limite d'élasticité",
+  "niv": "C1",
+  "exDe": "Oberhalb der Streckgrenze verformt sich der Stahl bleibend.",
+  "exFr": "Au-delà de la limite d'élasticité, l'acier se déforme de façon permanente.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Druckspannung",
+  "de": "die Druckspannung",
+  "kind": "n",
+  "fr": "contrainte de compression",
+  "niv": "B2",
+  "exDe": "Die Druckspannung im Fundament bleibt deutlich unter dem zulässigen Wert.",
+  "exFr": "La contrainte de compression dans la fondation reste nettement en dessous de la valeur admissible.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Biegespannung",
+  "de": "die Biegespannung",
+  "kind": "n",
+  "fr": "contrainte de flexion",
+  "niv": "C1",
+  "exDe": "Die größte Biegespannung tritt an der Einspannstelle des Trägers auf.",
+  "exFr": "La plus grande contrainte de flexion apparaît à l'encastrement de la poutre.",
+  "sourcesFr": [
+   "théorie des poutres",
+   "Effort tranchant",
+   "Poutre (element de structure)",
+   "Poutre (élément de structure)",
+   "Poutre (matériau)",
+   "Théorie d'Euler-Bernoulli"
+  ]
+ },
+ {
+  "key": "technik|der Dauerbruch",
+  "de": "der Dauerbruch",
+  "kind": "n",
+  "fr": "rupture par fatigue",
+  "niv": "C1",
+  "exDe": "Die typischen Rastlinien auf der Bruchfläche deuten auf einen Dauerbruch hin.",
+  "exFr": "Les lignes d'arrêt typiques sur la surface de rupture indiquent une rupture par fatigue.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Kerbwirkung",
+  "de": "die Kerbwirkung",
+  "kind": "n",
+  "fr": "effet d'entaille",
+  "niv": "C1",
+  "exDe": "Ein großer Radius am Wellenabsatz verringert die Kerbwirkung.",
+  "exFr": "Un grand rayon à l'épaulement de l'arbre réduit l'effet d'entaille.",
+  "sourcesFr": [
+   "Concentration de contrainte"
+  ]
+ },
+ {
+  "key": "technik|die Beanspruchung",
+  "de": "die Beanspruchung",
+  "kind": "n",
+  "fr": "sollicitation",
+  "niv": "C1",
+  "exDe": "Bei der Auslegung muss jede Beanspruchung des Bauteils berücksichtigt werden.",
+  "exFr": "Lors du dimensionnement, il faut tenir compte de chaque sollicitation de la pièce.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Biegemoment",
+  "de": "das Biegemoment",
+  "kind": "n",
+  "fr": "moment fléchissant",
+  "niv": "C1",
+  "exDe": "Das maximale Biegemoment liegt in der Mitte des Trägers.",
+  "exFr": "Le moment fléchissant maximal se situe au milieu de la poutre.",
+  "sourcesFr": [
+   "momento de flexión"
+  ]
+ },
+ {
+  "key": "technik|die Knickung",
+  "de": "die Knickung",
+  "kind": "n",
+  "fr": "flambage",
+  "niv": "C1",
+  "exDe": "Schlanke Druckstäbe müssen zusätzlich auf Knickung nachgerechnet werden.",
+  "exFr": "Les barres comprimées élancées doivent en plus être vérifiées au flambage.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Flächenpressung",
+  "de": "die Flächenpressung",
+  "kind": "n",
+  "fr": "pression de contact ; pression superficielle",
+  "niv": "C1",
+  "exDe": "Die Flächenpressung zwischen Passfeder und Nut ist hier zu hoch.",
+  "exFr": "La pression de contact entre la clavette et la rainure est trop élevée ici.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Widerstandsmoment",
+  "de": "das Widerstandsmoment",
+  "kind": "n",
+  "fr": "module de résistance à la flexion",
+  "niv": "C2",
+  "exDe": "Mit dem Widerstandsmoment berechnet man die Biegespannung im Randbereich.",
+  "exFr": "Le module de résistance à la flexion permet de calculer la contrainte de flexion en fibre extrême.",
+  "sourcesFr": [
+   "module d'inertie",
+   "module de section"
+  ]
+ },
+ {
+  "key": "technik|die zulässige Spannung",
+  "de": "die zulässige Spannung",
+  "kind": "n",
+  "fr": "contrainte admissible",
+  "niv": "C1",
+  "exDe": "Die berechnete Spannung liegt knapp unter der zulässigen Spannung.",
+  "exFr": "La contrainte calculée se situe juste en dessous de la contrainte admissible.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Festigkeitsberechnung",
+  "de": "die Festigkeitsberechnung",
+  "kind": "n",
+  "fr": "calcul de résistance",
+  "niv": "C1",
+  "exDe": "Die Festigkeitsberechnung für den neuen Kranhaken liegt dem Prüfer vor.",
+  "exFr": "Le calcul de résistance du nouveau crochet de grue a été remis au contrôleur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Steifigkeit",
+  "de": "die Steifigkeit",
+  "kind": "n",
+  "fr": "rigidité",
+  "niv": "B2",
+  "exDe": "Rippen im Gussgehäuse erhöhen die Steifigkeit ohne viel zusätzliches Gewicht.",
+  "exFr": "Les nervures du carter moulé augmentent la rigidité sans beaucoup de poids supplémentaire.",
+  "sourcesFr": [
+   "raideur",
+   "constante d'élasticité",
+   "constante de rappel"
+  ]
+ },
+ {
+  "key": "technik|die Rissbildung",
+  "de": "die Rissbildung",
+  "kind": "n",
+  "fr": "fissuration",
+  "niv": "B2",
+  "exDe": "Bei der Sichtprüfung wurde Rissbildung an den Schweißnähten festgestellt.",
+  "exFr": "Lors du contrôle visuel, on a constaté une fissuration au niveau des soudures.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Baustahl",
+  "de": "der Baustahl",
+  "kind": "n",
+  "fr": "acier de construction",
+  "niv": "B2",
+  "exDe": "Der Rahmen der Maschine besteht aus geschweißtem Baustahl S235.",
+  "exFr": "Le bâti de la machine est en acier de construction S235 soudé.",
+  "sourcesFr": [
+   "acier de structure",
+   "acier structurel"
+  ]
+ },
+ {
+  "key": "technik|der Werkzeugstahl",
+  "de": "der Werkzeugstahl",
+  "kind": "n",
+  "fr": "acier à outils",
+  "niv": "B2",
+  "exDe": "Stanzwerkzeuge werden aus gehärtetem Werkzeugstahl hergestellt.",
+  "exFr": "Les outils de découpe sont fabriqués en acier à outils trempé.",
+  "sourcesFr": [
+   "aciers à outils"
+  ]
+ },
+ {
+  "key": "technik|der Vergütungsstahl",
+  "de": "der Vergütungsstahl",
+  "kind": "n",
+  "fr": "acier pour trempe et revenu",
+  "niv": "C1",
+  "exDe": "Für hoch belastete Wellen nimmt man oft den Vergütungsstahl 42CrMo4.",
+  "exFr": "Pour les arbres très sollicités, on prend souvent l'acier pour trempe et revenu 42CrMo4.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Einsatzstahl",
+  "de": "der Einsatzstahl",
+  "kind": "n",
+  "fr": "acier de cémentation",
+  "niv": "C1",
+  "exDe": "Zahnräder aus Einsatzstahl haben eine harte Oberfläche und einen zähen Kern.",
+  "exFr": "Les engrenages en acier de cémentation ont une surface dure et un cœur tenace.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Federstahl",
+  "de": "der Federstahl",
+  "kind": "n",
+  "fr": "acier à ressort",
+  "niv": "C1",
+  "exDe": "Die Blattfeder ist aus Federstahl gefertigt und hoch elastisch.",
+  "exFr": "La lame de ressort est en acier à ressort et très élastique.",
+  "sourcesFr": [
+   "Matériau pour ressort",
+   "Materiau pour ressort",
+   "Matériau Pour Ressort"
+  ]
+ },
+ {
+  "key": "technik|der Stahlguss",
+  "de": "der Stahlguss",
+  "kind": "n",
+  "fr": "acier moulé",
+  "niv": "C1",
+  "exDe": "Das Pumpengehäuse besteht aus Stahlguss, weil es hohen Drücken standhalten muss.",
+  "exFr": "Le corps de pompe est en acier moulé car il doit résister à des pressions élevées.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Grauguss",
+  "de": "der Grauguss",
+  "kind": "n",
+  "fr": "fonte grise",
+  "niv": "C1",
+  "exDe": "Maschinenbetten aus Grauguss dämpfen Vibrationen besonders gut.",
+  "exFr": "Les bâtis de machine en fonte grise amortissent particulièrement bien les vibrations.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Legierungselement",
+  "de": "das Legierungselement",
+  "kind": "n",
+  "fr": "élément d'alliage",
+  "niv": "C1",
+  "exDe": "Chrom ist das wichtigste Legierungselement für nichtrostende Stähle.",
+  "exFr": "Le chrome est le principal élément d'alliage des aciers inoxydables.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Nichteisenmetall",
+  "de": "das Nichteisenmetall",
+  "kind": "n",
+  "fr": "métal non ferreux",
+  "niv": "B2",
+  "exDe": "Kupfer, Aluminium und Zink gehören zu den Nichteisenmetallen.",
+  "exFr": "Le cuivre, l'aluminium et le zinc font partie des métaux non ferreux.",
+  "sourcesFr": [
+   "le metal non magnet"
+  ]
+ },
+ {
+  "key": "technik|das Polyamid",
+  "de": "das Polyamid",
+  "kind": "n",
+  "fr": "polyamide",
+  "niv": "C1",
+  "exDe": "Gleitbuchsen aus Polyamid laufen geräuscharm und brauchen kaum Schmierung.",
+  "exFr": "Les bagues de glissement en polyamide sont silencieuses et n'ont presque pas besoin de lubrification.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Korrosionsschutz",
+  "de": "der Korrosionsschutz",
+  "kind": "n",
+  "fr": "protection anticorrosion",
+  "niv": "B2",
+  "exDe": "Als Korrosionsschutz erhalten die Träger eine Grundierung und zwei Lackschichten.",
+  "exFr": "Comme protection anticorrosion, les poutres reçoivent un apprêt et deux couches de peinture.",
+  "sourcesFr": [
+   "traitement anticorrosion"
+  ]
+ },
+ {
+  "key": "technik|das Vergüten",
+  "de": "das Vergüten",
+  "kind": "n",
+  "fr": "trempe et revenu",
+  "niv": "C1",
+  "exDe": "Durch Vergüten erhält die Welle eine hohe Festigkeit bei guter Zähigkeit.",
+  "exFr": "Par trempe et revenu, l'arbre obtient une haute résistance avec une bonne ténacité.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Einsatzhärten",
+  "de": "das Einsatzhärten",
+  "kind": "n",
+  "fr": "cémentation",
+  "niv": "C1",
+  "exDe": "Beim Einsatzhärten wird die Randschicht mit Kohlenstoff angereichert und dann gehärtet.",
+  "exFr": "Lors de la cémentation, la couche superficielle est enrichie en carbone puis trempée.",
+  "sourcesFr": [
+   "traitement thermique superficiel",
+   "carburisation",
+   "durcissement de surface",
+   "durcissement superficiel"
+  ]
+ },
+ {
+  "key": "technik|die Randschicht",
+  "de": "die Randschicht",
+  "kind": "n",
+  "fr": "couche superficielle",
+  "niv": "C1",
+  "exDe": "Die gehärtete Randschicht ist nur wenige Zehntelmillimeter dick.",
+  "exFr": "La couche superficielle trempée ne fait que quelques dixièmes de millimètre d'épaisseur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Toleranzfeld",
+  "de": "das Toleranzfeld",
+  "kind": "n",
+  "fr": "zone de tolérance",
+  "niv": "C1",
+  "exDe": "Alle gemessenen Durchmesser liegen innerhalb des Toleranzfelds.",
+  "exFr": "Tous les diamètres mesurés se situent dans la zone de tolérance.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Allgemeintoleranz",
+  "de": "die Allgemeintoleranz",
+  "kind": "n",
+  "fr": "tolérance générale",
+  "niv": "C1",
+  "exDe": "Für Maße ohne Toleranzangabe gilt die Allgemeintoleranz aus dem Schriftfeld.",
+  "exFr": "Pour les cotes sans tolérance indiquée, c'est la tolérance générale du cartouche qui s'applique.",
+  "sourcesFr": [
+   "tolérance géométrique",
+   "cotation GPS",
+   "tolerance geometrique",
+   "tolérances géométriques"
+  ]
+ },
+ {
+  "key": "technik|die Rechtwinkligkeit",
+  "de": "die Rechtwinkligkeit",
+  "kind": "n",
+  "fr": "perpendicularité",
+  "niv": "C1",
+  "exDe": "Die Rechtwinkligkeit der Anschlagkante ist auf der Zeichnung toleriert.",
+  "exFr": "La perpendicularité de l'arête de butée est tolérancée sur le dessin.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Rundheit",
+  "de": "die Rundheit",
+  "kind": "n",
+  "fr": "circularité",
+  "niv": "C1",
+  "exDe": "Wegen mangelnder Rundheit lief der Kolben ungleichmäßig.",
+  "exFr": "En raison d'un défaut de circularité, le piston fonctionnait de façon irrégulière.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Mittenrauwert",
+  "de": "der Mittenrauwert",
+  "kind": "n",
+  "fr": "rugosité moyenne arithmétique (Ra)",
+  "niv": "C2",
+  "exDe": "Für die Dichtfläche ist ein Mittenrauwert von höchstens 0,8 Mikrometern gefordert.",
+  "exFr": "Pour la surface d'étanchéité, on exige une rugosité moyenne Ra de 0,8 micromètre au maximum.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Oberflächengüte",
+  "de": "die Oberflächengüte",
+  "kind": "n",
+  "fr": "état de surface",
+  "niv": "C1",
+  "exDe": "Die geforderte Oberflächengüte ist mit dem Symbol in der Zeichnung angegeben.",
+  "exFr": "L'état de surface exigé est indiqué sur le dessin par le symbole correspondant.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Einzelteilzeichnung",
+  "de": "die Einzelteilzeichnung",
+  "kind": "n",
+  "fr": "dessin de définition",
+  "niv": "C1",
+  "exDe": "Für jedes Drehteil wird eine eigene Einzelteilzeichnung erstellt.",
+  "exFr": "Un dessin de définition est établi pour chaque pièce tournée.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Zusammenbauzeichnung",
+  "de": "die Zusammenbauzeichnung",
+  "kind": "n",
+  "fr": "dessin d'ensemble",
+  "niv": "C1",
+  "exDe": "Die Zusammenbauzeichnung zeigt, wie die Teile der Pumpe zusammengehören.",
+  "exFr": "Le dessin d'ensemble montre comment les pièces de la pompe s'assemblent.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Explosionsdarstellung",
+  "de": "die Explosionsdarstellung",
+  "kind": "n",
+  "fr": "vue éclatée",
+  "niv": "B2",
+  "exDe": "In der Explosionsdarstellung sind alle Einzelteile mit Positionsnummern versehen.",
+  "exFr": "Dans la vue éclatée, toutes les pièces portent un numéro de repère.",
+  "sourcesFr": [
+   "vue en éclaté",
+   "vue en eclate"
+  ]
+ },
+ {
+  "key": "technik|das Schriftfeld",
+  "de": "das Schriftfeld",
+  "kind": "n",
+  "fr": "cartouche",
+  "niv": "B2",
+  "exDe": "Im Schriftfeld stehen Maßstab, Werkstoff und Name des Zeichners.",
+  "exFr": "Le cartouche indique l'échelle, le matériau et le nom du dessinateur.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Zeichnungsnummer",
+  "de": "die Zeichnungsnummer",
+  "kind": "n",
+  "fr": "numéro de plan",
+  "niv": "B2",
+  "exDe": "Bitte geben Sie bei jeder Bestellung die Zeichnungsnummer an.",
+  "exFr": "Veuillez indiquer le numéro de plan à chaque commande.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Schnittdarstellung",
+  "de": "die Schnittdarstellung",
+  "kind": "n",
+  "fr": "vue en coupe",
+  "niv": "B2",
+  "exDe": "Erst die Schnittdarstellung zeigt die inneren Kanäle des Ventilblocks.",
+  "exFr": "Seule la vue en coupe montre les canaux internes du bloc de distribution.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Draufsicht",
+  "de": "die Draufsicht",
+  "kind": "n",
+  "fr": "vue de dessus",
+  "niv": "B2",
+  "exDe": "In der Draufsicht erkennt man die Lage der vier Befestigungsbohrungen.",
+  "exFr": "La vue de dessus montre la position des quatre perçages de fixation.",
+  "sourcesFr": [
+   "image du plan",
+   "plan architectural",
+   "plan de l'architecte",
+   "plan du bâtiment"
+  ]
+ },
+ {
+  "key": "technik|die Seitenansicht",
+  "de": "die Seitenansicht",
+  "kind": "n",
+  "fr": "vue de côté ; vue de profil",
+  "niv": "B1",
+  "exDe": "Die Seitenansicht steht rechts neben der Vorderansicht.",
+  "exFr": "La vue de côté se trouve à droite de la vue de face.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Schraffur",
+  "de": "die Schraffur",
+  "kind": "n",
+  "fr": "hachures",
+  "niv": "B2",
+  "exDe": "Die Schraffur kennzeichnet die Schnittflächen des Bauteils.",
+  "exFr": "Les hachures signalent les surfaces coupées de la pièce.",
+  "sourcesFr": [
+   "hachure"
+  ]
+ },
+ {
+  "key": "technik|die Mittellinie",
+  "de": "die Mittellinie",
+  "kind": "n",
+  "fr": "axe ; trait d'axe",
+  "niv": "B2",
+  "exDe": "Bei rotationssymmetrischen Teilen darf die Mittellinie nie fehlen.",
+  "exFr": "Sur les pièces de révolution, le trait d'axe ne doit jamais manquer.",
+  "sourcesFr": [
+   "Ligne médiane",
+   "Mittellinie"
+  ]
+ },
+ {
+  "key": "technik|die verdeckte Kante",
+  "de": "die verdeckte Kante",
+  "kind": "n",
+  "fr": "arête cachée",
+  "niv": "B2",
+  "exDe": "Eine verdeckte Kante wird als Strichlinie dargestellt.",
+  "exFr": "Une arête cachée est représentée en trait interrompu.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Normteil",
+  "de": "das Normteil",
+  "kind": "n",
+  "fr": "pièce normalisée",
+  "niv": "B2",
+  "exDe": "Schrauben und Stifte werden als Normteile aus der CAD-Bibliothek geladen.",
+  "exFr": "Les vis et les goupilles sont chargées comme pièces normalisées depuis la bibliothèque CAO.",
+  "sourcesFr": [
+   "pièce interchangeable"
+  ]
+ },
+ {
+  "key": "technik|das Volumenmodell",
+  "de": "das Volumenmodell",
+  "kind": "n",
+  "fr": "modèle volumique",
+  "niv": "C1",
+  "exDe": "Aus dem Volumenmodell leitet das Programm automatisch alle Ansichten ab.",
+  "exFr": "À partir du modèle volumique, le logiciel génère automatiquement toutes les vues.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Konstrukteur",
+  "de": "der Konstrukteur",
+  "kind": "n",
+  "fr": "concepteur ; dessinateur-projeteur",
+  "niv": "B2",
+  "exDe": "Der Konstrukteur hat die Halterung nach unseren Rückmeldungen geändert.",
+  "exFr": "Le concepteur a modifié le support d'après nos retours.",
+  "sourcesFr": [
+   "découvert(e) ou inventé(e) par",
+   "découvert par",
+   "découverte par",
+   "découvreur",
+   "découvreur·euse",
+   "découvreuse",
+   "inventé par",
+   "inventée par",
+   "inventeur·rice",
+   "inventrice",
+   "inventeur",
+   "fabricant"
+  ]
+ },
+ {
+  "key": "technik|der Bauraum",
+  "de": "der Bauraum",
+  "kind": "n",
+  "fr": "encombrement ; espace disponible",
+  "niv": "C1",
+  "exDe": "Der verfügbare Bauraum reicht für einen größeren Motor nicht aus.",
+  "exFr": "L'espace disponible ne suffit pas pour un moteur plus gros.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Schwingungsdämpfung",
+  "de": "die Schwingungsdämpfung",
+  "kind": "n",
+  "fr": "amortissement des vibrations",
+  "niv": "C1",
+  "exDe": "Gummipuffer unter dem Kompressor sorgen für eine wirksame Schwingungsdämpfung.",
+  "exFr": "Des tampons en caoutchouc sous le compresseur assurent un amortissement efficace des vibrations.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Schwingungsdämpfer",
+  "de": "der Schwingungsdämpfer",
+  "kind": "n",
+  "fr": "amortisseur de vibrations",
+  "niv": "B2",
+  "exDe": "Am Ende der Kurbelwelle sitzt ein Schwingungsdämpfer gegen Drehschwingungen.",
+  "exFr": "Un amortisseur de vibrations est monté en bout de vilebrequin contre les vibrations de torsion.",
+  "sourcesFr": [
+   "dissipateur"
+  ]
+ },
+ {
+  "key": "technik|die Schwingungsisolierung",
+  "de": "die Schwingungsisolierung",
+  "kind": "n",
+  "fr": "isolation vibratoire",
+  "niv": "C1",
+  "exDe": "Ohne Schwingungsisolierung überträgt die Presse ihre Stöße auf das ganze Gebäude.",
+  "exFr": "Sans isolation vibratoire, la presse transmet ses chocs à tout le bâtiment.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|das Gummilager",
+  "de": "das Gummilager",
+  "kind": "n",
+  "fr": "support élastique ; silentbloc",
+  "niv": "B2",
+  "exDe": "Der Motor ist auf vier Gummilagern gelagert, damit er ruhig läuft.",
+  "exFr": "Le moteur repose sur quatre supports élastiques pour fonctionner sans vibrations.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Erregerfrequenz",
+  "de": "die Erregerfrequenz",
+  "kind": "n",
+  "fr": "fréquence d'excitation",
+  "niv": "C2",
+  "exDe": "Die Erregerfrequenz darf nicht in der Nähe der Eigenfrequenz des Rahmens liegen.",
+  "exFr": "La fréquence d'excitation ne doit pas se situer près de la fréquence propre du bâti.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die kritische Drehzahl",
+  "de": "die kritische Drehzahl",
+  "kind": "n",
+  "fr": "vitesse critique",
+  "niv": "C1",
+  "exDe": "Beim Hochlauf muss die Welle die kritische Drehzahl zügig durchfahren.",
+  "exFr": "Lors de la montée en vitesse, l'arbre doit franchir rapidement la vitesse critique.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|die Laufruhe",
+  "de": "die Laufruhe",
+  "kind": "n",
+  "fr": "régularité de fonctionnement",
+  "niv": "C1",
+  "exDe": "Nach dem Auswuchten hat sich die Laufruhe der Spindel deutlich verbessert.",
+  "exFr": "Après l'équilibrage, la régularité de fonctionnement de la broche s'est nettement améliorée.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|der Lagerschaden",
+  "de": "der Lagerschaden",
+  "kind": "n",
+  "fr": "dommage de roulement ; avarie de palier",
+  "niv": "B2",
+  "exDe": "Ein Lagerschaden kündigt sich oft durch steigende Temperatur und Geräusche an.",
+  "exFr": "Un dommage de roulement s'annonce souvent par une hausse de température et des bruits.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|aufkohlen",
+  "de": "aufkohlen",
+  "kind": "v",
+  "fr": "cémenter ; carburer",
+  "niv": "C2",
+  "exDe": "Die Zahnräder werden bei 900 Grad mehrere Stunden aufgekohlt.",
+  "exFr": "Les engrenages sont cémentés pendant plusieurs heures à 900 degrés.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|bemaßen",
+  "de": "bemaßen",
+  "kind": "v",
+  "fr": "coter",
+  "niv": "B2",
+  "exDe": "Bohrungen werden immer vom gleichen Bezugspunkt aus bemaßt.",
+  "exFr": "Les perçages sont toujours cotés à partir du même point de référence.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|korrodieren",
+  "de": "korrodieren",
+  "kind": "v",
+  "fr": "se corroder",
+  "niv": "B2",
+  "exDe": "Unbeschichtete Stahlteile korrodieren im Freien schon nach wenigen Wochen.",
+  "exFr": "Les pièces en acier non revêtues se corrodent à l'extérieur après quelques semaines seulement.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|legieren",
+  "de": "legieren",
+  "kind": "v",
+  "fr": "allier",
+  "niv": "C1",
+  "exDe": "Stahl wird mit Chrom und Nickel legiert, um ihn rostfrei zu machen.",
+  "exFr": "On allie l'acier avec du chrome et du nickel pour le rendre inoxydable.",
+  "sourcesFr": []
+ },
+ {
+  "key": "technik|konstruieren",
+  "de": "konstruieren",
+  "kind": "v",
+  "fr": "concevoir",
+  "niv": "B2",
+  "exDe": "Wir müssen eine Vorrichtung konstruieren, die beide Teile gleichzeitig hält.",
+  "exFr": "Nous devons concevoir un montage qui tienne les deux pièces en même temps.",
+  "sourcesFr": [
+   "construire",
+   "fabriquer"
+  ]
+ },
+ {
+  "key": "technik|sich durchbiegen",
+  "de": "sich durchbiegen",
+  "kind": "v",
+  "fr": "fléchir",
+  "niv": "B2",
+  "exDe": "Unter der vollen Last biegt sich der Träger um drei Millimeter durch.",
+  "exFr": "Sous la pleine charge, la poutre fléchit de trois millimètres.",
+  "sourcesFr": [
+   "courber",
+   "se courber",
+   "s'infléchir"
+  ]
+ },
+ {
+  "key": "technik|verspröden",
+  "de": "verspröden",
+  "kind": "v",
+  "fr": "se fragiliser",
+  "niv": "C2",
+  "exDe": "Kunststoffe verspröden unter UV-Strahlung mit der Zeit.",
+  "exFr": "Les plastiques se fragilisent avec le temps sous le rayonnement UV.",
+  "sourcesFr": []
+ }
+]

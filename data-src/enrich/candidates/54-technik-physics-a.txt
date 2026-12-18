@@ -1,0 +1,149 @@
+# Lot 3 — Technik · Physik
+@src lot3-technik-2026-12
+@dom technik
+@sub physics
+n|das Gemisch|mélange|B1|b|Sand und Salz bilden ein Gemisch, das man durch Lösen in Wasser trennen kann.|Le sable et le sel forment un mélange qu'on peut séparer en le dissolvant dans l'eau.
+n|der Reinstoff|corps pur|B2|p|Ein Reinstoff hat eine feste Schmelztemperatur und eine feste Siedetemperatur.|Un corps pur a une température de fusion et une température d'ébullition fixes.
+n|die Neutralisation|neutralisation|B2|p|Bei der Neutralisation reagiert eine Säure mit einer Lauge zu Salz und Wasser.|Lors de la neutralisation, un acide réagit avec une base pour former du sel et de l'eau.
+n|das Ion|ion|B2|b|Ein Ion entsteht, wenn ein Atom Elektronen abgibt oder aufnimmt.|Un ion se forme lorsqu'un atome cède ou capte des électrons.
+n|das Elektron|électron|B1|b|Das Elektron trägt eine negative Ladung und umkreist den Atomkern.|L'électron porte une charge négative et tourne autour du noyau atomique.
+n|die Elektrolyse|électrolyse|B2|p|Durch Elektrolyse wird Wasser in Wasserstoff und Sauerstoff zerlegt.|Par électrolyse, l'eau est décomposée en hydrogène et en oxygène.
+n|der Elektrolyt|électrolyte|C1|p|Der Elektrolyt leitet den Strom zwischen den beiden Elektroden der Zelle.|L'électrolyte conduit le courant entre les deux électrodes de la cellule.
+n|die Anode|anode|B2|p|An der Anode findet bei der Elektrolyse die Oxidation statt.|Lors de l'électrolyse, l'oxydation a lieu à l'anode.
+n|die Kathode|cathode|B2|p|Bei der Verkupferung scheidet sich das Kupfer an der Kathode ab.|Lors du cuivrage, le cuivre se dépose sur la cathode.
+n|der Rost|rouille|A2|b|Der Rost hat das ungeschützte Geländer innerhalb eines Winters angegriffen.|La rouille a attaqué la rambarde non protégée en un seul hiver.
+n|die Opferanode|anode sacrificielle|C1|a|Die Opferanode aus Magnesium schützt den Warmwasserspeicher vor Korrosion.|L'anode sacrificielle en magnésium protège le ballon d'eau chaude de la corrosion.
+n|die Spannungsreihe|série électrochimique|C1|p|In der Spannungsreihe steht Zink unterhalb von Kupfer und ist daher unedler.|Dans la série électrochimique, le zinc se trouve sous le cuivre et est donc moins noble.
+n|die Redoxreaktion|réaction d'oxydoréduction|C1|p|Jede Batterie liefert ihren Strom aus einer kontrollierten Redoxreaktion.|Chaque pile fournit son courant à partir d'une réaction d'oxydoréduction contrôlée.
+n|das Oxid|oxyde|B2|b|Aluminium bildet an der Luft sofort ein dünnes Oxid auf seiner Oberfläche.|À l'air, l'aluminium forme aussitôt un fin oxyde sur sa surface.
+n|das Reagenzglas|tube à essai|A2|b|Gib zwei Milliliter der Lösung vorsichtig in das Reagenzglas.|Verse prudemment deux millilitres de la solution dans le tube à essai.
+n|der Erlenmeyerkolben|erlenmeyer|B2|p|Die Probe wird im Erlenmeyerkolben geschwenkt, bis sich alles gelöst hat.|L'échantillon est agité dans l'erlenmeyer jusqu'à dissolution complète.
+n|das Becherglas|bécher|B1|b|Stell das Becherglas mit dem heißen Wasser auf die feuerfeste Unterlage.|Pose le bécher d'eau chaude sur le support résistant à la chaleur.
+n|der Bunsenbrenner|bec Bunsen|B1|b|Der Bunsenbrenner wird mit offener Luftzufuhr auf eine blaue Flamme eingestellt.|Le bec Bunsen est réglé sur une flamme bleue avec l'arrivée d'air ouverte.
+n|der Abzug|hotte de laboratoire; sorbonne|B2|p|Arbeiten mit Salzsäure werden ausschließlich unter dem Abzug durchgeführt.|Les manipulations avec l'acide chlorhydrique se font exclusivement sous la hotte.
+n|die Titration|titrage|C1|p|Mit einer Titration bestimmen wir die genaue Konzentration der Natronlauge.|Avec un titrage, nous déterminons la concentration exacte de la soude.
+n|der Niederschlag|précipité|B2|p|Nach Zugabe von Silbernitrat bildet sich ein weißer Niederschlag im Glas.|Après ajout de nitrate d'argent, un précipité blanc se forme dans le verre.
+n|die Elektronegativität|électronégativité|C1|a|Fluor besitzt von allen Elementen die höchste Elektronegativität.|Le fluor possède l'électronégativité la plus élevée de tous les éléments.
+n|die Stoffmenge|quantité de matière|B2|p|Die Stoffmenge wird in Mol angegeben und mit dem Buchstaben n bezeichnet.|La quantité de matière s'exprime en moles et se note avec la lettre n.
+n|die molare Masse|masse molaire|B2|p|Die molare Masse von Wasser beträgt etwa achtzehn Gramm pro Mol.|La masse molaire de l'eau vaut environ dix-huit grammes par mole.
+n|der Brennstoff|combustible|B1|b|Holzpellets sind ein fester Brennstoff für moderne Heizungsanlagen.|Les granulés de bois sont un combustible solide pour les installations de chauffage modernes.
+n|der Wasserstoff|hydrogène|B1|b|Wasserstoff ist das leichteste Element und brennt mit fast unsichtbarer Flamme.|L'hydrogène est l'élément le plus léger et brûle avec une flamme presque invisible.
+n|das Kohlenmonoxid|monoxyde de carbone|B2|b|Bei unvollständiger Verbrennung entsteht das giftige Kohlenmonoxid.|Lors d'une combustion incomplète se forme le monoxyde de carbone toxique.
+n|das Edelgas|gaz rare; gaz noble|B2|b|Argon ist ein Edelgas und wird beim Schweißen als Schutzgas verwendet.|L'argon est un gaz rare utilisé comme gaz de protection en soudage.
+n|das Gefahrenpiktogramm|pictogramme de danger|B2|b|Das Gefahrenpiktogramm mit dem Totenkopf warnt vor akut giftigen Stoffen.|Le pictogramme de danger à tête de mort avertit des substances à toxicité aiguë.
+n|die chemische Reaktion|réaction chimique|B1|b|Bei einer chemischen Reaktion entstehen Stoffe mit neuen Eigenschaften.|Lors d'une réaction chimique se forment des substances aux propriétés nouvelles.
+n|die Salzsäure|acide chlorhydrique|B2|b|Verdünnte Salzsäure löst den Kalk in der verstopften Leitung.|L'acide chlorhydrique dilué dissout le calcaire dans la conduite bouchée.
+n|die Schwefelsäure|acide sulfurique|B2|b|Konzentrierte Schwefelsäure darf nur langsam in Wasser gegossen werden.|L'acide sulfurique concentré ne doit être versé que lentement dans l'eau.
+n|die Natronlauge|soude caustique; solution d'hydroxyde de sodium|B2|p|Natronlauge greift die Haut an, deshalb trägt man Handschuhe und Brille.|La soude caustique attaque la peau, c'est pourquoi on porte gants et lunettes.
+n|das Kochsalz|sel de cuisine|A2|b|Kochsalz besteht chemisch aus Natrium- und Chloridionen.|Chimiquement, le sel de cuisine est composé d'ions sodium et chlorure.
+n|das Methan|méthane|B2|b|Methan ist der Hauptbestandteil von Erdgas und ein starkes Treibhausgas.|Le méthane est le principal composant du gaz naturel et un puissant gaz à effet de serre.
+n|das Erdgas|gaz naturel|A2|b|Viele Haushalte heizen noch mit Erdgas aus dem öffentlichen Netz.|Beaucoup de foyers se chauffent encore au gaz naturel du réseau public.
+n|das Erdöl|pétrole|A2|b|In der Raffinerie wird das Erdöl in verschiedene Fraktionen getrennt.|À la raffinerie, le pétrole est séparé en différentes fractions.
+n|die Zündtemperatur|température d'auto-inflammation|C1|p|Die Zündtemperatur von Benzindampf liegt bei über zweihundert Grad Celsius.|La température d'auto-inflammation de la vapeur d'essence dépasse deux cents degrés Celsius.
+n|der Flammpunkt|point d'éclair|C1|p|Der Flammpunkt des Lösemittels steht im Abschnitt neun des Datenblatts.|Le point d'éclair du solvant figure à la section neuf de la fiche de données.
+n|die galvanische Zelle|cellule galvanique; pile électrochimique|C1|p|Eine galvanische Zelle wandelt chemische Energie direkt in elektrische Energie um.|Une cellule galvanique convertit directement l'énergie chimique en énergie électrique.
+n|der Lochfraß|corrosion par piqûres|C2|a|Chloridhaltiges Wasser hat am Edelstahlbehälter Lochfraß verursacht.|L'eau chlorurée a provoqué une corrosion par piqûres sur la cuve en inox.
+n|das Indikatorpapier|papier indicateur|B1|b|Das Indikatorpapier färbt sich in der Lauge deutlich blau.|Le papier indicateur se colore nettement en bleu dans la base.
+n|der Trichter|entonnoir|A2|b|Setz den Trichter mit dem Filterpapier auf den Messkolben.|Place l'entonnoir avec le papier filtre sur la fiole jaugée.
+n|das Filterpapier|papier filtre|B1|b|Das Filterpapier hält die festen Teilchen der Suspension zurück.|Le papier filtre retient les particules solides de la suspension.
+n|die Zentrifuge|centrifugeuse|B2|p|In der Zentrifuge setzen sich die schweren Bestandteile am Boden ab.|Dans la centrifugeuse, les composants lourds se déposent au fond.
+n|der Laborkittel|blouse de laboratoire|A2|b|Ohne geschlossenen Laborkittel darf niemand den Versuchsraum betreten.|Personne ne peut entrer dans la salle d'expériences sans blouse de laboratoire fermée.
+n|die Augendusche|douche oculaire|B2|b|Nach einem Säurespritzer muss das Auge sofort an der Augendusche gespült werden.|Après une projection d'acide, l'œil doit être rincé immédiatement à la douche oculaire.
+n|der Messkolben|fiole jaugée|B2|p|Die Lösung wird im Messkolben genau bis zur Ringmarke aufgefüllt.|La solution est complétée dans la fiole jaugée exactement jusqu'au trait de jauge.
+n|der Feinstaub|particules fines|B1|b|An stark befahrenen Straßen wird der Feinstaub täglich gemessen.|Dans les rues très fréquentées, les particules fines sont mesurées chaque jour.
+n|der Schadstoff|polluant|B1|b|Der Filter hält die meisten Schadstoffe aus der Abluft zurück.|Le filtre retient la plupart des polluants de l'air rejeté.
+n|der Rußpartikelfilter|filtre à particules|B2|p|Der Rußpartikelfilter wird bei langen Fahrten automatisch freigebrannt.|Le filtre à particules se régénère automatiquement lors des longs trajets.
+n|die Rauchgasentschwefelung|désulfuration des fumées|C2|a|Die Rauchgasentschwefelung entfernt das Schwefeldioxid aus den Abgasen des Kraftwerks.|La désulfuration des fumées élimine le dioxyde de soufre des gaz de la centrale.
+n|das Schwefeldioxid|dioxyde de soufre|B2|b|Schwefeldioxid entsteht bei der Verbrennung schwefelhaltiger Kohle.|Le dioxyde de soufre se forme lors de la combustion de charbon soufré.
+n|das Stickoxid|oxyde d'azote|B2|b|Dieselmotoren stoßen besonders viele Stickoxide aus.|Les moteurs diesel émettent particulièrement beaucoup d'oxydes d'azote.
+n|die Ozonschicht|couche d'ozone|B1|b|Die Ozonschicht filtert einen großen Teil der UV-Strahlung der Sonne.|La couche d'ozone filtre une grande partie du rayonnement UV du soleil.
+n|der Treibhauseffekt|effet de serre|B1|b|Kohlenstoffdioxid und Methan verstärken den natürlichen Treibhauseffekt.|Le dioxyde de carbone et le méthane renforcent l'effet de serre naturel.
+n|das Treibhausgas|gaz à effet de serre|B1|b|Lachgas ist ein Treibhausgas, das oft unterschätzt wird.|Le protoxyde d'azote est un gaz à effet de serre souvent sous-estimé.
+n|der CO2-Ausstoß|émissions de CO2|B1|b|Das neue Verfahren senkt den CO2-Ausstoß der Anlage um ein Drittel.|Le nouveau procédé réduit d'un tiers les émissions de CO2 de l'installation.
+n|der saure Regen|pluies acides|B2|b|Der saure Regen hat in den Achtzigerjahren viele Wälder geschädigt.|Les pluies acides ont endommagé de nombreuses forêts dans les années quatre-vingt.
+n|die Kläranlage|station d'épuration|B1|b|In der Kläranlage durchläuft das Abwasser mehrere Reinigungsstufen.|Dans la station d'épuration, les eaux usées passent par plusieurs étapes de traitement.
+n|das Abwasser|eaux usées|B1|b|Das Abwasser aus der Galvanik muss vor der Einleitung behandelt werden.|Les eaux usées de l'atelier de galvanoplastie doivent être traitées avant le rejet.
+n|der Klärschlamm|boues d'épuration|C1|p|Der getrocknete Klärschlamm wird heute meist verbrannt.|Les boues d'épuration séchées sont aujourd'hui le plus souvent incinérées.
+n|die Trinkwasseraufbereitung|traitement de l'eau potable|C1|p|Bei der Trinkwasseraufbereitung wird das Rohwasser gefiltert und desinfiziert.|Lors du traitement de l'eau potable, l'eau brute est filtrée et désinfectée.
+n|das Belebungsbecken|bassin d'aération; bassin à boues activées|C2|a|Im Belebungsbecken bauen Bakterien die organischen Stoffe ab.|Dans le bassin d'aération, des bactéries dégradent les matières organiques.
+n|die Umkehrosmose|osmose inverse|C1|a|Mit Umkehrosmose lässt sich aus Meerwasser Trinkwasser gewinnen.|Par osmose inverse, on peut obtenir de l'eau potable à partir d'eau de mer.
+n|der Aktivkohlefilter|filtre à charbon actif|B2|p|Der Aktivkohlefilter bindet Gerüche und organische Lösemitteldämpfe.|Le filtre à charbon actif fixe les odeurs et les vapeurs de solvants organiques.
+n|das Recycling|recyclage|A2|b|Beim Recycling von Aluminium spart man sehr viel Energie.|Le recyclage de l'aluminium permet d'économiser énormément d'énergie.
+n|der Wertstoff|matière recyclable|B2|b|Kupferkabel sind ein wertvoller Wertstoff und werden getrennt gesammelt.|Les câbles en cuivre sont une matière recyclable précieuse et sont collectés séparément.
+n|die Kreislaufwirtschaft|économie circulaire|C1|p|In der Kreislaufwirtschaft werden Produkte von Anfang an recyclinggerecht konstruiert.|Dans l'économie circulaire, les produits sont conçus dès le départ pour être recyclés.
+n|die Deponie|décharge|B2|b|Nicht verwertbare Reststoffe landen auf einer Deponie.|Les résidus non valorisables finissent dans une décharge.
+n|der Gaswäscher|laveur de gaz|C2|a|Im Gaswäscher wird das Abgas mit einer Waschflüssigkeit besprüht.|Dans le laveur de gaz, les fumées sont aspergées d'un liquide de lavage.
+n|das Grundwasser|eaux souterraines; nappe phréatique|B1|b|Austretendes Öl darf auf keinen Fall ins Grundwasser gelangen.|L'huile qui fuit ne doit en aucun cas atteindre la nappe phréatique.
+n|die Wasserhärte|dureté de l'eau|B2|b|Die Wasserhärte wird in Grad deutscher Härte angegeben.|La dureté de l'eau s'exprime en degrés de dureté allemande.
+v|sich lösen|se dissoudre|B1|b|Zucker löst sich in warmem Wasser schneller als in kaltem.|Le sucre se dissout plus vite dans l'eau chaude que dans l'eau froide.
+v|neutralisieren|neutraliser|B2|p|Verschüttete Säure wird mit Natriumcarbonat neutralisiert.|L'acide renversé est neutralisé avec du carbonate de sodium.
+v|oxidieren|oxyder; s'oxyder|B2|b|Blankes Eisen oxidiert an feuchter Luft innerhalb weniger Tage.|Le fer nu s'oxyde à l'air humide en quelques jours.
+v|destillieren|distiller|B2|p|Das Lösemittel wird destilliert und anschließend wiederverwendet.|Le solvant est distillé puis réutilisé.
+v|titrieren|titrer|C1|p|Die Probe wird mit Natronlauge titriert, bis der Indikator umschlägt.|L'échantillon est titré avec de la soude jusqu'au virage de l'indicateur.
+v|filtrieren|filtrer|B1|b|Die trübe Lösung muss vor der Messung filtriert werden.|La solution trouble doit être filtrée avant la mesure.
+v|ausfällen|précipiter|C1|a|Die Phosphate werden in der Kläranlage mit Eisensalzen ausgefällt.|Dans la station d'épuration, les phosphates sont précipités avec des sels de fer.
+v|einwiegen|peser (une quantité précise)|C1|p|Für die Stammlösung muss man genau zwei Gramm Salz einwiegen.|Pour la solution mère, il faut peser exactement deux grammes de sel.
+v|verdünnen|diluer|B1|b|Die konzentrierte Säure wird vor dem Gebrauch mit Wasser verdünnt.|L'acide concentré est dilué à l'eau avant utilisation.
+v|sich zersetzen|se décomposer|B2|p|Wasserstoffperoxid zersetzt sich im Licht langsam zu Wasser und Sauerstoff.|À la lumière, le peroxyde d'hydrogène se décompose lentement en eau et en oxygène.
+v|abscheiden|déposer; séparer|C1|p|An der Kathode soll sich eine gleichmäßige Kupferschicht abscheiden.|Une couche de cuivre uniforme doit se déposer sur la cathode.
+v|aufbereiten|traiter; retraiter|B2|p|Das Kühlwasser wird aufbereitet und im Kreislauf wiederverwendet.|L'eau de refroidissement est traitée et réutilisée en circuit fermé.
+v|klären|épurer; clarifier|C1|p|Das Abwasser der Stadt wird in drei Stufen geklärt.|Les eaux usées de la ville sont épurées en trois étapes.
+v|belasten|polluer; charger|B2|b|Die Abgase der Fabrik belasten die Luft im ganzen Tal.|Les fumées de l'usine polluent l'air de toute la vallée.
+v|wiederverwerten|recycler; réutiliser|B2|b|Fast alle Metallspäne aus der Werkstatt werden wiederverwertet.|Presque tous les copeaux métalliques de l'atelier sont recyclés.
+v|abbauen|dégrader|B2|p|Mikroorganismen können das Öl im Boden nur sehr langsam abbauen.|Les micro-organismes ne peuvent dégrader l'huile dans le sol que très lentement.
+v|binden|fixer; capter|B2|p|Kalkmilch kann das Schwefeldioxid aus dem Rauchgas chemisch binden.|Le lait de chaux peut fixer chimiquement le dioxyde de soufre des fumées.
+v|kristallisieren|cristalliser|B2|p|Beim langsamen Abkühlen kristallisiert das Salz in großen Würfeln.|En refroidissant lentement, le sel cristallise en gros cubes.
+v|umfüllen|transvaser|B1|b|Chemikalien dürfen nur unter dem Abzug umgefüllt werden.|Les produits chimiques ne doivent être transvasés que sous la hotte.
+v|eindampfen|évaporer; concentrer par évaporation|B2|p|Die Salzlösung wird auf der Heizplatte bis zur Trockne eingedampft.|La solution saline est évaporée à sec sur la plaque chauffante.
+v|sublimieren|se sublimer|C1|a|Trockeneis sublimiert bei Raumtemperatur direkt zu gasförmigem Kohlenstoffdioxid.|À température ambiante, la neige carbonique se sublime directement en dioxyde de carbone gazeux.
+v|gefrieren|geler|A2|b|Wasser gefriert bei normalem Luftdruck bei null Grad Celsius.|À pression atmosphérique normale, l'eau gèle à zéro degré Celsius.
+v|dissoziieren|se dissocier|C2|a|In Wasser dissoziiert Kochsalz vollständig in seine Ionen.|Dans l'eau, le sel de cuisine se dissocie complètement en ses ions.
+v|abspalten|libérer; séparer (par réaction)|C1|a|Beim Erhitzen spaltet die Verbindung Wasser ab.|En chauffant, le composé libère de l'eau.
+v|katalysieren|catalyser|C1|a|Platin katalysiert die Umwandlung der Abgase im Katalysator.|Le platine catalyse la transformation des gaz d'échappement dans le pot catalytique.
+v|sieben|tamiser|B1|b|Der Sand wird gesiebt, um die groben Körner zu entfernen.|Le sable est tamisé pour éliminer les grains grossiers.
+v|dekantieren|décanter|C1|p|Nach dem Absetzen wird die klare Flüssigkeit vorsichtig dekantiert.|Après sédimentation, le liquide clair est décanté avec précaution.
+v|zentrifugieren|centrifuger|B2|p|Die Blutprobe wird zehn Minuten lang zentrifugiert.|L'échantillon de sang est centrifugé pendant dix minutes.
+v|extrahieren|extraire|B2|p|Das Öl wird mit einem Lösemittel aus den Samen extrahiert.|L'huile est extraite des graines à l'aide d'un solvant.
+v|ausgasen|dégazer|C1|p|Frisch lackierte Teile können noch tagelang Lösemittel ausgasen.|Des pièces fraîchement peintes peuvent encore dégazer des solvants pendant des jours.
+v|entweichen|s'échapper|B2|b|Beim Öffnen der Flasche entweicht das Kohlenstoffdioxid mit einem Zischen.|À l'ouverture de la bouteille, le dioxyde de carbone s'échappe en sifflant.
+v|verpuffen|déflagrer|C1|p|Das Gasgemisch ist im Reagenzglas mit einem leisen Knall verpufft.|Le mélange gazeux a déflagré dans le tube à essai avec une petite détonation.
+v|explodieren|exploser|B1|b|Eine Gasflasche kann im Brandfall explodieren.|En cas d'incendie, une bouteille de gaz peut exploser.
+v|sich entzünden|s'enflammer|B2|b|Ölgetränkte Lappen können sich von selbst entzünden.|Des chiffons imbibés d'huile peuvent s'enflammer spontanément.
+v|entsalzen|dessaler|C1|p|In der Anlage wird Meerwasser für die Industrie entsalzt.|Dans l'installation, l'eau de mer est dessalée pour l'industrie.
+v|enthärten|adoucir|B2|p|Das Kesselspeisewasser wird mit Ionenaustauschern enthärtet.|L'eau d'alimentation de la chaudière est adoucie avec des échangeurs d'ions.
+v|chlorieren|chlorer|B2|p|Das Wasser im Schwimmbad wird automatisch chloriert.|L'eau de la piscine est chlorée automatiquement.
+v|sedimentieren|sédimenter|C1|p|Im Vorklärbecken sedimentieren die schweren Feststoffe.|Dans le bassin de décantation primaire, les matières solides lourdes sédimentent.
+v|sich absetzen|se déposer; décanter|B1|b|Nach einer Stunde hat sich der Schlamm am Boden abgesetzt.|Au bout d'une heure, la boue s'est déposée au fond.
+v|versickern|s'infiltrer|B2|b|Regenwasser soll auf dem Grundstück versickern können.|L'eau de pluie doit pouvoir s'infiltrer sur le terrain.
+v|kompostieren|composter|B1|b|Grünschnitt wird auf dem Betriebsgelände kompostiert.|Les déchets verts sont compostés sur le site de l'entreprise.
+v|verwerten|valoriser|B2|p|Die Abwärme des Ofens wird zum Heizen der Halle verwertet.|La chaleur perdue du four est valorisée pour chauffer le hall.
+v|deponieren|mettre en décharge|C1|p|Asbesthaltige Abfälle müssen gesondert deponiert werden.|Les déchets contenant de l'amiante doivent être mis en décharge séparément.
+a|basisch|basique|B1|b|Seifenlauge ist basisch und färbt das Indikatorpapier blau.|L'eau savonneuse est basique et colore le papier indicateur en bleu.
+a|alkalisch|alcalin|B2|p|Frischer Beton ist stark alkalisch und schützt so den Bewehrungsstahl.|Le béton frais est fortement alcalin et protège ainsi l'acier d'armature.
+a|neutral|neutre|B1|b|Reines Wasser ist neutral und hat einen pH-Wert von sieben.|L'eau pure est neutre et a un pH de sept.
+a|ätzend|corrosif|B1|b|Ätzende Stoffe werden in einem gesonderten Schrank gelagert.|Les substances corrosives sont stockées dans une armoire séparée.
+a|brennbar|inflammable; combustible|B1|b|Brennbare Flüssigkeiten dürfen nicht neben der Heizung stehen.|Les liquides inflammables ne doivent pas être placés à côté du chauffage.
+a|entzündlich|inflammable|B2|b|Aceton ist leicht entzündlich und wird nur in kleinen Mengen ausgegeben.|L'acétone est facilement inflammable et n'est distribuée qu'en petites quantités.
+a|explosiv|explosif|B1|b|Wasserstoff bildet mit Luft ein explosives Gemisch.|L'hydrogène forme un mélange explosif avec l'air.
+a|wasserlöslich|soluble dans l'eau|B2|b|Der Klebstoff ist wasserlöslich, solange er nicht ausgehärtet ist.|La colle est soluble dans l'eau tant qu'elle n'a pas durci.
+a|unlöslich|insoluble|B2|p|Bariumsulfat ist in Wasser praktisch unlöslich.|Le sulfate de baryum est pratiquement insoluble dans l'eau.
+a|umweltschädlich|nuisible à l'environnement|B1|b|Altöl ist umweltschädlich und gehört in die Sammelstelle.|L'huile usagée est nuisible à l'environnement et doit aller au point de collecte.
+a|biologisch abbaubar|biodégradable|B2|b|Das neue Kühlschmiermittel ist biologisch abbaubar.|Le nouveau lubrifiant de refroidissement est biodégradable.
+a|recycelbar|recyclable|B1|b|Das Gehäuse besteht aus einem vollständig recycelbaren Kunststoff.|Le boîtier est fait d'un plastique entièrement recyclable.
+a|emissionsfrei|sans émissions|B2|b|Der Elektrostapler arbeitet in der Halle emissionsfrei.|Le chariot élévateur électrique fonctionne sans émissions dans le hall.
+a|klimaneutral|neutre en carbone|B2|b|Das Unternehmen will bis 2035 klimaneutral produzieren.|L'entreprise veut produire de manière neutre en carbone d'ici 2035.
+a|edel|noble|C1|p|Gold ist sehr edel und reagiert kaum mit anderen Stoffen.|L'or est très noble et ne réagit presque pas avec d'autres substances.
+a|unedel|non noble; vil|C1|p|Zink gilt als unedel und schützt deshalb Eisen vor Rost.|Le zinc est considéré comme non noble et protège donc le fer de la rouille.
+a|exotherm|exothermique|C1|p|Die Reaktion ist stark exotherm, deshalb wird der Kolben gekühlt.|La réaction est fortement exothermique, c'est pourquoi le ballon est refroidi.
+a|endotherm|endothermique|C1|p|Das Lösen von Ammoniumnitrat ist endotherm und kühlt das Wasser ab.|La dissolution du nitrate d'ammonium est endothermique et refroidit l'eau.
+a|gesättigt|saturé|B2|p|In der gesättigten Lösung löst sich kein weiteres Salz mehr.|Dans la solution saturée, plus aucun sel ne se dissout.
+a|konzentriert|concentré|B1|b|Konzentrierte Säuren dürfen nie ohne Schutzbrille verwendet werden.|Les acides concentrés ne doivent jamais être utilisés sans lunettes de protection.
+a|hygroskopisch|hygroscopique|C1|a|Das Pulver ist hygroskopisch und muss trocken gelagert werden.|La poudre est hygroscopique et doit être stockée au sec.
+a|krebserregend|cancérigène|B2|b|Asbest ist krebserregend und darf nur von Fachfirmen entfernt werden.|L'amiante est cancérigène et ne doit être retiré que par des entreprises spécialisées.
+a|umweltgefährdend|dangereux pour l'environnement|B2|b|Umweltgefährdende Stoffe sind mit dem Symbol des toten Fisches gekennzeichnet.|Les substances dangereuses pour l'environnement portent le symbole du poisson mort.
+a|gesundheitsschädlich|nocif pour la santé|B1|b|Die Dämpfe des Klebers sind gesundheitsschädlich, also gut lüften.|Les vapeurs de la colle sont nocives pour la santé, il faut donc bien aérer.
+a|ungiftig|non toxique|B1|b|Das Kühlmittel in der Lebensmittelanlage muss ungiftig sein.|Le fluide de refroidissement de l'installation alimentaire doit être non toxique.
+a|trüb|trouble|B1|b|Nach Zugabe von Kalkwasser wird die Lösung trüb.|Après ajout d'eau de chaux, la solution devient trouble.
+a|farblos|incolore|B1|b|Die Natronlauge ist farblos und sieht aus wie Wasser.|La soude est incolore et ressemble à de l'eau.
+a|geruchlos|inodore|B1|b|Kohlenmonoxid ist geruchlos und deshalb besonders gefährlich.|Le monoxyde de carbone est inodore et donc particulièrement dangereux.
+v|umrühren|remuer; mélanger|A2|b|Die Suspension muss vor jeder Probenahme kräftig umgerührt werden.|La suspension doit être vigoureusement remuée avant chaque prélèvement.
